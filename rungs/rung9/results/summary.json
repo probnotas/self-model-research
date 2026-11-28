@@ -1,0 +1,300 @@
+{
+ "n_seeds": 50,
+ "seeds": [
+  892000,
+  892049
+ ],
+ "cells": {
+  "policy@0": {
+   "success_pct": 100.0,
+   "ci95": [
+    100.0,
+    100.0
+   ],
+   "fell": 0,
+   "tracking_err_deg": 1.3761306845998678,
+   "filter_hold_frac": null,
+   "pred_err": null,
+   "raw_delayed_err": 0.0
+  },
+  "policy@1": {
+   "success_pct": 88.0,
+   "ci95": [
+    78.0,
+    96.0
+   ],
+   "fell": 1,
+   "tracking_err_deg": 3.794162445940683,
+   "filter_hold_frac": null,
+   "pred_err": null,
+   "raw_delayed_err": 0.11597331437978557
+  },
+  "policy@2": {
+   "success_pct": 2.0,
+   "ci95": [
+    0.0,
+    6.0
+   ],
+   "fell": 29,
+   "tracking_err_deg": 56.81775072595201,
+   "filter_hold_frac": null,
+   "pred_err": null,
+   "raw_delayed_err": 0.21869335616391744
+  },
+  "policy@4": {
+   "success_pct": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "fell": 50,
+   "tracking_err_deg": 160.35597069254965,
+   "filter_hold_frac": null,
+   "pred_err": null,
+   "raw_delayed_err": 0.583152832709584
+  },
+  "filter@0": {
+   "success_pct": 100.0,
+   "ci95": [
+    100.0,
+    100.0
+   ],
+   "fell": 0,
+   "tracking_err_deg": 1.3650173959109648,
+   "filter_hold_frac": 0.012159999999999999,
+   "pred_err": null,
+   "raw_delayed_err": 0.0
+  },
+  "filter@1": {
+   "success_pct": 94.0,
+   "ci95": [
+    86.0,
+    100.0
+   ],
+   "fell": 0,
+   "tracking_err_deg": 3.3950731884813683,
+   "filter_hold_frac": 0.07396,
+   "pred_err": null,
+   "raw_delayed_err": 0.11803766981166036
+  },
+  "filter@2": {
+   "success_pct": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "fell": 33,
+   "tracking_err_deg": 79.9629897594778,
+   "filter_hold_frac": 0.058120000000000005,
+   "pred_err": null,
+   "raw_delayed_err": 0.2307827862738619
+  },
+  "filter@4": {
+   "success_pct": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "fell": 50,
+   "tracking_err_deg": 161.10924857029408,
+   "filter_hold_frac": 0.023400000000000004,
+   "pred_err": null,
+   "raw_delayed_err": 0.5833757899233657
+  },
+  "predictor@0": {
+   "success_pct": 100.0,
+   "ci95": [
+    100.0,
+    100.0
+   ],
+   "fell": 0,
+   "tracking_err_deg": 1.3761306845998678,
+   "filter_hold_frac": null,
+   "pred_err": 0.0,
+   "raw_delayed_err": 0.0
+  },
+  "predictor@1": {
+   "success_pct": 100.0,
+   "ci95": [
+    100.0,
+    100.0
+   ],
+   "fell": 0,
+   "tracking_err_deg": 2.3546617602918065,
+   "filter_hold_frac": null,
+   "pred_err": 0.11311726936499276,
+   "raw_delayed_err": 0.09569989197205546
+  },
+  "predictor@2": {
+   "success_pct": 92.0,
+   "ci95": [
+    84.0,
+    98.0
+   ],
+   "fell": 0,
+   "tracking_err_deg": 3.674326197499393,
+   "filter_hold_frac": null,
+   "pred_err": 0.22435321050832668,
+   "raw_delayed_err": 0.20775926806442993
+  },
+  "predictor@4": {
+   "success_pct": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "fell": 50,
+   "tracking_err_deg": 131.88869659942756,
+   "filter_hold_frac": null,
+   "pred_err": 0.2796201755484152,
+   "raw_delayed_err": 0.3587728003023936
+  },
+  "oracle@0": {
+   "success_pct": 100.0,
+   "ci95": [
+    100.0,
+    100.0
+   ],
+   "fell": 0,
+   "tracking_err_deg": 1.3761306845998678,
+   "filter_hold_frac": null,
+   "pred_err": null,
+   "raw_delayed_err": 0.0
+  },
+  "oracle@1": {
+   "success_pct": 100.0,
+   "ci95": [
+    100.0,
+    100.0
+   ],
+   "fell": 0,
+   "tracking_err_deg": 1.3761306845998678,
+   "filter_hold_frac": null,
+   "pred_err": null,
+   "raw_delayed_err": 0.04996958220610298
+  },
+  "oracle@2": {
+   "success_pct": 100.0,
+   "ci95": [
+    100.0,
+    100.0
+   ],
+   "fell": 0,
+   "tracking_err_deg": 1.3761306845998678,
+   "filter_hold_frac": null,
+   "pred_err": null,
+   "raw_delayed_err": 0.09625655931362416
+  },
+  "oracle@4": {
+   "success_pct": 100.0,
+   "ci95": [
+    100.0,
+    100.0
+   ],
+   "fell": 0,
+   "tracking_err_deg": 1.3761306845998678,
+   "filter_hold_frac": null,
+   "pred_err": null,
+   "raw_delayed_err": 0.16561002895727675
+  }
+ },
+ "paired_diffs_vs_policy": {
+  "filter-policy@0": {
+   "diff_pp": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "filter-policy@1": {
+   "diff_pp": 6.0,
+   "ci95": [
+    -4.0,
+    16.0
+   ]
+  },
+  "filter-policy@2": {
+   "diff_pp": -2.0,
+   "ci95": [
+    -6.0,
+    0.0
+   ]
+  },
+  "filter-policy@4": {
+   "diff_pp": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "predictor-policy@0": {
+   "diff_pp": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "predictor-policy@1": {
+   "diff_pp": 12.0,
+   "ci95": [
+    4.0,
+    22.0
+   ]
+  },
+  "predictor-policy@2": {
+   "diff_pp": 90.0,
+   "ci95": [
+    82.0,
+    98.0
+   ]
+  },
+  "predictor-policy@4": {
+   "diff_pp": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "oracle-policy@0": {
+   "diff_pp": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "oracle-policy@1": {
+   "diff_pp": 12.0,
+   "ci95": [
+    4.0,
+    22.0
+   ]
+  },
+  "oracle-policy@2": {
+   "diff_pp": 98.0,
+   "ci95": [
+    94.0,
+    100.0
+   ]
+  },
+  "oracle-policy@4": {
+   "diff_pp": 100.0,
+   "ci95": [
+    100.0,
+    100.0
+   ]
+  }
+ },
+ "H1": {
+  "rule": "predictor - policy at delay 2 >= 15 pp AND paired 95% CI lower bound > 0",
+  "diff_pp": 90.0,
+  "ci95": [
+   82.0,
+   98.0
+  ],
+  "passed": true
+ },
+ "H2_wont_hurt": {
+  "rule": "filter - policy paired 95% CI upper bound >= 0 at every delay",
+  "passed": true
+ }
+}
