@@ -28,7 +28,8 @@ def main():
         au = {t: r["per_type"][t]["auroc"] for t in AN.BODY_TYPES}
         push_fa = r["per_condition"]["push"]["alarm"]["rate"]
         res[body]["H1_body"] = dict(auroc_by_type=au, push_false_alarm=push_fa,
-                                    passed=bool(all(v >= 0.85 for v in au.values()) and push_fa is not None and push_fa <= 0.10))
+                                    passed=bool(all(np.isfinite(v) and v >= 0.85 for v in au.values())
+                                                and push_fa is not None and push_fa <= 0.10))
         print(f"{body}: D0 AUROC {au} | push FA {push_fa} | nominal FA {r['per_condition']['nominal']['alarm']['rate']} "
               f"| H1 {'PASS' if res[body]['H1_body']['passed'] else 'FAIL'}", flush=True)
     res["H1"] = dict(passed=all(res[b]["H1_body"]["passed"] for b in C.BODIES),

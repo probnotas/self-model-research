@@ -30,10 +30,10 @@ def body_analysis(body, seed):
     for t in AN.BODY_TYPES:
         pos = (sc.typ == t) & up
         out["A_vs_B"][t] = AN.paired_diff(E["A"][pos], E["A"][nom], E["B"][pos], E["B"][nom])
-        best = max(("A", "B"), key=lambda s: out["signals"][s]["per_type"][t]["auroc"])
+        best = max(("A", "B"), key=lambda s: np.nan_to_num(out["signals"][s]["per_type"][t]["auroc"], nan=-1))
         out["AB_vs_best"][t] = dict(best_single=best, **AN.paired_diff(E["AB"][pos], E["AB"][nom], E[best][pos], E[best][nom]))
-    sig_A = [t for t, d in out["A_vs_B"].items() if d["diff"] > 0 and d["ci95"][0] > 0]
-    sig_B = [t for t, d in out["A_vs_B"].items() if d["diff"] < 0 and d["ci95"][1] < 0]
+    sig_A = [t for t, d in out["A_vs_B"].items() if np.isfinite(d["diff"]) and d["diff"] > 0 and d["ci95"][0] > 0]
+    sig_B = [t for t, d in out["A_vs_B"].items() if np.isfinite(d["diff"]) and d["diff"] < 0 and d["ci95"][1] < 0]
     out["H2_body"] = dict(A_significantly_better=sig_A, B_significantly_better=sig_B, crossover=bool(sig_A and sig_B),
                           predicted={"weak": "B", "stiff": "B", "payload": "A"},
                           prediction_held={t: ("A" if t in sig_A else "B" if t in sig_B else "neither (CI includes 0)")
@@ -47,7 +47,8 @@ def body_analysis(body, seed):
         row = {}
         for f in ("C", "A", "motion"):
             a = AN.boot_auroc(late[f][pos], late[f][nom])
-            row[f] = dict(**a, inverted=bool(a["ci95"][1] < 0.5), median_late_z=float(np.median(late[f][pos])))
+            row[f] = dict(**a, inverted=bool(np.isfinite(a["ci95"][1]) and a["ci95"][1] < 0.5),
+                          median_late_z=float(np.median(late[f][pos])) if pos.any() else float("nan"))
         out["H3"][t] = row
     # pattern classifier: train on classifier seeds, test on test seeds (upright, non-nominal)
     from sklearn.linear_model import LogisticRegression
@@ -56,6 +57,12 @@ def body_analysis(body, seed):
     ctyp = np.array([s["type"] for s in sc.clf_sp])
     Xtr = np.stack([sc.late(f, "clf") for f in FEATS], 1); mtr = (ctyp != "nominal") & sc.up["clf"]
     Xte = np.stack([late[f] for f in FEATS], 1); mte = (sc.typ != "nominal") & up
+    if len(set(ctyp[mtr])) < 2 or not mte.any():
+        out["classifier"] = dict(classes=list(CLASSES), confusion=np.zeros((5, 5), int).tolist(), balanced_accuracy=float("nan"),
+                                 ci95=[float("nan"), float("nan")], separates=False, features=list(FEATS),
+                                 note="not computable: too few upright classifier-training or test episodes")
+        out["types"] = sc.typ.tolist(); out["conds"] = sc.cond.tolist(); out["upright"] = up.tolist()
+        return out
     scaler = StandardScaler().fit(Xtr[mtr])
     clf = LogisticRegression(max_iter=2000).fit(scaler.transform(Xtr[mtr]), ctyp[mtr])
     pred = clf.predict(scaler.transform(Xte[mte])); truth = sc.typ[mte]

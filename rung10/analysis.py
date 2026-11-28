@@ -17,6 +17,10 @@ class Scored:
         self.test, self.sp = C.load(body, "test")
         self.clf, self.clf_sp = C.load(body, "clf")
         Lc = G.log_window(G.raw_signals(body, self.cal, seed), body)
+        for i, f in enumerate(self.cal["fell_step"]):          # calibration = nominal behaviour only: drop post-fall windows
+            if f >= 0:
+                for k in Lc:
+                    Lc[k][i, ..., max(f - 1, 0):] = np.nan
         self.stats = G.calibrate(Lc)
         self.Lc = Lc
         self.L = {"test": G.log_window(G.raw_signals(body, self.test, seed), body),
@@ -31,7 +35,7 @@ class Scored:
         Sc = G.sustained(G.abs_z(self.Lc, self.stats, name), self.body)
         Ec = G.episode_scores(Sc, self.cal_sp, self.body)
         up_c = C.upright_through(self.body, self.cal, self.cal_sp)
-        self.thr[name] = float(np.percentile(Ec[up_c], 95))
+        self.thr[name] = float(np.percentile(Ec[up_c], 95)) if up_c.any() else float("nan")   # nan: no upright calibration
         S = G.sustained(G.abs_z(self.L["test"], self.stats, name), self.body)
         self.Ssus[name] = S
         self.E[name] = G.episode_scores(S, self.sp, self.body)
@@ -45,6 +49,9 @@ class Scored:
 def boot_auroc(score_pos, score_neg, B=B_BOOT, seed=0):
     """Point AUROC and percentile 95% CI; resamples positives and negatives (stratified)."""
     pos, neg = np.asarray(score_pos, float), np.asarray(score_neg, float)
+    if len(pos) == 0 or len(neg) == 0:
+        return dict(auroc=float("nan"), ci95=[float("nan"), float("nan")], n_pos=len(pos), n_neg=len(neg),
+                    note="not computable: no upright episodes in one group")
     M = (pos[:, None] > neg[None]) + 0.5 * (pos[:, None] == neg[None])
     rng = np.random.default_rng(seed)
     bs = np.array([M[rng.integers(0, len(pos), len(pos))][:, rng.integers(0, len(neg), len(neg))].mean() for _ in range(B)])
@@ -53,6 +60,8 @@ def boot_auroc(score_pos, score_neg, B=B_BOOT, seed=0):
 
 def paired_diff(sa_pos, sa_neg, sb_pos, sb_neg, B=B_BOOT, seed=0):
     """AUROC(a) - AUROC(b) on the SAME episodes; one shared resample of positives and negatives."""
+    if len(sa_pos) == 0 or len(sa_neg) == 0:
+        return dict(diff=float("nan"), ci95=[float("nan"), float("nan")], note="not computable")
     Ma = (sa_pos[:, None] > sa_neg[None]) + 0.5 * (sa_pos[:, None] == sa_neg[None])
     Mb = (sb_pos[:, None] > sb_neg[None]) + 0.5 * (sb_pos[:, None] == sb_neg[None])
     rng = np.random.default_rng(seed); d = []

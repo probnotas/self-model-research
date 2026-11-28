@@ -277,7 +277,7 @@ def late_signed_z(L, sp, body, cal_L, cal_sp, name):
         raw = np.exp(Lx[key])          # back to window means; the late statistic is the mean over [a, b) of the per-step value
         return np.array([np.log(np.nanmean(raw[i, s["tc"] + a:min(s["tc"] + b, raw.shape[1])])) for i, s in enumerate(spx)])
     c = stat(cal_L, cal_sp)
-    return (stat(L, sp) - c.mean()) / (c.std() + 1e-9)
+    return (stat(L, sp) - np.nanmean(c)) / (np.nanstd(c) + 1e-9)
 
 
 # ---------------------------------------------------------------- statistics
