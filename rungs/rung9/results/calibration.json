@@ -1,0 +1,26 @@
+{
+ "tau": 0.24189328968524929,
+ "rule": "99th percentile, filter ON, delay 0, iterated to <5% change or 5 rounds",
+ "seeds": [
+  891000,
+  891019
+ ],
+ "rounds": [
+  {
+   "round": 1,
+   "tau_used": null,
+   "tau_next": 0.23727919965982436,
+   "n_errors": 9980,
+   "success": "20/20",
+   "hold_frac_mean": 0.0
+  },
+  {
+   "round": 2,
+   "tau_used": 0.23727919965982436,
+   "tau_next": 0.24189328968524929,
+   "n_errors": 9980,
+   "success": "20/20",
+   "hold_frac_mean": 0.0125
+  }
+ ]
+}

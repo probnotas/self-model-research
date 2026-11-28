@@ -1,0 +1,9 @@
+{
+ "test": "delay 0: predictor identical to policy alone (angles and commands, every step)",
+ "seeds": [
+  892000,
+  892001,
+  892002
+ ],
+ "passed": true
+}
