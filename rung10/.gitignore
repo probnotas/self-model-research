@@ -1,0 +1,6 @@
+pod.env
+__pycache__/
+results_smoke/
+figs_smoke/
+results/*/*.npz
+results/*/*.pkl
