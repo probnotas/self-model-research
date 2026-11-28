@@ -1,0 +1,360 @@
+{
+ "n_seeds": 50,
+ "seeds": [
+  893000,
+  893049
+ ],
+ "cells": {
+  "policy@100": {
+   "success_pct": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "fell": 18,
+   "tracking_err_deg": 39.46993036434332,
+   "filter_hold_frac": null,
+   "pred_err": null,
+   "raw_delayed_err": 0.2077265716159147
+  },
+  "policy@125": {
+   "success_pct": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "fell": 50,
+   "tracking_err_deg": 127.90917797615067,
+   "filter_hold_frac": null,
+   "pred_err": null,
+   "raw_delayed_err": 0.3047535685040212
+  },
+  "policy@150": {
+   "success_pct": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "fell": 50,
+   "tracking_err_deg": 147.95052458718473,
+   "filter_hold_frac": null,
+   "pred_err": null,
+   "raw_delayed_err": 0.3910814462864306
+  },
+  "policy@175": {
+   "success_pct": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "fell": 50,
+   "tracking_err_deg": 157.34109004129184,
+   "filter_hold_frac": null,
+   "pred_err": null,
+   "raw_delayed_err": 0.4881033679506794
+  },
+  "policy@200": {
+   "success_pct": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "fell": 50,
+   "tracking_err_deg": 159.07670747481654,
+   "filter_hold_frac": null,
+   "pred_err": null,
+   "raw_delayed_err": 0.5878297811250047
+  },
+  "filter@100": {
+   "success_pct": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "fell": 36,
+   "tracking_err_deg": 85.9960173621029,
+   "filter_hold_frac": 0.059480000000000005,
+   "pred_err": null,
+   "raw_delayed_err": 0.2333165449198982
+  },
+  "filter@125": {
+   "success_pct": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "fell": 50,
+   "tracking_err_deg": 152.6519925259102,
+   "filter_hold_frac": 0.02564,
+   "pred_err": null,
+   "raw_delayed_err": 0.32445995777338327
+  },
+  "filter@150": {
+   "success_pct": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "fell": 50,
+   "tracking_err_deg": 156.85103598552675,
+   "filter_hold_frac": 0.022720000000000004,
+   "pred_err": null,
+   "raw_delayed_err": 0.40521410356050674
+  },
+  "filter@175": {
+   "success_pct": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "fell": 50,
+   "tracking_err_deg": 159.89787878283138,
+   "filter_hold_frac": 0.024880000000000003,
+   "pred_err": null,
+   "raw_delayed_err": 0.49395511156957506
+  },
+  "filter@200": {
+   "success_pct": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "fell": 50,
+   "tracking_err_deg": 160.19265783372668,
+   "filter_hold_frac": 0.02612,
+   "pred_err": null,
+   "raw_delayed_err": 0.5853860225251151
+  },
+  "predictor@100": {
+   "success_pct": 82.0,
+   "ci95": [
+    70.0,
+    92.0
+   ],
+   "fell": 1,
+   "tracking_err_deg": 5.296587557127819,
+   "filter_hold_frac": null,
+   "pred_err": 0.2241849529407194,
+   "raw_delayed_err": 0.20884614816813524
+  },
+  "predictor@125": {
+   "success_pct": 6.0,
+   "ci95": [
+    0.0,
+    14.000000000000002
+   ],
+   "fell": 1,
+   "tracking_err_deg": 7.752226048887283,
+   "filter_hold_frac": null,
+   "pred_err": 0.2604489793713929,
+   "raw_delayed_err": 0.2696166946149483
+  },
+  "predictor@150": {
+   "success_pct": 2.0,
+   "ci95": [
+    0.0,
+    6.0
+   ],
+   "fell": 11,
+   "tracking_err_deg": 20.468840261882278,
+   "filter_hold_frac": null,
+   "pred_err": 0.32730966392622013,
+   "raw_delayed_err": 0.3042346902250157
+  },
+  "predictor@175": {
+   "success_pct": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "fell": 47,
+   "tracking_err_deg": 98.31339577062475,
+   "filter_hold_frac": null,
+   "pred_err": 0.29963125362657267,
+   "raw_delayed_err": 0.34537472593637647
+  },
+  "predictor@200": {
+   "success_pct": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "fell": 50,
+   "tracking_err_deg": 130.13236299198965,
+   "filter_hold_frac": null,
+   "pred_err": 0.2882327701235087,
+   "raw_delayed_err": 0.34608152140937876
+  },
+  "oracle@100": {
+   "success_pct": 100.0,
+   "ci95": [
+    100.0,
+    100.0
+   ],
+   "fell": 0,
+   "tracking_err_deg": 1.359096606856871,
+   "filter_hold_frac": null,
+   "pred_err": null,
+   "raw_delayed_err": 0.09492251306156912
+  },
+  "oracle@125": {
+   "success_pct": 100.0,
+   "ci95": [
+    100.0,
+    100.0
+   ],
+   "fell": 0,
+   "tracking_err_deg": 1.359096606856871,
+   "filter_hold_frac": null,
+   "pred_err": null,
+   "raw_delayed_err": 0.11553222935679887
+  },
+  "oracle@150": {
+   "success_pct": 100.0,
+   "ci95": [
+    100.0,
+    100.0
+   ],
+   "fell": 0,
+   "tracking_err_deg": 1.359096606856871,
+   "filter_hold_frac": null,
+   "pred_err": null,
+   "raw_delayed_err": 0.13422649120770255
+  },
+  "oracle@175": {
+   "success_pct": 100.0,
+   "ci95": [
+    100.0,
+    100.0
+   ],
+   "fell": 0,
+   "tracking_err_deg": 1.359096606856871,
+   "filter_hold_frac": null,
+   "pred_err": null,
+   "raw_delayed_err": 0.15003441269529805
+  },
+  "oracle@200": {
+   "success_pct": 100.0,
+   "ci95": [
+    100.0,
+    100.0
+   ],
+   "fell": 0,
+   "tracking_err_deg": 1.359096606856871,
+   "filter_hold_frac": null,
+   "pred_err": null,
+   "raw_delayed_err": 0.16333540365954136
+  }
+ },
+ "gap_closed": {
+  "100": {
+   "point": 0.82,
+   "ci95": [
+    0.7,
+    0.92
+   ],
+   "resamples_used": 10000
+  },
+  "125": {
+   "point": 0.06,
+   "ci95": [
+    0.0,
+    0.14
+   ],
+   "resamples_used": 10000
+  },
+  "150": {
+   "point": 0.02,
+   "ci95": [
+    0.0,
+    0.06
+   ],
+   "resamples_used": 10000
+  },
+  "175": {
+   "point": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "resamples_used": 10000
+  },
+  "200": {
+   "point": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "resamples_used": 10000
+  }
+ },
+ "cliff_point_ms": 125,
+ "safe_operating_limit_ms": "below 100 ms",
+ "reproduction": {
+  "policy@100": {
+   "point": 0.0,
+   "rung9_ci": [
+    0,
+    6
+   ],
+   "inside": true
+  },
+  "filter@100": {
+   "point": 0.0,
+   "rung9_ci": [
+    0,
+    0
+   ],
+   "inside": true
+  },
+  "predictor@100": {
+   "point": 82.0,
+   "rung9_ci": [
+    84,
+    98
+   ],
+   "inside": false
+  },
+  "oracle@100": {
+   "point": 100.0,
+   "rung9_ci": [
+    100,
+    100
+   ],
+   "inside": true
+  },
+  "policy@200": {
+   "point": 0.0,
+   "rung9_ci": [
+    0,
+    0
+   ],
+   "inside": true
+  },
+  "filter@200": {
+   "point": 0.0,
+   "rung9_ci": [
+    0,
+    0
+   ],
+   "inside": true
+  },
+  "predictor@200": {
+   "point": 0.0,
+   "rung9_ci": [
+    0,
+    0
+   ],
+   "inside": true
+  },
+  "oracle@200": {
+   "point": 100.0,
+   "rung9_ci": [
+    100,
+    100
+   ],
+   "inside": true
+  }
+ },
+ "reproduction_all_inside": false
+}
