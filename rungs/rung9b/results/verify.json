@@ -1,0 +1,11 @@
+{
+ "physics_max_abs_state_diff": 0.0,
+ "episodes_identical_at_100_and_200ms": true,
+ "n_episodes_compared": 24,
+ "seeds": [
+  891000,
+  891001,
+  891002
+ ],
+ "passed": true
+}
