@@ -16,18 +16,18 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 SCALE = os.environ.get("SCALE", "full")
 OUT = os.environ.get("OUT", os.path.join(HERE, "results" if SCALE == "full" else "results_smoke"))
-BODIES = ("ant", "humanoid")
+BODIES = tuple(os.environ.get("RUNG10_BODIES", "ant,humanoid").split(","))   # override only to re-roll one body
 ACTION_NOISE = 0.05
 T_SECONDS, TC_RANGE_S, EVAL_END_S = 20.0, (8.0, 12.0), 8.0     # change at U[8,12] s; evaluated to t_c + 8 s
 WIN_S, PERSIST_S, LATE_S = 1.0, 1.0, (3.0, 8.0)
 PUSH_S, PUSH_FRAC = 0.2, (0.5, 1.5)
 
 BODY = {
-    "ant": dict(dt=0.05, delay_steps={50: 1, 100: 2}, fall_z=0.25, flip=True, torso=1,
+    "ant": dict(dt=0.05, delay_steps={50: 1, 100: 2}, fall_z=0.25, flip=True, torso=1, scale_action=False,
                 ppo=dict(num_timesteps=20_000_000, num_evals=5, episode_length=1000, num_envs=4096, batch_size=2048,
                          num_minibatches=32, num_updates_per_batch=4, unroll_length=5, discounting=0.97,
                          learning_rate=3e-4, entropy_cost=1e-2, reward_scaling=10, normalize_observations=True, seed=1)),
-    "humanoid": dict(dt=0.015, delay_steps={50: 3, 100: 7}, fall_z=0.8, flip=False, torso=1,
+    "humanoid": dict(dt=0.015, delay_steps={50: 3, 100: 7}, fall_z=0.8, flip=False, torso=1, scale_action=True,
                      ppo=dict(num_timesteps=30_000_000, num_evals=5, episode_length=1000, num_envs=2048, batch_size=1024,
                               num_minibatches=32, num_updates_per_batch=8, unroll_length=10, discounting=0.97,
                               learning_rate=3e-4, entropy_cost=1e-2, reward_scaling=0.1, normalize_observations=True, seed=1)),
@@ -77,6 +77,17 @@ def make_env(body):
 def proprio(ps):
     """State the detectors see: joint positions without global x, y, and velocities."""
     return jnp.concatenate([ps.q[2:], ps.qd])
+
+
+def to_ctrl(env, body, a):
+    """Action in [-1, 1] -> actuator command, exactly as the Brax env's own step() does it.
+    Brax's Humanoid.step() rescales to ctrl_range (+-0.4); Ant.step() passes the action through
+    (its ctrl_range is +-1). The rollout loop calls the physics pipeline directly, so it must do
+    the same (DEVIATIONS.md #3)."""
+    if not BODY[body]["scale_action"]:
+        return a
+    lo, hi = env.sys.actuator.ctrl_range[:, 0], env.sys.actuator.ctrl_range[:, 1]
+    return (a + 1) * (hi - lo) * 0.5 + lo
 
 
 def get_obs(env, ps, last_action):
@@ -175,7 +186,7 @@ def make_rollout(env, pol, body):
                 dof_damping=sys0.dof_damping * jnp.where(on, ev["damp"], 1.0),
                 jnt_stiffness=sys0.jnt_stiffness * jnp.where(on, ev["stiff"], 1.0))
             # newest reading at index 0; age = min(k, t - t_c) from the onset (Rung 9 ramp)
-            o_now = jnp.where(t == 0, o0, get_obs(env, ps, a_prev))
+            o_now = jnp.where(t == 0, o0, get_obs(env, ps, to_ctrl(env, body, a_prev)))   # Brax passes the scaled action
             obuf = jnp.concatenate([o_now[None], obuf[:-1]]); pbuf = jnp.concatenate([proprio(ps)[None], pbuf[:-1]])
             age = jnp.where(on, jnp.minimum(ev["delay"], t - ev["tc"]), 0)
             o, s = obuf[age], pbuf[age]
@@ -186,7 +197,7 @@ def make_rollout(env, pol, body):
             xf = jnp.zeros_like(ps.xfrc_applied).at[torso, :3].set(jnp.where(push, ev["force"], 0.0))
 
             def frame(x, _):
-                return pipe.step(sys_t, x.replace(xfrc_applied=xf), a), None
+                return pipe.step(sys_t, x.replace(xfrc_applied=xf), to_ctrl(env, body, a)), None
             ps2 = jax.lax.scan(frame, ps, (), nfr)[0]
             up = 1 - 2 * (ps.q[4] ** 2 + ps.q[5] ** 2)          # root quaternion (w, x, y, z) at q[3:7]
             return (ps2, obuf, pbuf, k, a), (s, base, a, ps.q[2], up)
@@ -213,15 +224,19 @@ def run(body, split, batch=128):
             outs[k].append(np.asarray(v))
         print(f"    {body} {split}: {min(b + batch, len(sp))}/{len(sp)} episodes", flush=True)
     data = {k: np.concatenate(v) for k, v in outs.items()}
-    data["fell_step"] = fall_flags(body, data["z"], data["up"])
+    data["fell_step"] = fall_flags(body, data["z"], data["up"], data["s"])
     np.savez_compressed(os.path.join(out_dir(body), f"rollouts_{split}.npz"), **data)
     json.dump(sp, open(os.path.join(out_dir(body), f"specs_{split}.json"), "w"))
     return data, sp
 
 
-def fall_flags(body, z, up):
-    """First step at which the body has fallen, or -1."""
-    bad = z < BODY[body]["fall_z"]
+def fall_flags(body, z, up, s=None):
+    """First step at which the body has fallen, or -1. A simulation whose state has become
+    non-finite (physics blow-up) counts as fallen from its first non-finite step (DEVIATIONS.md #4)."""
+    with np.errstate(invalid="ignore"):
+        bad = (z < BODY[body]["fall_z"]) | ~np.isfinite(z) | ~np.isfinite(up)
+    if s is not None:
+        bad = bad | ~np.isfinite(s).all(-1)
     if BODY[body]["flip"]:
         bad = bad | (up < 0)
     first = np.where(bad.any(1), bad.argmax(1), -1)
@@ -231,7 +246,9 @@ def fall_flags(body, z, up):
 def load(body, split):
     d = np.load(os.path.join(out_dir(body), f"rollouts_{split}.npz"))
     sp = json.load(open(os.path.join(out_dir(body), f"specs_{split}.json")))
-    return {k: d[k] for k in d.files}, sp
+    data = {k: d[k] for k in d.files}
+    data["fell_step"] = fall_flags(body, data["z"], data["up"], data["s"])   # recomputed: rollouts saved before DEVIATIONS #4
+    return data, sp
 
 
 def upright_through(body, data, sp):
