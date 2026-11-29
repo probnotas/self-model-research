@@ -37,7 +37,10 @@
   - **Ant:** the standard Ant settings from `experiments/brax_ant/common.py`, at 20M steps.
   - **Humanoid:** the standard Brax humanoid settings at 30M steps (2048 envs, batch 1024, 32 minibatches, discount 0.97, learning rate 3e-4, entropy 1e-2, reward scaling 0.1, normalized observations).
   - **Afterwards:** each policy is frozen and run deterministically, plus Gaussian action noise σ = 0.05 (as in `experiments/brax_ant`).
-  - **Adequacy check, before any detector is fit:** a policy is adequate if ≥ 90% of nominal calibration episodes stay upright for the full 20 s. If one isn't, that's logged in `DEVIATIONS.md` and the body is run anyway, with fall counts reported.
+  - **Adequacy check, before any detector is fit,** on the 100 nominal calibration episodes (upright for the full 20 s):
+    - **≥ 90% upright:** adequate.
+    - **70% to 90%:** logged in `DEVIATIONS.md`; results stay confirmatory, with fall counts reported.
+    - **Below 70%:** that body's results are **exploratory only**. They're reported, but they carry no confirmatory verdict for H1, H2 or H3 (Amendment 1, item 3). This rule applies to each body; it was motivated by the humanoid.
 - **Episodes:** 20 s each (ant 400 steps, humanoid 1,333 steps).
   - **The change, disturbance or delay starts at a random time t_c,** uniform on [8 s, 12 s] and drawn from the episode seed.
   - **Nominal episodes** get a pseudo-change time drawn the same way.
@@ -53,7 +56,7 @@
 | nominal | n/a | none |
 | payload | +10%, +25%, +50% | torso `body_mass` and `body_inertia` × (1 + p) |
 | weak motor | 70%, 50%, 30% | `actuator_gear` of one actuator, chosen uniformly from the seed, × size |
-| stiffness | 2×, 4×, 8× | for one actuated joint, chosen from the seed: `jnt_stiffness` and `dof_damping` both × size. Ant's stiffness is 0, so on Ant this acts through damping only |
+| stiffness (humanoid) / **damping (ant)** | 2×, 4×, 8× | for one actuated joint, chosen from the seed: `jnt_stiffness` and `dof_damping` both × size. Ant's joint stiffness is 0, so on Ant this is a pure damping change, and it is **labelled "damping" for Ant everywhere** (conditions `damp_2/4/8`, type `damp`). Wherever this file says "stiffness" for Ant, read "damping" (Amendment 1, item 5) |
 | push (control) | 1 | horizontal force on the torso for 0.2 s, magnitude 0.5 to 1.5 × total body weight, random direction (as `push_short` in `experiments/brax_ant`) |
 | delay (control) | 50 ms, 100 ms | observations delivered k control steps late, with the Rung 9 ramp: the delivered observation is from max(t − k, t_c). Nearest whole control step: ant k = 1, 2 (50, 100 ms); humanoid k = 3, 7 (45, 105 ms). Both the policy and the detectors receive the delayed observation |
 
@@ -130,15 +133,23 @@ Predicted direction, per change type, before running:
 | push (control) | neither should alarm | It's transient, and the 1 s persistence rule should suppress it. |
 | delay (control) | both will false-alarm, B more | A delay persistently misaligns (s, s′) with a, which is what B measures. |
 
-- **H2 passes for a body if there's a crossover:**
-  - at least one change type where AUROC_A − AUROC_B > 0 with a paired 95% CI excluding 0, **and**
-  - at least one other change type where AUROC_B − AUROC_A > 0 with a paired 95% CI excluding 0.
-- **H2 passes overall if it passes on at least one body.** Whether each predicted direction held is reported separately, type by type.
+- **Primary comparisons (the only tests the H2 verdict rests on):** AUROC_A − AUROC_B for payload, weak motor and stiffness/damping, on each confirmatory body. That's at most 6 paired tests (3 types × 2 bodies), or 3 if a body is exploratory under the adequacy rule.
+  - **Each test:** a two-sided paired bootstrap p-value, p = min(1, 2 × min(P*(diff ≤ 0), P*(diff ≥ 0))) over the 10,000 joint resamples.
+  - **Holm-Bonferroni correction across the primary family** at family-wise α = 0.05 (Amendment 1, item 1).
+- **H2 passes for a body if there's a crossover among its Holm-significant primary tests:** at least one change type with A > B and at least one with B > A.
+- **H2 passes overall if it passes on at least one confirmatory body.** Whether each predicted direction held is reported separately, type by type.
+- **Everything else is exploratory, with uncorrected CIs:** comparisons involving C, D0 or A+B, per-size comparisons, and A vs B on the push and delay controls.
 
-**H3: the inverted signature appears in latent space.**
-- **"Signal X is inverted" for a body × change type means:** the one-sided AUROC (score = signed late z, higher = body change) is below 0.5, with its 95% CI entirely below 0.5.
-- **H3 passes if,** for at least one body × change type where C (the raw-state residual) is inverted, A is also inverted.
-- **If C is inverted nowhere,** H3 can't be tested here. It's reported as a null of the form "no raw-state inversion to carry over", and A's own inversion results are reported anyway.
+**H3: the inverted signature appears in latent space.** (Operational definition replaced by Amendment 1, item 2.)
+- **Inversion AUROC of signal X,** for a body × change type: AUROC_inv(X) = P(signed late z of a body-change episode > that of a nominal episode). Ties count 1/2; upright episodes only, sizes pooled. 0.5 = no change; below 0.5 = the body change *lowers* X.
+- **"X is inverted" means both:**
+  - the point estimate AUROC_inv(X) ≤ **0.40**, **and**
+  - the upper bound of its bootstrap CI is < **0.50**.
+- **The CI level is Bonferroni-corrected** over the k body × change-type cases where H3 is tested: a (1 − 0.05/k) percentile interval, the same stratified 10,000-resample bootstrap.
+- **Reference cases:** the body × change types (confirmatory bodies only) where C, the raw-state residual, is inverted by the same rule. That's where the earlier rungs' signature (lower state-space error after a body change) is present in Brax. k = the number of reference cases.
+- **H3 PASSES** if A is inverted in at least one reference case.
+- **H3 FAILS** if there's at least one reference case and A is inverted in none of them.
+- **If there are no reference cases,** H3 is a **null ("no raw-state inversion to carry over")** and doesn't pass. A's inversion AUROCs are still reported, as exploratory.
 - **Plot:** the same type as the Report 6 quiet-body figure. Per-episode signed late z, one dot per episode, grouped by condition, for raw motion ‖s′ − s‖, C and A.
 
 **Also answered, with no pass bar:**
@@ -148,7 +159,8 @@ Predicted direction, per change type, before running:
   - A multinomial logistic regression (scikit-learn defaults, standardized features) on the signed late z of [A, B, C, D0, raw motion].
   - Trained on classifier-training seeds, tested on test seeds.
   - Classes: payload, weak motor, stiffness, push, delay (sizes pooled).
-  - Reported: the confusion matrix and balanced accuracy with a bootstrap CI. "The pattern separates conditions" if the CI lower bound is > 0.20 (chance).
+  - **The split is by seed:** classifier-training seeds 1030000 + vs test seeds 1040000 +. No episode or seed is in both.
+  - **Reported:** the confusion matrix (counts) and balanced accuracy with a bootstrap CI, **always shown next to the chance level of 20%** (5 classes; balanced accuracy is used because the classes are unequal in size). "The pattern separates conditions" if the CI lower bound is > 0.20 (Amendment 1, item 4).
 
 ## Null results
 
@@ -162,3 +174,13 @@ Predicted direction, per change type, before running:
 - **One command per phase,** with every run's config and seeds logged to `rung10/results/`.
 - **GPU time is logged.** Work stops for the PI's approval if the total passes 15 GPU hours.
 - **Phase 4 (RoboJEPA) is a stretch goal and not pre-registered.** Nothing is downloaded before support for a simulable embodiment is confirmed, and the PI approves any GPU spend.
+
+## Amendment 1 (2026-11-29; committed as "rung10 prereg amendment" before any GPU run or real data)
+
+At this commit, only a CPU smoke test (tiny untrained policies, 3 seeds, numbers meaningless) has been run. No full-scale rollout or result exists. The PI requested these changes:
+
+1. **Multiple comparisons.** H2's verdict now rests on a named primary family: A vs B for each change type on each confirmatory body, at most 6 tests, Holm-Bonferroni corrected at family-wise α = 0.05. Everything else is exploratory.
+2. **H3's operational definition.** "Inverted" is now numeric: an inversion AUROC ≤ 0.40 with a Bonferroni-corrected CI upper bound < 0.50. H3 can pass, fail, or be null, and each outcome is defined above.
+3. **Adequacy.** A body with fewer than 70% of its nominal calibration episodes upright for the full 20 s is reported as exploratory only.
+4. **Classifier reporting.** The chance level (20%) is reported alongside balanced accuracy. The train/test split is by seed.
+5. **Labels.** Ant's "stiffness" condition is labelled "damping" (`damp_2/4/8`) everywhere, because Ant has zero joint stiffness. The physics change is unchanged.
