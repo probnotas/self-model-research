@@ -38,8 +38,20 @@ if SCALE == "smoke":
     T_SECONDS, TC_RANGE_S, EVAL_END_S = 6.0, (2.0, 2.5), 3.0
     WIN_S, PERSIST_S, LATE_S = 0.3, 0.3, (1.0, 3.0)
 
-CONDITIONS = (["nominal"] + [f"payload_{p}" for p in (10, 25, 50)] + [f"weak_{p}" for p in (70, 50, 30)]
-              + [f"stiff_{p}" for p in (2, 4, 8)] + ["push", "delay_50", "delay_100"])
+STIFF_NAME = {"ant": "damp", "humanoid": "stiff"}         # ant has zero joint stiffness: its change is damping (Amendment 1.5)
+
+
+def conditions(body):
+    """13 conditions, same order for both bodies (so seed assignment is identical); ant's 'stiff' is labelled 'damp'."""
+    return (["nominal"] + [f"payload_{p}" for p in (10, 25, 50)] + [f"weak_{p}" for p in (70, 50, 30)]
+            + [f"{STIFF_NAME[body]}_{p}" for p in (2, 4, 8)] + ["push", "delay_50", "delay_100"])
+
+
+def body_types(body):
+    return ("payload", "weak", STIFF_NAME[body])
+
+
+CONDITIONS = conditions("humanoid")                       # kept for logs; use conditions(body) per body
 TYPE = lambda c: c.split("_")[0]                         # nominal, payload, weak, stiff, push, delay
 SEEDS = dict(train=(1010000, 256), calib=(1020000, 100), clf=(1030000, 10), test=(1040000, 30))
 if SCALE == "smoke":
@@ -97,7 +109,7 @@ def specs(body, split):
     env = make_env(body)
     nu, njnt = env.sys.nu, env.sys.njnt
     act_joint = np.asarray(env.sys.actuator_trnid)[:, 0]
-    conds = ["nominal"] if split in ("train", "calib") else CONDITIONS
+    conds = ["nominal"] if split in ("train", "calib") else conditions(body)
     out, k = [], 0
     for c in conds:
         for _ in range(n):
@@ -126,7 +138,7 @@ def event_arrays(body, sp, sys):
             mass[i, BODY[body]["torso"]] = 1 + size / 100
         elif s["type"] == "weak":
             gear[i, s["actuator"]] = size / 100
-        elif s["type"] == "stiff":
+        elif s["type"] in ("stiff", "damp"):
             stiff[i, s["joint"]] = size; damp[i, dofadr[s["joint"]]] = size
         elif s["type"] == "push":
             force[i, :2] = np.array(s["push_dir"]) * s["push_frac"] * W

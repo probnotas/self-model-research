@@ -43,7 +43,7 @@ def main():
         t0 = time.time()
         rep = train_policy(body)
         log = dict(body=body, scale=C.SCALE, device=str(jax.devices()[0]), ppo_seconds=rep.get("train_seconds"),
-                   seeds=C.SEEDS, conditions=C.CONDITIONS, action_noise=C.ACTION_NOISE, dt=C.BODY[body]["dt"],
+                   seeds=C.SEEDS, conditions=C.conditions(body), action_noise=C.ACTION_NOISE, dt=C.BODY[body]["dt"],
                    delay_steps=C.BODY[body]["delay_steps"], t_seconds=C.T_SECONDS, tc_range_s=C.TC_RANGE_S)
         for split in ("calib", "train", "clf", "test"):
             t1 = time.time()
@@ -55,8 +55,10 @@ def main():
                 log["adequacy"] = dict(upright_full_20s=f"{int(full.sum())}/{len(sp)}",
                                        upright_through_eval=f"{int(ok.sum())}/{len(sp)}",
                                        adequate=bool(full.mean() >= 0.90))
-                print(f"  {body} ADEQUACY: upright for the full episode {int(full.sum())}/{len(sp)} "
-                      f"({'adequate' if full.mean() >= 0.9 else 'NOT adequate: log in DEVIATIONS.md'})", flush=True)
+                tier = ("adequate (>= 90%)" if full.mean() >= 0.9 else "70-90%: log in DEVIATIONS.md, still confirmatory"
+                        if full.mean() >= 0.7 else "below 70%: EXPLORATORY ONLY (Amendment 1.3)")
+                log["adequacy"]["tier"] = tier
+                print(f"  {body} ADEQUACY: upright for the full episode {int(full.sum())}/{len(sp)} ({tier})", flush=True)
         log["total_seconds"] = time.time() - t0
         json.dump(log, open(os.path.join(C.out_dir(body), "phase1_log.json"), "w"), indent=1)
     print("PHASE 1 done")

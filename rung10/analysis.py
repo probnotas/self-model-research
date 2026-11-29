@@ -5,7 +5,13 @@ import common as C
 import signals as G
 
 B_BOOT = 10000 if C.SCALE == "full" else 200
-BODY_TYPES = ("payload", "weak", "stiff")
+
+
+def adequacy(body):
+    """Amendment 1.3: fraction of the 100 nominal calibration episodes upright for the full episode."""
+    d, _ = C.load(body, "calib")
+    frac = float((d["fell_step"] < 0).mean())
+    return dict(upright_fraction=frac, confirmatory=bool(frac >= 0.70), flag_90=bool(frac < 0.90))
 
 
 class Scored:
@@ -46,8 +52,8 @@ class Scored:
         return G.late_signed_z(self.L[split], sp, self.body, self.Lc, self.cal_sp, name)
 
 
-def boot_auroc(score_pos, score_neg, B=B_BOOT, seed=0):
-    """Point AUROC and percentile 95% CI; resamples positives and negatives (stratified)."""
+def boot_auroc(score_pos, score_neg, B=B_BOOT, seed=0, level=0.95):
+    """Point AUROC and a percentile CI at `level`; resamples positives and negatives (stratified)."""
     pos, neg = np.asarray(score_pos, float), np.asarray(score_neg, float)
     if len(pos) == 0 or len(neg) == 0:
         return dict(auroc=float("nan"), ci95=[float("nan"), float("nan")], n_pos=len(pos), n_neg=len(neg),
@@ -55,20 +61,24 @@ def boot_auroc(score_pos, score_neg, B=B_BOOT, seed=0):
     M = (pos[:, None] > neg[None]) + 0.5 * (pos[:, None] == neg[None])
     rng = np.random.default_rng(seed)
     bs = np.array([M[rng.integers(0, len(pos), len(pos))][:, rng.integers(0, len(neg), len(neg))].mean() for _ in range(B)])
-    return dict(auroc=float(M.mean()), ci95=[float(np.percentile(bs, 2.5)), float(np.percentile(bs, 97.5))], n_pos=len(pos), n_neg=len(neg))
+    q = 100 * (1 - level) / 2
+    return dict(auroc=float(M.mean()), ci95=[float(np.percentile(bs, q)), float(np.percentile(bs, 100 - q))],
+                ci_level=level, n_pos=len(pos), n_neg=len(neg))
 
 
 def paired_diff(sa_pos, sa_neg, sb_pos, sb_neg, B=B_BOOT, seed=0):
     """AUROC(a) - AUROC(b) on the SAME episodes; one shared resample of positives and negatives."""
     if len(sa_pos) == 0 or len(sa_neg) == 0:
-        return dict(diff=float("nan"), ci95=[float("nan"), float("nan")], note="not computable")
+        return dict(diff=float("nan"), ci95=[float("nan"), float("nan")], p=float("nan"), note="not computable")
     Ma = (sa_pos[:, None] > sa_neg[None]) + 0.5 * (sa_pos[:, None] == sa_neg[None])
     Mb = (sb_pos[:, None] > sb_neg[None]) + 0.5 * (sb_pos[:, None] == sb_neg[None])
     rng = np.random.default_rng(seed); d = []
     for _ in range(B):
         ip, ineg = rng.integers(0, len(sa_pos), len(sa_pos)), rng.integers(0, len(sa_neg), len(sa_neg))
         d.append(Ma[ip][:, ineg].mean() - Mb[ip][:, ineg].mean())
-    return dict(diff=float(Ma.mean() - Mb.mean()), ci95=[float(np.percentile(d, 2.5)), float(np.percentile(d, 97.5))])
+    d = np.array(d)
+    p = float(min(1.0, 2 * min((d <= 0).mean(), (d >= 0).mean())))          # two-sided paired bootstrap p (Amendment 1.1)
+    return dict(diff=float(Ma.mean() - Mb.mean()), ci95=[float(np.percentile(d, 2.5)), float(np.percentile(d, 97.5))], p=p)
 
 
 def rate_ci(x, B=B_BOOT, seed=0):
@@ -87,10 +97,10 @@ def detector_report(sc, name):
     ttd = G.time_to_detect(sc.Ssus[name], sc.sp, sc.body, thr)
     dt = C.BODY[sc.body]["dt"]
     rep = dict(threshold=thr, per_type={}, per_condition={})
-    for t in BODY_TYPES:
+    for t in C.body_types(sc.body):
         pos = (sc.typ == t) & up
         rep["per_type"][t] = boot_auroc(E[pos], E[nom])
-    for c in C.CONDITIONS:
+    for c in C.conditions(sc.body):
         m = (sc.cond == c) & up
         alarms = E[m] >= thr
         det = [ttd[i] for i in np.where(m)[0] if ttd[i] is not None]
