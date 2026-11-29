@@ -29,3 +29,8 @@ Each entry: what, why, and when (before or after any result).
 5. **Ant policy adequacy is 85%, in the 70% to 90% band.** (Required log entry under the adequacy rule.)
    - Ant stayed upright for the full 20 s in **85 of 100** calibration episodes (88 of 100 until t_c + 8 s), with PPO at 20M steps and a final eval reward of 1686.1. Under the pre-registration, Ant stays confirmatory, with fall counts reported.
    - Humanoid: 100 of 100 (adequate), after the fix in #3.
+
+6. **Full regeneration after the pod was stopped.** (Before any result of this regeneration.)
+   - **What:** the pod's `/workspace` was container disk, not a network volume, so stopping the pod deleted the policies, rollouts and models. Phases 1 to 3 are rerun in full from commit `bca24a2` (fixes #3 and #4 included), on a new A40 pod, with the same seeds and settings. PPO is retrained.
+   - **Effect:** PPO training on a GPU is not bit-for-bit deterministic, so the new policies, and every number, can differ somewhat from the first run's (Ant PPO eval reward 1686.1, adequacy 85/100; humanoid 7633.6, 100/100 after #3). The numbers reported are this regeneration's. Its Ant adequacy is checked against the pre-registered rule again, and #5 is updated if it differs.
+   - **GPU time before this regeneration** (its log was lost with the disk): first run phases 1 to 3 = 1363 + 360 + 242 s; humanoid rerun phase 1 = 444 s, phase 2 = 498 s, phase 3 crashed after about 2 to 3 min. About 50 minutes in total.
