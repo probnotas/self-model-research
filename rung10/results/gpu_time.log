@@ -1,0 +1,3 @@
+phase1 seconds 1261 device cuda:0
+phase2 seconds 416 device cuda:0
+phase3 seconds 309 device cuda:0

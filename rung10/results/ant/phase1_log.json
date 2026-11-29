@@ -1,0 +1,61 @@
+{
+ "body": "ant",
+ "scale": "full",
+ "device": "cuda:0",
+ "ppo_seconds": 239.70911502838135,
+ "seeds": {
+  "train": [
+   1010000,
+   256
+  ],
+  "calib": [
+   1020000,
+   100
+  ],
+  "clf": [
+   1030000,
+   10
+  ],
+  "test": [
+   1040000,
+   30
+  ]
+ },
+ "conditions": [
+  "nominal",
+  "payload_10",
+  "payload_25",
+  "payload_50",
+  "weak_70",
+  "weak_50",
+  "weak_30",
+  "damp_2",
+  "damp_4",
+  "damp_8",
+  "push",
+  "delay_50",
+  "delay_100"
+ ],
+ "action_noise": 0.05,
+ "dt": 0.05,
+ "delay_steps": {
+  "50": 1,
+  "100": 2
+ },
+ "t_seconds": 20.0,
+ "tc_range_s": [
+  8.0,
+  12.0
+ ],
+ "calib_seconds": 76.01463603973389,
+ "adequacy": {
+  "upright_full_20s": "80/100",
+  "upright_through_eval": "81/100",
+  "adequate": false,
+  "tier": "70-90%: log in DEVIATIONS.md, still confirmatory"
+ },
+ "train_seconds": 28.300129175186157,
+ "clf_seconds": 47.63691759109497,
+ "test_seconds": 49.529712438583374,
+ "total_seconds": 444.40345072746277
+}

@@ -1,0 +1,242 @@
+=== run_all.sh Sun Nov 29 20:19:35 UTC 2026
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+  ant PPO step          0  eval reward     -11.3
+  ant PPO step    5242880  eval reward      80.1
+  ant PPO step   10485760  eval reward     382.7
+  ant PPO step   15728640  eval reward     934.7
+  ant PPO step   20971520  eval reward    1636.8
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+    ant calib: 100/100 episodes
+  ant ADEQUACY: upright for the full episode 80/100 (70-90%: log in DEVIATIONS.md, still confirmatory)
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+    ant train: 128/256 episodes
+    ant train: 256/256 episodes
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+    ant clf: 128/130 episodes
+    ant clf: 130/130 episodes
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+    ant test: 128/390 episodes
+    ant test: 256/390 episodes
+    ant test: 384/390 episodes
+    ant test: 390/390 episodes
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+  humanoid PPO step          0  eval reward     172.6
+  humanoid PPO step    7536640  eval reward     817.5
+  humanoid PPO step   15073280  eval reward    3633.7
+  humanoid PPO step   22609920  eval reward    6243.5
+  humanoid PPO step   30146560  eval reward    8610.8
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+    humanoid calib: 100/100 episodes
+  humanoid ADEQUACY: upright for the full episode 100/100 (adequate (>= 90%))
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+    humanoid train: 128/256 episodes
+    humanoid train: 256/256 episodes
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+    humanoid clf: 128/130 episodes
+    humanoid clf: 130/130 episodes
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+    humanoid test: 128/390 episodes
+    humanoid test: 256/390 episodes
+    humanoid test: 384/390 episodes
+    humanoid test: 390/390 episodes
+PHASE 1 done
+phase1 seconds 1261 device cuda:0
+    forward seed 0 epoch 1/30 loss 0.2418
+    forward seed 0 epoch 30/30 loss 0.0438
+    inverse seed 0 epoch 1/30 loss 0.1542
+    inverse seed 0 epoch 30/30 loss 0.0239
+    jepa seed 0 epoch 1/30 loss 3.7922
+    jepa seed 0 epoch 30/30 loss 4.4799
+    gain-inverse seed 0 epoch 1/30 loss 0.9188
+    gain-inverse seed 0 epoch 30/30 loss 0.3253
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/workspace/rung10/signals.py:238: RuntimeWarning: All-NaN slice encountered
+  return np.nanmax(np.abs((L["D0"] - m[None, :, None]) / s[None, :, None]), axis=1)
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+    forward seed 1 epoch 1/30 loss 0.2431
+    forward seed 1 epoch 30/30 loss 0.0433
+    inverse seed 1 epoch 1/30 loss 0.1550
+    inverse seed 1 epoch 30/30 loss 0.0240
+    jepa seed 1 epoch 1/30 loss 3.7609
+    jepa seed 1 epoch 30/30 loss 4.4799
+    gain-inverse seed 1 epoch 1/30 loss 0.9210
+    gain-inverse seed 1 epoch 30/30 loss 0.3234
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/workspace/rung10/signals.py:238: RuntimeWarning: All-NaN slice encountered
+  return np.nanmax(np.abs((L["D0"] - m[None, :, None]) / s[None, :, None]), axis=1)
+    forward seed 2 epoch 1/30 loss 0.2404
+    forward seed 2 epoch 30/30 loss 0.0436
+    inverse seed 2 epoch 1/30 loss 0.1521
+    inverse seed 2 epoch 30/30 loss 0.0243
+    jepa seed 2 epoch 1/30 loss 3.5872
+    jepa seed 2 epoch 30/30 loss 4.4226
+    gain-inverse seed 2 epoch 1/30 loss 0.9237
+    gain-inverse seed 2 epoch 30/30 loss 0.3238
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/workspace/rung10/signals.py:238: RuntimeWarning: All-NaN slice encountered
+  return np.nanmax(np.abs((L["D0"] - m[None, :, None]) / s[None, :, None]), axis=1)
+ant: upright 80% (confirmatory) | D0 AUROC {'payload': 0.42777777777777776, 'weak': 0.7547368421052632, 'damp': 0.5145679012345679} | push FA 0.034482758620689655 | nominal FA 0.04 | H1 FAIL
+    forward seed 0 epoch 1/30 loss 0.0735
+    forward seed 0 epoch 30/30 loss 0.0131
+    inverse seed 0 epoch 1/30 loss 0.0863
+    inverse seed 0 epoch 30/30 loss 0.0260
+    jepa seed 0 epoch 1/30 loss 1.3882
+    jepa seed 0 epoch 30/30 loss 1.0017
+    gain-inverse seed 0 epoch 1/30 loss 0.8872
+    gain-inverse seed 0 epoch 30/30 loss 0.4867
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/workspace/rung10/signals.py:238: RuntimeWarning: All-NaN slice encountered
+  return np.nanmax(np.abs((L["D0"] - m[None, :, None]) / s[None, :, None]), axis=1)
+    forward seed 1 epoch 1/30 loss 0.0741
+    forward seed 1 epoch 30/30 loss 0.0131
+    inverse seed 1 epoch 1/30 loss 0.0868
+    inverse seed 1 epoch 30/30 loss 0.0261
+    jepa seed 1 epoch 1/30 loss 1.3440
+    jepa seed 1 epoch 30/30 loss 0.9961
+    gain-inverse seed 1 epoch 1/30 loss 0.8876
+    gain-inverse seed 1 epoch 30/30 loss 0.4860
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/workspace/rung10/signals.py:238: RuntimeWarning: All-NaN slice encountered
+  return np.nanmax(np.abs((L["D0"] - m[None, :, None]) / s[None, :, None]), axis=1)
+    forward seed 2 epoch 1/30 loss 0.0752
+    forward seed 2 epoch 30/30 loss 0.0132
+    inverse seed 2 epoch 1/30 loss 0.0868
+    inverse seed 2 epoch 30/30 loss 0.0259
+    jepa seed 2 epoch 1/30 loss 1.3709
+    jepa seed 2 epoch 30/30 loss 1.0336
+    gain-inverse seed 2 epoch 1/30 loss 0.8889
+    gain-inverse seed 2 epoch 30/30 loss 0.4845
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/workspace/rung10/signals.py:238: RuntimeWarning: All-NaN slice encountered
+  return np.nanmax(np.abs((L["D0"] - m[None, :, None]) / s[None, :, None]), axis=1)
+humanoid: upright 100% (confirmatory) | D0 AUROC {'payload': 0.9159090909090909, 'weak': 0.9928571428571429, 'stiff': 0.9963541666666667} | push FA 1.0 | nominal FA 0.0 | H1 FAIL
+H1 FAIL | PHASE 2 done
+phase2 seconds 416 device cuda:0
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/workspace/rung10/signals.py:238: RuntimeWarning: All-NaN slice encountered
+  return np.nanmax(np.abs((L["D0"] - m[None, :, None]) / s[None, :, None]), axis=1)
+/workspace/rung10/signals.py:278: RuntimeWarning: Mean of empty slice
+  return np.array([np.log(np.nanmean(raw[i, s["tc"] + a:min(s["tc"] + b, raw.shape[1])])) for i, s in enumerate(spx)])
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/workspace/rung10/signals.py:238: RuntimeWarning: All-NaN slice encountered
+  return np.nanmax(np.abs((L["D0"] - m[None, :, None]) / s[None, :, None]), axis=1)
+/workspace/rung10/signals.py:278: RuntimeWarning: Mean of empty slice
+  return np.array([np.log(np.nanmean(raw[i, s["tc"] + a:min(s["tc"] + b, raw.shape[1])])) for i, s in enumerate(spx)])
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/workspace/rung10/signals.py:238: RuntimeWarning: All-NaN slice encountered
+  return np.nanmax(np.abs((L["D0"] - m[None, :, None]) / s[None, :, None]), axis=1)
+/workspace/rung10/signals.py:278: RuntimeWarning: Mean of empty slice
+  return np.array([np.log(np.nanmean(raw[i, s["tc"] + a:min(s["tc"] + b, raw.shape[1])])) for i, s in enumerate(spx)])
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/workspace/rung10/signals.py:238: RuntimeWarning: All-NaN slice encountered
+  return np.nanmax(np.abs((L["D0"] - m[None, :, None]) / s[None, :, None]), axis=1)
+/workspace/rung10/signals.py:278: RuntimeWarning: Mean of empty slice
+  return np.array([np.log(np.nanmean(raw[i, s["tc"] + a:min(s["tc"] + b, raw.shape[1])])) for i, s in enumerate(spx)])
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/workspace/rung10/signals.py:238: RuntimeWarning: All-NaN slice encountered
+  return np.nanmax(np.abs((L["D0"] - m[None, :, None]) / s[None, :, None]), axis=1)
+/workspace/rung10/signals.py:278: RuntimeWarning: Mean of empty slice
+  return np.array([np.log(np.nanmean(raw[i, s["tc"] + a:min(s["tc"] + b, raw.shape[1])])) for i, s in enumerate(spx)])
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/workspace/rung10/signals.py:238: RuntimeWarning: All-NaN slice encountered
+  return np.nanmax(np.abs((L["D0"] - m[None, :, None]) / s[None, :, None]), axis=1)
+/workspace/rung10/signals.py:278: RuntimeWarning: Mean of empty slice
+  return np.array([np.log(np.nanmean(raw[i, s["tc"] + a:min(s["tc"] + b, raw.shape[1])])) for i, s in enumerate(spx)])
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+ant (confirmatory): AUROC per type A: payload 0.52, weak 0.58, damp 0.60 | B: payload 0.52, weak 0.52, damp 0.53 | C: payload 0.47, weak 0.52, damp 0.54 | AB: payload 0.53, weak 0.56, damp 0.59 | D0: payload 0.43, weak 0.75, damp 0.51
+   H2 crossover False | classifier bal. acc 0.51 [0.4693465724496427, 0.5417645386614685] (chance 0.20)
+humanoid (confirmatory): AUROC per type A: payload 0.78, weak 0.77, stiff 0.81 | B: payload 0.78, weak 0.67, stiff 0.75 | C: payload 0.63, weak 0.58, stiff 0.76 | AB: payload 0.79, weak 0.76, stiff 0.78 | D0: payload 0.92, weak 0.99, stiff 1.00
+   H2 crossover False | classifier bal. acc 0.37 [0.32719105113636365, 0.4231026785714286] (chance 0.20)
+H2 FAIL | H3 NULL (no raw-state inversion to carry over) | PHASE 3 done
+phase3 seconds 309 device cuda:0
+RUNG 10 phases 1-3 done. Fetch with ./pod.sh fetch

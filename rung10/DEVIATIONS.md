@@ -27,8 +27,9 @@ Each entry: what, why, and when (before or after any result).
    - **Why:** a diverged simulation is not upright walking, and a NaN signal can't be scored. The PI chose "count as a fall" over "exclude entirely".
 
 5. **Ant policy adequacy is 85%, in the 70% to 90% band.** (Required log entry under the adequacy rule.)
-   - Ant stayed upright for the full 20 s in **85 of 100** calibration episodes (88 of 100 until t_c + 8 s), with PPO at 20M steps and a final eval reward of 1686.1. Under the pre-registration, Ant stays confirmatory, with fall counts reported.
-   - Humanoid: 100 of 100 (adequate), after the fix in #3.
+   - **Reported run (the regeneration in #6):** Ant stayed upright for the full 20 s in **80 of 100** calibration episodes (81 of 100 until t_c + 8 s), with PPO at 20M steps and a final eval reward of 1636.8. Under the pre-registration, Ant stays confirmatory, with fall counts reported.
+   - First run, superseded by #6: 85 of 100 (88 until t_c + 8 s), eval reward 1686.1.
+   - Humanoid, reported run: 100 of 100 (adequate), eval reward 8610.8.
 
 6. **Full regeneration after the pod was stopped.** (Before any result of this regeneration.)
    - **What:** the pod's `/workspace` was container disk, not a network volume, so stopping the pod deleted the policies, rollouts and models. Phases 1 to 3 are rerun in full from commit `bca24a2` (fixes #3 and #4 included), on a new A40 pod, with the same seeds and settings. PPO is retrained.
