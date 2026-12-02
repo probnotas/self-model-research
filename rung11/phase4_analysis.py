@@ -92,6 +92,50 @@ def mean_cur(lf, R):
                                                        and lf.seg[i, lf.t_of(j) - 1] >= 1]]) for i in range(R["nie"].shape[0])])
 
 
+FALL_LOOP_MAX = 10         # DEVIATIONS #4: a lifetime with > 10 falls in any one segment is a "fall loop"
+
+
+def fall_loop(lf):
+    """(n,) bool: lifetimes where some segment has more than FALL_LOOP_MAX falls (physical criterion, fixed
+    before any Phase 3/4 result was seen; DEVIATIONS #4)."""
+    fell = np.load(os.path.join(C.out_dir(lf.body), "life_test.npz"))["fell"]
+    out = []
+    for i, sp in enumerate(lf.specs):
+        b = sp["bounds"]
+        out.append(max(int(fell[i, b[k]:b[k + 1]].sum()) for k in range(5)) > FALL_LOOP_MAX)
+    return np.array(out, bool)
+
+
+def sensitivity(lf, PL, mc, D, keep):
+    """H1, H2 and H4 restricted to lifetimes without a fall loop. Same statistics as the primary analysis;
+    the primary analysis (all lifetimes) is the registered one, this is a pre-specified sensitivity check."""
+    out = dict(fall_loop_seeds=[lf.specs[i]["seed"] for i in np.where(~keep)[0]], n_kept=int(keep.sum()),
+               n_excluded=int((~keep).sum()))
+    if keep.sum() < 2:
+        out["note"] = "fewer than 2 lifetimes left; not computed"
+        return out, {}
+    delta = DELTA_FRAC * float(np.mean(D[keep]))
+    out["delta"] = delta
+    pv = {}
+    for s in TARGETED:
+        dif = (PL[s]["e30"] - PL["full"]["e30"])[keep]; bs = boot_mean(dif)
+        out[f"H1:{s}"] = dict(mean_diff=float(dif.mean()), upper95_one_sided=float(np.percentile(bs, 95)),
+                              p=(float((bs >= delta).mean()) if delta > 0 else 1.0))
+        pv[f"H1:{s}"] = out[f"H1:{s}"]["p"]
+        for kind in ("forget_orig", "forget_earlier"):
+            dif = (PL[s][kind] - PL["full"][kind])[keep]; bs = boot_mean(dif)
+            out[f"H2:{s}:{kind}"] = dict(mean_diff=float(dif.mean()), ci95=[float(np.percentile(bs, 2.5)), float(np.percentile(bs, 97.5))],
+                                         p=float((bs >= 0).mean()))
+            pv[f"H2:{s}:{kind}"] = out[f"H2:{s}:{kind}"]["p"]
+    harm = (mc["ungated"] - mc["oracle"])[keep]; bs = boot_mean(harm)
+    out["H4a"] = dict(mean_harm=float(harm.mean()), ci95=[float(np.percentile(bs, 2.5)), float(np.percentile(bs, 97.5))],
+                      p=float((bs <= 0).mean()))
+    v = ((mc["learned"] - mc["oracle"]) - 0.5 * (mc["ungated"] - mc["oracle"]))[keep]; bs = boot_mean(v)
+    out["H4b"] = dict(mean_stat=float(v.mean()), p=float((bs >= 0).mean()))
+    pv["H4a"], pv["H4b"] = out["H4a"]["p"], out["H4b"]["p"]
+    return out, pv
+
+
 def holm(pv):
     keys = sorted(pv, key=lambda k: pv[k]); m = len(keys); out = {}; stop = False
     for r, k in enumerate(keys):
@@ -113,7 +157,8 @@ def main():
     p3 = json.load(open(os.path.join(C.OUT, "phase3.json")))
     res = dict(scale=C.SCALE, alpha=ALPHA, bootstrap=B, delta_frac=DELTA_FRAC, recover_frac=RECOVER_FRAC,
                wall_bar=WALL_BAR, bodies={})
-    pv = {}
+    pv, sens_pv = {}, {}
+    res["fall_loop_max_per_segment"] = FALL_LOOP_MAX
     for body in C.BODIES:
         lf = Life(body)
         fr = load(body, "frozen", "oracle", 0)
@@ -155,6 +200,9 @@ def main():
         br["H4b"] = dict(mean_learned_minus_oracle=float((mc["learned"] - mc["oracle"]).mean()), mean_stat=float(v.mean()),
                          p=float((bs >= 0).mean()))
         pv[f"{body}:H4a"], pv[f"{body}:H4b"] = br["H4a"]["p"], br["H4b"]["p"]
+        keep = ~fall_loop(lf)
+        br["sensitivity_no_fall_loop"], spv = sensitivity(lf, PL, mc, D, keep)
+        sens_pv.update({f"{body}:{k}": p for k, p in spv.items()})
         br["H4_all_strategies_exploratory"] = {}
         for s in P3.STRATS:
             m_ = {g: mean_cur(lf, load(body, s, g, 0)) for g in P3.GATES}
@@ -173,6 +221,7 @@ def main():
         plots(body, lf, ref, PL)
     hb = holm(pv)
     res["holm"] = hb
+    res["holm_sensitivity_no_fall_loop"] = holm(sens_pv) if sens_pv else {}
     for body in C.BODIES:
         br = res["bodies"][body]
         for s in TARGETED:

@@ -27,3 +27,19 @@ Phase 0's chosen rung was labelled "15 ms, 1 s". Ant's control step is 50 ms, so
 at-least-one-step rule made it 1 step (50 ms) on Ant and 1 step (15 ms) on the humanoid. At the PI's
 request it is defined as exactly 1 control step held for 1 s on both bodies, which is what was measured:
 Ant 38/44 (0.86), humanoid 43/49 (0.88), both at least 0.80, so delay is testable on both bodies.
+
+## 4. Pre-specified sensitivity analysis for humanoid fall loops (approved by the PI, 2026-12-02; after Phase 1 and 2, before any Phase 3 or 4 test result was read)
+Phase 1 showed that on the humanoid, the weak-motor change (gear 0.5) on actuators 5, 6, 9 or 10 leaves the
+body unable to stand: it falls about once per second after every reset while that change is on (42 to 71
+falls per segment). This hit 4 of 8 dev and 6 of 24 test humanoid lifetimes (test seeds 2300003, 2300007,
+2300008, 2300014, 2300017, 2300021); every other lifetime, and every Ant lifetime, has at most 2 falls per
+segment. Phase 0 calibrated pushes and delays on the nominal body only, so this was not caught earlier.
+Nearly all transitions in those segments fall inside the 1 s post-reset exclusion, so the self-model metrics
+there rest on very little data. Decision: the primary analysis stays exactly as registered (all lifetimes).
+`phase4_analysis.py` additionally repeats H1, H2, H4a and H4b on lifetimes without a fall loop, defined
+physically as more than 10 falls in any one segment of the test lifetime (`FALL_LOOP_MAX = 10`), with its own
+Holm-Bonferroni correction over that family. It is reported as a sensitivity check, not as the primary result.
+The rule was fixed and committed before any Phase 3 or 4 test output was read; at that time the Phase 3 log had
+printed only some Ant dev learning-rate selection scores. Also recorded here: the learned gate (Phase 2) did
+not catch body changes (test WHEN hit rate for payload and weak motor at most 0.21 on either body, and the
+classifier never predicted payload or weak); this is reported as a null and nothing was tuned.
