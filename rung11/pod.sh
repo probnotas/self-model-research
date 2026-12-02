@@ -32,7 +32,7 @@ case "$cmd" in
     "${SSH[@]}" 'echo "connected to $(hostname)"; nvidia-smi --query-gpu=name,memory.used,memory.total --format=csv,noheader; df -h /workspace | tail -1; ls '"$OUT"' '"$OUT"'/* 2>/dev/null | head -20 || echo "(no outputs yet)"' ;;
   push)
     # rung11 imports rung10's code, so both folders go up, side by side
-    (cd .. && COPYFILE_DISABLE=1 tar czf - --no-xattrs --exclude=pod.env --exclude=results --exclude=results_smoke --exclude=figs_smoke --exclude=__pycache__ --exclude='*.zip' rung10 rung11) \
+    (cd .. && COPYFILE_DISABLE=1 tar czf - --no-xattrs --exclude=pod.env --exclude=rung10/results --exclude=results_smoke --exclude=figs_smoke --exclude=__pycache__ --exclude='*.zip' rung10 rung11) \
       | "${SSH[@]}" "mkdir -p /workspace/smr && tar xzf - -C /workspace/smr && echo pushed rung10 and rung11 to /workspace/smr" ;;
   setup)
     "${SSH[@]}" "cd $REMOTE && bash setup.sh" ;;
@@ -46,7 +46,7 @@ case "$cmd" in
     "${SSH[@]}" "tail -n ${1:-40} $LOG" ;;
   fetch)
     mkdir -p results figs
-    "${SSH[@]}" "cd $OUT && tar czf - --ignore-failed-read *.json */*.json */*.pkl 2>/dev/null" | tar xzf - -C results
+    "${SSH[@]}" "cd $OUT && tar czf - --ignore-failed-read *.json */*.json */*.pkl */p3_*.npz 2>/dev/null" | tar xzf - -C results
     "${SSH[@]}" "cd $REMOTE && tar czf - --ignore-failed-read figs 2>/dev/null" | tar xzf - -C .
     "${SSH[@]}" "cat $LOG" > results/run.log
     echo "fetched into $(pwd)/results and $(pwd)/figs:"; find results figs -type f | sort ;;

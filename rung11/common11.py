@@ -119,3 +119,109 @@ def wilson(k, n, z=1.96):
     c = (p + z * z / (2 * n)) / (1 + z * z / n)
     h = z * np.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / (1 + z * z / n)
     return (float(c - h), float(c + h))
+
+
+# ================================================================ Rung 11 design constants (PREREG.md)
+import json  # noqa: E402
+
+_cal = os.path.join(HERE, "results", "phase0_calibration.json")
+CAL = json.load(open(_cal)) if os.path.exists(_cal) else dict(chosen=dict(push=0.3, delay=[15, 1.0]))
+PUSH_MAX = float(CAL["chosen"]["push"])          # push ~ U(PUSH_MAX/3, PUSH_MAX) x body weight, 0.2 s (Phase 0)
+PUSH_S = 0.2
+DELAY_STEPS, DELAY_S = 1, float(CAL["chosen"]["delay"][1])   # 1 control step held for 1 s (Phase 0; 50 ms ant, 15 ms humanoid)
+PAYLOAD = 1.25                                    # torso mass and inertia x1.25 (Rung 10 payload_25)
+WEAK = 0.5                                        # one random actuator's gear x0.5 (Rung 10 weak_50)
+
+FULL = SCALE == "full"
+SEG_S = (45.0, 75.0) if FULL else (8.0, 10.0)     # five segments per lifetime
+EVENT_GAP_S = 4.0 if FULL else 1.5                # min gap between world events
+BOUNDARY_S = 5.0 if FULL else 1.5                 # no world event within this of a segment boundary
+EVENT_RATE = (1 / 12, 1 / 20) if FULL else (1 / 3, 1 / 4)   # push, delay: mean events per second
+POSTRESET_S = 1.0 if FULL else 0.3                # transitions this soon after a reset are excluded everywhere
+STREAM_S = 120.0 if FULL else 30.0                # nominal calibration streams (no events, no body change)
+PROBE_EP, PROBE_S, PROBE_N = (4, 10.0, 1024) if FULL else (1, 3.0, 64)
+N = dict(pretrain=256, streams=16, clf=8, dev=8, test=24) if FULL else dict(pretrain=6, streams=2, clf=2, dev=2, test=3)
+SEEDS11.update(pretrain=2200000, streams=2250000, clf=2260000, test=2300000, dev=2310000, probe=2400000)
+STATES = ("nominal", "X", "XY", "Y")              # body state per segment: S0 nominal, S1 X, S2 X+Y, S3 Y, S4 nominal
+SEG_STATE = (0, 1, 2, 3, 0)
+
+
+def lifetime_spec(body, env, seed):
+    """Random order (which of payload/weak comes first), weak actuator, segment lengths and world events."""
+    r = np.random.default_rng(seed)
+    X, Y = ("payload", "weak") if r.random() < 0.5 else ("weak", "payload")
+    act = int(r.integers(env.sys.nu))
+    durs = [steps(body, d) for d in r.uniform(*SEG_S, 5)]
+    bounds = np.concatenate([[0], np.cumsum(durs)]).astype(int)
+    T = int(bounds[-1])
+    ev, t = [], steps(body, BOUNDARY_S)
+    rate = sum(EVENT_RATE)
+    last_end = -10 ** 9
+    while True:
+        t += max(1, steps(body, r.exponential(1 / rate)))
+        if t >= T:
+            break
+        kind = "push" if r.random() < EVENT_RATE[0] / rate else "delay"
+        dur = steps(body, PUSH_S if kind == "push" else DELAY_S)
+        near = np.min(np.abs(bounds[1:-1, None] - np.array([t, t + dur])[None])) < steps(body, BOUNDARY_S)
+        if near or t - last_end < steps(body, EVENT_GAP_S) or t + dur >= T - steps(body, BOUNDARY_S):
+            continue
+        e = dict(kind=kind, t=int(t), dur=int(dur))
+        if kind == "push":
+            ang = r.uniform(0, 2 * np.pi)
+            e.update(dir=[float(np.cos(ang)), float(np.sin(ang))], frac=float(r.uniform(PUSH_MAX / 3, PUSH_MAX)))
+        ev.append(e); last_end = t + dur
+    return dict(seed=int(seed), X=X, Y=Y, actuator=act, bounds=bounds.tolist(), T=T, events=ev)
+
+
+def state_parts(spec, state):
+    """Which changes are on in body state 0..3."""
+    return {0: (), 1: (spec["X"],), 2: (spec["X"], spec["Y"]), 3: (spec["Y"],)}[state]
+
+
+def apply_state(sch, sl, env, body, spec, state):
+    for p in state_parts(spec, state):
+        if p == "payload":
+            sch["mass"][sl, BODY[body]["torso"]] = PAYLOAD
+        else:
+            sch["gear"][sl, spec["actuator"]] = WEAK
+
+
+def lifetime_schedule(body, env, spec):
+    sch = blank_schedule(env, spec["T"])
+    b = spec["bounds"]
+    for k in range(5):
+        apply_state(sch, slice(b[k], b[k + 1]), env, body, spec, SEG_STATE[k])
+    W = float(np.asarray(env.sys.body_mass).sum()) * 9.81
+    for e in spec["events"]:
+        sl = slice(e["t"], e["t"] + e["dur"])
+        if e["kind"] == "push":
+            sch["force"][sl, :2] = np.array(e["dir"]) * e["frac"] * W
+        else:
+            sch["delay"][sl] = DELAY_STEPS
+    return sch
+
+
+def labels(body, spec):
+    """Per-step body state (0..3), segment index, and world-event code (0 none, 1 push, 2 delay)."""
+    T, b = spec["T"], spec["bounds"]
+    seg = np.zeros(T, np.int32); world = np.zeros(T, np.int32)
+    for k in range(5):
+        seg[b[k]:b[k + 1]] = k
+    for e in spec["events"]:
+        world[e["t"]:e["t"] + e["dur"]] = 1 if e["kind"] == "push" else 2
+    return dict(seg=seg, state=np.array(SEG_STATE)[seg].astype(np.int32), world=world)
+
+
+def valid_transitions(body, fell):
+    """(N, T) fall flags -> (N, T) bool: transition t -> t+1 is real (no fall at t or t+1, no reset in
+    between) and not within POSTRESET_S after a reset (post-fall masking, Rung 10 DEVIATIONS #1/#4)."""
+    N_, T = fell.shape
+    ok = ~fell.copy()
+    ok[:, :-1] &= ~fell[:, 1:]
+    ok[:, -1] = False
+    w = steps(body, POSTRESET_S)
+    for i in range(N_):
+        for f in np.where(fell[i])[0]:
+            ok[i, f:f + 1 + w] = False
+    return ok
