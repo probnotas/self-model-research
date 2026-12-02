@@ -1,0 +1,64 @@
+=== run_phase0.sh Wed Dec  2 15:36:11 UTC 2026
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+  ant PPO step          0  eval reward     -11.9
+  ant PPO step    5242880  eval reward      79.4
+  ant PPO step   10485760  eval reward     358.9
+  ant PPO step   15728640  eval reward     930.4
+  ant PPO step   20971520  eval reward    1702.1
+  ant: policy final eval reward 1702.0677490234375
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+  ant             none: pass 81/84 = 0.96  (fallen before event 16)
+  ant         push_1.5: pass 41/45 = 0.91  (fallen before event 5)
+  ant         push_1.2: pass 41/43 = 0.95  (fallen before event 7)
+  ant         push_0.9: pass 39/40 = 0.97  (fallen before event 10)
+  ant         push_0.6: pass 43/46 = 0.93  (fallen before event 4)
+  ant        push_0.45: pass 42/45 = 0.93  (fallen before event 5)
+  ant         push_0.3: pass 40/43 = 0.93  (fallen before event 7)
+  ant        push_0.15: pass 43/43 = 1.00  (fallen before event 7)
+  ant delay_(100, 2.0): pass 26/38 = 0.68  (fallen before event 12)
+  ant delay_(100, 1.0): pass 32/42 = 0.76  (fallen before event 8)
+  ant  delay_(50, 2.0): pass 38/47 = 0.81  (fallen before event 3)
+  ant  delay_(50, 1.0): pass 43/47 = 0.91  (fallen before event 3)
+  ant  delay_(50, 0.5): pass 38/43 = 0.88  (fallen before event 7)
+  ant  delay_(30, 2.0): pass 40/48 = 0.83  (fallen before event 2)
+  ant  delay_(30, 1.0): pass 43/46 = 0.93  (fallen before event 4)
+  ant  delay_(30, 0.5): pass 35/39 = 0.90  (fallen before event 11)
+  ant  delay_(15, 1.0): pass 38/44 = 0.86  (fallen before event 6)
+  ant  delay_(15, 0.5): pass 44/46 = 0.96  (fallen before event 4)
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+  humanoid PPO step          0  eval reward     172.0
+  humanoid PPO step    7536640  eval reward     918.5
+  humanoid PPO step   15073280  eval reward    3480.1
+  humanoid PPO step   22609920  eval reward    6289.0
+  humanoid PPO step   30146560  eval reward    7682.8
+  humanoid: policy final eval reward 7682.8115234375
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+  humanoid             none: pass 100/100 = 1.00  (fallen before event 0)
+  humanoid         push_1.5: pass 4/50 = 0.08  (fallen before event 0)
+  humanoid         push_1.2: pass 11/50 = 0.22  (fallen before event 0)
+  humanoid         push_0.9: pass 14/50 = 0.28  (fallen before event 0)
+  humanoid         push_0.6: pass 20/50 = 0.40  (fallen before event 0)
+  humanoid        push_0.45: pass 33/50 = 0.66  (fallen before event 0)
+  humanoid         push_0.3: pass 46/50 = 0.92  (fallen before event 0)
+  humanoid        push_0.15: pass 50/50 = 1.00  (fallen before event 0)
+  humanoid delay_(100, 2.0): pass 0/50 = 0.00  (fallen before event 0)
+  humanoid delay_(100, 1.0): pass 0/50 = 0.00  (fallen before event 0)
+  humanoid  delay_(50, 2.0): pass 0/50 = 0.00  (fallen before event 0)
+  humanoid  delay_(50, 1.0): pass 0/50 = 0.00  (fallen before event 0)
+  humanoid  delay_(50, 0.5): pass 6/50 = 0.12  (fallen before event 0)
+  humanoid  delay_(30, 2.0): pass 1/50 = 0.02  (fallen before event 0)
+  humanoid  delay_(30, 1.0): pass 4/50 = 0.08  (fallen before event 0)
+  humanoid  delay_(30, 0.5): pass 20/50 = 0.40  (fallen before event 0)
+  humanoid  delay_(15, 1.0): pass 43/49 = 0.88  (fallen before event 1)
+  humanoid  delay_(15, 0.5): pass 49/50 = 0.98  (fallen before event 0)
+  CHOSEN push: 0.3
+  CHOSEN delay: (15, 1.0)
+PHASE 0 done
+phase0 seconds 996 device cuda:0
+RUNG 11 phase 0 done. Fetch with ./pod.sh fetch

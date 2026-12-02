@@ -1,0 +1,716 @@
+{
+ "scale": "full",
+ "device": "cuda:0",
+ "rule": "Rung 11 Phase 0: retrain the Rung 10 policies (same PPO settings) and calibrate the control events\n(push strength, sensor-delay latency and duration) BEFORE the pre-registration is written.\n\n    python rung11/phase0_calibrate.py          # SCALE=smoke for a tiny CPU check\n\nRule (fixed here, before any calibration run):\n  * Episodes: the frozen nominal policy on the nominal body, 20 s, one control event at t_c ~ U[8, 12] s,\n    action noise 0.05, seeds from 2110000 (disjoint from Rung 10).\n  * An episode counts if the body was upright at t_c. It PASSES if it stays upright until t_c + 8 s\n    (Rung 10's scoring window). Episodes already fallen before t_c are excluded and counted.\n  * Push rung m: horizontal torso force for 0.2 s, magnitude ~ U(m/3, m) x body weight, random direction\n    (Rung 10 was m = 1.5). Delay rung (ms, s): sensor delay of round(ms / dt) control steps (at least 1),\n    held for the given duration, then removed.\n  * Ladders are ordered strongest first. The chosen value is the FIRST rung whose pass rate is >= 0.80 on\n    BOTH bodies (point estimate; Wilson 95% CI logged). If no rung passes on both, nothing is chosen and\n    the run reports that, so the PI can decide.\n  * A no-event rung (same seeds scheme) is run too, as the baseline.\nWrites <OUT>/phase0_calibration.json and per-body policy files. SIMULATION ONLY.\n",
+ "pass_bar": 0.8,
+ "push_ladder": [
+  1.5,
+  1.2,
+  0.9,
+  0.6,
+  0.45,
+  0.3,
+  0.15
+ ],
+ "delay_ladder": [
+  [
+   100,
+   2.0
+  ],
+  [
+   100,
+   1.0
+  ],
+  [
+   50,
+   2.0
+  ],
+  [
+   50,
+   1.0
+  ],
+  [
+   50,
+   0.5
+  ],
+  [
+   30,
+   2.0
+  ],
+  [
+   30,
+   1.0
+  ],
+  [
+   30,
+   0.5
+  ],
+  [
+   15,
+   1.0
+  ],
+  [
+   15,
+   0.5
+  ]
+ ],
+ "n_per_rung": 50,
+ "n_none": 100,
+ "action_noise": 0.05,
+ "bodies": {
+  "ant": {
+   "policy_final_eval_reward": 1702.0677490234375,
+   "ppo": {
+    "num_timesteps": 20000000,
+    "num_evals": 5,
+    "episode_length": 1000,
+    "num_envs": 4096,
+    "batch_size": 2048,
+    "num_minibatches": 32,
+    "num_updates_per_batch": 4,
+    "unroll_length": 5,
+    "discounting": 0.97,
+    "learning_rate": 0.0003,
+    "entropy_cost": 0.01,
+    "reward_scaling": 10,
+    "normalize_observations": true,
+    "seed": 1
+   },
+   "ppo_seconds": 227.01172733306885,
+   "rungs": {
+    "none": {
+     "kind": "none",
+     "value": null,
+     "n_counted": 84,
+     "n_fallen_before_event": 16,
+     "n_pass": 81,
+     "pass_rate": 0.9642857142857143,
+     "wilson95": [
+      0.900181415678933,
+      0.9877805522269338
+     ],
+     "upright_full_episode": 80,
+     "n_total": 100,
+     "delay_steps": null
+    },
+    "push_1.5": {
+     "kind": "push",
+     "value": 1.5,
+     "n_counted": 45,
+     "n_fallen_before_event": 5,
+     "n_pass": 41,
+     "pass_rate": 0.9111111111111111,
+     "wilson95": [
+      0.792661488316343,
+      0.9648894518657969
+     ],
+     "upright_full_episode": 41,
+     "n_total": 50,
+     "delay_steps": null
+    },
+    "push_1.2": {
+     "kind": "push",
+     "value": 1.2,
+     "n_counted": 43,
+     "n_fallen_before_event": 7,
+     "n_pass": 41,
+     "pass_rate": 0.9534883720930233,
+     "wilson95": [
+      0.8454422407613695,
+      0.9871510096826803
+     ],
+     "upright_full_episode": 41,
+     "n_total": 50,
+     "delay_steps": null
+    },
+    "push_0.9": {
+     "kind": "push",
+     "value": 0.9,
+     "n_counted": 40,
+     "n_fallen_before_event": 10,
+     "n_pass": 39,
+     "pass_rate": 0.975,
+     "wilson95": [
+      0.8711834051199223,
+      0.9955732825922052
+     ],
+     "upright_full_episode": 39,
+     "n_total": 50,
+     "delay_steps": null
+    },
+    "push_0.6": {
+     "kind": "push",
+     "value": 0.6,
+     "n_counted": 46,
+     "n_fallen_before_event": 4,
+     "n_pass": 43,
+     "pass_rate": 0.9347826086956522,
+     "wilson95": [
+      0.8249699089621865,
+      0.9775725455336564
+     ],
+     "upright_full_episode": 43,
+     "n_total": 50,
+     "delay_steps": null
+    },
+    "push_0.45": {
+     "kind": "push",
+     "value": 0.45,
+     "n_counted": 45,
+     "n_fallen_before_event": 5,
+     "n_pass": 42,
+     "pass_rate": 0.9333333333333333,
+     "wilson95": [
+      0.8214312561135918,
+      0.977068383537853
+     ],
+     "upright_full_episode": 41,
+     "n_total": 50,
+     "delay_steps": null
+    },
+    "push_0.3": {
+     "kind": "push",
+     "value": 0.3,
+     "n_counted": 43,
+     "n_fallen_before_event": 7,
+     "n_pass": 40,
+     "pass_rate": 0.9302325581395349,
+     "wilson95": [
+      0.8139073144696507,
+      0.9759888462080375
+     ],
+     "upright_full_episode": 40,
+     "n_total": 50,
+     "delay_steps": null
+    },
+    "push_0.15": {
+     "kind": "push",
+     "value": 0.15,
+     "n_counted": 43,
+     "n_fallen_before_event": 7,
+     "n_pass": 43,
+     "pass_rate": 1.0,
+     "wilson95": [
+      0.9179874299767729,
+      1.0
+     ],
+     "upright_full_episode": 43,
+     "n_total": 50,
+     "delay_steps": null
+    },
+    "delay_(100, 2.0)": {
+     "kind": "delay",
+     "value": [
+      100,
+      2.0
+     ],
+     "n_counted": 38,
+     "n_fallen_before_event": 12,
+     "n_pass": 26,
+     "pass_rate": 0.6842105263157895,
+     "wilson95": [
+      0.5254394356005149,
+      0.8091557997633335
+     ],
+     "upright_full_episode": 26,
+     "n_total": 50,
+     "delay_steps": 2
+    },
+    "delay_(100, 1.0)": {
+     "kind": "delay",
+     "value": [
+      100,
+      1.0
+     ],
+     "n_counted": 42,
+     "n_fallen_before_event": 8,
+     "n_pass": 32,
+     "pass_rate": 0.7619047619047619,
+     "wilson95": [
+      0.6147216491768113,
+      0.8651917918898182
+     ],
+     "upright_full_episode": 32,
+     "n_total": 50,
+     "delay_steps": 2
+    },
+    "delay_(50, 2.0)": {
+     "kind": "delay",
+     "value": [
+      50,
+      2.0
+     ],
+     "n_counted": 47,
+     "n_fallen_before_event": 3,
+     "n_pass": 38,
+     "pass_rate": 0.8085106382978723,
+     "wilson95": [
+      0.674557199356223,
+      0.8958418439468988
+     ],
+     "upright_full_episode": 38,
+     "n_total": 50,
+     "delay_steps": 1
+    },
+    "delay_(50, 1.0)": {
+     "kind": "delay",
+     "value": [
+      50,
+      1.0
+     ],
+     "n_counted": 47,
+     "n_fallen_before_event": 3,
+     "n_pass": 43,
+     "pass_rate": 0.9148936170212766,
+     "wilson95": [
+      0.8006819480497736,
+      0.9664064205302869
+     ],
+     "upright_full_episode": 43,
+     "n_total": 50,
+     "delay_steps": 1
+    },
+    "delay_(50, 0.5)": {
+     "kind": "delay",
+     "value": [
+      50,
+      0.5
+     ],
+     "n_counted": 43,
+     "n_fallen_before_event": 7,
+     "n_pass": 38,
+     "pass_rate": 0.8837209302325582,
+     "wilson95": [
+      0.755205511093586,
+      0.9492964700513791
+     ],
+     "upright_full_episode": 38,
+     "n_total": 50,
+     "delay_steps": 1
+    },
+    "delay_(30, 2.0)": {
+     "kind": "delay",
+     "value": [
+      30,
+      2.0
+     ],
+     "n_counted": 48,
+     "n_fallen_before_event": 2,
+     "n_pass": 40,
+     "pass_rate": 0.8333333333333334,
+     "wilson95": [
+      0.7042189996260375,
+      0.9130458996054678
+     ],
+     "upright_full_episode": 40,
+     "n_total": 50,
+     "delay_steps": 1
+    },
+    "delay_(30, 1.0)": {
+     "kind": "delay",
+     "value": [
+      30,
+      1.0
+     ],
+     "n_counted": 46,
+     "n_fallen_before_event": 4,
+     "n_pass": 43,
+     "pass_rate": 0.9347826086956522,
+     "wilson95": [
+      0.8249699089621865,
+      0.9775725455336564
+     ],
+     "upright_full_episode": 42,
+     "n_total": 50,
+     "delay_steps": 1
+    },
+    "delay_(30, 0.5)": {
+     "kind": "delay",
+     "value": [
+      30,
+      0.5
+     ],
+     "n_counted": 39,
+     "n_fallen_before_event": 11,
+     "n_pass": 35,
+     "pass_rate": 0.8974358974358975,
+     "wilson95": [
+      0.7642084129775517,
+      0.9593873444171301
+     ],
+     "upright_full_episode": 34,
+     "n_total": 50,
+     "delay_steps": 1
+    },
+    "delay_(15, 1.0)": {
+     "kind": "delay",
+     "value": [
+      15,
+      1.0
+     ],
+     "n_counted": 44,
+     "n_fallen_before_event": 6,
+     "n_pass": 38,
+     "pass_rate": 0.8636363636363636,
+     "wilson95": [
+      0.7329026247825904,
+      0.9359713259213994
+     ],
+     "upright_full_episode": 38,
+     "n_total": 50,
+     "delay_steps": 1
+    },
+    "delay_(15, 0.5)": {
+     "kind": "delay",
+     "value": [
+      15,
+      0.5
+     ],
+     "n_counted": 46,
+     "n_fallen_before_event": 4,
+     "n_pass": 44,
+     "pass_rate": 0.9565217391304348,
+     "wilson95": [
+      0.8546747708094659,
+      0.9879948064111691
+     ],
+     "upright_full_episode": 43,
+     "n_total": 50,
+     "delay_steps": 1
+    }
+   },
+   "seconds": 348.3974483013153
+  },
+  "humanoid": {
+   "policy_final_eval_reward": 7682.8115234375,
+   "ppo": {
+    "num_timesteps": 30000000,
+    "num_evals": 5,
+    "episode_length": 1000,
+    "num_envs": 2048,
+    "batch_size": 1024,
+    "num_minibatches": 32,
+    "num_updates_per_batch": 8,
+    "unroll_length": 10,
+    "discounting": 0.97,
+    "learning_rate": 0.0003,
+    "entropy_cost": 0.01,
+    "reward_scaling": 0.1,
+    "normalize_observations": true,
+    "seed": 1
+   },
+   "ppo_seconds": 411.7034845352173,
+   "rungs": {
+    "none": {
+     "kind": "none",
+     "value": null,
+     "n_counted": 100,
+     "n_fallen_before_event": 0,
+     "n_pass": 100,
+     "pass_rate": 1.0,
+     "wilson95": [
+      0.9630051925239981,
+      0.9999999999999999
+     ],
+     "upright_full_episode": 100,
+     "n_total": 100,
+     "delay_steps": null
+    },
+    "push_1.5": {
+     "kind": "push",
+     "value": 1.5,
+     "n_counted": 50,
+     "n_fallen_before_event": 0,
+     "n_pass": 4,
+     "pass_rate": 0.08,
+     "wilson95": [
+      0.031549003255790686,
+      0.18838502545063704
+     ],
+     "upright_full_episode": 4,
+     "n_total": 50,
+     "delay_steps": null
+    },
+    "push_1.2": {
+     "kind": "push",
+     "value": 1.2,
+     "n_counted": 50,
+     "n_fallen_before_event": 0,
+     "n_pass": 11,
+     "pass_rate": 0.22,
+     "wilson95": [
+      0.12753786224302288,
+      0.35241815689459555
+     ],
+     "upright_full_episode": 11,
+     "n_total": 50,
+     "delay_steps": null
+    },
+    "push_0.9": {
+     "kind": "push",
+     "value": 0.9,
+     "n_counted": 50,
+     "n_fallen_before_event": 0,
+     "n_pass": 14,
+     "pass_rate": 0.28,
+     "wilson95": [
+      0.17474014357680362,
+      0.4166538714598967
+     ],
+     "upright_full_episode": 14,
+     "n_total": 50,
+     "delay_steps": null
+    },
+    "push_0.6": {
+     "kind": "push",
+     "value": 0.6,
+     "n_counted": 50,
+     "n_fallen_before_event": 0,
+     "n_pass": 20,
+     "pass_rate": 0.4,
+     "wilson95": [
+      0.2760818978624575,
+      0.5381881089724063
+     ],
+     "upright_full_episode": 20,
+     "n_total": 50,
+     "delay_steps": null
+    },
+    "push_0.45": {
+     "kind": "push",
+     "value": 0.45,
+     "n_counted": 50,
+     "n_fallen_before_event": 0,
+     "n_pass": 33,
+     "pass_rate": 0.66,
+     "wilson95": [
+      0.5215356854148285,
+      0.7756323036493895
+     ],
+     "upright_full_episode": 33,
+     "n_total": 50,
+     "delay_steps": null
+    },
+    "push_0.3": {
+     "kind": "push",
+     "value": 0.3,
+     "n_counted": 50,
+     "n_fallen_before_event": 0,
+     "n_pass": 46,
+     "pass_rate": 0.92,
+     "wilson95": [
+      0.8116149745493629,
+      0.9684509967442093
+     ],
+     "upright_full_episode": 46,
+     "n_total": 50,
+     "delay_steps": null
+    },
+    "push_0.15": {
+     "kind": "push",
+     "value": 0.15,
+     "n_counted": 50,
+     "n_fallen_before_event": 0,
+     "n_pass": 50,
+     "pass_rate": 1.0,
+     "wilson95": [
+      0.9286499658256813,
+      1.0
+     ],
+     "upright_full_episode": 50,
+     "n_total": 50,
+     "delay_steps": null
+    },
+    "delay_(100, 2.0)": {
+     "kind": "delay",
+     "value": [
+      100,
+      2.0
+     ],
+     "n_counted": 50,
+     "n_fallen_before_event": 0,
+     "n_pass": 0,
+     "pass_rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.07135003417431873
+     ],
+     "upright_full_episode": 0,
+     "n_total": 50,
+     "delay_steps": 7
+    },
+    "delay_(100, 1.0)": {
+     "kind": "delay",
+     "value": [
+      100,
+      1.0
+     ],
+     "n_counted": 50,
+     "n_fallen_before_event": 0,
+     "n_pass": 0,
+     "pass_rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.07135003417431873
+     ],
+     "upright_full_episode": 0,
+     "n_total": 50,
+     "delay_steps": 7
+    },
+    "delay_(50, 2.0)": {
+     "kind": "delay",
+     "value": [
+      50,
+      2.0
+     ],
+     "n_counted": 50,
+     "n_fallen_before_event": 0,
+     "n_pass": 0,
+     "pass_rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.07135003417431873
+     ],
+     "upright_full_episode": 0,
+     "n_total": 50,
+     "delay_steps": 3
+    },
+    "delay_(50, 1.0)": {
+     "kind": "delay",
+     "value": [
+      50,
+      1.0
+     ],
+     "n_counted": 50,
+     "n_fallen_before_event": 0,
+     "n_pass": 0,
+     "pass_rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.07135003417431873
+     ],
+     "upright_full_episode": 0,
+     "n_total": 50,
+     "delay_steps": 3
+    },
+    "delay_(50, 0.5)": {
+     "kind": "delay",
+     "value": [
+      50,
+      0.5
+     ],
+     "n_counted": 50,
+     "n_fallen_before_event": 0,
+     "n_pass": 6,
+     "pass_rate": 0.12,
+     "wilson95": [
+      0.05617523710624646,
+      0.23805078886623582
+     ],
+     "upright_full_episode": 6,
+     "n_total": 50,
+     "delay_steps": 3
+    },
+    "delay_(30, 2.0)": {
+     "kind": "delay",
+     "value": [
+      30,
+      2.0
+     ],
+     "n_counted": 50,
+     "n_fallen_before_event": 0,
+     "n_pass": 1,
+     "pass_rate": 0.02,
+     "wilson95": [
+      0.0035391680889764604,
+      0.10495686471836953
+     ],
+     "upright_full_episode": 1,
+     "n_total": 50,
+     "delay_steps": 2
+    },
+    "delay_(30, 1.0)": {
+     "kind": "delay",
+     "value": [
+      30,
+      1.0
+     ],
+     "n_counted": 50,
+     "n_fallen_before_event": 0,
+     "n_pass": 4,
+     "pass_rate": 0.08,
+     "wilson95": [
+      0.031549003255790686,
+      0.18838502545063704
+     ],
+     "upright_full_episode": 4,
+     "n_total": 50,
+     "delay_steps": 2
+    },
+    "delay_(30, 0.5)": {
+     "kind": "delay",
+     "value": [
+      30,
+      0.5
+     ],
+     "n_counted": 50,
+     "n_fallen_before_event": 0,
+     "n_pass": 20,
+     "pass_rate": 0.4,
+     "wilson95": [
+      0.2760818978624575,
+      0.5381881089724063
+     ],
+     "upright_full_episode": 20,
+     "n_total": 50,
+     "delay_steps": 2
+    },
+    "delay_(15, 1.0)": {
+     "kind": "delay",
+     "value": [
+      15,
+      1.0
+     ],
+     "n_counted": 49,
+     "n_fallen_before_event": 1,
+     "n_pass": 43,
+     "pass_rate": 0.8775510204081632,
+     "wilson95": [
+      0.7575533759811903,
+      0.9426525224019018
+     ],
+     "upright_full_episode": 43,
+     "n_total": 50,
+     "delay_steps": 1
+    },
+    "delay_(15, 0.5)": {
+     "kind": "delay",
+     "value": [
+      15,
+      0.5
+     ],
+     "n_counted": 50,
+     "n_fallen_before_event": 0,
+     "n_pass": 49,
+     "pass_rate": 0.98,
+     "wilson95": [
+      0.8950431352816304,
+      0.9964608319110235
+     ],
+     "upright_full_episode": 49,
+     "n_total": 50,
+     "delay_steps": 1
+    }
+   },
+   "seconds": 640.5375735759735
+  }
+ },
+ "chosen": {
+  "push": 0.3,
+  "delay": [
+   15,
+   1.0
+  ]
+ },
+ "total_seconds": 989.4701135158539
+}
