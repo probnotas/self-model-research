@@ -48,7 +48,7 @@ case "$cmd" in
     mkdir -p results figs
     "${SSH[@]}" "cd $OUT && tar czf - --ignore-failed-read *.json */*.json */*.pkl */p3_*.npz 2>/dev/null" | tar xzf - -C results
     "${SSH[@]}" "cd $REMOTE && tar czf - --ignore-failed-read figs 2>/dev/null" | tar xzf - -C .
-    "${SSH[@]}" "cat $LOG" > results/run.log
+    "${SSH[@]}" "cat $LOG" > results/run_main.log
     echo "fetched into $(pwd)/results and $(pwd)/figs:"; find results figs -type f | sort ;;
   sh)
     "${SSH[@]}" "$*" ;;

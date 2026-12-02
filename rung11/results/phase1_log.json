@@ -1,0 +1,110 @@
+{
+ "scale": "full",
+ "device": "cuda:0",
+ "push_max": 0.3,
+ "delay_steps": 1,
+ "delay_s": 1.0,
+ "payload": 1.25,
+ "weak": 0.5,
+ "seg_s": [
+  45.0,
+  75.0
+ ],
+ "event_rate": [
+  0.08333333333333333,
+  0.05
+ ],
+ "n": {
+  "pretrain": 256,
+  "streams": 16,
+  "clf": 8,
+  "dev": 8,
+  "test": 24
+ },
+ "seeds": {
+  "control_cal": 2110000,
+  "pretrain": 2200000,
+  "streams": 2250000,
+  "clf": 2260000,
+  "test": 2300000,
+  "dev": 2310000,
+  "probe": 2400000
+ },
+ "bodies": {
+  "ant": {
+   "pretrain_fell": 38,
+   "streams_falls": 10,
+   "life_clf": {
+    "n": 8,
+    "minutes": 41.06166666666667,
+    "falls": 22,
+    "falls_per_min": 0.5357795186102204,
+    "events": {
+     "push": 106,
+     "delay": 63
+    }
+   },
+   "life_dev": {
+    "n": 8,
+    "minutes": 41.64333333333334,
+    "falls": 19,
+    "falls_per_min": 0.4562555030817257,
+    "events": {
+     "push": 113,
+     "delay": 66
+    }
+   },
+   "probe_dev_min_valid": 430,
+   "life_test": {
+    "n": 24,
+    "minutes": 119.80083333333334,
+    "falls": 36,
+    "falls_per_min": 0.3004987444439034,
+    "events": {
+     "push": 318,
+     "delay": 192
+    }
+   },
+   "probe_test_min_valid": 428,
+   "seconds": 256.7232964038849
+  },
+  "humanoid": {
+   "pretrain_fell": 0,
+   "streams_falls": 0,
+   "life_clf": {
+    "n": 8,
+    "minutes": 41.0605,
+    "falls": 17,
+    "falls_per_min": 0.4140232096540471,
+    "events": {
+     "push": 107,
+     "delay": 60
+    }
+   },
+   "life_dev": {
+    "n": 8,
+    "minutes": 41.64225,
+    "falls": 540,
+    "falls_per_min": 12.967599013021632,
+    "events": {
+     "push": 110,
+     "delay": 66
+    }
+   },
+   "probe_dev_min_valid": 230,
+   "life_test": {
+    "n": 24,
+    "minutes": 119.80175,
+    "falls": 703,
+    "falls_per_min": 5.868027804268301,
+    "events": {
+     "push": 318,
+     "delay": 192
+    }
+   },
+   "probe_test_min_valid": 212,
+   "seconds": 670.0619652271271
+  }
+ },
+ "total_seconds": 927.2553222179413
+}

@@ -1,0 +1,190 @@
+{
+ "scale": "full",
+ "device": "cuda:0",
+ "tick_s": 1.0,
+ "lag_s": 6.0,
+ "buf_s": 10.0,
+ "k": 4,
+ "batch": 256,
+ "lr_grid": {
+  "full": [
+   0.0001,
+   0.0003,
+   0.001
+  ],
+  "replay": [
+   0.0001,
+   0.0003,
+   0.001
+  ],
+  "code": [
+   0.003,
+   0.01,
+   0.03
+  ],
+  "code_lora": [
+   0.001,
+   0.003,
+   0.01
+  ]
+ },
+ "bodies": {
+  "ant": {
+   "dev": {
+    "full_lr0.0001": 0.11294063180685043,
+    "full_lr0.0003": 0.1412692368030548,
+    "full_lr0.001": 0.18918125331401825,
+    "replay_lr0.0001": 0.0909179151058197,
+    "replay_lr0.0003": 0.09694168716669083,
+    "replay_lr0.001": 0.11110244691371918,
+    "code_lr0.003": 0.0914582833647728,
+    "code_lr0.01": 0.09172223508358002,
+    "code_lr0.03": 0.0918457955121994,
+    "code_lora_lr0.001": 0.08968145400285721,
+    "code_lora_lr0.003": 0.09076883643865585,
+    "code_lora_lr0.01": 0.0929439440369606,
+    "frozen": 0.09131848812103271
+   },
+   "lr": {
+    "full": 0.0001,
+    "replay": 0.0001,
+    "code": 0.003,
+    "code_lora": 0.001
+   },
+   "timing": {
+    "full": {
+     "median_update_tick_seconds": 0.007241155952215195,
+     "total_update_seconds": 6.9802732553798705,
+     "encode_seconds": 1.2197066098451614e-05,
+     "lifetimes_in_parallel": 24,
+     "grad_steps_per_tick": 4
+    },
+    "replay": {
+     "median_update_tick_seconds": 0.008125426946207881,
+     "total_update_seconds": 8.97545114113018,
+     "encode_seconds": 2.3921020328998566e-06,
+     "lifetimes_in_parallel": 24,
+     "grad_steps_per_tick": 4
+    },
+    "code": {
+     "median_update_tick_seconds": 0.003497387981042266,
+     "total_update_seconds": 3.169111946830526,
+     "encode_seconds": 0.5226598668377846,
+     "lifetimes_in_parallel": 24,
+     "grad_steps_per_tick": 4
+    },
+    "code_lora": {
+     "median_update_tick_seconds": 0.0031205269042402506,
+     "total_update_seconds": 3.410865648649633,
+     "encode_seconds": 0.52093998901546,
+     "lifetimes_in_parallel": 24,
+     "grad_steps_per_tick": 4
+    }
+   },
+   "flops": {
+    "full": {
+     "step": 344725440,
+     "encode_per_transition": 0
+    },
+    "replay": {
+     "step": 344725440,
+     "encode_per_transition": 0
+    },
+    "code": {
+     "step": 106954752,
+     "encode_per_transition": 355328
+    },
+    "code_lora": {
+     "step": 108576768,
+     "encode_per_transition": 355328
+    }
+   },
+   "params": {
+    "full": 194448,
+    "replay": 194448,
+    "code": 16,
+    "code_lora": 1072
+   },
+   "seconds": 295.71170353889465
+  },
+  "humanoid": {
+   "dev": {
+    "full_lr0.0001": 0.055276837199926376,
+    "full_lr0.0003": 0.07421914488077164,
+    "full_lr0.001": 0.18731267750263214,
+    "replay_lr0.0001": 0.03916154056787491,
+    "replay_lr0.0003": 0.03959523141384125,
+    "replay_lr0.001": 0.0511685386300087,
+    "code_lr0.003": 0.07108337432146072,
+    "code_lr0.01": 0.05587170273065567,
+    "code_lr0.03": 0.05136089399456978,
+    "code_lora_lr0.001": 0.03180006891489029,
+    "code_lora_lr0.003": 0.03321988508105278,
+    "code_lora_lr0.01": 0.03797435387969017,
+    "frozen": 0.031690310686826706
+   },
+   "lr": {
+    "full": 0.0001,
+    "replay": 0.0001,
+    "code": 0.03,
+    "code_lora": 0.001
+   },
+   "timing": {
+    "full": {
+     "median_update_tick_seconds": 0.00739964097738266,
+     "total_update_seconds": 7.20532311196439,
+     "encode_seconds": 1.877080649137497e-06,
+     "lifetimes_in_parallel": 24,
+     "grad_steps_per_tick": 4
+    },
+    "replay": {
+     "median_update_tick_seconds": 0.008857847889885306,
+     "total_update_seconds": 9.60109476163052,
+     "encode_seconds": 3.7101563066244125e-06,
+     "lifetimes_in_parallel": 24,
+     "grad_steps_per_tick": 4
+    },
+    "code": {
+     "median_update_tick_seconds": 0.003914768109098077,
+     "total_update_seconds": 3.4102941842284054,
+     "encode_seconds": 0.6877401289530098,
+     "lifetimes_in_parallel": 24,
+     "grad_steps_per_tick": 4
+    },
+    "code_lora": {
+     "median_update_tick_seconds": 0.004124836064875126,
+     "total_update_seconds": 3.829903064761311,
+     "encode_seconds": 0.6177138218190521,
+     "lifetimes_in_parallel": 24,
+     "grad_steps_per_tick": 4
+    }
+   },
+   "flops": {
+    "full": {
+     "step": 357715392,
+     "encode_per_transition": 0
+    },
+    "replay": {
+     "step": 357715392,
+     "encode_per_transition": 0
+    },
+    "code": {
+     "step": 109314048,
+     "encode_per_transition": 373760
+    },
+    "code_lora": {
+     "step": 110991360,
+     "encode_per_transition": 373760
+    }
+   },
+   "params": {
+    "full": 201360,
+    "replay": 201360,
+    "code": 16,
+    "code_lora": 1108
+   },
+   "seconds": 299.4948229789734
+  }
+ },
+ "total_seconds": 595.7365307807922
+}
