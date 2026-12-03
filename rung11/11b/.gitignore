@@ -1,0 +1,9 @@
+pod.env
+__pycache__/
+results_smoke/
+figs_smoke/
+results/*/pretrain.npz
+results/*/life_*.npz
+results/*/probe_*.npz
+results/*/gates_*.npz
+results/*/*.pkl
