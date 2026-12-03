@@ -150,4 +150,26 @@ a side-by-side table against Rung 11, and a 3-sentence "Artem update". Figures i
   full fine-tuning a weak baseline, which the report will say.
 
 ## 13. Calibrated sizes (filled in after Phase 0b, before Phase 1b)
-Not yet run.
+Phase 0b ran on 2026-12-03 on one A40 (745 s). Source: `rung11/11b/results/calibration_11b.json`. No dev or
+test lifetime has been simulated yet. Sizes follow the Section 4 rule as written, with no changes.
+
+| body | type | chosen size | label | upright (Wilson 95% CI) | NIE ratio vs no change |
+|---|---|---|---|---|---|
+| Ant | payload | torso mass x 8 | meets target | 43/43 = 1.00 (0.92 to 1.00) | 2.25 |
+| Ant | weak motor | gear x 0 (dead motor) | meets target | 40/46 = 0.87 (0.74 to 0.94) | 2.03 |
+| Ant | joint (damp) | x 64 | weak change (ladder ended below 2x) | 38/47 = 0.81 (0.67 to 0.90) | 1.50 |
+| humanoid | payload | torso mass x 1.25 | weak change (upright rule failed at x 1.5: 29/50) | 50/50 = 1.00 (0.93 to 1.00) | 1.19 |
+| humanoid | weak motor | gear x 0.85 | weak change (upright rule failed at x 0.7: 39/50) | 50/50 = 1.00 (0.93 to 1.00) | 0.94 |
+| humanoid | joint (stiff) | x 4 | weak change (upright rule failed at x 8: 24/50) | 40/50 = 0.80 (0.67 to 0.89) | 1.58 |
+
+No-change reference NIE: Ant 0.0823 (81/89 upright), humanoid 0.0198 (100/100 upright).
+
+**Noted before any dev or test data exist:**
+- On the humanoid no change type reaches 2x while staying upright; all three are "weak changes", and the
+  weak-motor size (ratio 0.94) does not raise the frozen model's error at all on calibration episodes. The
+  humanoid arm of 11b therefore cannot answer "do targeted updates recover from changes that matter"; it is
+  run as pre-registered and reported with that label.
+- Humanoid weak motor: the rule stops at the first upright failure (x 0.7: 39/50 = 0.78), so x 0.85 is
+  chosen even though x 0.5 has 40/50 = 0.80. This follows Section 4 as written.
+- Humanoid joint x 8 and above: NIE is about 1.0 (R^2 near 0), most likely because the stiff joint drives
+  very large state values; those rungs fail the upright rule anyway and are not used.

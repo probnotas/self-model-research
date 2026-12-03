@@ -1,0 +1,927 @@
+{
+ "scale": "full",
+ "device": "cuda:0",
+ "rule": "Rung 11b Phase 0b: calibrate body-change sizes on CALIBRATION seeds only (never dev or test).\n\n    python rung11/11b/cal_11b.py          # SCALE=smoke for a tiny CPU check\n\nRule (fixed in PREREG_11b.md before this runs):\n  * Episode: frozen Rung 11 policy, no reset, no world events. Nominal until t_c = 10 s, then the change is\n    switched on and held for 30 s (window W = [t_c, t_c + 30 s]). Weak and joint changes hit one actuator\n    (or its joint) drawn uniformly per episode.\n  * Counted: upright at t_c. Upright: no fall in W. Upright rate = upright / counted (Wilson 95% CI logged).\n  * Imagination error: the frozen Rung 11 JEPA (model seed 0, body code 0) on all valid transitions in W,\n    pooled over the rung's counted episodes, as NIE (models11.nie: 1 - R^2 in its target space).\n    Ratio = NIE(rung) / NIE(no-change rung, same window).\n  * Per body and type, walk the ladder mildest first. The first rung with upright rate >= 0.80 AND\n    ratio >= 2.0 is chosen (\"meets target\"). If a rung's upright rate is < 0.80 before that, the previous\n    rung is chosen and labelled \"weak change\" (if there is no previous rung: no usable size, PI decision).\n    If the ladder ends without reaching 2.0, its last rung is chosen and labelled \"weak change\".\nWrites <OUT>/calibration_11b.json. SIMULATION ONLY.\n",
+ "ladder": {
+  "payload": [
+   1.25,
+   1.5,
+   2.0,
+   3.0,
+   4.0,
+   6.0,
+   8.0
+  ],
+  "weak": [
+   0.85,
+   0.7,
+   0.5,
+   0.35,
+   0.2,
+   0.1,
+   0.0
+  ],
+  "joint": [
+   2.0,
+   4.0,
+   8.0,
+   16.0,
+   32.0,
+   64.0
+  ]
+ },
+ "target_ratio": 2.0,
+ "upright_bar": 0.8,
+ "n": 50,
+ "n_none": 100,
+ "tc_s": 10.0,
+ "window_s": 30.0,
+ "seeds_base": 2500000,
+ "bodies": {
+  "ant": {
+   "rungs": {
+    "none": {
+     "kind": "none",
+     "size": null,
+     "n_total": 100,
+     "n_counted": 89,
+     "n_fallen_before_change": 11,
+     "n_upright": 81,
+     "upright_rate": 0.9101123595505618,
+     "wilson95": [
+      0.8325373339659181,
+      0.9537481242769386
+     ],
+     "nie": 0.08229118585586548,
+     "n_transitions": 50865,
+     "seeds": [
+      2500000,
+      2500099
+     ]
+    },
+    "payload_1.25": {
+     "kind": "payload",
+     "size": 1.25,
+     "n_total": 50,
+     "n_counted": 44,
+     "n_fallen_before_change": 6,
+     "n_upright": 40,
+     "upright_rate": 0.9090909090909091,
+     "wilson95": [
+      0.7884048060208251,
+      0.9640783885211635
+     ],
+     "nie": 0.0831618681550026,
+     "n_transitions": 25509,
+     "seeds": [
+      2501000,
+      2501049
+     ],
+     "ratio": 1.01058050494815
+    },
+    "payload_1.5": {
+     "kind": "payload",
+     "size": 1.5,
+     "n_total": 50,
+     "n_counted": 44,
+     "n_fallen_before_change": 6,
+     "n_upright": 44,
+     "upright_rate": 1.0,
+     "wilson95": [
+      0.9197016822179859,
+      0.9999999999999999
+     ],
+     "nie": 0.0799550861120224,
+     "n_transitions": 26356,
+     "seeds": [
+      2502000,
+      2502049
+     ],
+     "ratio": 0.9716117866142456
+    },
+    "payload_2.0": {
+     "kind": "payload",
+     "size": 2.0,
+     "n_total": 50,
+     "n_counted": 45,
+     "n_fallen_before_change": 5,
+     "n_upright": 45,
+     "upright_rate": 1.0,
+     "wilson95": [
+      0.9213457380593594,
+      1.0000000000000002
+     ],
+     "nie": 0.08787240087985992,
+     "n_transitions": 26955,
+     "seeds": [
+      2503000,
+      2503049
+     ],
+     "ratio": 1.0678227560576177
+    },
+    "payload_3.0": {
+     "kind": "payload",
+     "size": 3.0,
+     "n_total": 50,
+     "n_counted": 46,
+     "n_fallen_before_change": 4,
+     "n_upright": 46,
+     "upright_rate": 1.0,
+     "wilson95": [
+      0.9229238226702192,
+      1.0
+     ],
+     "nie": 0.09928862005472183,
+     "n_transitions": 27554,
+     "seeds": [
+      2504000,
+      2504049
+     ],
+     "ratio": 1.206552305961755
+    },
+    "payload_4.0": {
+     "kind": "payload",
+     "size": 4.0,
+     "n_total": 50,
+     "n_counted": 46,
+     "n_fallen_before_change": 4,
+     "n_upright": 46,
+     "upright_rate": 1.0,
+     "wilson95": [
+      0.9229238226702192,
+      1.0
+     ],
+     "nie": 0.11603787541389465,
+     "n_transitions": 27554,
+     "seeds": [
+      2505000,
+      2505049
+     ],
+     "ratio": 1.4100887501747408
+    },
+    "payload_6.0": {
+     "kind": "payload",
+     "size": 6.0,
+     "n_total": 50,
+     "n_counted": 42,
+     "n_fallen_before_change": 8,
+     "n_upright": 42,
+     "upright_rate": 1.0,
+     "wilson95": [
+      0.9161983874908382,
+      1.0000000000000002
+     ],
+     "nie": 0.14051984250545502,
+     "n_transitions": 25158,
+     "seeds": [
+      2506000,
+      2506049
+     ],
+     "ratio": 1.7075928733312715
+    },
+    "payload_8.0": {
+     "kind": "payload",
+     "size": 8.0,
+     "n_total": 50,
+     "n_counted": 43,
+     "n_fallen_before_change": 7,
+     "n_upright": 43,
+     "upright_rate": 1.0,
+     "wilson95": [
+      0.9179874299767729,
+      1.0
+     ],
+     "nie": 0.18531201779842377,
+     "n_transitions": 25757,
+     "seeds": [
+      2507000,
+      2507049
+     ],
+     "ratio": 2.2519060318683604
+    },
+    "weak_0.85": {
+     "kind": "weak",
+     "size": 0.85,
+     "n_total": 50,
+     "n_counted": 45,
+     "n_fallen_before_change": 5,
+     "n_upright": 41,
+     "upright_rate": 0.9111111111111111,
+     "wilson95": [
+      0.792661488316343,
+      0.9648894518657969
+     ],
+     "nie": 0.0826311856508255,
+     "n_transitions": 25999,
+     "seeds": [
+      2508000,
+      2508049
+     ],
+     "ratio": 1.0041316672183525
+    },
+    "weak_0.7": {
+     "kind": "weak",
+     "size": 0.7,
+     "n_total": 50,
+     "n_counted": 47,
+     "n_fallen_before_change": 3,
+     "n_upright": 44,
+     "upright_rate": 0.9361702127659575,
+     "wilson95": [
+      0.828371220656221,
+      0.9780550129792271
+     ],
+     "nie": 0.08921211957931519,
+     "n_transitions": 27543,
+     "seeds": [
+      2509000,
+      2509049
+     ],
+     "ratio": 1.084102977147174
+    },
+    "weak_0.5": {
+     "kind": "weak",
+     "size": 0.5,
+     "n_total": 50,
+     "n_counted": 46,
+     "n_fallen_before_change": 4,
+     "n_upright": 43,
+     "upright_rate": 0.9347826086956522,
+     "wilson95": [
+      0.8249699089621865,
+      0.9775725455336564
+     ],
+     "nie": 0.10163853317499161,
+     "n_transitions": 26863,
+     "seeds": [
+      2510000,
+      2510049
+     ],
+     "ratio": 1.2351083790797883
+    },
+    "weak_0.35": {
+     "kind": "weak",
+     "size": 0.35,
+     "n_total": 50,
+     "n_counted": 44,
+     "n_fallen_before_change": 6,
+     "n_upright": 39,
+     "upright_rate": 0.8863636363636364,
+     "wilson95": [
+      0.7602056485186641,
+      0.950472924104325
+     ],
+     "nie": 0.1236829161643982,
+     "n_transitions": 24725,
+     "seeds": [
+      2511000,
+      2511049
+     ],
+     "ratio": 1.5029910539997697
+    },
+    "weak_0.2": {
+     "kind": "weak",
+     "size": 0.2,
+     "n_total": 50,
+     "n_counted": 45,
+     "n_fallen_before_change": 5,
+     "n_upright": 39,
+     "upright_rate": 0.8666666666666667,
+     "wilson95": [
+      0.738224177587027,
+      0.9374293636565033
+     ],
+     "nie": 0.13838861882686615,
+     "n_transitions": 25729,
+     "seeds": [
+      2512000,
+      2512049
+     ],
+     "ratio": 1.6816943076899675
+    },
+    "weak_0.1": {
+     "kind": "weak",
+     "size": 0.1,
+     "n_total": 50,
+     "n_counted": 47,
+     "n_fallen_before_change": 3,
+     "n_upright": 43,
+     "upright_rate": 0.9148936170212766,
+     "wilson95": [
+      0.8006819480497736,
+      0.9664064205302869
+     ],
+     "nie": 0.13387441635131836,
+     "n_transitions": 27581,
+     "seeds": [
+      2513000,
+      2513049
+     ],
+     "ratio": 1.6268378558282275
+    },
+    "weak_0.0": {
+     "kind": "weak",
+     "size": 0.0,
+     "n_total": 50,
+     "n_counted": 46,
+     "n_fallen_before_change": 4,
+     "n_upright": 40,
+     "upright_rate": 0.8695652173913043,
+     "wilson95": [
+      0.7433386576963865,
+      0.9388224286250797
+     ],
+     "nie": 0.16674236953258514,
+     "n_transitions": 25859,
+     "seeds": [
+      2514000,
+      2514049
+     ],
+     "ratio": 2.0262482281472702
+    },
+    "joint_2.0": {
+     "kind": "joint",
+     "size": 2.0,
+     "n_total": 50,
+     "n_counted": 39,
+     "n_fallen_before_change": 11,
+     "n_upright": 33,
+     "upright_rate": 0.8461538461538461,
+     "wilson95": [
+      0.7027023013426569,
+      0.9275262615494854
+     ],
+     "nie": 0.08146263659000397,
+     "n_transitions": 21640,
+     "seeds": [
+      2515000,
+      2515049
+     ],
+     "ratio": 0.9899314943970703
+    },
+    "joint_4.0": {
+     "kind": "joint",
+     "size": 4.0,
+     "n_total": 50,
+     "n_counted": 44,
+     "n_fallen_before_change": 6,
+     "n_upright": 38,
+     "upright_rate": 0.8636363636363636,
+     "wilson95": [
+      0.7329026247825904,
+      0.9359713259213994
+     ],
+     "nie": 0.08337774127721786,
+     "n_transitions": 24858,
+     "seeds": [
+      2516000,
+      2516049
+     ],
+     "ratio": 1.0132037885959684
+    },
+    "joint_8.0": {
+     "kind": "joint",
+     "size": 8.0,
+     "n_total": 50,
+     "n_counted": 48,
+     "n_fallen_before_change": 2,
+     "n_upright": 43,
+     "upright_rate": 0.8958333333333334,
+     "wilson95": [
+      0.7783231187385907,
+      0.9546789490988218
+     ],
+     "nie": 0.08609190583229065,
+     "n_transitions": 26905,
+     "seeds": [
+      2517000,
+      2517049
+     ],
+     "ratio": 1.0461862341257568
+    },
+    "joint_16.0": {
+     "kind": "joint",
+     "size": 16.0,
+     "n_total": 50,
+     "n_counted": 41,
+     "n_fallen_before_change": 9,
+     "n_upright": 41,
+     "upright_rate": 1.0,
+     "wilson95": [
+      0.9143295511310926,
+      1.0
+     ],
+     "nie": 0.09698744118213654,
+     "n_transitions": 24559,
+     "seeds": [
+      2518000,
+      2518049
+     ],
+     "ratio": 1.1785884499466543
+    },
+    "joint_32.0": {
+     "kind": "joint",
+     "size": 32.0,
+     "n_total": 50,
+     "n_counted": 40,
+     "n_fallen_before_change": 10,
+     "n_upright": 38,
+     "upright_rate": 0.95,
+     "wilson95": [
+      0.834958291820748,
+      0.9861796228538989
+     ],
+     "nie": 0.1197364330291748,
+     "n_transitions": 23374,
+     "seeds": [
+      2519000,
+      2519049
+     ],
+     "ratio": 1.4550335103797796
+    },
+    "joint_64.0": {
+     "kind": "joint",
+     "size": 64.0,
+     "n_total": 50,
+     "n_counted": 47,
+     "n_fallen_before_change": 3,
+     "n_upright": 38,
+     "upright_rate": 0.8085106382978723,
+     "wilson95": [
+      0.674557199356223,
+      0.8958418439468988
+     ],
+     "nie": 0.12349482625722885,
+     "n_transitions": 25235,
+     "seeds": [
+      2520000,
+      2520049
+     ],
+     "ratio": 1.500705391140338
+    }
+   },
+   "chosen": {
+    "payload": {
+     "size": 8.0,
+     "label": "meets target",
+     "reason": null
+    },
+    "weak": {
+     "size": 0.0,
+     "label": "meets target",
+     "reason": null
+    },
+    "joint": {
+     "size": 64.0,
+     "label": "weak change",
+     "reason": "ladder ended below the 2x target"
+    }
+   },
+   "joint_label": "damp",
+   "seconds": 273.042587518692
+  },
+  "humanoid": {
+   "rungs": {
+    "none": {
+     "kind": "none",
+     "size": null,
+     "n_total": 100,
+     "n_counted": 100,
+     "n_fallen_before_change": 0,
+     "n_upright": 100,
+     "upright_rate": 1.0,
+     "wilson95": [
+      0.9630051925239981,
+      0.9999999999999999
+     ],
+     "nie": 0.019843820482492447,
+     "n_transitions": 199900,
+     "seeds": [
+      2600000,
+      2600099
+     ]
+    },
+    "payload_1.25": {
+     "kind": "payload",
+     "size": 1.25,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 50,
+     "upright_rate": 1.0,
+     "wilson95": [
+      0.9286499658256813,
+      1.0
+     ],
+     "nie": 0.023541824892163277,
+     "n_transitions": 99950,
+     "seeds": [
+      2601000,
+      2601049
+     ],
+     "ratio": 1.1863554658203777
+    },
+    "payload_1.5": {
+     "kind": "payload",
+     "size": 1.5,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 29,
+     "upright_rate": 0.58,
+     "wilson95": [
+      0.4423319668777783,
+      0.7062520276543307
+     ],
+     "nie": 0.03500237688422203,
+     "n_transitions": 78691,
+     "seeds": [
+      2602000,
+      2602049
+     ],
+     "ratio": 1.7638930424261539
+    },
+    "payload_2.0": {
+     "kind": "payload",
+     "size": 2.0,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 0,
+     "upright_rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.07135003417431873
+     ],
+     "nie": 0.05404878780245781,
+     "n_transitions": 3425,
+     "seeds": [
+      2603000,
+      2603049
+     ],
+     "ratio": 2.7237087661694623
+    },
+    "payload_3.0": {
+     "kind": "payload",
+     "size": 3.0,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 0,
+     "upright_rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.07135003417431873
+     ],
+     "nie": 0.08585172146558762,
+     "n_transitions": 1888,
+     "seeds": [
+      2604000,
+      2604049
+     ],
+     "ratio": 4.326370596898505
+    },
+    "payload_4.0": {
+     "kind": "payload",
+     "size": 4.0,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 0,
+     "upright_rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.07135003417431873
+     ],
+     "nie": 0.10968019813299179,
+     "n_transitions": 1463,
+     "seeds": [
+      2605000,
+      2605049
+     ],
+     "ratio": 5.527171455202341
+    },
+    "payload_6.0": {
+     "kind": "payload",
+     "size": 6.0,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 0,
+     "upright_rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.07135003417431873
+     ],
+     "nie": 0.13428092002868652,
+     "n_transitions": 1188,
+     "seeds": [
+      2606000,
+      2606049
+     ],
+     "ratio": 6.766888470249879
+    },
+    "payload_8.0": {
+     "kind": "payload",
+     "size": 8.0,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 0,
+     "upright_rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.07135003417431873
+     ],
+     "nie": 0.14512662589550018,
+     "n_transitions": 1073,
+     "seeds": [
+      2607000,
+      2607049
+     ],
+     "ratio": 7.313441785241943
+    },
+    "weak_0.85": {
+     "kind": "weak",
+     "size": 0.85,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 50,
+     "upright_rate": 1.0,
+     "wilson95": [
+      0.9286499658256813,
+      1.0
+     ],
+     "nie": 0.018674485385417938,
+     "n_transitions": 99950,
+     "seeds": [
+      2608000,
+      2608049
+     ],
+     "ratio": 0.9410730862987712
+    },
+    "weak_0.7": {
+     "kind": "weak",
+     "size": 0.7,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 39,
+     "upright_rate": 0.78,
+     "wilson95": [
+      0.6475818431054045,
+      0.8724621377569771
+     ],
+     "nie": 0.021024616435170174,
+     "n_transitions": 80899,
+     "seeds": [
+      2609000,
+      2609049
+     ],
+     "ratio": 1.0595044665778701
+    },
+    "weak_0.5": {
+     "kind": "weak",
+     "size": 0.5,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 40,
+     "upright_rate": 0.8,
+     "wilson95": [
+      0.6696262789551477,
+      0.8875637005402612
+     ],
+     "nie": 0.018353698775172234,
+     "n_transitions": 80571,
+     "seeds": [
+      2610000,
+      2610049
+     ],
+     "ratio": 0.9249075192634957
+    },
+    "weak_0.35": {
+     "kind": "weak",
+     "size": 0.35,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 38,
+     "upright_rate": 0.76,
+     "wilson95": [
+      0.6258705062480763,
+      0.8570274759812779
+     ],
+     "nie": 0.015073885209858418,
+     "n_transitions": 76455,
+     "seeds": [
+      2611000,
+      2611049
+     ],
+     "ratio": 0.7596261628731026
+    },
+    "weak_0.2": {
+     "kind": "weak",
+     "size": 0.2,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 38,
+     "upright_rate": 0.76,
+     "wilson95": [
+      0.6258705062480763,
+      0.8570274759812779
+     ],
+     "nie": 0.01757783442735672,
+     "n_transitions": 76683,
+     "seeds": [
+      2612000,
+      2612049
+     ],
+     "ratio": 0.8858089823411307
+    },
+    "weak_0.1": {
+     "kind": "weak",
+     "size": 0.1,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 32,
+     "upright_rate": 0.64,
+     "wilson95": [
+      0.5014076201030195,
+      0.7586143703281711
+     ],
+     "nie": 0.018387235701084137,
+     "n_transitions": 65891,
+     "seeds": [
+      2613000,
+      2613049
+     ],
+     "ratio": 0.9265975630704074
+    },
+    "weak_0.0": {
+     "kind": "weak",
+     "size": 0.0,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 22,
+     "upright_rate": 0.44,
+     "wilson95": [
+      0.3116198721023534,
+      0.5769421319985648
+     ],
+     "nie": 0.026618776842951775,
+     "n_transitions": 49367,
+     "seeds": [
+      2614000,
+      2614049
+     ],
+     "ratio": 1.3414139110176213
+    },
+    "joint_2.0": {
+     "kind": "joint",
+     "size": 2.0,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 44,
+     "upright_rate": 0.88,
+     "wilson95": [
+      0.7619492111337642,
+      0.9438247628937535
+     ],
+     "nie": 0.026288138702511787,
+     "n_transitions": 88368,
+     "seeds": [
+      2615000,
+      2615049
+     ],
+     "ratio": 1.3247518906807765
+    },
+    "joint_4.0": {
+     "kind": "joint",
+     "size": 4.0,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 40,
+     "upright_rate": 0.8,
+     "wilson95": [
+      0.6696262789551477,
+      0.8875637005402612
+     ],
+     "nie": 0.03143356740474701,
+     "n_transitions": 81675,
+     "seeds": [
+      2616000,
+      2616049
+     ],
+     "ratio": 1.584048164136529
+    },
+    "joint_8.0": {
+     "kind": "joint",
+     "size": 8.0,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 24,
+     "upright_rate": 0.48,
+     "wilson95": [
+      0.3479691239550571,
+      0.6148848774119157
+     ],
+     "nie": 1.0000189542770386,
+     "n_transitions": 52990,
+     "seeds": [
+      2617000,
+      2617049
+     ],
+     "ratio": 50.394476968753196
+    },
+    "joint_16.0": {
+     "kind": "joint",
+     "size": 16.0,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 14,
+     "upright_rate": 0.28,
+     "wilson95": [
+      0.17474014357680362,
+      0.4166538714598967
+     ],
+     "nie": 1.000032901763916,
+     "n_transitions": 30400,
+     "seeds": [
+      2618000,
+      2618049
+     ],
+     "ratio": 50.39517983173715
+    },
+    "joint_32.0": {
+     "kind": "joint",
+     "size": 32.0,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 14,
+     "upright_rate": 0.28,
+     "wilson95": [
+      0.17474014357680362,
+      0.4166538714598967
+     ],
+     "nie": 1.0000464916229248,
+     "n_transitions": 29657,
+     "seeds": [
+      2619000,
+      2619049
+     ],
+     "ratio": 50.39586467259332
+    },
+    "joint_64.0": {
+     "kind": "joint",
+     "size": 64.0,
+     "n_total": 50,
+     "n_counted": 50,
+     "n_fallen_before_change": 0,
+     "n_upright": 0,
+     "upright_rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.07135003417431873
+     ],
+     "nie": 1.0037658214569092,
+     "n_transitions": 310,
+     "seeds": [
+      2620000,
+      2620049
+     ],
+     "ratio": 50.58329480164865
+    }
+   },
+   "chosen": {
+    "payload": {
+     "size": 1.25,
+     "label": "weak change",
+     "reason": "upright rule failed at 1.5"
+    },
+    "weak": {
+     "size": 0.85,
+     "label": "weak change",
+     "reason": "upright rule failed at 0.7"
+    },
+    "joint": {
+     "size": 4.0,
+     "label": "weak change",
+     "reason": "upright rule failed at 8.0"
+    }
+   },
+   "joint_label": "stiff",
+   "seconds": 463.9809455871582
+  }
+ },
+ "total_seconds": 737.6104118824005
+}
