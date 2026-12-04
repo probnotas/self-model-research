@@ -1,0 +1,270 @@
+=== run_cal_11b.sh Thu Dec  3 15:07:48 UTC 2026
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+  ant           none: upright 81/89  NIE 0.0823
+  ant   payload_1.25: upright 40/44  NIE 0.0832  ratio 1.01
+  ant    payload_1.5: upright 44/44  NIE 0.0800  ratio 0.97
+  ant    payload_2.0: upright 45/45  NIE 0.0879  ratio 1.07
+  ant    payload_3.0: upright 46/46  NIE 0.0993  ratio 1.21
+  ant    payload_4.0: upright 46/46  NIE 0.1160  ratio 1.41
+  ant    payload_6.0: upright 42/42  NIE 0.1405  ratio 1.71
+  ant    payload_8.0: upright 43/43  NIE 0.1853  ratio 2.25
+  ant      weak_0.85: upright 41/45  NIE 0.0826  ratio 1.00
+  ant       weak_0.7: upright 44/47  NIE 0.0892  ratio 1.08
+  ant       weak_0.5: upright 43/46  NIE 0.1016  ratio 1.24
+  ant      weak_0.35: upright 39/44  NIE 0.1237  ratio 1.50
+  ant       weak_0.2: upright 39/45  NIE 0.1384  ratio 1.68
+  ant       weak_0.1: upright 43/47  NIE 0.1339  ratio 1.63
+  ant       weak_0.0: upright 40/46  NIE 0.1667  ratio 2.03
+  ant      joint_2.0: upright 33/39  NIE 0.0815  ratio 0.99
+  ant      joint_4.0: upright 38/44  NIE 0.0834  ratio 1.01
+  ant      joint_8.0: upright 43/48  NIE 0.0861  ratio 1.05
+  ant     joint_16.0: upright 41/41  NIE 0.0970  ratio 1.18
+  ant     joint_32.0: upright 38/40  NIE 0.1197  ratio 1.46
+  ant     joint_64.0: upright 38/47  NIE 0.1235  ratio 1.50
+  CHOSEN ant payload: {'size': 8.0, 'label': 'meets target', 'reason': None}
+  CHOSEN ant weak: {'size': 0.0, 'label': 'meets target', 'reason': None}
+  CHOSEN ant joint: {'size': 64.0, 'label': 'weak change', 'reason': 'ladder ended below the 2x target'}
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+  humanoid           none: upright 100/100  NIE 0.0198
+  humanoid   payload_1.25: upright 50/50  NIE 0.0235  ratio 1.19
+  humanoid    payload_1.5: upright 29/50  NIE 0.0350  ratio 1.76
+  humanoid    payload_2.0: upright 0/50  NIE 0.0540  ratio 2.72
+  humanoid    payload_3.0: upright 0/50  NIE 0.0859  ratio 4.33
+  humanoid    payload_4.0: upright 0/50  NIE 0.1097  ratio 5.53
+  humanoid    payload_6.0: upright 0/50  NIE 0.1343  ratio 6.77
+  humanoid    payload_8.0: upright 0/50  NIE 0.1451  ratio 7.31
+  humanoid      weak_0.85: upright 50/50  NIE 0.0187  ratio 0.94
+  humanoid       weak_0.7: upright 39/50  NIE 0.0210  ratio 1.06
+  humanoid       weak_0.5: upright 40/50  NIE 0.0184  ratio 0.92
+  humanoid      weak_0.35: upright 38/50  NIE 0.0151  ratio 0.76
+  humanoid       weak_0.2: upright 38/50  NIE 0.0176  ratio 0.89
+  humanoid       weak_0.1: upright 32/50  NIE 0.0184  ratio 0.93
+  humanoid       weak_0.0: upright 22/50  NIE 0.0266  ratio 1.34
+  humanoid      joint_2.0: upright 44/50  NIE 0.0263  ratio 1.32
+  humanoid      joint_4.0: upright 40/50  NIE 0.0314  ratio 1.58
+  humanoid      joint_8.0: upright 24/50  NIE 1.0000  ratio 50.39
+  humanoid     joint_16.0: upright 14/50  NIE 1.0000  ratio 50.40
+  humanoid     joint_32.0: upright 14/50  NIE 1.0000  ratio 50.40
+  humanoid     joint_64.0: upright 0/50  NIE 1.0038  ratio 50.58
+  CHOSEN humanoid payload: {'size': 1.25, 'label': 'weak change', 'reason': 'upright rule failed at 1.5'}
+  CHOSEN humanoid weak: {'size': 0.85, 'label': 'weak change', 'reason': 'upright rule failed at 0.7'}
+  CHOSEN humanoid joint: {'size': 4.0, 'label': 'weak change', 'reason': 'upright rule failed at 8.0'}
+PHASE 0b done
+cal_11b seconds 745 device cuda:0
+RUNG 11b calibration done. Fetch with ./pod.sh fetch, record sizes in PREREG_11b.md, commit, then run run_main_11b.sh
+=== run_main_11b.sh Thu Dec  3 15:22:34 UTC 2026
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+  ant pretrain: 256 episodes, 43 fell
+  ant life_dev: n 8, 9 falls, 0.22/min, segment falls [[0, 0, 0, 0, 0], [1, 0, 0, 2, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 1, 0], [1, 0, 0, 0, 1], [0, 2, 0, 0, 0], [0, 0, 0, 0, 1]]
+  ant life_test: n 24, 35 falls, 0.30/min, segment falls [[0, 1, 0, 0, 1], [1, 0, 0, 0, 0], [0, 0, 0, 1, 1], [0, 0, 0, 0, 0], [2, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 1], [0, 0, 0, 1, 0], [2, 0, 0, 1, 0], [0, 0, 0, 0, 2], [1, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [2, 0, 0, 0, 3], [0, 0, 0, 0, 1], [0, 0, 0, 1, 0], [0, 1, 0, 0, 0], [1, 0, 0, 3, 0], [0, 0, 0, 0, 2], [1, 0, 0, 0, 1], [0, 0, 0, 1, 0], [0, 1, 0, 0, 1], [0, 0, 0, 0, 0], [0, 0, 0, 0, 1]]
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+  humanoid pretrain: 256 episodes, 0 fell
+  humanoid life_dev: n 8, 114 falls, 2.79/min, segment falls [[1, 1, 2, 1, 0], [0, 0, 1, 2, 2], [0, 0, 1, 0, 0], [0, 0, 55, 41, 0], [1, 0, 1, 2, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 1], [1, 0, 0, 0, 1]]
+  humanoid life_test: n 24, 2279 falls, 19.50/min, segment falls [[1, 0, 1, 1, 2], [0, 9, 10, 1, 0], [0, 0, 268, 870, 0], [1, 1, 282, 747, 0], [0, 0, 1, 1, 1], [1, 0, 0, 0, 1], [0, 0, 0, 0, 1], [0, 0, 1, 1, 1], [2, 2, 0, 0, 0], [0, 0, 20, 0, 0], [0, 0, 0, 0, 0], [0, 1, 0, 0, 0], [0, 0, 0, 1, 0], [0, 1, 0, 0, 0], [0, 0, 1, 1, 1], [0, 0, 0, 1, 0], [0, 0, 0, 0, 1], [2, 0, 7, 8, 0], [0, 0, 0, 0, 1], [0, 0, 0, 2, 0], [0, 2, 0, 0, 0], [0, 2, 0, 0, 1], [0, 0, 0, 1, 1], [1, 0, 9, 6, 1]]
+PHASE 1b done
+data_11b seconds 662 device cuda:0
+  ant dev frozen: 0.1805
+  ant dev full lr 1e-06: 0.1585
+  ant dev full lr 3e-06: 0.1474
+  ant dev full lr 1e-05: 0.1402
+  ant dev full lr 3e-05: 0.1409
+  ant dev full lr 0.0001: 0.1566
+  ant dev full lr 0.0003: 0.1885
+  ant dev full lr 0.001: 0.2429
+  ant dev replay lr 1e-06: 0.1585
+  ant dev replay lr 3e-06: 0.1462
+  ant dev replay lr 1e-05: 0.1374
+  ant dev replay lr 3e-05: 0.1330
+  ant dev replay lr 0.0001: 0.1324
+  ant dev replay lr 0.0003: 0.1366
+  ant dev replay lr 0.001: 0.1505
+  ant dev code lr 0.003 (Rung 11 rate): 0.1833
+  ant dev code_lora lr 0.001 (Rung 11 rate): 0.1554
+  ant BASELINE CHECK: full 0.14023 vs frozen 0.18047 -> PASS
+  humanoid dev frozen: 0.0217
+  humanoid dev full lr 1e-06: 0.0211
+  humanoid dev full lr 3e-06: 0.0200
+  humanoid dev full lr 1e-05: 0.0203
+  humanoid dev full lr 3e-05: 0.0244
+  humanoid dev full lr 0.0001: 0.0330
+  humanoid dev full lr 0.0003: 0.0383
+  humanoid dev full lr 0.001: 0.0720
+  humanoid dev replay lr 1e-06: 0.0209
+  humanoid dev replay lr 3e-06: 0.0195
+  humanoid dev replay lr 1e-05: 0.0196
+  humanoid dev replay lr 3e-05: 0.0215
+  humanoid dev replay lr 0.0001: 0.0216
+  humanoid dev replay lr 0.0003: 0.0222
+  humanoid dev replay lr 0.001: 0.0270
+  humanoid dev code lr 0.03 (Rung 11 rate): 0.0313
+  humanoid dev code_lora lr 0.001 (Rung 11 rate): 0.0213
+  humanoid BASELINE CHECK: full 0.02001 vs frozen 0.02169 -> PASS
+  ant test seed 0    frozen   oracle: done
+  ant test seed 0      full  ungated: done
+  ant test seed 0      full   oracle: done
+  ant test seed 0    replay  ungated: done
+  ant test seed 0    replay   oracle: done
+  ant test seed 0      code  ungated: done
+  ant test seed 0      code   oracle: done
+  ant test seed 0 code_lora  ungated: done
+  ant test seed 0 code_lora   oracle: done
+  ant test seed 1    frozen   oracle: done
+  ant test seed 1      full   oracle: done
+  ant test seed 1    replay   oracle: done
+  ant test seed 1      code   oracle: done
+  ant test seed 1 code_lora   oracle: done
+  ant test seed 2    frozen   oracle: done
+  ant test seed 2      full   oracle: done
+  ant test seed 2    replay   oracle: done
+  ant test seed 2      code   oracle: done
+  ant test seed 2 code_lora   oracle: done
+  humanoid test seed 0    frozen   oracle: done
+  humanoid test seed 0      full  ungated: done
+  humanoid test seed 0      full   oracle: done
+  humanoid test seed 0    replay  ungated: done
+  humanoid test seed 0    replay   oracle: done
+  humanoid test seed 0      code  ungated: done
+  humanoid test seed 0      code   oracle: done
+  humanoid test seed 0 code_lora  ungated: done
+  humanoid test seed 0 code_lora   oracle: done
+  humanoid test seed 1    frozen   oracle: done
+  humanoid test seed 1      full   oracle: done
+  humanoid test seed 1    replay   oracle: done
+  humanoid test seed 1      code   oracle: done
+  humanoid test seed 1 code_lora   oracle: done
+  humanoid test seed 2    frozen   oracle: done
+  humanoid test seed 2      full   oracle: done
+  humanoid test seed 2    replay   oracle: done
+  humanoid test seed 2      code   oracle: done
+  humanoid test seed 2 code_lora   oracle: done
+PHASE 3b done
+lifelong_11b seconds 651 device cuda:0
+{
+ "ant": {
+  "tests": {
+   "delta": 0.031529900431633,
+   "H1:code": {
+    "mean_diff": 0.04203694164235559,
+    "upper95_one_sided": 0.05079820873565039,
+    "delta": 0.031529900431633,
+    "p": 0.9817,
+    "note": null,
+    "pass": false
+   },
+   "H2:code:forget_orig": {
+    "mean_diff": -0.004946298431605101,
+    "ci95": [
+     -0.014646149745870692,
+     0.007355492880257465
+    ],
+    "p": 0.1837
+   },
+   "H2:code:forget_earlier": {
+    "mean_diff": 0.002857385203242302,
+    "ci95": [
+     -0.009836280312932407,
+     0.018645414566465957
+    ],
+    "p": 0.6215
+   },
+   "H1:code_lora": {
+    "mean_diff": 0.012419610791322255,
+    "upper95_one_sided": 0.015745612169590046,
+    "delta": 0.031529900431633,
+    "p": 0.0,
+    "note": null,
+    "pass": true
+   },
+   "H2:code_lora:forget_orig": {
+    "mean_diff": 0.008077044039964676,
+    "ci95": [
+     0.0018052492116112265,
+     0.014926136389840394
+    ],
+    "p": 0.9956
+   },
+   "H2:code_lora:forget_earlier": {
+    "mean_diff": 0.02215934731066227,
+    "ci95": [
+     0.01311923734707913,
+     0.031957609455760864
+    ],
+    "p": 1.0
+   },
+   "H4a": {
+    "mean_harm": -0.0004939359571589959,
+    "ci95": [
+     -0.0007624995721817982,
+     -0.00024158702337047957
+    ],
+    "p": 0.9999,
+    "pass": false
+   },
+   "H2:code:pass": false,
+   "H2:code_lora:pass": false
+  },
+  "H3": {
+   "code": {
+    "wall_ratio": 0.44613480394866856,
+    "passes": true,
+    "flops_step_ratio": 0.31026068746188273,
+    "encode_flops_per_transition": 355328,
+    "params": 16,
+    "params_full": 194448,
+    "params_ratio": 8.228420966016621e-05,
+    "timing": {
+     "median_update_tick_seconds": 0.003372655948624015,
+     "total_update_seconds": 2.807127444539219,
+     "encode_seconds": 0.402870082994923,
+     "lifetimes_in_parallel": 24,
+     "grad_steps_per_tick": 4
+    },
+    "timing_full": {
+     "median_update_tick_seconds": 0.007559723919257522,
+     "total_update_seconds": 7.0065001144539565,
+     "encode_seconds": 1.9229482859373093e-06,
+     "lifetimes_in_parallel": 24,
+     "grad_steps_per_tick": 4
+    }
+   },
+   "code_lora": {
+    "wall_ratio": 0.5353285512812975,
+    "passes": false,
+    "flops_step_ratio": 0.3149659276669572,
+    "encode_flops_per_transition": 355328,
+    "params": 1072,
+    "params_full": 194448,
+    "params_ratio": 0.005513042047231137,
+    "timing": {
+     "median_update_tick_seconds": 0.0040469360537827015,
+     "total_update_seconds": 3.730654248734936,
+     "encode_seconds": 0.441221219021827,
+     "lifetimes_in_parallel": 24,
+     "grad_steps_per_tick": 4
+    },
+    "timing_full": {
+     "median_update_tick_seconds": 0.007559723919257522,
+     "total_update_seconds": 7.0065001144539565,
+     "encode_seconds": 1.9229482859373093e-06,
+     "lifetimes_in_parallel": 24,
+     "grad_steps_per_tick": 4
+    }
+   }
+  },
+  "baseline_check": {
+   "full_lr": 1e-05,
+   "full_dev": 0.14023426175117493,
+   "frozen_dev": 0.18046967685222626,
+   "full_minus_frozen": -0.04023541510105133,
+   "passes"
+PHASE 4b done
+analysis_11b seconds 6 device cuda:0
+RUNG 11b done. Fetch with ./pod.sh fetch

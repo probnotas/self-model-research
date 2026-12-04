@@ -1,1 +1,4 @@
 cal_11b seconds 745 device cuda:0
+data_11b seconds 662 device cuda:0
+lifelong_11b seconds 651 device cuda:0
+analysis_11b seconds 6 device cuda:0
