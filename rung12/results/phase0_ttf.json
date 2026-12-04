@@ -1,0 +1,349 @@
+{
+ "tc_s": 3.0,
+ "seconds": 15.0,
+ "rows": [
+  {
+   "kind": "payload",
+   "size": 1.5,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "payload",
+   "size": 1.5,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "payload",
+   "size": 1.5,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "payload",
+   "size": 1.5,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "payload",
+   "size": 1.5,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": 4.335
+  },
+  {
+   "kind": "payload",
+   "size": 1.5,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "payload",
+   "size": 1.5,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "payload",
+   "size": 1.5,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": 1.77
+  },
+  {
+   "kind": "payload",
+   "size": 1.5,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "payload",
+   "size": 1.5,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "payload",
+   "size": 1.5,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "payload",
+   "size": 1.5,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "payload",
+   "size": 1.5,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "payload",
+   "size": 1.5,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "payload",
+   "size": 1.5,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": 6.09
+  },
+  {
+   "kind": "payload",
+   "size": 1.5,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "payload",
+   "size": 1.5,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "weak",
+   "size": 0.7,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "weak",
+   "size": 0.7,
+   "actuator": 1,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "weak",
+   "size": 0.7,
+   "actuator": 2,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "weak",
+   "size": 0.7,
+   "actuator": 3,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "weak",
+   "size": 0.7,
+   "actuator": 4,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "weak",
+   "size": 0.7,
+   "actuator": 5,
+   "fell_before_change": false,
+   "seconds_to_fall": 1.26
+  },
+  {
+   "kind": "weak",
+   "size": 0.7,
+   "actuator": 6,
+   "fell_before_change": false,
+   "seconds_to_fall": 1.785
+  },
+  {
+   "kind": "weak",
+   "size": 0.7,
+   "actuator": 7,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "weak",
+   "size": 0.7,
+   "actuator": 8,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "weak",
+   "size": 0.7,
+   "actuator": 9,
+   "fell_before_change": false,
+   "seconds_to_fall": 1.98
+  },
+  {
+   "kind": "weak",
+   "size": 0.7,
+   "actuator": 10,
+   "fell_before_change": false,
+   "seconds_to_fall": 8.325
+  },
+  {
+   "kind": "weak",
+   "size": 0.7,
+   "actuator": 11,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "weak",
+   "size": 0.7,
+   "actuator": 12,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "weak",
+   "size": 0.7,
+   "actuator": 13,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "weak",
+   "size": 0.7,
+   "actuator": 14,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "weak",
+   "size": 0.7,
+   "actuator": 15,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "weak",
+   "size": 0.7,
+   "actuator": 16,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "joint",
+   "size": 8.0,
+   "actuator": 0,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "joint",
+   "size": 8.0,
+   "actuator": 1,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "joint",
+   "size": 8.0,
+   "actuator": 2,
+   "fell_before_change": false,
+   "seconds_to_fall": 1.38
+  },
+  {
+   "kind": "joint",
+   "size": 8.0,
+   "actuator": 3,
+   "fell_before_change": false,
+   "seconds_to_fall": 1.95
+  },
+  {
+   "kind": "joint",
+   "size": 8.0,
+   "actuator": 5,
+   "fell_before_change": false,
+   "seconds_to_fall": 0.36
+  },
+  {
+   "kind": "joint",
+   "size": 8.0,
+   "actuator": 6,
+   "fell_before_change": false,
+   "seconds_to_fall": 0.57
+  },
+  {
+   "kind": "joint",
+   "size": 8.0,
+   "actuator": 7,
+   "fell_before_change": false,
+   "seconds_to_fall": 1.845
+  },
+  {
+   "kind": "joint",
+   "size": 8.0,
+   "actuator": 9,
+   "fell_before_change": false,
+   "seconds_to_fall": 0.54
+  },
+  {
+   "kind": "joint",
+   "size": 8.0,
+   "actuator": 10,
+   "fell_before_change": false,
+   "seconds_to_fall": 1.065
+  },
+  {
+   "kind": "joint",
+   "size": 8.0,
+   "actuator": 11,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "joint",
+   "size": 8.0,
+   "actuator": 12,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "joint",
+   "size": 8.0,
+   "actuator": 13,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "joint",
+   "size": 8.0,
+   "actuator": 14,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "joint",
+   "size": 8.0,
+   "actuator": 15,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  },
+  {
+   "kind": "joint",
+   "size": 8.0,
+   "actuator": 16,
+   "fell_before_change": false,
+   "seconds_to_fall": null
+  }
+ ]
+}

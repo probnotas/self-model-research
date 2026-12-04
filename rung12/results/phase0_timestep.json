@@ -1,0 +1,257 @@
+{
+ "seconds": 3.0,
+ "rows": [
+  {
+   "substep": 1,
+   "actuator": 4,
+   "k": 4.0,
+   "ep": 0,
+   "nonfinite_step": 5,
+   "first_fall": 4,
+   "max_abs_qd": 2824172.25
+  },
+  {
+   "substep": 1,
+   "actuator": 4,
+   "k": 4.0,
+   "ep": 1,
+   "nonfinite_step": 5,
+   "first_fall": 4,
+   "max_abs_qd": 244957.421875
+  },
+  {
+   "substep": 1,
+   "actuator": 8,
+   "k": 4.0,
+   "ep": 0,
+   "nonfinite_step": 41,
+   "first_fall": 36,
+   "max_abs_qd": 38429155328.0
+  },
+  {
+   "substep": 1,
+   "actuator": 8,
+   "k": 4.0,
+   "ep": 1,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 89.73592376708984
+  },
+  {
+   "substep": 1,
+   "actuator": 4,
+   "k": 8.0,
+   "ep": 0,
+   "nonfinite_step": 3,
+   "first_fall": 3,
+   "max_abs_qd": 6496562163220480.0
+  },
+  {
+   "substep": 1,
+   "actuator": 4,
+   "k": 8.0,
+   "ep": 1,
+   "nonfinite_step": 3,
+   "first_fall": 2,
+   "max_abs_qd": 109350278397952.0
+  },
+  {
+   "substep": 1,
+   "actuator": 8,
+   "k": 8.0,
+   "ep": 0,
+   "nonfinite_step": 3,
+   "first_fall": 3,
+   "max_abs_qd": 831714560.0
+  },
+  {
+   "substep": 1,
+   "actuator": 8,
+   "k": 8.0,
+   "ep": 1,
+   "nonfinite_step": 3,
+   "first_fall": 2,
+   "max_abs_qd": 134068344.0
+  },
+  {
+   "substep": 1,
+   "actuator": 3,
+   "k": 8.0,
+   "ep": 0,
+   "nonfinite_step": 190,
+   "first_fall": 189,
+   "max_abs_qd": 15381637.0
+  },
+  {
+   "substep": 1,
+   "actuator": 3,
+   "k": 8.0,
+   "ep": 1,
+   "nonfinite_step": 124,
+   "first_fall": 123,
+   "max_abs_qd": 4034443.25
+  },
+  {
+   "substep": 1,
+   "actuator": 13,
+   "k": 8.0,
+   "ep": 0,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 37.646549224853516
+  },
+  {
+   "substep": 1,
+   "actuator": 13,
+   "k": 8.0,
+   "ep": 1,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 37.488460540771484
+  },
+  {
+   "substep": 1,
+   "actuator": 1,
+   "k": 8.0,
+   "ep": 0,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 33.66904067993164
+  },
+  {
+   "substep": 1,
+   "actuator": 1,
+   "k": 8.0,
+   "ep": 1,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 36.7649040222168
+  },
+  {
+   "substep": 5,
+   "actuator": 4,
+   "k": 4.0,
+   "ep": 0,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 34.454837799072266
+  },
+  {
+   "substep": 5,
+   "actuator": 4,
+   "k": 4.0,
+   "ep": 1,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 34.08624267578125
+  },
+  {
+   "substep": 5,
+   "actuator": 8,
+   "k": 4.0,
+   "ep": 0,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 34.476707458496094
+  },
+  {
+   "substep": 5,
+   "actuator": 8,
+   "k": 4.0,
+   "ep": 1,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 33.91808319091797
+  },
+  {
+   "substep": 5,
+   "actuator": 4,
+   "k": 8.0,
+   "ep": 0,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 36.917808532714844
+  },
+  {
+   "substep": 5,
+   "actuator": 4,
+   "k": 8.0,
+   "ep": 1,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 33.49628829956055
+  },
+  {
+   "substep": 5,
+   "actuator": 8,
+   "k": 8.0,
+   "ep": 0,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 35.6231689453125
+  },
+  {
+   "substep": 5,
+   "actuator": 8,
+   "k": 8.0,
+   "ep": 1,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 34.45405960083008
+  },
+  {
+   "substep": 5,
+   "actuator": 3,
+   "k": 8.0,
+   "ep": 0,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 32.933082580566406
+  },
+  {
+   "substep": 5,
+   "actuator": 3,
+   "k": 8.0,
+   "ep": 1,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 33.87999725341797
+  },
+  {
+   "substep": 5,
+   "actuator": 13,
+   "k": 8.0,
+   "ep": 0,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 33.77888870239258
+  },
+  {
+   "substep": 5,
+   "actuator": 13,
+   "k": 8.0,
+   "ep": 1,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 32.68425750732422
+  },
+  {
+   "substep": 5,
+   "actuator": 1,
+   "k": 8.0,
+   "ep": 0,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 32.25497055053711
+  },
+  {
+   "substep": 5,
+   "actuator": 1,
+   "k": 8.0,
+   "ep": 1,
+   "nonfinite_step": -1,
+   "first_fall": -1,
+   "max_abs_qd": 32.04640579223633
+  }
+ ]
+}
