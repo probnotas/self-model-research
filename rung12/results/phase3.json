@@ -1,0 +1,25 @@
+{
+ "scale": "full",
+ "device": "cuda:0",
+ "bodies": {
+  "humanoid": {
+   "skipped": "fallback gate failed or not calibrated"
+  },
+  "ant": {
+   "n": 200,
+   "seconds_per_method": {
+    "B0": 32.16082715988159,
+    "ladder": 18.183537244796753,
+    "B1": 17.765991926193237,
+    "B2": 16.93162488937378
+   },
+   "pre_tc_divergence_m": {
+    "ladder": 17.81041717529297,
+    "B1": 28.74583625793457,
+    "B2": 16.2071475982666
+   },
+   "seconds": 135.2347548007965
+  }
+ },
+ "total_seconds": 135.7890555858612
+}

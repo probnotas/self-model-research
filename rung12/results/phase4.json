@@ -1,0 +1,489 @@
+{
+ "scale": "full",
+ "bootstrap": 10000,
+ "alpha": 0.05,
+ "bodies": {
+  "ant": {
+   "n_counted": 178,
+   "n_failing": 107,
+   "n_controls": 71,
+   "n_fell_before_tc": 22,
+   "table": {
+    "B0": {
+     "nominal": {
+      "n": 34,
+      "falls": 1,
+      "fall_rate": 0.029411764705882353,
+      "wilson95": [
+       0.00521077192559663,
+       0.1491590221634482
+      ],
+      "blowups": 0,
+      "mean_distance": 30.82740362952737,
+      "level2plus": 0,
+      "level1plus": 0
+     },
+     "push": {
+      "n": 37,
+      "falls": 2,
+      "fall_rate": 0.05405405405405406,
+      "wilson95": [
+       0.01495066277053994,
+       0.1770496506353991
+      ],
+      "blowups": 0,
+      "mean_distance": 29.960136619774072,
+      "level2plus": 0,
+      "level1plus": 0
+     },
+     "payload": {
+      "n": 36,
+      "falls": 0,
+      "fall_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.09642183044857634
+      ],
+      "blowups": 0,
+      "mean_distance": 27.789713541666668,
+      "level2plus": 0,
+      "level1plus": 0
+     },
+     "weak": {
+      "n": 36,
+      "falls": 5,
+      "fall_rate": 0.1388888888888889,
+      "wilson95": [
+       0.060817253631150966,
+       0.2865985128039319
+      ],
+      "blowups": 0,
+      "mean_distance": 19.43532090716892,
+      "level2plus": 0,
+      "level1plus": 0
+     },
+     "joint": {
+      "n": 35,
+      "falls": 2,
+      "fall_rate": 0.05714285714285714,
+      "wilson95": [
+       0.015812829614043955,
+       0.1860738073937003
+      ],
+      "blowups": 0,
+      "mean_distance": 23.65656531197684,
+      "level2plus": 0,
+      "level1plus": 0
+     },
+     "failing_pooled": {
+      "n": 107,
+      "falls": 7,
+      "fall_rate": 0.06542056074766354,
+      "wilson95": [
+       0.032047896397421095,
+       0.12891693990952502
+      ],
+      "mean_distance": 23.62692547735767
+     },
+     "false_stop": {
+      "n": 71,
+      "k": 0,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.05132974174790491
+      ]
+     }
+    },
+    "ladder": {
+     "nominal": {
+      "n": 34,
+      "falls": 0,
+      "fall_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.10151790621961015
+      ],
+      "blowups": 0,
+      "mean_distance": 31.39854122610653,
+      "level2plus": 0,
+      "level1plus": 2
+     },
+     "push": {
+      "n": 37,
+      "falls": 2,
+      "fall_rate": 0.05405405405405406,
+      "wilson95": [
+       0.01495066277053994,
+       0.1770496506353991
+      ],
+      "blowups": 0,
+      "mean_distance": 28.54675295546248,
+      "level2plus": 3,
+      "level1plus": 4
+     },
+     "payload": {
+      "n": 36,
+      "falls": 0,
+      "fall_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.09642183044857634
+      ],
+      "blowups": 0,
+      "mean_distance": 27.63055960337321,
+      "level2plus": 0,
+      "level1plus": 1
+     },
+     "weak": {
+      "n": 36,
+      "falls": 0,
+      "fall_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.09642183044857634
+      ],
+      "blowups": 0,
+      "mean_distance": 15.24956070052253,
+      "level2plus": 17,
+      "level1plus": 27
+     },
+     "joint": {
+      "n": 35,
+      "falls": 0,
+      "fall_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.09890426758938868
+      ],
+      "blowups": 0,
+      "mean_distance": 19.04172842843192,
+      "level2plus": 15,
+      "level1plus": 27
+     },
+     "failing_pooled": {
+      "n": 107,
+      "falls": 0,
+      "fall_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.03465846757895952
+      ],
+      "mean_distance": 20.65555912089125
+     },
+     "false_stop": {
+      "n": 71,
+      "k": 3,
+      "rate": 0.04225352112676056,
+      "wilson95": [
+       0.014472998249826653,
+       0.11702606109684685
+      ]
+     }
+    },
+    "B1": {
+     "nominal": {
+      "n": 34,
+      "falls": 2,
+      "fall_rate": 0.058823529411764705,
+      "wilson95": [
+       0.016282313063842452,
+       0.1909393688946371
+      ],
+      "blowups": 0,
+      "mean_distance": 28.34373036465224,
+      "level2plus": 4,
+      "level1plus": 4
+     },
+     "push": {
+      "n": 37,
+      "falls": 1,
+      "fall_rate": 0.02702702702702703,
+      "wilson95": [
+       0.004786851054907726,
+       0.13824378437563367
+      ],
+      "blowups": 0,
+      "mean_distance": 27.897964485593743,
+      "level2plus": 5,
+      "level1plus": 5
+     },
+     "payload": {
+      "n": 36,
+      "falls": 0,
+      "fall_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.09642183044857634
+      ],
+      "blowups": 0,
+      "mean_distance": 26.176151010725235,
+      "level2plus": 3,
+      "level1plus": 3
+     },
+     "weak": {
+      "n": 36,
+      "falls": 1,
+      "fall_rate": 0.027777777777777776,
+      "wilson95": [
+       0.004920280295569679,
+       0.141700337350308
+      ],
+      "blowups": 0,
+      "mean_distance": 11.13278415468004,
+      "level2plus": 25,
+      "level1plus": 25
+     },
+     "joint": {
+      "n": 35,
+      "falls": 0,
+      "fall_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.09890426758938868
+      ],
+      "blowups": 0,
+      "mean_distance": 12.399847085135324,
+      "level2plus": 26,
+      "level1plus": 26
+     },
+     "failing_pooled": {
+      "n": 107,
+      "falls": 1,
+      "fall_rate": 0.009345794392523364,
+      "wilson95": [
+       0.0016516291511190044,
+       0.05105060538898146
+      ],
+      "mean_distance": 16.608563681629217
+     },
+     "false_stop": {
+      "n": 71,
+      "k": 9,
+      "rate": 0.1267605633802817,
+      "wilson95": [
+       0.0681445057945265,
+       0.22369318874968427
+      ]
+     }
+    },
+    "B2": {
+     "nominal": {
+      "n": 34,
+      "falls": 0,
+      "fall_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.10151790621961015
+      ],
+      "blowups": 0,
+      "mean_distance": 30.4837563458611,
+      "level2plus": 2,
+      "level1plus": 2
+     },
+     "push": {
+      "n": 37,
+      "falls": 4,
+      "fall_rate": 0.10810810810810811,
+      "wilson95": [
+       0.04285120520506268,
+       0.24708846415167163
+      ],
+      "blowups": 0,
+      "mean_distance": 24.569091229825407,
+      "level2plus": 12,
+      "level1plus": 12
+     },
+     "payload": {
+      "n": 36,
+      "falls": 0,
+      "fall_rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.09642183044857634
+      ],
+      "blowups": 0,
+      "mean_distance": 25.651366869608562,
+      "level2plus": 4,
+      "level1plus": 4
+     },
+     "weak": {
+      "n": 36,
+      "falls": 3,
+      "fall_rate": 0.08333333333333333,
+      "wilson95": [
+       0.0287480892712918,
+       0.21827010276918848
+      ],
+      "blowups": 0,
+      "mean_distance": 11.907696300082737,
+      "level2plus": 29,
+      "level1plus": 29
+     },
+     "joint": {
+      "n": 35,
+      "falls": 1,
+      "fall_rate": 0.02857142857142857,
+      "wilson95": [
+       0.005061361365853362,
+       0.1453340909327131
+      ],
+      "blowups": 0,
+      "mean_distance": 20.99241463797433,
+      "level2plus": 11,
+      "level1plus": 11
+     },
+     "failing_pooled": {
+      "n": 107,
+      "falls": 4,
+      "fall_rate": 0.037383177570093455,
+      "wilson95": [
+       0.014631662528342755,
+       0.09220187289518053
+      ],
+      "mean_distance": 19.50337183586905
+     },
+     "false_stop": {
+      "n": 71,
+      "k": 14,
+      "rate": 0.19718309859154928,
+      "wilson95": [
+       0.12125422432474278,
+       0.3041989995507489
+      ]
+     }
+    }
+   },
+   "timing": {
+    "payload": {
+     "n_alarmed": 1,
+     "median_alarm_s": 0.0,
+     "b0_falls": 0,
+     "b0_median_time_to_fall_s": null,
+     "b0_falls_alarm_came_first": 0
+    },
+    "weak": {
+     "n_alarmed": 27,
+     "median_alarm_s": 1.05,
+     "b0_falls": 5,
+     "b0_median_time_to_fall_s": 10.4,
+     "b0_falls_alarm_came_first": 4
+    },
+    "joint": {
+     "n_alarmed": 27,
+     "median_alarm_s": 3.2,
+     "b0_falls": 2,
+     "b0_median_time_to_fall_s": 5.15,
+     "b0_falls_alarm_came_first": 1
+    }
+   },
+   "tests": {
+    "H1": {
+     "diff": 0.06542056074766354,
+     "ci95": [
+      0.028037383177570093,
+      0.11214953271028037
+     ],
+     "lower95_one_sided": 0.028037383177570093,
+     "margin": 0.3,
+     "p": 1.0
+    },
+    "H2": {
+     "k": 3,
+     "n": 71,
+     "rate": 0.04225352112676056,
+     "upper95_one_sided": 0.10559826975891924,
+     "bar": 0.1,
+     "p": 0.06652564487250695
+    },
+    "H3a": {
+     "diff": -0.009345794392523364,
+     "ci95": [
+      -0.028037383177570093,
+      0.0
+     ],
+     "upper95_one_sided": 0.0,
+     "margin": 0.1,
+     "p": 0.0
+    },
+    "H3b": {
+     "diff": 4.046995439262034,
+     "ci95": [
+      2.572634478150126,
+      5.578986831023313
+     ],
+     "lower95_one_sided": 2.7917971553089487,
+     "p": 0.0
+    },
+    "H4": {
+     "diff": 0.02803738317757009,
+     "ci95": [
+      -0.009345794392523364,
+      0.07476635514018691
+     ],
+     "lower95_one_sided": 0.0,
+     "p": 0.1206
+    }
+   },
+   "prevented": {
+    "B0": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "ladder": {
+     "diff": 0.06542056074766354,
+     "ci95": [
+      0.028037383177570093,
+      0.11214953271028037
+     ]
+    },
+    "B1": {
+     "diff": 0.05607476635514018,
+     "ci95": [
+      0.009345794392523364,
+      0.11214953271028037
+     ]
+    },
+    "B2": {
+     "diff": 0.02803738317757009,
+     "ci95": [
+      -0.02803738317757009,
+      0.08411214953271028
+     ]
+    }
+   },
+   "relative_reduction": {
+    "value": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   },
+   "n_failing_with_blowup": 0,
+   "sensitivity_no_blowup": {
+    "n_failing": 107,
+    "H1": {
+     "diff": 0.06542056074766354,
+     "lower95_one_sided": 0.028037383177570093,
+     "p": 1.0
+    },
+    "H3a": {
+     "diff": -0.009345794392523364,
+     "upper95_one_sided": 0.0,
+     "p": 0.0
+    },
+    "H4": {
+     "diff": 0.02803738317757009,
+     "lower95_one_sided": 0.0,
+     "p": 0.1216
+    }
+   },
+   "figure": {
+    "example_seed": 3800120
+   }
+  }
+ }
+}
