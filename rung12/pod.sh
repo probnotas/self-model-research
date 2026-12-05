@@ -32,7 +32,7 @@ case "$cmd" in
     "${SSH[@]}" 'echo "connected to $(hostname)"; nvidia-smi --query-gpu=name,memory.used,memory.total --format=csv,noheader; df -h /workspace | tail -1; ls '"$OUT"' '"$OUT"'/* 2>/dev/null | head -20 || echo "(no outputs yet)"' ;;
   push)
     # rung11 imports rung10's code, so both folders go up, side by side
-    (cd ../.. && COPYFILE_DISABLE=1 tar czf - --no-xattrs --exclude=pod.env --exclude=rung10/results --exclude=results_smoke --exclude=figs_smoke --exclude=rung11/11b/results --exclude=rung12/results --exclude=__pycache__ --exclude='*.zip' rung10 rung11 rung12) \
+    (cd .. && COPYFILE_DISABLE=1 tar czf - --no-xattrs --exclude=pod.env --exclude=rung10/results --exclude=results_smoke --exclude=figs_smoke --exclude=rung11/11b/results --exclude=rung12/results --exclude=__pycache__ --exclude='*.zip' rung10 rung11 rung12) \
       | "${SSH[@]}" "mkdir -p /workspace/smr && tar xzf - -C /workspace/smr && echo pushed rung10, rung11 and rung12 to /workspace/smr" ;;
   setup)
     "${SSH[@]}" "cd /workspace/smr/rung11 && bash setup.sh" ;;

@@ -82,7 +82,7 @@ tests a graded response ladder built on D0, against no response and two simpler 
 ## 6. Fallback policy and adequacy gate
 - **Policy:** PPO "stand and hold balance" with the walking policy's PPO settings, 30M steps, PPO seed 12.
   Training seeds only:
-  - **Reward:** healthy bonus 5, minus 0.1 x control cost, minus 1.0 x horizontal torso speed. The episode
+  - **Reward:** healthy bonus 5, minus 0.1 x control cost, minus 1.0 x horizontal torso speed (humanoid: 0.1, see DEVIATIONS #1). The episode
     ends on a fall.
   - **Resets:** 80% from a bank of the walking policy's own upright states (64 episodes across all five
     conditions, seeds 3150000+), so it learns to take over mid-stride; 20% Brax's default reset.
@@ -174,7 +174,33 @@ the PI specified and add the relative reduction as a secondary measure (design c
 - `rung12/HEADLINE.md`: one sentence for a non-expert.
 
 ## 13. Calibrated values (filled in after Phase 2, committed before Phase 3)
-Not yet run.
+Source: `results/calibration12.json` (run 3) and the archived runs 1 and 2 (`results/calibration12_v{1,2}_failed.json`).
+Calibration seeds only. Simulation only.
+
+**Humanoid: the fallback gate failed in all three runs, so the humanoid is not tested (Phase 3 skips it).**
+See DEVIATIONS #1 and #2 for the two approved fixes between runs.
+
+| Run | Fallback | Gate held >= 10 s: payload / weak / joint | Walking policy alone, same window |
+|---|---|---|---|
+| 1 | from scratch, speed weight 1.0 | 0/50, 0/44, 0/27 | 0.62, 0.98, 1.00 |
+| 2 | from scratch, speed weight 0.1 | 0/45, 0/43, 0/28 | 0.76, 0.98, 0.93 |
+| 3 | warm start from walker, speed weight 0.1 | 0/48, 0/44, 0/28 | 0.79, 1.00, 0.93 |
+
+Humanoid detector calibration (reported, not tested): B0 falls on failing changes 47, 41, 40 of 150 in runs 1
+to 3 (identical seeds and code; GPU nondeterminism). Run 3: D0 window 0.25 s, persistence 0.5 s, threshold 7.54,
+alarm before the fall in 29 of 40, control alarm rate 0.095. B2 window 0.25 s, persistence 0.25 s, threshold
+5.00, alarm before the fall in 38 of 40, control alarm rate 0.10.
+
+**Ant (exploratory): gate passed; these values are frozen for its Phase 3.**
+- D0: window 0.5 s (10 steps), persistence 0.25 s (5 steps), th1 12.643, th2 16.105, th3 19.453. Control alarm
+  rate 0.078; alarm before the fall in 4 of 4 failing-change falls.
+- B2: window 0.25 s, persistence 0.25 s, threshold 2.328. Control alarm rate 0.095; alarm before the fall in 3 of 4.
+- Gate switch latency 1.70 s (median of 71 alarmed failing episodes).
+- Gate: payload 44/44, weak 40/41, joint 43/43 held >= 10 s.
+- B0 calibration falls: nominal 4/91, push 9/88, payload 0/44, weak 3/45, joint 1/44.
+- Note before testing: Ant's failing changes barely cause falls (4 of 133), fewer than its controls do, so H1 and
+  the fall-rate comparisons have almost nothing to work with on Ant. Phase 3 is run anyway, as pre-registered.
+- Online/offline detector check: max difference 1.2e-4.
 
 ## 14. Design choices for PI review (where the brief left room, or where I depart from it)
 1. **Detector window is calibrated too.** Window in {0.25, 0.5, 1.0} s, not fixed at Rung 10's 1 s. Reason:

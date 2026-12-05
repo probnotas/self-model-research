@@ -1,0 +1,35 @@
+{
+ "scale": "full",
+ "device": "cuda:0",
+ "bodies": {
+  "humanoid": {
+   "models": {},
+   "bank": {},
+   "fallback": {
+    "final": {
+     "step": 30146560,
+     "eval_reward": 77.7450180053711,
+     "eval_episode_length": 19.140625,
+     "t": 429.81741213798523
+    },
+    "train_seconds": 431.74566197395325
+   },
+   "seconds": 495.74152302742004
+  },
+  "ant": {
+   "models": {},
+   "bank": {},
+   "fallback": {
+    "final": {
+     "step": 20971520,
+     "eval_reward": 903.1531372070312,
+     "eval_episode_length": 938.03125,
+     "t": 255.66755318641663
+    },
+    "train_seconds": 256.9059181213379
+   },
+   "seconds": 45.938581466674805
+  }
+ },
+ "total_seconds": 542.2734889984131
+}

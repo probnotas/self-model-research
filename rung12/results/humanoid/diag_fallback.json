@@ -1,0 +1,57 @@
+{
+ "body": "humanoid",
+ "n": 64,
+ "cap_steps": 300,
+ "fall_z": 0.8,
+ "zmax": 2.0,
+ "bank_z": {
+  "min": 0.8548752069473267,
+  "median": 1.076048731803894,
+  "max": 1.4071155786514282
+ },
+ "zero": {
+  "mean_len": 20.359375,
+  "median_len": 16.0,
+  "frac_full": 0.0,
+  "end_low": 64,
+  "end_high": 0,
+  "end_nonfinite": 0,
+  "reward_per_step_alive": 1.9332540605568764,
+  "action_sq_per_step": 0.0,
+  "z_reset": {
+   "min": 1.039905071258545,
+   "median": 1.0817451477050781,
+   "max": 1.4097777605056763
+  }
+ },
+ "fallback": {
+  "mean_len": 17.78125,
+  "median_len": 17.0,
+  "frac_full": 0.0,
+  "end_low": 64,
+  "end_high": 0,
+  "end_nonfinite": 0,
+  "reward_per_step_alive": 1.2934397667299293,
+  "action_sq_per_step": 0.8517333679706999,
+  "z_reset": {
+   "min": 1.039905071258545,
+   "median": 1.0817451477050781,
+   "max": 1.4097777605056763
+  }
+ },
+ "walk": {
+  "mean_len": 294.671875,
+  "median_len": 300.0,
+  "frac_full": 0.96875,
+  "end_low": 2,
+  "end_high": 0,
+  "end_nonfinite": 0,
+  "reward_per_step_alive": -0.25857814964576376,
+  "action_sq_per_step": 3.873865052224166,
+  "z_reset": {
+   "min": 1.039905071258545,
+   "median": 1.0817451477050781,
+   "max": 1.4097777605056763
+  }
+ }
+}

@@ -27,7 +27,8 @@ import common12 as C
 
 P_BANK = 0.8
 PUSH_WINDOW = 600
-REWARD = dict(humanoid=dict(healthy=5.0, ctrl=0.1, vel=1.0, zmax=2.0), ant=dict(healthy=1.0, ctrl=0.5, vel=1.0, zmax=1.0))
+REWARD = dict(humanoid=dict(healthy=5.0, ctrl=0.1, vel=0.1, zmax=2.0), ant=dict(healthy=1.0, ctrl=0.5, vel=1.0, zmax=1.0))
+WARM_START = dict(humanoid=True, ant=False)   # DEVIATIONS #2: humanoid fallback starts from the walking policy's weights
 STEPS = dict(humanoid=30_000_000, ant=20_000_000) if C.FULL else dict(humanoid=60_000, ant=60_000)
 
 
@@ -136,7 +137,10 @@ def train(body, bank_q, bank_qd):
         L = float(m.get("eval/avg_episode_length", float("nan")))
         curve.append(dict(step=int(step), eval_reward=r, eval_episode_length=L, t=time.time() - t0))
         print(f"  {body} fallback PPO step {step:>10}  eval reward {r:9.1f}  episode length {L:7.1f}", flush=True)
+    if WARM_START[body]:     # policy + observation normalizer from the walker; value function trained fresh (new reward)
+        cfg.update(restore_params=pickle.load(open(C.walk_policy_path(body), "rb")), restore_value_fn=False)
     _, params, _ = ppo.train(environment=env, progress_fn=progress, randomization_fn=randomization_fn(body), **cfg)
+    cfg.pop("restore_params", None)
     pickle.dump(params, open(path, "wb"))
     rep = dict(body=body, ppo=cfg, curve=curve, train_seconds=time.time() - t0, p_bank=P_BANK, reward=REWARD[body],
                bank_states=int(len(bank_q)), device=str(jax.devices()[0]))

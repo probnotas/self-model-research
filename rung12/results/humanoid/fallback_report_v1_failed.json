@@ -1,0 +1,61 @@
+{
+ "body": "humanoid",
+ "ppo": {
+  "num_timesteps": 30000000,
+  "num_evals": 5,
+  "episode_length": 1000,
+  "num_envs": 2048,
+  "batch_size": 1024,
+  "num_minibatches": 32,
+  "num_updates_per_batch": 8,
+  "unroll_length": 10,
+  "discounting": 0.97,
+  "learning_rate": 0.0003,
+  "entropy_cost": 0.01,
+  "reward_scaling": 0.1,
+  "normalize_observations": true,
+  "seed": 12
+ },
+ "curve": [
+  {
+   "step": 0,
+   "eval_reward": 5.266534805297852,
+   "eval_episode_length": 20.0390625,
+   "t": 156.08631086349487
+  },
+  {
+   "step": 7536640,
+   "eval_reward": 19.155010223388672,
+   "eval_episode_length": 22.7890625,
+   "t": 298.0966033935547
+  },
+  {
+   "step": 15073280,
+   "eval_reward": 11.153144836425781,
+   "eval_episode_length": 20.6953125,
+   "t": 367.5537259578705
+  },
+  {
+   "step": 22609920,
+   "eval_reward": 26.460403442382812,
+   "eval_episode_length": 20.6875,
+   "t": 403.7537112236023
+  },
+  {
+   "step": 30146560,
+   "eval_reward": 12.341630935668945,
+   "eval_episode_length": 18.890625,
+   "t": 439.9141697883606
+  }
+ ],
+ "train_seconds": 441.6465620994568,
+ "p_bank": 0.8,
+ "reward": {
+  "healthy": 5.0,
+  "ctrl": 0.1,
+  "vel": 1.0,
+  "zmax": 2.0
+ },
+ "bank_states": 3200,
+ "device": "cuda:0"
+}
