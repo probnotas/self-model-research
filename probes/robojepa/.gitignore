@@ -1,0 +1,7 @@
+checkpoints/
+*.pth
+*.pth.tar
+*.pt
+raw/
+droid/
+pod.env

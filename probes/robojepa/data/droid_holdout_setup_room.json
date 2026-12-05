@@ -1,0 +1,1022 @@
+[
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-15h-43m-46s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 626,
+  "current_task": "put pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-14/Fri_Apr_14_15_43_46_2023",
+  "bytes": 41586549
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-15h-45m-42s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 991,
+  "current_task": "put pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-14/Fri_Apr_14_15_45_42_2023",
+  "bytes": 77600546
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-15h-47m-10s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 510,
+  "current_task": "put pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-14/Fri_Apr_14_15_47_10_2023",
+  "bytes": 36816830
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-15h-48m-04s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 858,
+  "current_task": "put pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-14/Fri_Apr_14_15_48_04_2023",
+  "bytes": 411337641
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-16h-02m-10s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 2519,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-14/Fri_Apr_14_16_02_10_2023",
+  "bytes": 173129420
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-16h-22m-50s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 487,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-14/Fri_Apr_14_16_22_50_2023",
+  "bytes": 33305561
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-16h-23m-42s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 432,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-14/Fri_Apr_14_16_23_42_2023",
+  "bytes": 206334158
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-16h-24m-31s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 524,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-14/Fri_Apr_14_16_24_31_2023",
+  "bytes": 219605206
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-16h-25m-24s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 502,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-14/Fri_Apr_14_16_25_24_2023",
+  "bytes": 246997257
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-16h-26m-26s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 399,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-14/Fri_Apr_14_16_26_26_2023",
+  "bytes": 206540149
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-16h-27m-19s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 381,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-14/Fri_Apr_14_16_27_19_2023",
+  "bytes": 26945321
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-16h-28m-00s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 494,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-14/Fri_Apr_14_16_28_00_2023",
+  "bytes": 252278945
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-16h-28m-56s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 444,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-14/Fri_Apr_14_16_28_56_2023",
+  "bytes": 32666788
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-16h-30m-24s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 571,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-14/Fri_Apr_14_16_30_24_2023",
+  "bytes": 46381419
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-16h-31m-52s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 573,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-14/Fri_Apr_14_16_31_52_2023",
+  "bytes": 288192841
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-16h-49m-55s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 880,
+  "current_task": "pen in a cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-14/Fri_Apr_14_16_49_55_2023",
+  "bytes": 57570230
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-16h-51m-13s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 389,
+  "current_task": "pen in a cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-14/Fri_Apr_14_16_51_13_2023",
+  "bytes": 166675759
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-16h-51m-59s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 399,
+  "current_task": "pen in a cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-14/Fri_Apr_14_16_51_59_2023",
+  "bytes": 185960261
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-16h-52m-50s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 362,
+  "current_task": "pen in a cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-14/Fri_Apr_14_16_52_50_2023",
+  "bytes": 168097226
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-16h-53m-28s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 263,
+  "current_task": "pen in a cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-14/Fri_Apr_14_16_53_28_2023",
+  "bytes": 14641817
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-14-16h-54m-02s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 360,
+  "current_task": "pen in a cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-14/Fri_Apr_14_16_54_02_2023",
+  "bytes": 163545584
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-13h-26m-45s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 551,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-17/Mon_Apr_17_13_26_45_2023",
+  "bytes": 25589535
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-13h-39m-08s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 974,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-17/Mon_Apr_17_13_39_08_2023",
+  "bytes": 451288698
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-13h-40m-50s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 548,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-17/Mon_Apr_17_13_40_50_2023",
+  "bytes": 238929844
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-13h-41m-51s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 372,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-17/Mon_Apr_17_13_41_51_2023",
+  "bytes": 175098386
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-13h-42m-30s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 398,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-17/Mon_Apr_17_13_42_30_2023",
+  "bytes": 24779348
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-13h-49m-40s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 475,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-17/Mon_Apr_17_13_49_40_2023",
+  "bytes": 210792067
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-14h-46m-21s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 660,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-17/Mon_Apr_17_14_46_21_2023",
+  "bytes": 282537988
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-14h-47m-23s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 393,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-17/Mon_Apr_17_14_47_23_2023",
+  "bytes": 188866573
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-14h-48m-04s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 312,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-17/Mon_Apr_17_14_48_04_2023",
+  "bytes": 149221843
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-14h-48m-41s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 395,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-17/Mon_Apr_17_14_48_41_2023",
+  "bytes": 191600227
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-14h-49m-19s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 963,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-17/Mon_Apr_17_14_49_19_2023",
+  "bytes": 44034249
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-14h-56m-15s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 628,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-17/Mon_Apr_17_14_56_15_2023",
+  "bytes": 36675489
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-14h-57m-09s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 474,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-17/Mon_Apr_17_14_57_09_2023",
+  "bytes": 203414866
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-14h-57m-53s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 347,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-17/Mon_Apr_17_14_57_53_2023",
+  "bytes": 159862089
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-14h-59m-48s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 189,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-17/Mon_Apr_17_14_59_48_2023",
+  "bytes": 90974250
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-15h-00m-15s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 239,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-17/Mon_Apr_17_15_00_15_2023",
+  "bytes": 109146242
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-15h-01m-20s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 516,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-17/Mon_Apr_17_15_01_20_2023",
+  "bytes": 31406792
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-15h-02m-11s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 588,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-17/Mon_Apr_17_15_02_11_2023",
+  "bytes": 261561006
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-15h-03m-05s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 1090,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-17/Mon_Apr_17_15_03_05_2023",
+  "bytes": 496375786
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-15h-05m-25s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 457,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-17/Mon_Apr_17_15_05_25_2023",
+  "bytes": 221620656
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-15h-06m-13s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 404,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-17/Mon_Apr_17_15_06_13_2023",
+  "bytes": 179123483
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-15h-07m-08s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 339,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-17/Mon_Apr_17_15_07_08_2023",
+  "bytes": 21442049
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-15h-07m-56s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 252,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-17/Mon_Apr_17_15_07_56_2023",
+  "bytes": 15979983
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-15h-08m-21s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 211,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-17/Mon_Apr_17_15_08_21_2023",
+  "bytes": 101684974
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-17-15h-10m-41s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 468,
+  "current_task": "pen in cup",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-17/Mon_Apr_17_15_10_41_2023",
+  "bytes": 220187750
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-06m-06s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 290,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-18/Tue_Apr_18_15_06_06_2023",
+  "bytes": 18743338
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-06m-40s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 256,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_06_40_2023",
+  "bytes": 107185578
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-07m-29s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 292,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_07_29_2023",
+  "bytes": 132414594
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-08m-30s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 314,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_08_30_2023",
+  "bytes": 146077946
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-09m-07s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 288,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_09_07_2023",
+  "bytes": 144734162
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-10m-00s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 276,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_10_00_2023",
+  "bytes": 133795097
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-10m-32s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 432,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-18/Tue_Apr_18_15_10_32_2023",
+  "bytes": 29207413
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-11m-17s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 260,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_11_17_2023",
+  "bytes": 120587031
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-12m-01s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 266,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-18/Tue_Apr_18_15_12_01_2023",
+  "bytes": 16694928
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-12m-31s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 307,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-18/Tue_Apr_18_15_12_31_2023",
+  "bytes": 18945206
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-13m-03s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 314,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_13_03_2023",
+  "bytes": 149240484
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-14m-00s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 585,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_14_00_2023",
+  "bytes": 300262823
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-14m-52s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 328,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_14_52_2023",
+  "bytes": 163366830
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-15m-38s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 257,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_15_38_2023",
+  "bytes": 130620171
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-16m-15s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 224,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-18/Tue_Apr_18_15_16_15_2023",
+  "bytes": 15188017
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-16m-41s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 236,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_16_41_2023",
+  "bytes": 114005841
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-17m-13s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 345,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_17_13_2023",
+  "bytes": 170991250
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-18m-15s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 304,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_18_15_2023",
+  "bytes": 143513364
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-18m-46s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 287,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_18_46_2023",
+  "bytes": 140514079
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-19m-15s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 334,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-18/Tue_Apr_18_15_19_15_2023",
+  "bytes": 21217216
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-19m-52s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 177,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_19_52_2023",
+  "bytes": 85320161
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-20m-26s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 239,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_20_26_2023",
+  "bytes": 109471062
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-20m-53s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 272,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_20_53_2023",
+  "bytes": 130624272
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-21m-24s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 319,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_21_24_2023",
+  "bytes": 159024627
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-21m-58s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 256,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_21_58_2023",
+  "bytes": 123917775
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-22m-27s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 510,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_22_27_2023",
+  "bytes": 227398260
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-23m-43s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 327,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_23_43_2023",
+  "bytes": 112515389
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-24m-16s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 313,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-18/Tue_Apr_18_15_24_16_2023",
+  "bytes": 15669111
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-24m-47s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 282,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_24_47_2023",
+  "bytes": 127854161
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-25m-25s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 533,
+  "current_task": "Do any three tasks consecutively.\n\nSuggested tasks:\t\t\n* Move object to a new position and orientation (ex: grasping, relocating, flipping)\n* Move object to a new position and orientation (ex: grasping, relocating, flipping)\n* Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_25_25_2023",
+  "bytes": 249806962
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-26m-54s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 222,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_26_54_2023",
+  "bytes": 105919458
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-27m-21s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 229,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_27_21_2023",
+  "bytes": 109992642
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-27m-56s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 267,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_27_56_2023",
+  "bytes": 126258498
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-28m-23s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 830,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_28_23_2023",
+  "bytes": 389763015
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-29m-30s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 191,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_29_30_2023",
+  "bytes": 89309884
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-29m-56s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 293,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_29_56_2023",
+  "bytes": 145200715
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-30m-35s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 307,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_30_35_2023",
+  "bytes": 153123430
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-31m-03s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 105,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-18/Tue_Apr_18_15_31_03_2023",
+  "bytes": 6163973
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-35m-32s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 209,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_35_32_2023",
+  "bytes": 99981662
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-35m-54s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 315,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_35_54_2023",
+  "bytes": 152534298
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-36m-39s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 332,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_15_36_39_2023",
+  "bytes": 168349145
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-15h-37m-09s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 380,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-18/Tue_Apr_18_15_37_09_2023",
+  "bytes": 26986414
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-16h-12m-56s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 323,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-18/Tue_Apr_18_16_12_56_2023",
+  "bytes": 13554897
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-16h-13m-37s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 172,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-18/Tue_Apr_18_16_13_37_2023",
+  "bytes": 7754985
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-16h-48m-55s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 307,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_16_48_55_2023",
+  "bytes": 141142305
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-16h-49m-51s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 230,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_16_49_51_2023",
+  "bytes": 108659368
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-16h-50m-14s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 394,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_16_50_14_2023",
+  "bytes": 174667920
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-16h-50m-49s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 229,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_16_50_49_2023",
+  "bytes": 104382294
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-16h-51m-25s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 365,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-18/Tue_Apr_18_16_51_25_2023",
+  "bytes": 21400974
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-16h-52m-05s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 264,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-18/Tue_Apr_18_16_52_05_2023",
+  "bytes": 16392954
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-16h-52m-32s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 281,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_16_52_32_2023",
+  "bytes": 140443198
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-16h-52m-59s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 773,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_16_52_59_2023",
+  "bytes": 358774304
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-16h-55m-05s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 282,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_16_55_05_2023",
+  "bytes": 134835079
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-18-16h-55m-34s",
+  "building": "setup room",
+  "success": true,
+  "trajectory_length": 327,
+  "current_task": "Move object to a new position and orientation (ex: grasping, relocating, flipping)",
+  "scene_id": 6416756114,
+  "ep": "REAL/success/2023-04-18/Tue_Apr_18_16_55_34_2023",
+  "bytes": 152120188
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-28-10h-34m-13s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 2533,
+  "current_task": "Move object into or out of container (ex: drawer, clothes hamper, plate, trashcan, washer)",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-28/Fri_Apr_28_10_34_13_2023",
+  "bytes": 134651447
+ },
+ {
+  "uuid": "REAL+4dbb5646+2023-04-28-10h-37m-40s",
+  "building": "setup room",
+  "success": false,
+  "trajectory_length": 843,
+  "current_task": "Move object into or out of container (ex: drawer, clothes hamper, plate, trashcan, washer)",
+  "scene_id": 6416756114,
+  "ep": "REAL/failure/2023-04-28/Fri_Apr_28_10_37_40_2023",
+  "bytes": 43334334
+ }
+]
