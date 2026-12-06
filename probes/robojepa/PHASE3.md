@@ -208,6 +208,77 @@ copy-last-frame error, mean and 95% CI over episodes. Below 1 means the model be
 - We did not test why. Candidates are the flat rendering, the camera placement (not matched to DROID), and the
   scripted, very smooth motion.
 
+## 6. A scene closer to DROID (Phase 3c, run 2026-12-06)
+
+You chose to make the sim scene closer to DROID before the body-vs-world test. Everything below is simulation.
+
+**How the changes were chosen:**
+
+- From real frames, never from model output. I pulled frames from 3 holdout episodes (seeded random draw, numpy
+  `default_rng(2027)`; external "left" and wrist camera, at 20%, 50% and 80% of each episode).
+- The camera placement was adjusted over 3 rounds of render-and-compare against those frames, before any model
+  run.
+- The motion settings were adjusted against DROID's published per-step motion statistics.
+- The model was then run once, and nothing was changed after seeing its output.
+
+**What changed from 3b** (`sim_droidlike.py`):
+
+1. **Gripper:** a Robotiq 2F-85 (what DROID uses) instead of the Franka hand. Its black fingers now fill the
+   lower part of the wrist image, as in DROID.
+2. **Video shape:** 16:9 at 640x360, like DROID's 1280x720. The official transform then squashes it to 240x320
+   exactly as it does real frames. 3b rendered 4:3 directly.
+3. **Wrist camera:** behind the gripper base and off to one side, tilted toward the fingers; 68 deg vertical
+   field of view.
+4. **External camera:** behind and beside the robot base, looking across the desk; 70 deg.
+5. **Room:** a white desk, gray floor and walls, a dark monitor, a chair-like block, a black mug, a pen and a dark
+   board. Clutter positions are jittered per episode. Softer light, with one shadow-casting lamp.
+6. **Motion:** closer to human teleoperation.
+   - Each episode starts from a random pose, with a random wrist yaw and small tilts.
+   - It has waypoint errors and corrections, random pauses and speeds, and a slow hand drift.
+   - It ends with a retreat to a random pose.
+
+**Checks** (`results/sim_droidlike/checks.json`):
+
+- All 20 picks lifted the cube (0.16 to 0.18 m). Episodes are 18 to 22 steps; the DROID holdout median is 29.
+- Motion per 0.8 s step, |change|, median / 99th percentile:
+
+| | x | y | z | rotation x | rotation y | rotation z |
+|---|---|---|---|---|---|---|
+| Sim, DROID-like (m or rad) | 0.011 / 0.154 | 0.017 / 0.303 | 0.028 / 0.161 | 0.029 / 0.233 | 0.028 / 0.203 | 0.044 / 0.587 |
+| DROID (droid.md) | 0.018 / 0.177 | 0.024 / 0.203 | 0.029 / 0.199 | 0.037 / 0.358 | 0.041 / 0.318 | 0.058 / 0.457 |
+
+  - Typical sim motion is still a little smaller than DROID's, except in z.
+  - The largest y and z-rotation steps are larger than DROID's.
+- Frames of episode 0 (the first of the seeded draw, every step, both views): `figs/p3c_droidlike_frames.png`.
+
+**Model run:** the same as 3b (`SIM=droidlike ./pod.sh run run_sim_baseline.sh`), on the same A40 pod. It took
+125 s, with a peak of 10.7 GB, over 20 episodes and 136 windows.
+
+**Result** (`figs/p3c_sim_vs_real_ratio.png`, `results/phase3c_numbers.json`). Model error divided by copy error,
+mean [95% CI over episodes]:
+
+| Horizon | External, 3b | External, 3c | External, real | Wrist, 3b | Wrist, 3c | Wrist, real |
+|---|---|---|---|---|---|---|
+| 1 (0.8 s) | 2.18 | 2.80 [2.66, 2.94] | 1.27 | 1.11 | 0.97 [0.96, 0.98] | 0.81 |
+| 2 (1.6 s) | 1.66 | 2.20 [2.10, 2.30] | 1.17 | 0.99 | 0.90 [0.89, 0.91] | 0.78 |
+| 4 (3.2 s) | 1.28 | 1.88 [1.78, 1.98] | 1.09 | 0.91 | 0.87 [0.86, 0.88] | 0.75 |
+| 8 (6.4 s) | 1.23 | 1.68 [1.60, 1.75] | 1.04 | 0.85 | 0.86 [0.85, 0.87] | 0.73 |
+
+- **Wrist camera: better.** The model now beats copying at every horizon, including 0.8 s, where it lost in 3b.
+  - It is 3% better than copying at 0.8 s and 14% at 6.4 s. On real data it is 19% and 27%.
+  - Long-horizon wrist results barely moved from 3b.
+- **External camera: worse.**
+  - The model's own error went down, to 0.147 at 0.8 s against 0.188 in 3b and 0.173 on real data.
+  - But copying became much easier: copy error is 0.053, against 0.087 in 3b and 0.138 on real data. In this
+    view the robot is small and nothing else moves, so consecutive frames are nearly identical.
+  - In the real lab there is more change between frames. We did not measure what it is; camera noise, lighting
+    and people are possibilities.
+  - So the model-over-copy ratio on this view mostly measures how static the scene is.
+- **What this means for the body-vs-world test:**
+  - The wrist view is now usable at every horizon, though with a smaller margin over copying than on real data.
+  - The external view should not be used as a surprise signal in this sim: copying beats the model by 1.7 to 2.8
+    times.
+
 ## Files
 
 - `sim_smoke_menagerie.py`: the render and format checks. Usage: `python sim_smoke_menagerie.py
@@ -217,5 +288,9 @@ copy-last-frame error, mean and 95% CI over episodes. Below 1 means the model be
 - `results/phase3_unseen_datasets.txt`: the bucket listing behind the table in section 2.
 - `figs/p3_sim_smoke_frames.png`.
 - Phase 3b: `sim_plain_episodes.py` (the 20 episodes; the data itself is git-ignored and is regenerated by this
-  script), `run_sim_baseline.sh`, `make_figs_phase3b.py`, `results/sim_plain/` (per-window errors, per-episode
+  script), `run_sim_baseline.sh` (`SIM=plain` or `SIM=droidlike`), `make_figs_phase3b.py` (also makes the 3c figure), `results/sim_plain/` (per-window errors, per-episode
   metadata, run summary, episode checks; the run log `run_sim.log` is kept locally, not committed, as `*.log` is git-ignored), `results/phase3b_numbers.json`, `figs/p3b_sim_vs_real_ratio.png`.
+- Phase 3c: `sim_droidlike.py` (scene and 20 episodes; data git-ignored, regenerated by
+  `python sim_droidlike.py <mujoco_menagerie root> --n 20 --fig`), `results/sim_droidlike/`,
+  `results/phase3c_numbers.json`, `figs/p3c_droidlike_frames.png`, `figs/p3c_sim_vs_real_ratio.png`. Menagerie
+  models used: `franka_emika_panda/panda_nohand.xml` and `robotiq_2f85/2f85.xml` at commit `526cc49`.

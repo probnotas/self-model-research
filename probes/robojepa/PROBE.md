@@ -98,15 +98,18 @@ only on the wrist view, and only from 1.6 s ahead:
 
 So the sim scene is further from the real data than we would want.
 
-**Before the body-vs-world test, choose one:**
+**You chose (b): make the scene closer to DROID first.** That was done in Phase 3c (PHASE3.md section 6).
 
-- **(a)** Run the test as is, using only wrist error at 1.6 s or more.
-- **(b)** First make the scene closer to DROID: camera placement, textures, clutter, less smooth motion. Then
-  re-run this check. Each re-run costs about 20 minutes of pod time.
+- I switched to the Robotiq gripper, the 16:9 video shape and DROID-like cameras, added clutter, and made the
+  motion more like teleoperation.
+- **Wrist view: now usable.** The model beats copying at every horizon: 0.97 at 0.8 s, 0.86 at 6.4 s. On real
+  data it is 0.81 and 0.73.
+- **External view: worse.** Copying became even easier, because the sim external view barely changes from frame
+  to frame. The model loses by 1.7 to 2.8 times.
+- **So:** run the body-vs-world test on wrist-camera error only. Report the external view, but do not read it as
+  surprise.
 
-(b) changes the sim setup, so it is your call. Either way the test itself stays cheap.
-
-![Sim vs real, model over copy](figs/p3b_sim_vs_real_ratio.png)
+![Sim vs real, model over copy](figs/p3c_sim_vs_real_ratio.png)
 
 ## Caveats that apply throughout
 

@@ -48,13 +48,17 @@ sets = {
     "simulation (Menagerie)": per_episode(os.path.join(RES, "sim_plain", "phase1_22m_150k.npz"),
                                           os.path.join(RES, "sim_plain", "phase1_22m_150k_episodes.json")),
 }
+if os.path.exists(os.path.join(RES, "sim_droidlike", "phase1_22m_150k.npz")):  # Phase 3c
+    sets["simulation, DROID-like scene"] = per_episode(
+        os.path.join(RES, "sim_droidlike", "phase1_22m_150k.npz"),
+        os.path.join(RES, "sim_droidlike", "phase1_22m_150k_episodes.json"))
 views = sets["real DROID holdout"][2]
-assert sets["simulation (Menagerie)"][2] == views
+assert all(x[2] == views for x in sets.values())
 H = np.arange(1, sets["real DROID holdout"][0].shape[1] + 1)
 numbers = {}
 fig, axes = plt.subplots(1, len(views), figsize=(7.2, 2.9), sharey=True)
 for v, ax in enumerate(axes):
-    for (name, (err, ref, _, nwin)), col in zip(sets.items(), [GRAY, BLUE]):
+    for (name, (err, ref, _, nwin)), col in zip(sets.items(), [GRAY, BLUE, ORANGE]):
         r, lo, hi = ci(err[:, :, v] / ref[:, :, v])
         m, mlo, mhi = ci(err[:, :, v])
         rm, rlo, rhi = ci(ref[:, :, v])
@@ -72,10 +76,11 @@ axes[1].legend(loc="upper right", fontsize=7.5)
 axes[0].set_ylabel("model error / copy-last-frame error")
 fig.supxlabel(f"horizon in steps ({SEC} s per step)", fontsize=9, color=TEXT2, y=-0.04)
 fig.suptitle("Below the dashed line the model beats \"copy the last frame\". RoboJEPA 22M, mean and 95% CI over "
-             "episodes.\nSimulation = 20 plain MuJoCo Menagerie Franka episodes; real = Phase 1 DROID holdout",
+             "episodes.\nSimulation = 20 plain MuJoCo Menagerie Franka episodes per scene; real = Phase 1 DROID holdout",
              x=0.01, y=1.08, ha="left", fontsize=9.5, color=TEXT)
-fig.savefig(os.path.join(HERE, "figs", "p3b_sim_vs_real_ratio.png"))
-json.dump(numbers, open(os.path.join(RES, "phase3b_numbers.json"), "w"), indent=1)
+fig.savefig(os.path.join(HERE, "figs", "p3c_sim_vs_real_ratio.png" if len(sets) > 2 else "p3b_sim_vs_real_ratio.png"))
+json.dump(numbers, open(os.path.join(RES, "phase3c_numbers.json" if len(sets) > 2 else "phase3b_numbers.json"), "w"),
+          indent=1)
 for name, n in numbers.items():
     print(name, n["episodes"], "episodes", n["windows"], "windows")
     for v in views:
