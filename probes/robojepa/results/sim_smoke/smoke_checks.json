@@ -1,0 +1,43 @@
+{
+ "h5_length_T": 241,
+ "mp4": {
+  "left": {
+   "width": 320,
+   "height": 240,
+   "r_frame_rate": "15/1",
+   "nb_read_frames": "240"
+  },
+  "wrist": {
+   "width": 320,
+   "height": 240,
+   "r_frame_rate": "15/1",
+   "nb_read_frames": "240"
+  }
+ },
+ "mp4_frames_equal_T_minus_1": true,
+ "world_model_steps_at_0.8s": 20,
+ "loader_minimum_steps": 16,
+ "long_enough_for_loader": true,
+ "gripper_range": [
+  0.0,
+  0.484
+ ],
+ "roll_rad_median": 3.14,
+ "abs_dxyz_per_step_median_m": [
+  0.0,
+  0.0,
+  0.018
+ ],
+ "abs_dxyz_per_step_max_m": [
+  0.004,
+  0.119,
+  0.164
+ ],
+ "droid_reference_p50_p99_m": "x 0.018/0.177, y 0.024/0.203, z 0.029/0.199 (droid.md)",
+ "cube_max_lift_m": 0.183,
+ "cube_final_minus_start_xyz_m": [
+  -0.007,
+  -0.249,
+  -0.003
+ ]
+}

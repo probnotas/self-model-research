@@ -1,0 +1,106 @@
+# RoboJEPA probe: summary
+
+An exploratory probe of RoboJEPA (Meta FAIR, arXiv 2610.10515) as a possible "imagination error" signal for the
+self-model research. No hypotheses were tested and nothing was tuned.
+
+- **What was used:** real robot video (DROID) for Phases 1 and 2, and one simulated episode (MuJoCo) for Phase 3.
+- **No hardware of our own.**
+- **Weights:** used under CC BY-NC-SA 4.0 on a rented GPU only, never redistributed.
+
+Details and every number are in the phase reports: [PHASE0.md](PHASE0.md) (what exists), [PHASE1.md](PHASE1.md)
+(error on held-out data), [PHASE2.md](PHASE2.md) (error around events), [PHASE3.md](PHASE3.md) (forgetting and
+sim).
+
+## 1. What is runnable, and what it costs
+
+- **Runnable:** the smallest model is the 22M predictor on the frozen 2B V-JEPA 2.1 encoder, with the authors'
+  code and their own held-out DROID episodes. Our pipeline reproduces the authors' one-step error closely:
+  0.173 vs 0.185 on the external camera, 0.289 vs 0.291 on the wrist camera.
+- **Measured cost:** one A40 GPU, 17.5 GB peak memory, about 50 minutes of pod time for all of Phase 1. That
+  includes 16 min of setup and the 30 GB encoder download. At roughly $0.40 to $0.50 per hour, under $1.
+- **What needs a big download:** the encoder file is 30.2 GB, every run, because it is lost when the pod is
+  deleted.
+- **Not runnable as shipped:** training on new data without writing our own converter (the repo ships DROID and
+  AgiBot only), and the authors' RoboCasa simulator route (its setup step failed, and its assets are about 23 GB).
+
+## 2. How imagination error behaves on real data
+
+On 97 held-out DROID episodes, error rises with how far ahead the model predicts, fastest over the first 1.6 s.
+
+- **Wrist camera:** the model beats the simple baseline "the next frame looks like the last one", by 19% at 0.8 s
+  and 27% at 6.4 s ahead.
+- **External camera:** the model is worse than that baseline at every horizon, 27% worse at 0.8 s. Most of that
+  view is static, so copying wins.
+- **Success vs failure:** averaged over a whole episode, failed and successful episodes look the same.
+- **Bias:** the 5 shortest holdout episodes could not run (the official loader needs at least 12.8 s). Those 5
+  are missing from every number.
+
+![Imagination error grows with horizon](figs/p1_horizon_growth.png)
+
+## 3. Does it react to grasps or failures?
+
+- **Grasps:** a small bump in wrist-camera error when the gripper closes. But the real video changes about 3 times
+  as much at that moment, and so does the copy baseline.
+  - So the bump looks like "much of the picture changed", not "the model was surprised".
+  - The model is also told the gripper is closing, because the gripper command is part of its input.
+- **Releases:** nothing we could separate from random times.
+- **Failures:** no difference in the final seconds of failed vs successful episodes. DROID does not record when a
+  failure happens, so this is a weak test.
+- **Contact:** not testable. DROID has no force or touch data.
+
+![Error around grasps](figs/p2_grasp_aligned.png)
+
+## 4. Is a forgetting experiment feasible, and what would it cost?
+
+- **Feasible.** Stanford HYDRA is a public Franka dataset not in RoboJEPA's training mix. Its two camera views have
+  the same size as the DROID eval's.
+  - A 20 GB slice (about 190 episodes) fits under the download cap.
+  - The plan: measure error on DROID (old) and HYDRA (new), fine-tune the 22M model on HYDRA, then measure both
+    again.
+- **Cost:** about 4.5 to 5 A40 hours with the official recipe, roughly $2 to $3. Most of that is the frozen
+  encoder re-running on every training clip.
+  - This crosses the 2-hour check-in, so it needs an explicit OK.
+  - A cheaper version caches the encoder output once. It probably takes under 1.5 hours, but it drops the
+    official random-crop augmentation, which is a spec change.
+- **Our own work needed:** a HYDRA-to-RoboJEPA converter, and a config for one GPU.
+- **Not checked yet:** HYDRA's recording rate, episode lengths, gripper scale and license. All four can be
+  checked from one 0.17 GB file.
+
+## 5. Recommended next experiment: a controlled body-vs-world test in simulation
+
+**What:**
+
+- Render Franka episodes in MuJoCo, where the commanded actions are the same across conditions and we control
+  what changes:
+  - nothing;
+  - a body change (a weak or damped joint, a heavier link);
+  - a world event (the cube is shoved, or is heavier than usual).
+- Feed them to RoboJEPA and compare imagination error across conditions at known event times.
+- The data side of this already works: one Menagerie Franka episode renders in the exact DROID file layout
+  (`figs/p3_sim_smoke_frames.png`).
+
+**Why this one:**
+
+- Phase 2's main problem is that error follows how much the image changes, and on real data nothing else can be
+  held fixed. In sim, the commands, the scene and the event time are all known. We can also match how much the
+  image changes between conditions, and contact is measurable.
+- It asks the research question directly: does the model's error tell a change in the robot from a change in the
+  world?
+- It is cheap: about 1 A40 hour.
+- The forgetting experiment costs about 5 times more, needs a converter first, and answers a side question.
+
+**Step 0, before anything else:** run plain, unchanged sim episodes and check that the model beats "copy the last
+frame" on them, as it does on the real wrist camera.
+
+- The renders look plainly synthetic. If the model loses to copying there, the bridge is not usable as it stands.
+- The fix would then be a closer scene (DROID-like camera placement, textures, clutter), which is a separate
+  decision.
+
+## Caveats that apply throughout
+
+- One model size (22M) was run. Larger predictors may behave differently. They can reuse the encoded features,
+  but only while a pod is alive.
+- One robot type (Franka) and one lab's holdout (102 episodes, 97 run).
+- Error is measured in the encoder's feature space, not pixels. The two camera views have different typical error
+  levels and should not be compared by raw numbers.
+- 0.8 s steps are coarse. Anything faster than that is smeared.
