@@ -125,7 +125,47 @@ def rz(a):
 HOME_Q = np.array([0, -0.3, 0, -2.2, 0, 1.9, 0.785])
 
 
-def render_episode(root, ep_dir, cube_xy, carry_dy, rng, keep_frames=False):
+def set_const_keep_state(m, d):
+    """mj_setConst refreshes mass-derived model constants but uses d as scratch: save and restore the state."""
+    saved = [x.copy() for x in (d.qpos, d.qvel, d.act, d.ctrl, d.qacc_warmstart)]
+    t = d.time
+    mujoco.mj_setConst(m, d)
+    for dst, src in zip((d.qpos, d.qvel, d.act, d.ctrl, d.qacc_warmstart), saved):
+        dst[:] = src
+    d.time = t
+    mujoco.mj_forward(m, d)
+
+
+ONSET_SEG = 6  # plan segment where events start: the lift right after the grasp
+
+
+BODY_MAG = {"weak_motor": 0.15, "heavy_link": 10.0, "damped_joint": 500.0}  # Phase 4, see sim_events.py
+
+
+def apply_body_change(m, kind, joint, mag=None):
+    """Persistent change to one arm joint j (1..7), applied at onset (Phase 4).
+    weak_motor: that joint's actuator torque limit x mag (default 0.15). heavy_link: mass and inertia of the link that joint
+    moves (link j+1; link 7 for j = 7) x mag (default 10). damped_joint: + mag N m s/rad damping on that joint
+    (default 500)."""
+    mag = BODY_MAG[kind] if mag is None else mag
+    if kind == "weak_motor":
+        a = m.actuator(f"actuator{joint}").id
+        m.actuator_forcerange[a] *= mag
+    elif kind == "heavy_link":
+        b = m.body(f"link{min(joint + 1, 7)}").id
+        m.body_mass[b] *= mag
+        m.body_inertia[b] *= mag
+    elif kind == "damped_joint":
+        m.dof_damping[m.jnt_dofadr[m.joint(f"joint{joint}").id]] += mag
+    else:
+        raise ValueError(kind)
+
+
+def render_episode(root, ep_dir, cube_xy, carry_dy, rng, keep_frames=False, perturb=None, long_tail=False):
+    """perturb (Phase 4): None, or dict(kind=..., joint=j for body changes, direction=unit xy for shove/push).
+    World events, applied at onset: shove = 200 N horizontal force on link 7 for 0.3 s; push = 250 N for 2.4 s;
+    payload = the held cube's mass x40 (0.05 -> 2 kg). The scene, plan and commands do not depend on perturb,
+    so an episode and its unperturbed twin get identical commands."""
     m = build(root, cube_xy, rng)
     d = mujoco.MjData(m)
     d.qpos[:7] = HOME_Q
@@ -158,6 +198,9 @@ def render_episode(root, ep_dir, cube_xy, carry_dy, rng, keep_frames=False):
             (drop + [U(-0.15, 0.05), U(-0.15, 0.15), 0.15], (U(-0.5, 0.5), *tilt()), 0, U(1.2, 2.0)),
             (cube0 + [U(-0.25, 0.0), U(-0.3, 0.3), U(0.2, 0.32)], (U(-0.5, 0.5), *tilt()), 0, U(1.2, 2.0)),
             (None, None, 0, U(0.3, 1.0))]
+    if long_tail:  # Phase 4: a second carry after the first, so more of each episode follows the onset
+        plan[8:8] = [(drop + [U(-0.12, 0.05), -0.6 * carry_dy, 0.02], (yaw + U(-0.5, 0.5), *tilt()), 255,
+                      U(2.0, 3.0)), (None, None, 255, U(0.5, 1.0))]
     # slow hand drift of a human operator: two sinusoids per axis, random phase; off while descending and grasping
     per = rng.uniform(2.5, 5.0, (2, 6))
     phs = rng.uniform(0, 2 * np.pi, (2, 6))
@@ -167,6 +210,9 @@ def render_episode(root, ep_dir, cube_xy, carry_dy, rng, keep_frames=False):
     rend = mujoco.Renderer(m, H, W)
     frames = {"left": [], "wrist": []}
     pose, grip, joints, cube_z = [], [], [], []
+    cmd_pose, cmd_grip = [], []
+    onset_frame, t_on = None, None
+    hand = m.body("link7").id
     jacp, jacr = np.zeros((3, m.nv)), np.zeros((3, m.nv))
     t, next_frame = 0.0, None
     pos0, ang0, g = d.site_xpos[tcp].copy(), np.zeros(3), 0
@@ -184,6 +230,16 @@ def render_episode(root, ep_dir, cube_xy, carry_dy, rng, keep_frames=False):
         ang = ang0 if ang is None else np.asarray(ang, float)
         if si == 1:
             next_frame = t  # recording starts after the settle segment
+        if si == ONSET_SEG:
+            onset_frame, t_on = len(pose), t
+            if perturb and perturb["kind"] in ("weak_motor", "heavy_link", "damped_joint"):
+                apply_body_change(m, perturb["kind"], perturb["joint"], perturb.get("mag"))
+                set_const_keep_state(m, d)  # refresh mass-derived constants after editing the model
+            if perturb and perturb["kind"] == "payload":
+                c = m.body("cube").id
+                m.body_mass[c] *= perturb.get("mag", 40)
+                m.body_inertia[c] *= perturb.get("mag", 40)
+                set_const_keep_state(m, d)
         t0 = t
         while t < t0 + dur:
             a = min(1.0, (t - t0) / (0.85 * dur))
@@ -200,6 +256,12 @@ def render_episode(root, ep_dir, cube_xy, carry_dy, rng, keep_frames=False):
             dq = J.T @ np.linalg.solve(J @ J.T + 1e-3 * np.eye(6), np.r_[ep, er])
             d.ctrl[:7] = d.qpos[:7] + np.clip(dq, -0.2, 0.2)
             d.ctrl[7] = g
+            d.xfrc_applied[hand] = 0
+            if perturb and t_on is not None and perturb["kind"] in ("shove", "push"):
+                f, dur_ = (200.0, 0.3) if perturb["kind"] == "shove" else (250.0, 2.4)
+                f = perturb.get("mag", f)
+                if t_on <= t < t_on + dur_:
+                    d.xfrc_applied[hand, :2] = f * np.asarray(perturb["direction"])
             mujoco.mj_step(m, d)
             t += PHYS_DT
             if next_frame is not None and t >= next_frame:
@@ -209,11 +271,18 @@ def render_episode(root, ep_dir, cube_xy, carry_dy, rng, keep_frames=False):
                 grip.append(float(np.clip((d.qpos[m.jnt_qposadr[drv.id]] - drv_lo) / (drv_hi - drv_lo), 0, 1)))
                 joints.append(d.qpos[:7].copy())
                 cube_z.append(float(d.body("cube").xpos[2]))
-                for cam in frames:
+                cmd_pose.append(np.r_[target, euler_xyz(Rt)])  # what the operator commanded (IK target)
+                cmd_grip.append(g / 255.0)
+                for cam in (frames if ep_dir is not None else ()):
                     rend.update_scene(d, camera=cam)
                     frames[cam].append(rend.render().copy())
         pos0, ang0 = goal, ang
     T = len(pose)
+    unstable = int(sum(d.warning[w].number for w in (mujoco.mjtWarning.mjWARN_BADQACC, mujoco.mjtWarning.mjWARN_BADQVEL,
+                                                       mujoco.mjtWarning.mjWARN_BADQPOS)))
+    if ep_dir is None:  # physics only, nothing written
+        return dict(pose=np.array(pose), cube_z=cube_z, cube0=cube0, T=T, onset_frame=onset_frame,
+                    cmd_pose=np.array(cmd_pose), grip=np.array(grip), unstable=unstable)
     os.makedirs(os.path.join(ep_dir, "recordings", "MP4"), exist_ok=True)
     for cam, fr in frames.items():
         p = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s",
@@ -228,8 +297,12 @@ def render_episode(root, ep_dir, cube_xy, carry_dy, rng, keep_frames=False):
         f.create_dataset(rs + "cartesian_position", data=np.array(pose, np.float64))
         f.create_dataset(rs + "gripper_position", data=np.array(grip, np.float64))
         f.create_dataset(rs + "joint_positions", data=np.array(joints, np.float64))
+        # commanded absolute target pose and gripper command, DROID's action/ layout (droid_cart action key)
+        f.create_dataset("trajectory/action/cartesian_position", data=np.array(cmd_pose, np.float64))
+        f.create_dataset("trajectory/action/gripper_position", data=np.array(cmd_grip, np.float64))
     return dict(frames=frames if keep_frames else None, pose=np.array(pose), grip=np.array(grip),
-                cube_z=cube_z, cube0=cube0, cube_final=d.body("cube").xpos.copy(), T=T)
+                cube_z=cube_z, cube0=cube0, cube_final=d.body("cube").xpos.copy(), T=T,
+                onset_frame=onset_frame, cmd_pose=np.array(cmd_pose), unstable=unstable)
 
 
 def step_stats(pose):

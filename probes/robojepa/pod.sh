@@ -34,7 +34,7 @@ case "$cmd" in
   run)
     script="${1:-run_phase1.sh}"
     "${SSH[@]}" "cd $REMOTE && if $ALIVE; then echo 'a pipeline is already running'; exit 1; fi; \
-      echo \"=== $script \$(date -u)\" >> $LOG; SIM=${SIM:-} OUT=$OUT nohup bash $script >> $LOG 2>&1 < /dev/null & echo \$! > $PID; echo started $script, log $LOG" ;;
+      echo \"=== $script \$(date -u)\" >> $LOG; SIM=${SIM:-} INPUT=${INPUT:-} OUT=$OUT nohup bash $script >> $LOG 2>&1 < /dev/null & echo \$! > $PID; echo started $script, log $LOG" ;;
   status)
     "${SSH[@]}" "if $ALIVE; then echo RUNNING; else echo 'NOT RUNNING (finished or crashed: read the log)'; fi; echo ---; tail -n 15 $LOG 2>/dev/null" ;;
   log)

@@ -1,12 +1,15 @@
 #!/usr/bin/env bash
 # Phase 3b/3c on the pod: RoboJEPA 22M imagination error on 20 plain MuJoCo Menagerie Franka episodes (simulation).
-# SIM=plain (3b, default) or SIM=droidlike (3c) picks the episode folder under sim_data/.
+# SIM=plain (3b, default), droidlike (3c) or events (4) picks the episode folder under sim_data/.
+# INPUT=state_delta (default) or command (Phase 4) picks the action input of phase1_imagination.py.
 # Same model, settings and windows as Phase 1 (phase1_imagination.py), with the holdout filter off.
 # Downloads: encoder file (30.24 GB, as approved for Phase 1) and the 22M predictor (0.10 GB). No DROID download.
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
 SIM=${SIM:-plain}
+INPUT=${INPUT:-state_delta}
 OUT=${OUT:-/workspace/rj_out}/sim_$SIM
+[ "$SIM" = events ] && OUT=${OUT}_$INPUT
 W=/workspace/rj
 RJ=/workspace/robo_jepa
 PY=/workspace/miniforge3/envs/robo_jepa/bin/python
@@ -28,7 +31,7 @@ ls -l $ENC $PRED
 echo "download seconds: $(( $(date +%s) - T0 ))"
 stamp "sim baseline: imagination error on plain sim episodes"
 $PY $HERE/phase1_imagination.py --size 22m --step 150 --models-dir $W/models --data $HERE/sim_data/$SIM \
-   --encoder $ENC --out-dir $OUT --no-holdout-filter
+   --encoder $ENC --out-dir $OUT --no-holdout-filter --input $INPUT
 nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 echo "total seconds: $(( $(date +%s) - T0 ))"
 stamp "DONE"

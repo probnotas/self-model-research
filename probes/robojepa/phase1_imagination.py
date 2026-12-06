@@ -137,6 +137,11 @@ def main():
     p.add_argument("--no-holdout-filter", action="store_true",
                    help="read every episode in dataset_index.csv (Phase 3b sim episodes); default is the official "
                         "REAL / setup room holdout filter")
+    p.add_argument("--input", choices=["state_delta", "command"], default="state_delta",
+                   help="state_delta: embodiment franka, actions = measured state differences, 0.8 s steps (the "
+                        "official eval). command: embodiment franka_cart_action_key, actions = 8 recorded commanded "
+                        "target poses + gripper commands per step, state zeroed, 0.533 s steps (8 frames at 15 fps), "
+                        "as in the Droid_cart_action_key training entry with DROID's real 15 fps (Phase 4)")
     a = p.parse_args()
     device = "cuda"
     torch.cuda.set_device(0)
@@ -145,15 +150,20 @@ def main():
 
     if not a.no_holdout_filter:
         E.ensure_metadata(a.data)
+    if a.input == "command":
+        emb_name, fps, extra = "franka_cart_action_key", 15 / 8, dict(action_source="action_key",
+                                                                      action_key_layout="droid_cart")
+    else:
+        emb_name, fps, extra = E.EMBODIMENT, E.FPS, dict(action_source="state_delta")
     filt = None if a.no_holdout_filter else E.FILTER_SAMPLES_FUNC
     filt_kw = None if a.no_holdout_filter else E.FILTER_SAMPLES_FUNC_KWARGS
     ds = RobotVideoDataset(
         dataset_name="DROID_objectstore", data_path=None, cameras=E.CAMERAS, view_map=E.VIEW_MAP,
-        embodiment_name=E.EMBODIMENT, raw_fps=E.RAW_FPS, fps=E.FPS, pose_dim=E.POSE_DIM,
+        embodiment_name=emb_name, raw_fps=E.RAW_FPS, fps=fps, pose_dim=E.POSE_DIM,
         gripper_dim=E.GRIPPER_DIM, joints_dim=E.JOINTS_DIM, intermediate_frames_fps=E.INTERMEDIATE_FRAMES_FPS,
         s3_profile=None, s3_prefix=a.data.rstrip("/") + "/", pad_size=E.PAD_SIZE, frames_per_clip=FULL,
         min_length_to_drop=E.MIN_LENGTH_TO_DROP, min_size=None, transform=make_transforms(**E.EVAL_AUGS),
-        read_intermediate_frames=False, action_source="state_delta",
+        read_intermediate_frames=False, **extra,
         filter_samples_func=filt, filter_samples_func_kwargs=filt_kw)
     n_eps = len(ds.samples)
     print(f"episodes after filter ({'none' if a.no_holdout_filter else 'official holdout'}): {n_eps}", flush=True)
@@ -167,7 +177,7 @@ def main():
     wm.eval()
     wm.predictor_window_steps = 1
     wm.rollout_stop_gradient = True
-    eid = E.embodiment_id(wm, E.EMBODIMENT)
+    eid = E.embodiment_id(wm, emb_name)
     t_load = time.time() - t_start
     print(f"model loaded in {t_load:.0f}s; embodiment id {eid}; encoder_layernorm {wm.encoder_layernorm}", flush=True)
 
@@ -235,7 +245,8 @@ def main():
     ok = [e for e in episodes if e.get("status") == "ok"]
     summary = {
         "size": a.size, "checkpoint_step_k": int(a.step), "context_frames": CTX, "horizons": list(range(1, HMAX + 1)),
-        "seconds_per_step": 12 / 15, "episodes_total": n_eps, "episodes_ok": len(ok),
+        "seconds_per_step": round(1 / fps, 4), "input": a.input, "embodiment": emb_name,
+        "episodes_total": n_eps, "episodes_ok": len(ok),
         "episodes_skipped": [{k: e[k] for k in ("i", "path", "status")} for e in episodes if e.get("status") != "ok"],
         "windows": int(len(rows)),
         "mean_l1_by_horizon_all_windows": err.mean((0, 2)).round(5).tolist(),
