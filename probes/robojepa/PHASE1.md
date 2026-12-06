@@ -10,8 +10,8 @@ hardware of our own. Run 2026-12-05 on one RunPod A40.
   (CC BY-NC-SA 4.0).
 - **Data:** the authors' own DROID holdout (REAL lab, building "setup room"), excluded from RoboJEPA training.
   - 102 episodes, all converted with the official converter, 0 dropped.
-  - **97 ran.** The other 5 (3 success, 2 failure) have external-camera videos shorter than the official loader's
-    16-step minimum, so the loader refused them. Their indices are listed in `results/phase1_numbers.json`.
+  - **97 ran.** The other 5 were refused by the official loader, all for the same reason (see "Dropped episodes"
+    below).
   - The 97 that ran: 67 success, 30 failure. Median 29 world-model steps (about 23 s), range 17 to 211.
 - **Robot types: only one.** Every holdout episode is a Franka arm. A per-robot-type comparison cannot be made
   from this holdout. The splits below are by camera and by outcome instead.
@@ -33,6 +33,41 @@ hardware of our own. Run 2026-12-05 on one RunPod A40.
   - 95% intervals are bootstrap over episodes (2000 resamples, seed 0).
 - **Example episodes:** a seeded random draw of 10 (numpy `default_rng(2026)`), not hand-picked: indices 2, 7, 15,
   35, 36, 37, 45, 61, 64, 78.
+
+## Dropped episodes: why, and whether it biases the sample
+
+All 5 failed for **one reason: the episode is too short.** The official loader refuses any video under 192 raw
+frames (16 steps x 12 frames, 12.8 s). It is not missing frames and not a decode error.
+
+| Index | Episode | Outcome | Task | Trajectory length (raw frames) | Video length (raw frames) | Steps available |
+|---|---|---|---|---|---|---|
+| 24 | REAL/failure/2023-04-18/Tue_Apr_18_15_31_03_2023 | failure | move object | 105 | 104 | 8 |
+| 27 | REAL/failure/2023-04-18/Tue_Apr_18_16_13_37_2023 | failure | move object | 172 | 171 | 14 |
+| 75 | REAL/success/2023-04-18/Tue_Apr_18_15_19_52_2023 | success | move object | 177 | 176 | 14 |
+| 53 | REAL/success/2023-04-17/Mon_Apr_17_14_59_48_2023 | success | pen in cup | 189 | 188 | 15 |
+| 88 | REAL/success/2023-04-18/Tue_Apr_18_15_29_30_2023 | success | move object | 191 | 190 | 15 |
+
+- **Not missing frames.**
+  - In each dropped episode the video is exactly 1 frame shorter than the recorded trajectory. That is the same
+    fixed offset in all 5, which looks like a converter convention, not lost frames.
+  - The 97 kept episodes all fit one exact rule: steps = floor((trajectory length - 1) / 12), with no exceptions.
+    So no kept episode lost frames at the resolution of a step.
+  - The longest episode (211 steps) is under our 224-step cap, so none was truncated.
+  - The raw videos were not re-inspected frame by frame; the pod was gone by then.
+- **Same exclusion as the authors.** `eval_droid_holdout.py` refused the same 5 episodes with the same error
+  during the sanity-check run (`results/run_main.log`). The authors' published metric therefore also never sees
+  them.
+- **It is a length bias.** The 5 dropped are exactly the 5 shortest episodes in the holdout: 105 to 191 raw frames,
+  7 to 12.7 s. The shortest kept episode is 209 frames. So the 97 that ran are "every episode longer than 12.8
+  s", not a random 95%.
+  - Short does not obviously mean hard or easy. 2 of the 5 are failures (40%, vs 31% in the kept set), and 4 of
+    the 5 are "move object" tasks. We cannot tell from the metadata whether the short failures were quick
+    aborts.
+  - **Size of the effect on our numbers is small.** Our windows need 14 steps (6 context + 8 ahead), so these
+    episodes could have given at most 0 + 1 + 1 + 2 + 2 = 6 windows, next to the 2,418 we have (0.25%). The
+    per-episode statistics lose 5 of 102 episodes, all from the short end.
+  - Recovering 4 of them would mean lowering the loader minimum from 16 to 14 steps. That is a change to the
+    official eval spec, so it was not done. Episode 24 (8 steps) is too short for horizon 8 under any setting.
 
 ## Cross-check against the authors' evaluation
 
