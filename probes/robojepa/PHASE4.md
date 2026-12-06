@@ -68,6 +68,6 @@ On a new pod:
 3. `./pod.sh push`
 4. `SIM=events INPUT=state_delta ./pod.sh run run_sim_baseline.sh`, then the same with `INPUT=command`.
 5. `./pod.sh fetch`
-6. Move `results/sim_events_<input>/` into place and run `python phase4_analysis.py`.
+6. `python phase4_analysis.py`. Fetch already places the results in `results/sim_events_<input>/`.
 
 The episodes also still exist locally in `sim_data/events/`, so step 2 can be skipped on this machine.
