@@ -34,7 +34,6 @@ import mujoco  # noqa: E402
 import numpy as np  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-MENAGERIE = sys.argv[1]  # path to mujoco_menagerie/franka_emika_panda
 OUT = os.path.join(HERE, "results", "sim_smoke")
 FIGS = os.path.join(HERE, "figs")
 W, H = 320, 240
@@ -52,13 +51,13 @@ def lookat_xyaxes(pos, target, up=(0, 0, 1)):
     return " ".join(f"{v:.4f}" for v in np.r_[x, y])
 
 
-def build():
-    spec = mujoco.MjSpec.from_file(os.path.join(MENAGERIE, "scene.xml"))
+def build(menagerie, cube_xy=(0.55, 0.05)):
+    spec = mujoco.MjSpec.from_file(os.path.join(menagerie, "scene.xml"))
     wb = spec.worldbody
     table = wb.add_body(name="table", pos=[0.55, 0, 0])
     table.add_geom(type=mujoco.mjtGeom.mjGEOM_BOX, size=[0.35, 0.45, 0.2], pos=[0, 0, -0.2],
                    rgba=[0.55, 0.42, 0.3, 1])
-    cube = wb.add_body(name="cube", pos=[0.55, 0.05, 0.025])
+    cube = wb.add_body(name="cube", pos=[cube_xy[0], cube_xy[1], 0.025])
     cube.add_freejoint()
     cube.add_geom(type=mujoco.mjtGeom.mjGEOM_BOX, size=[0.022] * 3, rgba=[0.85, 0.2, 0.2, 1], mass=0.05,
                   friction=[1.5, 0.05, 0.001])
@@ -81,8 +80,9 @@ def euler_xyz(R):  # extrinsic xyz, R = Rz(c) Ry(b) Rx(a), same convention as sc
     return np.array([np.arctan2(R[2, 1], R[2, 2]), -np.arcsin(np.clip(R[2, 0], -1, 1)), np.arctan2(R[1, 0], R[0, 0])])
 
 
-def main():
-    m = build()
+def render_episode(menagerie, ep_dir, cube_xy=(0.55, 0.05), carry_dy=-0.25):
+    """Simulate one scripted pick and write it to ep_dir in the DROID layout. Returns the recorded signals."""
+    m = build(menagerie, cube_xy)
     d = mujoco.MjData(m)
     mujoco.mj_resetDataKeyframe(m, d, m.key("home").id)
     mujoco.mj_forward(m, d)
@@ -93,8 +93,8 @@ def main():
     above = cube0 + [0, 0, 0.15]
     # (target position, gripper ctrl 255=open 0=closed, duration s)
     plan = [(above, 255, 3.0), (cube0 + [0, 0, 0.005], 255, 2.5), (cube0 + [0, 0, 0.005], 0, 1.5),
-            (above, 0, 2.5), (above + [0, -0.25, 0.05], 0, 3.0), (above + [0, -0.25, 0.05], 255, 1.5),
-            (above + [0, -0.25, 0.15], 255, 2.0)]
+            (above, 0, 2.5), (above + [0, carry_dy, 0.05], 0, 3.0), (above + [0, carry_dy, 0.05], 255, 1.5),
+            (above + [0, carry_dy, 0.15], 255, 2.0)]
     rend = mujoco.Renderer(m, H, W)
     frames = {"left": [], "wrist": []}
     pose, grip, joints, cube_z = [], [], [], []
@@ -131,7 +131,6 @@ def main():
                     frames[cam].append(rend.render().copy())
         start = np.asarray(goal, float)
     T = len(pose)
-    ep_dir = os.path.join(OUT, "ep0")
     os.makedirs(os.path.join(ep_dir, "recordings", "MP4"), exist_ok=True)
     for cam, fr in frames.items():
         fr = np.stack(fr[1:])  # DROID convention: the mp4 has T - 1 frames for an h5 of length T
@@ -146,6 +145,14 @@ def main():
         f.create_dataset(rs + "cartesian_position", data=np.array(pose, np.float64))
         f.create_dataset(rs + "gripper_position", data=np.array(grip, np.float64))
         f.create_dataset(rs + "joint_positions", data=np.array(joints, np.float64))
+    return dict(frames=frames, pose=np.array(pose), grip=grip, cube_z=cube_z, cube0=cube0,
+                cube_final=d.body("cube").xpos.copy(), T=T)
+
+
+def main(menagerie):
+    ep_dir = os.path.join(OUT, "ep0")
+    r = render_episode(menagerie, ep_dir)
+    frames, pose, grip, cube_z, cube0, T = (r[k] for k in ("frames", "pose", "grip", "cube_z", "cube0", "T"))
     with open(os.path.join(OUT, "dataset_index.csv"), "w", newline="") as fh:
         csv.writer(fh).writerows([["path"], ["ep0"]])
 
@@ -169,7 +176,7 @@ def main():
         "abs_dxyz_per_step_max_m": dpos.max(0).round(3).tolist(),
         "droid_reference_p50_p99_m": "x 0.018/0.177, y 0.024/0.203, z 0.029/0.199 (droid.md)",
         "cube_max_lift_m": round(max(cube_z) - float(cube0[2]), 3),
-        "cube_final_minus_start_xyz_m": (d.body("cube").xpos - cube0).round(3).tolist(),
+        "cube_final_minus_start_xyz_m": (r["cube_final"] - cube0).round(3).tolist(),
     }
     json.dump(checks, open(os.path.join(OUT, "smoke_checks.json"), "w"), indent=1)
     print(json.dumps(checks, indent=1))
@@ -201,4 +208,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1])  # path to mujoco_menagerie/franka_emika_panda

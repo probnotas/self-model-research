@@ -86,15 +86,27 @@ On 97 held-out DROID episodes, error rises with how far ahead the model predicts
   image changes between conditions, and contact is measurable.
 - It asks the research question directly: does the model's error tell a change in the robot from a change in the
   world?
-- It is cheap: about 1 A40 hour.
+- It is cheap: the sim baseline took 139 s of GPU time and about 20 minutes of pod time, mostly setup.
 - The forgetting experiment costs about 5 times more, needs a converter first, and answers a side question.
 
-**Step 0, before anything else:** run plain, unchanged sim episodes and check that the model beats "copy the last
-frame" on them, as it does on the real wrist camera.
+**Step 0 has been run** (PHASE3.md section 5). On 20 plain sim episodes the model beats "copy the last frame"
+only on the wrist view, and only from 1.6 s ahead:
 
-- The renders look plainly synthetic. If the model loses to copying there, the bridge is not usable as it stands.
-- The fix would then be a closer scene (DROID-like camera placement, textures, clutter), which is a separate
-  decision.
+- 0.99 of copy error at 1.6 s and 0.85 at 6.4 s. On real data it is 0.78 and 0.73.
+- At 0.8 s it is 11% worse than copying.
+- On the external view it loses at every horizon, 2.2 times copy error at 0.8 s.
+
+So the sim scene is further from the real data than we would want.
+
+**Before the body-vs-world test, choose one:**
+
+- **(a)** Run the test as is, using only wrist error at 1.6 s or more.
+- **(b)** First make the scene closer to DROID: camera placement, textures, clutter, less smooth motion. Then
+  re-run this check. Each re-run costs about 20 minutes of pod time.
+
+(b) changes the sim setup, so it is your call. Either way the test itself stays cheap.
+
+![Sim vs real, model over copy](figs/p3b_sim_vs_real_ratio.png)
 
 ## Caveats that apply throughout
 

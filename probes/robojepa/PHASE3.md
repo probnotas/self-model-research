@@ -14,7 +14,8 @@ below that is not marked "measured" is an estimate. Checked 2026-12-06.
   - We must write one converter ourselves, from HYDRA's format to RoboJEPA's.
 - **Sim bridge: the data side works.** A Franka Panda from MuJoCo Menagerie renders into one episode in the exact
   DROID file layout, on a laptop in 24 s. It passes every format check we could run without a GPU.
-  - It has not been run through RoboJEPA yet. That needs a pod for about 40 minutes.
+  - Run through RoboJEPA in Phase 3b (section 5): on 20 plain sim episodes, the model beats copying only on the
+    wrist view from 1.6 s ahead, and by less than on real data. Elsewhere it loses.
   - The authors' own simulator route (RoboCasa) needs about 23 GB of assets, and its setup step failed on our pod
     in Phase 1.
 
@@ -149,15 +150,63 @@ Phase 1 already gives the "old" baseline at horizons 1 to 8.
 
 All 20 steps of both views are in `figs/p3_sim_smoke_frames.png`. No frame was picked.
 
-**Not done:**
+**Not done in this smoke test:** the official loader and the model. Both were run later, in Phase 3b (section
+5): the official loader read all 20 plain sim episodes without error. The renders look clearly synthetic (flat
+colors, checker floor, no clutter), and section 5 measures what that does to the model.
 
-- The official loader was not run on this episode (it needs the pod's environment).
-- RoboJEPA has not seen these frames, so there is no imagination error on sim yet.
-- The renders look clearly synthetic: flat colors, checker floor, no clutter. How far that is from DROID, for the
-  model, is the first thing to measure.
+## 5. Sim baseline on the GPU (Phase 3b, run 2026-12-06)
 
-**Cost to run it through RoboJEPA:** about 40 min of A40 time. That is setup (about 16 min) plus downloads (30 GB
-encoder, about 3 min) plus encoding and rollout of a few rendered episodes (minutes). Under the 2-hour check-in.
+**Question:** on plain simulated episodes, does RoboJEPA 22M beat "copy the last frame", as it does on the real
+wrist camera?
+
+**What was run:**
+
+- **Episodes:** 20 plain Menagerie episodes from `sim_plain_episodes.py`, run on a laptop CPU.
+  - No body change and no world event.
+  - Each episode is the same scripted pick. Only the cube start and the carry direction vary, drawn with numpy
+    `default_rng(0)` from ranges fixed before any model output existed.
+  - All 20 picks lifted the cube (0.18 m). Per-episode checks are in `results/sim_plain/checks.json`.
+- **Model run** (`run_sim_baseline.sh`): `phase1_imagination.py` with the same model, settings, windows and copy
+  baseline as Phase 1.
+  - The one change is a new flag, `--no-holdout-filter`, so the script reads every episode in the folder instead
+    of only the DROID holdout.
+  - Each episode is 20 steps, which gives 7 windows. That is 140 windows in total.
+
+**Cost (measured):**
+
+- One A40. The run itself took 139 s: model load 54 s, encoding 18 s, rollouts 16 s. Peak memory was 10.2 GB.
+- Pod time was about 20 minutes, mostly environment setup, with the 30 GB encoder downloading alongside it.
+- This pod had only a 50 GB disk, which was enough. 39 GB were used.
+
+**Result** (`figs/p3b_sim_vs_real_ratio.png`, `results/phase3b_numbers.json`). Model error divided by
+copy-last-frame error, mean and 95% CI over episodes. Below 1 means the model beats copying.
+
+| Horizon | External, sim (20) | External, real (97) | Wrist, sim (20) | Wrist, real (97) |
+|---|---|---|---|---|
+| 1 (0.8 s) | 2.18 [2.13, 2.22] | 1.27 [1.25, 1.29] | 1.11 [1.10, 1.12] | 0.81 [0.80, 0.82] |
+| 2 (1.6 s) | 1.66 [1.63, 1.70] | 1.17 [1.15, 1.19] | 0.99 [0.98, 0.99] | 0.78 [0.77, 0.79] |
+| 4 (3.2 s) | 1.28 [1.25, 1.32] | 1.09 [1.07, 1.10] | 0.91 [0.90, 0.92] | 0.75 [0.74, 0.76] |
+| 8 (6.4 s) | 1.23 [1.18, 1.28] | 1.04 [1.02, 1.05] | 0.85 [0.84, 0.87] | 0.73 [0.72, 0.74] |
+
+- **Wrist camera:**
+  - At 0.8 s the model is 11% worse than copying on sim, where on real data it is 19% better.
+  - From 1.6 s on it beats copying on sim too, by 15% at 6.4 s, against 27% on real data.
+- **External camera:**
+  - Copying is a very strong baseline in this sim scene. Copy error at 0.8 s is 0.087, against 0.138 on real data:
+    the rendered scene is plain and mostly static.
+  - The model's own error is close to its real-data level: 0.188 on sim against 0.173 on real data.
+  - So the model loses to copying by a factor of 2.2 at 0.8 s, against 1.27 on real data.
+- **Absolute error:** the model's wrist error on sim is 0.305 at 0.8 s and 0.445 at 6.4 s, against 0.289 and 0.364
+  on real data.
+
+**Read plainly:** the bridge is only partly usable as it stands.
+
+- The wrist view at 1.6 s and beyond is the only place where the model beats copying on sim. There, any
+  body-vs-world comparison would start from a weaker model than on real data.
+- The external view and the 0.8 s wrist prediction lose to copying. Error there says little beyond "the picture
+  moved".
+- We did not test why. Candidates are the flat rendering, the camera placement (not matched to DROID), and the
+  scripted, very smooth motion.
 
 ## Files
 
@@ -167,3 +216,6 @@ encoder, about 3 min) plus encoding and rollout of a few rendered episodes (minu
   and `smoke_checks.json`.
 - `results/phase3_unseen_datasets.txt`: the bucket listing behind the table in section 2.
 - `figs/p3_sim_smoke_frames.png`.
+- Phase 3b: `sim_plain_episodes.py` (the 20 episodes; the data itself is git-ignored and is regenerated by this
+  script), `run_sim_baseline.sh`, `make_figs_phase3b.py`, `results/sim_plain/` (per-window errors, per-episode
+  metadata, run summary, run log, episode checks), `results/phase3b_numbers.json`, `figs/p3b_sim_vs_real_ratio.png`.

@@ -134,13 +134,19 @@ def main():
     p.add_argument("--out-dir", required=True)
     p.add_argument("--seed", type=int, default=2026)
     p.add_argument("--batch", type=int, default=32)
+    p.add_argument("--no-holdout-filter", action="store_true",
+                   help="read every episode in dataset_index.csv (Phase 3b sim episodes); default is the official "
+                        "REAL / setup room holdout filter")
     a = p.parse_args()
     device = "cuda"
     torch.cuda.set_device(0)
     os.makedirs(os.path.join(a.out_dir, "feats"), exist_ok=True)
     t_start = time.time()
 
-    E.ensure_metadata(a.data)
+    if not a.no_holdout_filter:
+        E.ensure_metadata(a.data)
+    filt = None if a.no_holdout_filter else E.FILTER_SAMPLES_FUNC
+    filt_kw = None if a.no_holdout_filter else E.FILTER_SAMPLES_FUNC_KWARGS
     ds = RobotVideoDataset(
         dataset_name="DROID_objectstore", data_path=None, cameras=E.CAMERAS, view_map=E.VIEW_MAP,
         embodiment_name=E.EMBODIMENT, raw_fps=E.RAW_FPS, fps=E.FPS, pose_dim=E.POSE_DIM,
@@ -148,9 +154,9 @@ def main():
         s3_profile=None, s3_prefix=a.data.rstrip("/") + "/", pad_size=E.PAD_SIZE, frames_per_clip=FULL,
         min_length_to_drop=E.MIN_LENGTH_TO_DROP, min_size=None, transform=make_transforms(**E.EVAL_AUGS),
         read_intermediate_frames=False, action_source="state_delta",
-        filter_samples_func=E.FILTER_SAMPLES_FUNC, filter_samples_func_kwargs=E.FILTER_SAMPLES_FUNC_KWARGS)
+        filter_samples_func=filt, filter_samples_func_kwargs=filt_kw)
     n_eps = len(ds.samples)
-    print(f"holdout episodes after the official filter: {n_eps}", flush=True)
+    print(f"episodes after filter ({'none' if a.no_holdout_filter else 'official holdout'}): {n_eps}", flush=True)
 
     ckpt = os.path.join(a.models_dir, f"wm-{a.size}", f"cooldown_{a.size}_{a.step}k.pth.tar")
     tmp = E.load_dir(a.models_dir, a.size, ckpt, a.encoder)
