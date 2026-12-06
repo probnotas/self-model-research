@@ -1,0 +1,75 @@
+{
+  "size": "22m",
+  "checkpoint_step_k": 150,
+  "context_frames": 6,
+  "horizons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "seconds_per_step": 0.8,
+  "episodes_total": 102,
+  "episodes_ok": 97,
+  "episodes_skipped": [
+    {
+      "i": 24,
+      "path": "REAL/failure/2023-04-18/Tue_Apr_18_15_31_03_2023",
+      "status": "load_failed: ValueError(\"Video is too short vpath='/workspace/rj/droid/REAL/failure/2023-04-18/Tue_Apr_18_15_31_03_2023/recordings/MP4/23960472.mp4', nframes=2688, min_frames=192, vlen=104\")"
+    },
+    {
+      "i": 27,
+      "path": "REAL/failure/2023-04-18/Tue_Apr_18_16_13_37_2023",
+      "status": "load_failed: ValueError(\"Video is too short vpath='/workspace/rj/droid/REAL/failure/2023-04-18/Tue_Apr_18_16_13_37_2023/recordings/MP4/23960472.mp4', nframes=2688, min_frames=192, vlen=171\")"
+    },
+    {
+      "i": 53,
+      "path": "REAL/success/2023-04-17/Mon_Apr_17_14_59_48_2023",
+      "status": "load_failed: ValueError(\"Video is too short vpath='/workspace/rj/droid/REAL/success/2023-04-17/Mon_Apr_17_14_59_48_2023/recordings/MP4/23960472.mp4', nframes=2688, min_frames=192, vlen=188\")"
+    },
+    {
+      "i": 75,
+      "path": "REAL/success/2023-04-18/Tue_Apr_18_15_19_52_2023",
+      "status": "load_failed: ValueError(\"Video is too short vpath='/workspace/rj/droid/REAL/success/2023-04-18/Tue_Apr_18_15_19_52_2023/recordings/MP4/23960472.mp4', nframes=2688, min_frames=192, vlen=176\")"
+    },
+    {
+      "i": 88,
+      "path": "REAL/success/2023-04-18/Tue_Apr_18_15_29_30_2023",
+      "status": "load_failed: ValueError(\"Video is too short vpath='/workspace/rj/droid/REAL/success/2023-04-18/Tue_Apr_18_15_29_30_2023/recordings/MP4/23960472.mp4', nframes=2688, min_frames=192, vlen=190\")"
+    }
+  ],
+  "windows": 2418,
+  "mean_l1_by_horizon_all_windows": [
+    0.22953000664710999,
+    0.24654999375343323,
+    0.2569200098514557,
+    0.2643600106239319,
+    0.27039000391960144,
+    0.27553001046180725,
+    0.2800000011920929,
+    0.2838999927043915
+  ],
+  "mean_ref_by_horizon_all_windows": [
+    0.2437800019979477,
+    0.2770799994468689,
+    0.29629001021385193,
+    0.30943000316619873,
+    0.3195599913597107,
+    0.32802000641822815,
+    0.335640013217926,
+    0.34172001481056213
+  ],
+  "timing_s": {
+    "load": 46.6,
+    "encode": 156.5,
+    "rollout": 217.9,
+    "total": 741.5
+  },
+  "frames_encoded": 7358,
+  "gpu_peak_mem_gb": 17.47,
+  "gpu": "NVIDIA A40"
+}
