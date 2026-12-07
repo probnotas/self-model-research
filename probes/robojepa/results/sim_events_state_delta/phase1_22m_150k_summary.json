@@ -1,0 +1,51 @@
+{
+  "size": "22m",
+  "checkpoint_step_k": 150,
+  "context_frames": 6,
+  "horizons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "seconds_per_step": 0.8,
+  "input": "state_delta",
+  "embodiment": "franka",
+  "episodes_total": 140,
+  "episodes_ok": 140,
+  "episodes_skipped": [],
+  "windows": 1428,
+  "mean_l1_by_horizon_all_windows": [
+    0.2333800047636032,
+    0.25148001313209534,
+    0.25905999541282654,
+    0.2635200023651123,
+    0.2668899893760681,
+    0.2709699869155884,
+    0.2755900025367737,
+    0.2807599902153015
+  ],
+  "mean_ref_by_horizon_all_windows": [
+    0.19735999405384064,
+    0.23467999696731567,
+    0.25012001395225525,
+    0.25606000423431396,
+    0.25964000821113586,
+    0.26403000950813293,
+    0.26978999376296997,
+    0.27584001421928406
+  ],
+  "timing_s": {
+    "load": 48.8,
+    "encode": 90.1,
+    "rollout": 95.0,
+    "total": 405.2
+  },
+  "frames_encoded": 6496,
+  "gpu_peak_mem_gb": 11.28,
+  "gpu": "NVIDIA GeForce RTX 4090"
+}

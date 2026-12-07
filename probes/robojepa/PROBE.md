@@ -3,13 +3,13 @@
 An exploratory probe of RoboJEPA (Meta FAIR, arXiv 2610.10515) as a possible "imagination error" signal for the
 self-model research. No hypotheses were tested and nothing was tuned.
 
-- **What was used:** real robot video (DROID) for Phases 1 and 2, and one simulated episode (MuJoCo) for Phase 3.
+- **What was used:** real robot video (DROID) for Phases 1 and 2, and simulated episodes (MuJoCo) for Phases 3 and 4.
 - **No hardware of our own.**
 - **Weights:** used under CC BY-NC-SA 4.0 on a rented GPU only, never redistributed.
 
 Details and every number are in the phase reports: [PHASE0.md](PHASE0.md) (what exists), [PHASE1.md](PHASE1.md)
 (error on held-out data), [PHASE2.md](PHASE2.md) (error around events), [PHASE3.md](PHASE3.md) (forgetting and
-sim).
+sim), [PHASE4.md](PHASE4.md) (body vs world in sim).
 
 ## 1. What is runnable, and what it costs
 
@@ -110,6 +110,21 @@ So the sim scene is further from the real data than we would want.
   surprise.
 
 ![Sim vs real, model over copy](figs/p3c_sim_vs_real_ratio.png)
+
+**The test has now been run** ([PHASE4.md](PHASE4.md)). 20 bases, each rendered 7 ways with identical commands:
+no change, three body changes and three world events.
+
+- **Result: no separation.** Body vs world AUC is 0.42 to 0.58 across both action inputs and both horizons
+  (0.5 = coin flip), with or without removing image change.
+- The error ranks events by how far the hand moved: push (28 cm) and weak motor (4 cm) raise it clearly, the
+  rest barely.
+- Feeding the model the commanded poses instead of the measured motion did not change this.
+- **Limit:** lossy video compression leaks each event into the frames just before it. That sets a noise floor,
+  and heavy link, damped joint and payload sit at it. So the test cannot say what happens at matched hand
+  movement.
+- Simulation only.
+
+![Body vs world](figs/p4_body_vs_world.png)
 
 ## Caveats that apply throughout
 

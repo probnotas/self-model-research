@@ -1,8 +1,8 @@
-# RoboJEPA probe, Phase 4: body changes vs world events in simulation (built, not yet run on the model)
+# RoboJEPA probe, Phase 4: body changes vs world events in simulation
 
 Exploratory. Simulation only (MuJoCo Menagerie Franka Panda + Robotiq 2F-85 in the Phase 3c DROID-like scene). No
-hypotheses, no thresholds. Status 2026-12-06: episodes rendered and analysis written; **no model output exists
-yet**. The pod was stopped before the GPU run.
+hypotheses, no thresholds. Episodes rendered and analysis written 2026-12-06; run on the model 2026-12-07 (results
+below).
 
 ## Design (fixed before any model run)
 
@@ -58,7 +58,78 @@ from the twin over the 4 s after onset, mean / max.
 - Any body-vs-world difference must be read against this. A condition the hand barely feels can only show up in
   the image if the camera sees it some other way.
 
-## To run (about 20 to 30 min of pod time, mostly setup)
+## Results (run 2026-12-07)
+
+**Short answer: no. The wrist-camera imagination error does not tell a body change from a world event.** It
+rises with how much the hand moved, whatever the cause. This holds for both action inputs.
+
+Run: one RTX 4090, 140 of 140 episodes ok for each input. Measured-state input: 405 s, 11.3 GB peak. Command input:
+547 s, 14.9 GB peak. Numbers: `results/phase4_numbers.json`; per-run outputs in `results/sim_events_<input>/`.
+
+### Body vs world, AUC (60 body episodes vs 60 world episodes, 0.5 = coin flip)
+
+Above 0.5 would mean body changes raise error more than world events do.
+
+| Input | Horizon | AUC, raw difference | AUC after removing image change |
+|---|---|---|---|
+| measured state | 1 (0.8 s) | 0.45 | 0.58 |
+| measured state | 4 (3.2 s) | 0.55 | 0.56 |
+| command | 1 (0.53 s) | 0.43 | 0.42 |
+| command | 4 (2.1 s) | 0.47 | 0.56 |
+
+"After removing image change" fits a line of the model's difference on the copy-last-frame difference (slope 0.53
+to 0.63 across the four rows) and scores what is left.
+
+### Per event: mean model difference vs twin over steps 0 to +4 after onset, [95% bootstrap CI over 20 bases]
+
+| Event | Hand moved (median) | State, h1 | State, h4 | Command, h1 | Command, h4 |
+|---|---|---|---|---|---|
+| weak motor (body) | 4.4 cm | 0.020 [0.008, 0.033] | 0.017 [0.006, 0.029] | 0.016 [0.008, 0.024] | 0.017 [0.007, 0.028] |
+| heavy link (body) | 0.8 cm | 0.004 [0.000, 0.009] | 0.002 [-0.002, 0.005] | 0.003 [-0.001, 0.008] | 0.001 [-0.001, 0.004] |
+| damped joint (body) | 1.4 cm | 0.003 [-0.001, 0.007] | 0.003 [0.001, 0.006] | 0.002 [-0.001, 0.005] | 0.002 [0.000, 0.005] |
+| shove (world) | 0.1 cm | 0.004 [0.002, 0.007] | -0.001 [-0.003, 0.002] | 0.006 [0.002, 0.011] | 0.002 [0.000, 0.004] |
+| push (world) | 27.6 cm | 0.039 [0.026, 0.053] | 0.023 [0.012, 0.034] | 0.056 [0.037, 0.074] | 0.036 [0.025, 0.049] |
+| payload (world) | 0.2 cm | 0.000 [-0.001, 0.001] | -0.002 [-0.003, -0.001] | 0.000 [-0.001, 0.002] | -0.001 [-0.002, 0.001] |
+
+- The ordering follows how far the hand moved: push, then weak motor, then the rest near zero.
+- Copying the last frame shows the same ordering (`post_d_copy` in the JSON), so the model's error is tracking
+  image change here, as it did on real data in Phase 2.
+- The command input was meant to keep the arm's actual motion out of the model's input. It did not change the
+  picture.
+
+![Body vs world](figs/p4_body_vs_world.png)
+
+### Noise floor: video compression leaks the event into earlier frames
+
+Before onset, each episode should match its twin exactly. The recorded arm data does (max difference 0 for
+the bases checked, ep08 and ep13). The wrist video does not:
+
+- Decoded wrist frames of ep08 are identical to the twin's for the first 56 frames. After that they differ by
+  about 0.4 (0 to 255 scale). In the frame just before onset the difference jumps to 3.7 (push) and 1.9 (payload).
+- The cause is H.264: some frames are coded from later frames, so the change at onset leaks backwards a little.
+  The episodes are written as lossy MP4 to match DROID.
+- In model terms, |difference vs twin| before onset has a median of 0.001 to 0.002 and a 90th percentile of 0.003
+  to 0.005, depending on input and offset. The largest single value, 0.043, is ep08 with the command input,
+  whose step before onset is exactly that leaky frame.
+- **So heavy link, damped joint and payload sit at the noise floor.** Two of the three body changes are too small
+  for this setup to see at all, and the AUC mostly compares weak motor and push against everything else.
+
+### What this does and does not say
+
+- It says: with event strengths that move the hand by different amounts, the error ranks events by hand
+  movement, not by body vs world.
+- It does not say whether the error would separate body from world at **matched** hand movement. Only weak motor
+  (4.4 cm) and push (27.6 cm) are clearly above the noise, and they are far apart in size.
+- Simulation only, one model size (22M), wrist view only, 20 bases.
+
+### Run note
+
+The first try of the command run crashed when the 50 GB pod disk filled up. `phase1_imagination.py` saves the
+encoder features of every episode (about 6 GB per run) and never reads them back. I deleted those caches on the
+pod (results had already been fetched) and re-ran. A pod for this needs about 60 GB, or the feature saving
+turned off.
+
+## To run again (about 30 to 40 min of pod time, mostly setup)
 
 On a new pod:
 

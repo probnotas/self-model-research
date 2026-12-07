@@ -1,0 +1,410 @@
+{
+ "state_delta": {
+  "seconds_per_step": 0.8,
+  "dropped_no_coverage": {},
+  "by_condition": {
+   "h1": {
+    "weak_motor": {
+     "n": 20,
+     "post_d_model": [
+      0.0195,
+      0.0084,
+      0.0325
+     ],
+     "post_d_copy": [
+      0.034,
+      0.0158,
+      0.0547
+     ],
+     "ee_dev_mean_median_m": 0.0437
+    },
+    "heavy_link": {
+     "n": 20,
+     "post_d_model": [
+      0.004,
+      -0.0,
+      0.0089
+     ],
+     "post_d_copy": [
+      0.008,
+      0.0008,
+      0.0174
+     ],
+     "ee_dev_mean_median_m": 0.0076
+    },
+    "damped_joint": {
+     "n": 20,
+     "post_d_model": [
+      0.003,
+      -0.0006,
+      0.0071
+     ],
+     "post_d_copy": [
+      0.0042,
+      -0.0015,
+      0.0103
+     ],
+     "ee_dev_mean_median_m": 0.013600000000000001
+    },
+    "shove": {
+     "n": 20,
+     "post_d_model": [
+      0.0041,
+      0.0021,
+      0.0065
+     ],
+     "post_d_copy": [
+      0.0083,
+      0.0033,
+      0.0144
+     ],
+     "ee_dev_mean_median_m": 0.00145
+    },
+    "push": {
+     "n": 20,
+     "post_d_model": [
+      0.0393,
+      0.0259,
+      0.0527
+     ],
+     "post_d_copy": [
+      0.0779,
+      0.0528,
+      0.1038
+     ],
+     "ee_dev_mean_median_m": 0.27549999999999997
+    },
+    "payload": {
+     "n": 20,
+     "post_d_model": [
+      0.0,
+      -0.0009,
+      0.0011
+     ],
+     "post_d_copy": [
+      0.0007,
+      -0.0012,
+      0.0025
+     ],
+     "ee_dev_mean_median_m": 0.0020499999999999997
+    }
+   },
+   "h4": {
+    "weak_motor": {
+     "n": 20,
+     "post_d_model": [
+      0.0166,
+      0.0056,
+      0.0291
+     ],
+     "post_d_copy": [
+      0.0269,
+      0.0128,
+      0.0425
+     ],
+     "ee_dev_mean_median_m": 0.0437
+    },
+    "heavy_link": {
+     "n": 20,
+     "post_d_model": [
+      0.0015,
+      -0.0015,
+      0.0053
+     ],
+     "post_d_copy": [
+      0.0028,
+      -0.0007,
+      0.0068
+     ],
+     "ee_dev_mean_median_m": 0.0076
+    },
+    "damped_joint": {
+     "n": 20,
+     "post_d_model": [
+      0.0033,
+      0.001,
+      0.0061
+     ],
+     "post_d_copy": [
+      0.0019,
+      -0.0013,
+      0.0059
+     ],
+     "ee_dev_mean_median_m": 0.013600000000000001
+    },
+    "shove": {
+     "n": 20,
+     "post_d_model": [
+      -0.0008,
+      -0.003,
+      0.0015
+     ],
+     "post_d_copy": [
+      0.0014,
+      -0.0016,
+      0.0055
+     ],
+     "ee_dev_mean_median_m": 0.00145
+    },
+    "push": {
+     "n": 20,
+     "post_d_model": [
+      0.0226,
+      0.0123,
+      0.034
+     ],
+     "post_d_copy": [
+      0.0409,
+      0.0262,
+      0.0563
+     ],
+     "ee_dev_mean_median_m": 0.27549999999999997
+    },
+    "payload": {
+     "n": 20,
+     "post_d_model": [
+      -0.0015,
+      -0.0028,
+      -0.0005
+     ],
+     "post_d_copy": [
+      -0.0018,
+      -0.0046,
+      0.0002
+     ],
+     "ee_dev_mean_median_m": 0.0020499999999999997
+    }
+   }
+  },
+  "auc": {
+   "h1": {
+    "body_vs_world_d_model": 0.45,
+    "body_vs_world_residual_after_copy": 0.581,
+    "fit_d_model_on_d_copy": {
+     "slope": 0.528,
+     "intercept": -0.0
+    },
+    "n_body": 60,
+    "n_world": 60
+   },
+   "h4": {
+    "body_vs_world_d_model": 0.547,
+    "body_vs_world_residual_after_copy": 0.556,
+    "fit_d_model_on_d_copy": {
+     "slope": 0.616,
+     "intercept": -0.0004
+    },
+    "n_body": 60,
+    "n_world": 60
+   }
+  },
+  "pre_onset_max_abs_d_model": {
+   "h1": 0.01636,
+   "h4": null
+  }
+ },
+ "command": {
+  "seconds_per_step": 0.5333,
+  "dropped_no_coverage": {},
+  "by_condition": {
+   "h1": {
+    "weak_motor": {
+     "n": 20,
+     "post_d_model": [
+      0.0155,
+      0.0078,
+      0.0243
+     ],
+     "post_d_copy": [
+      0.0297,
+      0.0172,
+      0.0435
+     ],
+     "ee_dev_mean_median_m": 0.0437
+    },
+    "heavy_link": {
+     "n": 20,
+     "post_d_model": [
+      0.0033,
+      -0.0006,
+      0.0079
+     ],
+     "post_d_copy": [
+      0.0074,
+      -0.0002,
+      0.0167
+     ],
+     "ee_dev_mean_median_m": 0.0076
+    },
+    "damped_joint": {
+     "n": 20,
+     "post_d_model": [
+      0.0018,
+      -0.0012,
+      0.005
+     ],
+     "post_d_copy": [
+      0.0044,
+      -0.0015,
+      0.011
+     ],
+     "ee_dev_mean_median_m": 0.013600000000000001
+    },
+    "shove": {
+     "n": 20,
+     "post_d_model": [
+      0.0064,
+      0.0022,
+      0.0113
+     ],
+     "post_d_copy": [
+      0.0111,
+      0.0045,
+      0.0186
+     ],
+     "ee_dev_mean_median_m": 0.00145
+    },
+    "push": {
+     "n": 20,
+     "post_d_model": [
+      0.0561,
+      0.037,
+      0.0738
+     ],
+     "post_d_copy": [
+      0.0869,
+      0.0567,
+      0.1143
+     ],
+     "ee_dev_mean_median_m": 0.27549999999999997
+    },
+    "payload": {
+     "n": 20,
+     "post_d_model": [
+      0.0001,
+      -0.0014,
+      0.0016
+     ],
+     "post_d_copy": [
+      0.001,
+      -0.0009,
+      0.0028
+     ],
+     "ee_dev_mean_median_m": 0.0020499999999999997
+    }
+   },
+   "h4": {
+    "weak_motor": {
+     "n": 20,
+     "post_d_model": [
+      0.0169,
+      0.0074,
+      0.0276
+     ],
+     "post_d_copy": [
+      0.0281,
+      0.0158,
+      0.042
+     ],
+     "ee_dev_mean_median_m": 0.0437
+    },
+    "heavy_link": {
+     "n": 20,
+     "post_d_model": [
+      0.0011,
+      -0.0013,
+      0.0042
+     ],
+     "post_d_copy": [
+      0.0033,
+      -0.0001,
+      0.0076
+     ],
+     "ee_dev_mean_median_m": 0.0076
+    },
+    "damped_joint": {
+     "n": 20,
+     "post_d_model": [
+      0.002,
+      -0.0001,
+      0.0045
+     ],
+     "post_d_copy": [
+      0.0017,
+      -0.0011,
+      0.0051
+     ],
+     "ee_dev_mean_median_m": 0.013600000000000001
+    },
+    "shove": {
+     "n": 20,
+     "post_d_model": [
+      0.0019,
+      -0.0001,
+      0.0044
+     ],
+     "post_d_copy": [
+      0.0065,
+      0.0011,
+      0.0138
+     ],
+     "ee_dev_mean_median_m": 0.00145
+    },
+    "push": {
+     "n": 20,
+     "post_d_model": [
+      0.0363,
+      0.0245,
+      0.0488
+     ],
+     "post_d_copy": [
+      0.0608,
+      0.0426,
+      0.0794
+     ],
+     "ee_dev_mean_median_m": 0.27549999999999997
+    },
+    "payload": {
+     "n": 20,
+     "post_d_model": [
+      -0.0008,
+      -0.002,
+      0.0005
+     ],
+     "post_d_copy": [
+      -0.0002,
+      -0.0023,
+      0.0017
+     ],
+     "ee_dev_mean_median_m": 0.0020499999999999997
+    }
+   }
+  },
+  "auc": {
+   "h1": {
+    "body_vs_world_d_model": 0.429,
+    "body_vs_world_residual_after_copy": 0.422,
+    "fit_d_model_on_d_copy": {
+     "slope": 0.63,
+     "intercept": -0.0009
+    },
+    "n_body": 60,
+    "n_world": 60
+   },
+   "h4": {
+    "body_vs_world_d_model": 0.466,
+    "body_vs_world_residual_after_copy": 0.562,
+    "fit_d_model_on_d_copy": {
+     "slope": 0.62,
+     "intercept": -0.0008
+    },
+    "n_body": 60,
+    "n_world": 60
+   }
+  },
+  "pre_onset_max_abs_d_model": {
+   "h1": 0.04335,
+   "h4": 0.00499
+  }
+ }
+}
