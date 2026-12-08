@@ -1,0 +1,3 @@
+ant: AUROC body vs world 0.492 [0.40110759493670883, 0.5844976265822784], probe falls +0.1 pp
+humanoid: AUROC body vs world 0.506 [0.42118863049095606, 0.5916052971576227], probe falls +0.1 pp
+DECISION: NO-GO

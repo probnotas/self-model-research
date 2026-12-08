@@ -142,3 +142,122 @@ Source: `results/tune.json`, log `tune.log`. Tuning seeds only. CPU, Ant 64 s, h
 - Ant: displacement grows only slowly with strength (push 0.01 to 2 x body weight gives 0.17 to 1.24 m), so
   on Ant the matching mostly reflects chaotic divergence of the gait, as noted above.
 - Humanoid: the matched world events are small, because the 11b body faults move the torso only 5 to 10 cm.
+
+## Results (held-out seeds; simulation only)
+Run on CPU (Apple M2): probes Ant 68 s, humanoid 144 s (240 episodes and 3,600 forks per body). Files:
+`results/<body>/probes.npz`, `results/analysis.json`, `results/run.log`, `results/analyze.log`,
+`figs/gain_ratio.png`. Nothing was changed after the prereg except recording the matched strengths. No fix
+or rerun was needed.
+
+### Decision: NO-GO
+Active probing, as pre-registered, does not separate body faults from world events in this simulation, on
+either body. The score is at chance overall, and its 95% CI includes 0.5 on both bodies. Probe-caused falls
+were negligible, so safety is not the problem; separation is.
+
+| body | body vs world AUROC (95% CI) | n body / world | passes AUROC bar? | probe-caused falls (probe minus no-probe) | passes falls bar? |
+|---|---|---|---|---|---|
+| Ant | 0.492 (0.401 to 0.584) | 80 / 79 | no | +0.09 points (0.62% vs 0.53%) | yes |
+| humanoid | 0.506 (0.421 to 0.592) | 86 / 90 | no | +0.12 points (0.93% vs 0.81%) | yes |
+
+### AUROC per pair (2 s and 5 s probes; 95% bootstrap CI)
+- **Bar:** a pair would need >= 0.80.
+- **Result:** none of the 18 pairs reaches 0.80, and every CI except one includes 0.5. The exception is Ant
+  payload vs push, at 0.34, below chance: the payload episodes score lower than the pushes.
+
+| fault vs event | Ant | humanoid |
+|---|---|---|
+| payload vs push | 0.336 (0.197 to 0.483) | 0.524 (0.376 to 0.673) |
+| payload vs force | 0.409 (0.256 to 0.573) | 0.466 (0.324 to 0.617) |
+| payload vs friction | 0.455 (0.305 to 0.612) | 0.419 (0.279 to 0.566) |
+| weak motor vs push | 0.521 (0.357 to 0.687) | 0.597 (0.450 to 0.738) |
+| weak motor vs force | 0.563 (0.397 to 0.725) | 0.537 (0.389 to 0.683) |
+| weak motor vs friction | 0.611 (0.454 to 0.761) | 0.509 (0.360 to 0.657) |
+| joint vs push | 0.447 (0.291 to 0.605) | 0.547 (0.394 to 0.701) |
+| joint vs force | 0.534 (0.370 to 0.691) | 0.495 (0.344 to 0.651) |
+| joint vs friction | 0.575 (0.417 to 0.728) | 0.463 (0.314 to 0.623) |
+
+Ant's weak motor is the dead motor (gear x0); its joint change is damping x64. The humanoid's joint change is
+stiffness x4.
+
+**Each condition vs held-out healthy (same score):**
+- Ant: 0.40 to 0.55.
+- Humanoid: 0.54 to 0.67. The highest is the friction drop (0.673, CI 0.529 to 0.803), a world event.
+
+So the score barely tells a faulted body from a healthy one, before even asking about world events.
+
+### The 0.5 s probe alone (secondary)
+- Ant body vs world 0.608 (0.519 to 0.696): above chance, but below the 0.80 bar. Its pairs range from 0.54
+  to 0.69.
+- Humanoid 0.464 (0.377 to 0.550).
+
+### Falls, exclusions, displacement, clipping
+- **Probe-caused falls by probe time** (no-probe vs probe forks):
+  - Ant: 1.0% vs 1.0% at 0.5 s; 0% vs 0.4% at 2 s; 0.5% vs 0.4% at 5 s.
+  - Humanoid: 1.9% vs 1.9%; 0% vs 0.2%; 0.5% vs 0.6%.
+  - The only condition with notable fork falls is humanoid stiffness: 6.2% without the probe, 6.8% with it.
+- **Episodes excluded** (no valid 2 s or 5 s probe, nearly all because the main run fell):
+  - Ant: payload 2, dead motor 5, damping 3, push 3, force 6, friction 2 (healthy 0);
+  - humanoid: stiffness 4 (all others 0).
+- **Probe-induced torso displacement** (median, 1 s probe vs the no-probe fork):
+  - Ant 0.30 to 0.53 m. That is as large as the matched event displacement (0.60 m target): on Ant the probe
+    perturbs the gait as much as the events do.
+  - Humanoid 0.06 m in every condition, about the matched event size (0.068 m target).
+- **Probe clipping** (share of probe steps where a probed actuator hit the [-1, 1] limit): Ant 0.0%;
+  humanoid 11 to 15%, similar in every condition.
+
+### Why it fails: the healthy response is not repeatable
+- **The healthy reference spread is large:**
+  - SD of the log gain ratio per group: Ant 0.46 to 0.81; humanoid legs 0.38 to 0.45, arms 0.16 to 0.26.
+  - SD of the phase difference: Ant 0.78 to 1.14 rad; humanoid legs 0.79 to 0.89 rad, arms 0.21 to 0.41 rad.
+  - Direction coherence (length of the mean unit response; 1 = identical every time): Ant 0.53 to 0.63;
+    humanoid legs 0.51 to 0.61, arms 0.78 to 0.90.
+- **Why:** with this spread, the healthy median score is already 2.07 (Ant) and 1.15 (humanoid). The
+  response of a walking leg to a 5% probe depends on where in the gait cycle it lands, and the probe itself
+  changes the gait (on Ant it moves the torso about 0.5 m in 1 s). So the fork difference is dominated by
+  gait-phase and chaotic divergence, not by the body's own parameters.
+- **The figure** (`figs/gain_ratio.png`): the healthy, body and world log gain ratios overlap almost
+  completely on both bodies.
+
+**Exploratory, not pre-registered, run after the decision** (`diag13.py`, `results/diag_own_joint.json`):
+the response of the faulted joint itself, as z against the healthy reference for that joint, 2 s and 5 s
+probes.
+
+| body | fault | median z, own joint | share below z = -2 |
+|---|---|---|---|
+| Ant | dead motor | -2.76 | 72% |
+| Ant | damping x64 | -1.33 | 33% |
+| humanoid | stiffness x4 | -1.93 | 50% |
+| humanoid | weak motor x0.85 | -0.07 | 7% |
+
+So there is a fault signal at the faulted joint for the large faults. The pre-registered group-level max
+score drowns it in the spread of the other groups and of phase. This is a hint for a redesign, not evidence
+that probing works.
+
+### Which events overlap
+- **Ant:** everything overlaps. The payload is lower than the push (0.34).
+- **Humanoid:** everything overlaps. The friction drop looks most "body-like": it is the most different from
+  healthy (0.67).
+
+### Confounds and limits
+- **Ant chaos:** the matching measure on Ant reflects chaotic divergence of the gait as much as event size
+  (Section "Seen in smoke tests"). The probe's own disturbance on Ant is as large as the events.
+- **Closed loop:** the policy reacts to the probe within the 1 s window, so the response is a closed-loop
+  one. A real self-check would face the same issue unless the policy is paused or the probe is filtered
+  out of its input.
+- **Small humanoid faults:** the 11b sizes are mild. Weak motor x0.85 changes the faulted joint's response
+  by less than its healthy spread (exploratory table above). Stronger faults would be easier, but they are
+  not the pre-registered ones.
+- **Probe design:** one frequency, one amplitude, 1 s, gait-phase unaware. A longer, phase-locked or
+  multi-frequency probe, or a probe given while standing still, could behave differently. That would be a
+  new design, not this test.
+- **Faulted actuators:** drawn from probed actuators only (humanoid abdomen excluded, hip_z excluded for
+  stiffness). Friction drop applied to all geoms (MJX max rule).
+- **Simulation only** (Brax MJX on CPU); no hardware.
+
+## Plain-words summary (simulation only)
+1. Wiggling one leg or arm with a small known signal and watching how it responds did not tell body faults
+   from world events. Both robots scored at coin-flip level (Ant 0.49, humanoid 0.51, against a 0.80 bar).
+2. The probe was safe (about 0.1 points more falls), but a healthy walking leg answers a different way every
+   time, depending on the gait. That noise is bigger than what the faults change.
+3. Per the pre-registered rule this is a NO-GO: stop this line, or redesign the probe (for example per
+   joint, phase-locked, or while standing) as a new pre-registered test.

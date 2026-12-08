@@ -1,0 +1,896 @@
+{
+ "scale": "full",
+ "bodies": {
+  "ant": {
+   "reference": [
+    {
+     "group": "leg A",
+     "gain_ref": 1.3864680221813763,
+     "sd_log_gain": 0.47382353142887806,
+     "sd_phase": 0.7795887483162436,
+     "n_probes": 72,
+     "direction_coherence": 0.6256079749035859
+    },
+    {
+     "group": "leg B",
+     "gain_ref": 1.824428328427809,
+     "sd_log_gain": 0.8082809851616732,
+     "sd_phase": 1.138661123793781,
+     "n_probes": 72,
+     "direction_coherence": 0.524573678820765
+    },
+    {
+     "group": "leg C",
+     "gain_ref": 1.4159130624483889,
+     "sd_log_gain": 0.4569380162623065,
+     "sd_phase": 0.8611557549263217,
+     "n_probes": 72,
+     "direction_coherence": 0.6106617448716303
+    },
+    {
+     "group": "leg D",
+     "gain_ref": 1.7263686399912652,
+     "sd_log_gain": 0.6005874869579076,
+     "sd_phase": 1.0139816137821553,
+     "n_probes": 72,
+     "direction_coherence": 0.5621084076115581
+    }
+   ],
+   "strengths": {
+    "push": {
+     "strength": 0.5,
+     "n": 18,
+     "median_disp": 0.6266211271286011,
+     "disp_q25_q75": [
+      0.47057071328163147,
+      0.7337100505828857
+     ],
+     "upright": 0.9444444444444444,
+     "nofork_fell": 0,
+     "note": "matched (within +-25% of the target)"
+    },
+    "force": {
+     "strength": 0.2,
+     "n": 18,
+     "median_disp": 0.708138108253479,
+     "disp_q25_q75": [
+      0.3666766285896301,
+      0.942882239818573
+     ],
+     "upright": 1.0,
+     "nofork_fell": 0,
+     "note": "matched (within +-25% of the target)"
+    },
+    "friction": {
+     "strength": 0.5,
+     "n": 18,
+     "median_disp": 0.543466329574585,
+     "disp_q25_q75": [
+      0.40692079067230225,
+      0.9021551609039307
+     ],
+     "upright": 1.0,
+     "nofork_fell": 0,
+     "note": "matched (within +-25% of the target)"
+    }
+   },
+   "target_disp": 0.6041189432144165,
+   "per_condition": {
+    "healthy": {
+     "n": 30,
+     "scored": 30,
+     "excluded_no_valid_probe": 0,
+     "main_fell": 0,
+     "median_score": 2.068361176811962,
+     "median_score_05": 2.053298853751235,
+     "median_probe_torso_disp_m": 0.46369417011737823,
+     "probe_clip_frac": 0.0002777777777777778
+    },
+    "payload": {
+     "n": 30,
+     "scored": 28,
+     "excluded_no_valid_probe": 2,
+     "main_fell": 2,
+     "median_score": 1.9072413624477602,
+     "median_score_05": 2.234912645193,
+     "median_probe_torso_disp_m": 0.2984984517097473,
+     "probe_clip_frac": 0.0008333333333333335
+    },
+    "weak": {
+     "n": 30,
+     "scored": 25,
+     "excluded_no_valid_probe": 5,
+     "main_fell": 5,
+     "median_score": 2.137470322842547,
+     "median_score_05": 2.3142769586168996,
+     "median_probe_torso_disp_m": 0.39672745764255524,
+     "probe_clip_frac": 0.0002777777777777778
+    },
+    "joint": {
+     "n": 30,
+     "scored": 27,
+     "excluded_no_valid_probe": 3,
+     "main_fell": 3,
+     "median_score": 1.973991450928601,
+     "median_score_05": 2.2556642940060123,
+     "median_probe_torso_disp_m": 0.4634164124727249,
+     "probe_clip_frac": 0.00041666666666666675
+    },
+    "push": {
+     "n": 30,
+     "scored": 27,
+     "excluded_no_valid_probe": 3,
+     "main_fell": 3,
+     "median_score": 2.0981696053430183,
+     "median_score_05": 1.8728809859121782,
+     "median_probe_torso_disp_m": 0.4476965367794037,
+     "probe_clip_frac": 0.0001388888888888889
+    },
+    "force": {
+     "n": 30,
+     "scored": 24,
+     "excluded_no_valid_probe": 6,
+     "main_fell": 7,
+     "median_score": 2.1283207714168206,
+     "median_score_05": 1.7403729097421488,
+     "median_probe_torso_disp_m": 0.4692347049713135,
+     "probe_clip_frac": 0.0002777777777777778
+    },
+    "friction": {
+     "n": 30,
+     "scored": 28,
+     "excluded_no_valid_probe": 2,
+     "main_fell": 3,
+     "median_score": 1.8323831514370978,
+     "median_score_05": 1.6597357319047548,
+     "median_probe_torso_disp_m": 0.5314711630344391,
+     "probe_clip_frac": 0.0002777777777777778
+    }
+   },
+   "auroc_body_vs_world": {
+    "auroc": 0.492246835443038,
+    "ci95": [
+     0.40110759493670883,
+     0.5844976265822784
+    ],
+    "n_pos": 80,
+    "n_neg": 79
+   },
+   "auroc_pairs": {
+    "payload vs push": {
+     "auroc": 0.335978835978836,
+     "ci95": [
+      0.19705687830687835,
+      0.4828042328042328
+     ],
+     "n_pos": 28,
+     "n_neg": 27
+    },
+    "payload vs force": {
+     "auroc": 0.40922619047619047,
+     "ci95": [
+      0.25595238095238093,
+      0.5729166666666666
+     ],
+     "n_pos": 28,
+     "n_neg": 24
+    },
+    "payload vs friction": {
+     "auroc": 0.45535714285714285,
+     "ci95": [
+      0.3048469387755102,
+      0.6122448979591837
+     ],
+     "n_pos": 28,
+     "n_neg": 28
+    },
+    "weak vs push": {
+     "auroc": 0.5214814814814814,
+     "ci95": [
+      0.35703703703703704,
+      0.6874074074074074
+     ],
+     "n_pos": 25,
+     "n_neg": 27
+    },
+    "weak vs force": {
+     "auroc": 0.5633333333333334,
+     "ci95": [
+      0.39666666666666667,
+      0.725
+     ],
+     "n_pos": 25,
+     "n_neg": 24
+    },
+    "weak vs friction": {
+     "auroc": 0.6114285714285714,
+     "ci95": [
+      0.4542857142857143,
+      0.7614642857142853
+     ],
+     "n_pos": 25,
+     "n_neg": 28
+    },
+    "joint vs push": {
+     "auroc": 0.44718792866941015,
+     "ci95": [
+      0.2908093278463649,
+      0.6049725651577499
+     ],
+     "n_pos": 27,
+     "n_neg": 27
+    },
+    "joint vs force": {
+     "auroc": 0.5339506172839507,
+     "ci95": [
+      0.37037037037037035,
+      0.691358024691358
+     ],
+     "n_pos": 27,
+     "n_neg": 24
+    },
+    "joint vs friction": {
+     "auroc": 0.5753968253968254,
+     "ci95": [
+      0.4166666666666667,
+      0.7275132275132276
+     ],
+     "n_pos": 27,
+     "n_neg": 28
+    }
+   },
+   "auroc_vs_healthy": {
+    "payload": {
+     "auroc": 0.39880952380952384,
+     "ci95": [
+      0.2571428571428571,
+      0.5488095238095239
+     ],
+     "n_pos": 28,
+     "n_neg": 30
+    },
+    "weak": {
+     "auroc": 0.548,
+     "ci95": [
+      0.3893333333333333,
+      0.7066666666666667
+     ],
+     "n_pos": 25,
+     "n_neg": 30
+    },
+    "joint": {
+     "auroc": 0.5172839506172839,
+     "ci95": [
+      0.3654320987654321,
+      0.671604938271605
+     ],
+     "n_pos": 27,
+     "n_neg": 30
+    },
+    "push": {
+     "auroc": 0.5530864197530864,
+     "ci95": [
+      0.4,
+      0.7012345679012346
+     ],
+     "n_pos": 27,
+     "n_neg": 30
+    },
+    "force": {
+     "auroc": 0.49166666666666664,
+     "ci95": [
+      0.3333333333333333,
+      0.6569444444444444
+     ],
+     "n_pos": 24,
+     "n_neg": 30
+    },
+    "friction": {
+     "auroc": 0.42738095238095236,
+     "ci95": [
+      0.28214285714285714,
+      0.5833333333333334
+     ],
+     "n_pos": 28,
+     "n_neg": 30
+    }
+   },
+   "probe_0.5s": {
+    "body_vs_world": {
+     "auroc": 0.6075949367088608,
+     "ci95": [
+      0.5191455696202532,
+      0.6958860759493671
+     ],
+     "n_pos": 80,
+     "n_neg": 79
+    },
+    "pairs": {
+     "payload vs push": {
+      "auroc": 0.5918367346938775,
+      "ci95": [
+       0.43112244897959184,
+       0.7448979591836735
+      ],
+      "n_pos": 28,
+      "n_neg": 28
+     },
+     "payload vs force": {
+      "auroc": 0.6661490683229814,
+      "ci95": [
+       0.5093167701863354,
+       0.8136645962732919
+      ],
+      "n_pos": 28,
+      "n_neg": 23
+     },
+     "payload vs friction": {
+      "auroc": 0.6926020408163265,
+      "ci95": [
+       0.5471938775510204,
+       0.8227040816326531
+      ],
+      "n_pos": 28,
+      "n_neg": 28
+     },
+     "weak vs push": {
+      "auroc": 0.5528571428571428,
+      "ci95": [
+       0.39714285714285713,
+       0.71
+      ],
+      "n_pos": 25,
+      "n_neg": 28
+     },
+     "weak vs force": {
+      "auroc": 0.6173913043478261,
+      "ci95": [
+       0.45217391304347826,
+       0.7773913043478261
+      ],
+      "n_pos": 25,
+      "n_neg": 23
+     },
+     "weak vs friction": {
+      "auroc": 0.6442857142857142,
+      "ci95": [
+       0.48714285714285716,
+       0.79
+      ],
+      "n_pos": 25,
+      "n_neg": 28
+     },
+     "joint vs push": {
+      "auroc": 0.541005291005291,
+      "ci95": [
+       0.38492063492063494,
+       0.6917989417989417
+      ],
+      "n_pos": 27,
+      "n_neg": 28
+     },
+     "joint vs force": {
+      "auroc": 0.5587761674718197,
+      "ci95": [
+       0.394524959742351,
+       0.7181964573268921
+      ],
+      "n_pos": 27,
+      "n_neg": 23
+     },
+     "joint vs friction": {
+      "auroc": 0.6018518518518519,
+      "ci95": [
+       0.445734126984127,
+       0.7500330687830683
+      ],
+      "n_pos": 27,
+      "n_neg": 28
+     }
+    }
+   },
+   "probe_falls": {
+    "noprobe_rate": 0.00528169014084507,
+    "probe_rate": 0.006161971830985915,
+    "excess_pp": 0.08802816901408447,
+    "n_noprobe": 568,
+    "n_probe": 2272,
+    "per_time": {
+     "0.5s": {
+      "noprobe": 0.010471204188481676,
+      "probe": 0.010471204188481676
+     },
+     "2.0s": {
+      "noprobe": 0.0,
+      "probe": 0.003968253968253968
+     },
+     "5.0s": {
+      "noprobe": 0.005319148936170213,
+      "probe": 0.003989361702127659
+     }
+    },
+    "per_condition": {
+     "healthy": {
+      "noprobe": 0.011111111111111112,
+      "probe": 0.002777777777777778
+     },
+     "payload": {
+      "noprobe": 0.0,
+      "probe": 0.0
+     },
+     "weak": {
+      "noprobe": 0.0,
+      "probe": 0.0
+     },
+     "joint": {
+      "noprobe": 0.0,
+      "probe": 0.0030864197530864196
+     },
+     "push": {
+      "noprobe": 0.012048192771084338,
+      "probe": 0.02108433734939759
+     },
+     "force": {
+      "noprobe": 0.014084507042253521,
+      "probe": 0.017605633802816902
+     },
+     "friction": {
+      "noprobe": 0.0,
+      "probe": 0.0
+     }
+    }
+   },
+   "passes": {
+    "auroc": false,
+    "falls": true,
+    "go": false
+   }
+  },
+  "humanoid": {
+   "reference": [
+    {
+     "group": "right leg",
+     "gain_ref": 0.9661816570851376,
+     "sd_log_gain": 0.45384053172855043,
+     "sd_phase": 0.7924134393363038,
+     "n_probes": 90,
+     "direction_coherence": 0.5100120818342923
+    },
+    {
+     "group": "left leg",
+     "gain_ref": 0.9451063799940698,
+     "sd_log_gain": 0.37628265624447366,
+     "sd_phase": 0.8935851050437591,
+     "n_probes": 90,
+     "direction_coherence": 0.6123672285624643
+    },
+    {
+     "group": "right arm",
+     "gain_ref": 0.32628979105255457,
+     "sd_log_gain": 0.2600570070003031,
+     "sd_phase": 0.4073399774846067,
+     "n_probes": 90,
+     "direction_coherence": 0.7766261809895193
+    },
+    {
+     "group": "left arm",
+     "gain_ref": 0.4611881463977697,
+     "sd_log_gain": 0.1619752529011503,
+     "sd_phase": 0.21026277469224477,
+     "n_probes": 90,
+     "direction_coherence": 0.8952334184891599
+    }
+   ],
+   "strengths": {
+    "push": {
+     "strength": 0.02,
+     "n": 20,
+     "median_disp": 0.0733613520860672,
+     "disp_q25_q75": [
+      0.051341600716114044,
+      0.10108266770839691
+     ],
+     "upright": 1.0,
+     "nofork_fell": 0,
+     "note": "matched (within +-25% of the target)"
+    },
+    "force": {
+     "strength": 0.005,
+     "n": 20,
+     "median_disp": 0.06071331351995468,
+     "disp_q25_q75": [
+      0.038182228803634644,
+      0.07492806017398834
+     ],
+     "upright": 1.0,
+     "nofork_fell": 0,
+     "note": "matched (within +-25% of the target)"
+    },
+    "friction": {
+     "strength": 0.9,
+     "n": 20,
+     "median_disp": 0.06792017817497253,
+     "disp_q25_q75": [
+      0.04670083150267601,
+      0.13401536643505096
+     ],
+     "upright": 1.0,
+     "nofork_fell": 0,
+     "note": "matched (within +-25% of the target)"
+    }
+   },
+   "target_disp": 0.06803329288959503,
+   "per_condition": {
+    "healthy": {
+     "n": 30,
+     "scored": 30,
+     "excluded_no_valid_probe": 0,
+     "main_fell": 0,
+     "median_score": 1.1451325939450285,
+     "median_score_05": 1.3052088332419025,
+     "median_probe_torso_disp_m": 0.0623465571552515,
+     "probe_clip_frac": 0.11243781094527362
+    },
+    "payload": {
+     "n": 30,
+     "scored": 30,
+     "excluded_no_valid_probe": 0,
+     "main_fell": 0,
+     "median_score": 1.25257983300834,
+     "median_score_05": 1.24915148261964,
+     "median_probe_torso_disp_m": 0.06231945380568504,
+     "probe_clip_frac": 0.12251243781094527
+    },
+    "weak": {
+     "n": 30,
+     "scored": 30,
+     "excluded_no_valid_probe": 0,
+     "main_fell": 0,
+     "median_score": 1.2621326011419718,
+     "median_score_05": 1.2045020604329457,
+     "median_probe_torso_disp_m": 0.06188032031059265,
+     "probe_clip_frac": 0.12317578772802654
+    },
+    "joint": {
+     "n": 30,
+     "scored": 26,
+     "excluded_no_valid_probe": 4,
+     "main_fell": 5,
+     "median_score": 1.3715500513808885,
+     "median_score_05": 1.2215661717071575,
+     "median_probe_torso_disp_m": 0.06172173097729683,
+     "probe_clip_frac": 0.14950248756218903
+    },
+    "push": {
+     "n": 30,
+     "scored": 30,
+     "excluded_no_valid_probe": 0,
+     "main_fell": 0,
+     "median_score": 1.199850271000852,
+     "median_score_05": 1.3344875197666548,
+     "median_probe_torso_disp_m": 0.06012251786887646,
+     "probe_clip_frac": 0.1066749585406302
+    },
+    "force": {
+     "n": 30,
+     "scored": 30,
+     "excluded_no_valid_probe": 0,
+     "main_fell": 0,
+     "median_score": 1.2412448164321899,
+     "median_score_05": 1.2638561817987388,
+     "median_probe_torso_disp_m": 0.06453647091984749,
+     "probe_clip_frac": 0.10854063018242124
+    },
+    "friction": {
+     "n": 30,
+     "scored": 30,
+     "excluded_no_valid_probe": 0,
+     "main_fell": 0,
+     "median_score": 1.355788231235992,
+     "median_score_05": 1.249836135765761,
+     "median_probe_torso_disp_m": 0.06481616571545601,
+     "probe_clip_frac": 0.11438640132669985
+    }
+   },
+   "auroc_body_vs_world": {
+    "auroc": 0.5064599483204134,
+    "ci95": [
+     0.42118863049095606,
+     0.5916052971576227
+    ],
+    "n_pos": 86,
+    "n_neg": 90
+   },
+   "auroc_pairs": {
+    "payload vs push": {
+     "auroc": 0.5244444444444445,
+     "ci95": [
+      0.37555555555555553,
+      0.6733333333333333
+     ],
+     "n_pos": 30,
+     "n_neg": 30
+    },
+    "payload vs force": {
+     "auroc": 0.46555555555555556,
+     "ci95": [
+      0.3244444444444444,
+      0.6166944444444441
+     ],
+     "n_pos": 30,
+     "n_neg": 30
+    },
+    "payload vs friction": {
+     "auroc": 0.41888888888888887,
+     "ci95": [
+      0.2788888888888889,
+      0.565583333333333
+     ],
+     "n_pos": 30,
+     "n_neg": 30
+    },
+    "weak vs push": {
+     "auroc": 0.5966666666666667,
+     "ci95": [
+      0.45,
+      0.7377777777777778
+     ],
+     "n_pos": 30,
+     "n_neg": 30
+    },
+    "weak vs force": {
+     "auroc": 0.5366666666666666,
+     "ci95": [
+      0.3888888888888889,
+      0.6833333333333333
+     ],
+     "n_pos": 30,
+     "n_neg": 30
+    },
+    "weak vs friction": {
+     "auroc": 0.5088888888888888,
+     "ci95": [
+      0.36,
+      0.6566666666666666
+     ],
+     "n_pos": 30,
+     "n_neg": 30
+    },
+    "joint vs push": {
+     "auroc": 0.5474358974358975,
+     "ci95": [
+      0.3935897435897436,
+      0.7012820512820512
+     ],
+     "n_pos": 26,
+     "n_neg": 30
+    },
+    "joint vs force": {
+     "auroc": 0.4948717948717949,
+     "ci95": [
+      0.3435897435897436,
+      0.6512820512820513
+     ],
+     "n_pos": 26,
+     "n_neg": 30
+    },
+    "joint vs friction": {
+     "auroc": 0.46282051282051284,
+     "ci95": [
+      0.31407051282051285,
+      0.6230769230769231
+     ],
+     "n_pos": 26,
+     "n_neg": 30
+    }
+   },
+   "auroc_vs_healthy": {
+    "payload": {
+     "auroc": 0.5855555555555556,
+     "ci95": [
+      0.43777777777777777,
+      0.7311111111111112
+     ],
+     "n_pos": 30,
+     "n_neg": 30
+    },
+    "weak": {
+     "auroc": 0.6377777777777778,
+     "ci95": [
+      0.49108333333333337,
+      0.7733333333333333
+     ],
+     "n_pos": 30,
+     "n_neg": 30
+    },
+    "joint": {
+     "auroc": 0.6051282051282051,
+     "ci95": [
+      0.4461538461538462,
+      0.7628205128205128
+     ],
+     "n_pos": 26,
+     "n_neg": 30
+    },
+    "push": {
+     "auroc": 0.5433333333333333,
+     "ci95": [
+      0.39444444444444443,
+      0.6922499999999996
+     ],
+     "n_pos": 30,
+     "n_neg": 30
+    },
+    "force": {
+     "auroc": 0.5911111111111111,
+     "ci95": [
+      0.44,
+      0.7355833333333329
+     ],
+     "n_pos": 30,
+     "n_neg": 30
+    },
+    "friction": {
+     "auroc": 0.6733333333333333,
+     "ci95": [
+      0.5288888888888889,
+      0.8033333333333333
+     ],
+     "n_pos": 30,
+     "n_neg": 30
+    }
+   },
+   "probe_0.5s": {
+    "body_vs_world": {
+     "auroc": 0.4640826873385013,
+     "ci95": [
+      0.37739018087855297,
+      0.5502616279069766
+     ],
+     "n_pos": 86,
+     "n_neg": 90
+    },
+    "pairs": {
+     "payload vs push": {
+      "auroc": 0.44222222222222224,
+      "ci95": [
+       0.2966666666666667,
+       0.5889166666666663
+      ],
+      "n_pos": 30,
+      "n_neg": 30
+     },
+     "payload vs force": {
+      "auroc": 0.5033333333333333,
+      "ci95": [
+       0.3566666666666667,
+       0.65
+      ],
+      "n_pos": 30,
+      "n_neg": 30
+     },
+     "payload vs friction": {
+      "auroc": 0.44555555555555554,
+      "ci95": [
+       0.3021944444444445,
+       0.5955555555555555
+      ],
+      "n_pos": 30,
+      "n_neg": 30
+     },
+     "weak vs push": {
+      "auroc": 0.45222222222222225,
+      "ci95": [
+       0.3011111111111111,
+       0.6055555555555555
+      ],
+      "n_pos": 30,
+      "n_neg": 30
+     },
+     "weak vs force": {
+      "auroc": 0.5077777777777778,
+      "ci95": [
+       0.3566666666666667,
+       0.6522222222222223
+      ],
+      "n_pos": 30,
+      "n_neg": 30
+     },
+     "weak vs friction": {
+      "auroc": 0.4577777777777778,
+      "ci95": [
+       0.3055555555555556,
+       0.6133333333333333
+      ],
+      "n_pos": 30,
+      "n_neg": 30
+     },
+     "joint vs push": {
+      "auroc": 0.4371794871794872,
+      "ci95": [
+       0.28974358974358977,
+       0.5884935897435893
+      ],
+      "n_pos": 26,
+      "n_neg": 30
+     },
+     "joint vs force": {
+      "auroc": 0.4846153846153846,
+      "ci95": [
+       0.32564102564102565,
+       0.6435897435897436
+      ],
+      "n_pos": 26,
+      "n_neg": 30
+     },
+     "joint vs friction": {
+      "auroc": 0.4423076923076923,
+      "ci95": [
+       0.2923076923076923,
+       0.5987179487179487
+      ],
+      "n_pos": 26,
+      "n_neg": 30
+     }
+    }
+   },
+   "probe_falls": {
+    "noprobe_rate": 0.008051529790660225,
+    "probe_rate": 0.009259259259259259,
+    "excess_pp": 0.12077294685990339,
+    "n_noprobe": 621,
+    "n_probe": 2484,
+    "per_time": {
+     "0.5s": {
+      "noprobe": 0.019138755980861243,
+      "probe": 0.019138755980861243
+     },
+     "2.0s": {
+      "noprobe": 0.0,
+      "probe": 0.0024271844660194173
+     },
+     "5.0s": {
+      "noprobe": 0.0048543689320388345,
+      "probe": 0.006067961165048544
+     }
+    },
+    "per_condition": {
+     "healthy": {
+      "noprobe": 0.0,
+      "probe": 0.0
+     },
+     "payload": {
+      "noprobe": 0.0,
+      "probe": 0.0
+     },
+     "weak": {
+      "noprobe": 0.0,
+      "probe": 0.002777777777777778
+     },
+     "joint": {
+      "noprobe": 0.06172839506172839,
+      "probe": 0.06790123456790123
+     },
+     "push": {
+      "noprobe": 0.0,
+      "probe": 0.0
+     },
+     "force": {
+      "noprobe": 0.0,
+      "probe": 0.0
+     },
+     "friction": {
+      "noprobe": 0.0,
+      "probe": 0.0
+     }
+    }
+   },
+   "passes": {
+    "auroc": false,
+    "falls": true,
+    "go": false
+   }
+  }
+ },
+ "decision": "NO-GO"
+}

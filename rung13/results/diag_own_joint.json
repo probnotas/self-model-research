@@ -1,0 +1,30 @@
+{
+ "ant": {
+  "weak": {
+   "n": 25,
+   "median_z_own_joint": -2.7600984332599836,
+   "share_z_below_minus2": 0.72,
+   "median_ref_sd_log_gain_own_joint": 0.9681271515574537
+  },
+  "joint": {
+   "n": 27,
+   "median_z_own_joint": -1.3271045478332204,
+   "share_z_below_minus2": 0.3333333333333333,
+   "median_ref_sd_log_gain_own_joint": 0.9681271515574537
+  }
+ },
+ "humanoid": {
+  "weak": {
+   "n": 30,
+   "median_z_own_joint": -0.06912654800415766,
+   "share_z_below_minus2": 0.06666666666666667,
+   "median_ref_sd_log_gain_own_joint": 0.6027038390514158
+  },
+  "joint": {
+   "n": 26,
+   "median_z_own_joint": -1.928649481788261,
+   "share_z_below_minus2": 0.5,
+   "median_ref_sd_log_gain_own_joint": 0.5311622884704574
+  }
+ }
+}
