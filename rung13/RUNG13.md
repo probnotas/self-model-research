@@ -119,3 +119,26 @@ cannot either, and we stop.
 - **What this means:** the matching measure reflects chaotic divergence as much as event size, and the probe
   itself may perturb the Ant's gait as much as the events do. The design is kept as specified; this is a
   confound to report, not a reason to change the probe.
+
+## Matched strengths (phase `tune`; filled in after tuning, committed before any probe run)
+Source: `results/tune.json`, log `tune.log`. Tuning seeds only. CPU, Ant 64 s, humanoid 197 s.
+
+| body | target (median of body faults) | band +-25% | condition | strength | median extra displacement, 1 s | upright to t_c + 7 s | note |
+|---|---|---|---|---|---|---|---|
+| Ant (n = 18 upright at t_c) | 0.604 m | 0.453 to 0.755 m | payload | x8 | 0.570 m | 100% | 11b size |
+| | | | dead motor | gear x0 | 0.604 m | 100% | 11b size |
+| | | | damping | x64 | 0.643 m | 100% | 11b size |
+| | | | impulse push | 0.5 x body weight, 0.2 s | 0.627 m | 94% | matched |
+| | | | sustained force | 0.2 x body weight | 0.708 m | 100% | matched |
+| | | | friction drop | x0.5 | 0.544 m | 100% | matched |
+| humanoid (n = 20) | 0.068 m | 0.051 to 0.085 m | payload | x1.25 | 0.068 m | 100% | 11b size |
+| | | | weak motor | gear x0.85 | 0.051 m | 100% | 11b size |
+| | | | stiffness | x4 | 0.105 m | 75% | 11b size |
+| | | | impulse push | 0.02 x body weight, 0.2 s | 0.073 m | 100% | matched |
+| | | | sustained force | 0.005 x body weight | 0.061 m | 100% | matched |
+| | | | friction drop | x0.9 | 0.068 m | 100% | matched |
+
+- Every world event reached the band; none had to be capped for falling.
+- Ant: displacement grows only slowly with strength (push 0.01 to 2 x body weight gives 0.17 to 1.24 m), so
+  on Ant the matching mostly reflects chaotic divergence of the gait, as noted above.
+- Humanoid: the matched world events are small, because the 11b body faults move the torso only 5 to 10 cm.
