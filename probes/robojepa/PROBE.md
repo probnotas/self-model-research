@@ -143,6 +143,27 @@ Preregistered action-flip test on the 97 held-out episodes ([PHASE5.md](PHASE5.m
 
 ![Action flip](figs/p5_action_flip.png)
 
+## 7. Can the model infer the body's gain? (Phase 6, simulation)
+
+Preregistered test ([PHASE6.md](PHASE6.md)). **No.**
+
+- **Setup:**
+  - Event strengths re-tuned so that each event moves the hand about 4 cm (median peak). Payload could only reach
+    0.9 cm before the cube slips.
+  - For each step after onset, we searched the gain alpha on the commanded position change that best explains the
+    next wrist frame, and fit an added motion d.
+- **Score:** body-vs-world AUROC of median alpha_hat = **0.52 [0.42, 0.62]** (bar 0.75). No better than Phase 4.
+- **Why:**
+  - The model's horizon-1 error barely changes with the command's scale: about 1% over alpha 0 to 1.5. So
+    alpha_hat is noise, around 0.55 even in healthy episodes.
+  - In this sim, even the true per-step gain separates the events poorly (AUROC 0.55).
+- **Single-variable commanded vs measured:** swapping which position stream the model gets changes wrist error
+  by under 0.001.
+- **Not run:** the unmatched Phase 4 episodes, because the pod time ran out.
+- Simulation only.
+
+![Gain inference](figs/p6_alpha_vs_d.png)
+
 ## Caveats that apply throughout
 
 - One model size (22M) was run. Larger predictors may behave differently. They can reuse the encoded features,

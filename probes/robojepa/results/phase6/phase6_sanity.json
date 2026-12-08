@@ -1,0 +1,11 @@
+{
+ "note": "on the 20 matched-set healthy twins (byte-identical to Phase 4 twins), not the unmatched set",
+ "n_windows_compared": 136,
+ "mean_phase4": 0.3125001485733425,
+ "mean_phase6": 0.31255097029840245,
+ "abs_diff_of_means": 5.082172505993521e-05,
+ "max_abs_diff_per_window": 0.0026679635047912598,
+ "phase4_gpu": "RTX 4090",
+ "phase6_gpu": "A40",
+ "pass": true
+}

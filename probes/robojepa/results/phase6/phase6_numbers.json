@@ -1,0 +1,2075 @@
+{
+ "sanity": {
+  "note": "on the 20 matched-set healthy twins (byte-identical to Phase 4 twins), not the unmatched set",
+  "n_windows_compared": 136,
+  "mean_phase4": 0.3125001485733425,
+  "mean_phase6": 0.31255097029840245,
+  "abs_diff_of_means": 5.082172505993521e-05,
+  "max_abs_diff_per_window": 0.0026679635047912598,
+  "phase4_gpu": "RTX 4090",
+  "phase6_gpu": "A40",
+  "pass": true
+ },
+ "sets": {
+  "matched": {
+   "n_episodes": 140,
+   "d_duration_threshold_m": 0.16657571812006122,
+   "score": {
+    "n_body": 60,
+    "n_world": 60,
+    "primary_auroc_median_alpha": 0.5188888888888888,
+    "primary_ci95": [
+     0.415,
+     0.6220833333333333
+    ],
+    "pass": false,
+    "secondary_logreg_loo_auroc": 0.24138888888888888,
+    "secondary_ci95": [
+     0.16333333333333333,
+     0.32861111111111113
+    ]
+   },
+   "per_condition": {
+    "none": {
+     "n": 20,
+     "med_alpha": {
+      "median": 0.55,
+      "mean": 0.5325,
+      "ci95_mean": [
+       0.3649375,
+       0.7074999999999999
+      ]
+     },
+     "frac_low": {
+      "median": 0.8,
+      "mean": 0.72,
+      "ci95_mean": [
+       0.62,
+       0.8100000000000002
+      ]
+     },
+     "peak_d": {
+      "median": 0.14396524975863717,
+      "mean": 0.15098699361123114,
+      "ci95_mean": [
+       0.1311765874792748,
+       0.17061444637793255
+      ]
+     },
+     "dur_d": {
+      "median": 0.0,
+      "mean": 0.25,
+      "ci95_mean": [
+       0.1,
+       0.45
+      ]
+     },
+     "align": {
+      "median": -0.6252100682834884,
+      "mean": -0.5621935171243642,
+      "ci95_mean": [
+       -0.6543516135812345,
+       -0.46551142778930776
+      ]
+     },
+     "errC_minus_M": {
+      "median": -0.000896105170249939,
+      "mean": -0.00021248534321784978,
+      "ci95_mean": [
+       -0.001225965056568384,
+       0.0008289435431361189
+      ]
+     }
+    },
+    "weak_motor": {
+     "n": 20,
+     "med_alpha": {
+      "median": 0.625,
+      "mean": 0.63,
+      "ci95_mean": [
+       0.4225,
+       0.8375
+      ]
+     },
+     "frac_low": {
+      "median": 0.6,
+      "mean": 0.6100000000000001,
+      "ci95_mean": [
+       0.49000000000000005,
+       0.7300000000000001
+      ]
+     },
+     "peak_d": {
+      "median": 0.15233584346458973,
+      "mean": 0.16340514931095462,
+      "ci95_mean": [
+       0.14471689712241936,
+       0.18285594499327576
+      ]
+     },
+     "dur_d": {
+      "median": 0.0,
+      "mean": 0.5,
+      "ci95_mean": [
+       0.15,
+       0.9
+      ]
+     },
+     "align": {
+      "median": -0.5482208448337338,
+      "mean": -0.47742346711924083,
+      "ci95_mean": [
+       -0.5810193826298886,
+       -0.3687134600184613
+      ]
+     },
+     "errC_minus_M": {
+      "median": -0.0011543989181518554,
+      "mean": -0.0009004844725131989,
+      "ci95_mean": [
+       -0.0017752370163798333,
+       5.372539162635767e-06
+      ]
+     }
+    },
+    "heavy_link": {
+     "n": 20,
+     "med_alpha": {
+      "median": 0.4,
+      "mean": 0.425,
+      "ci95_mean": [
+       0.26749999999999996,
+       0.5900624999999992
+      ]
+     },
+     "frac_low": {
+      "median": 0.6,
+      "mean": 0.67,
+      "ci95_mean": [
+       0.5699999999999998,
+       0.77
+      ]
+     },
+     "peak_d": {
+      "median": 0.14257004679208596,
+      "mean": 0.15478860525134655,
+      "ci95_mean": [
+       0.13468044688585507,
+       0.17487139323936837
+      ]
+     },
+     "dur_d": {
+      "median": 0.0,
+      "mean": 0.55,
+      "ci95_mean": [
+       0.25,
+       0.9
+      ]
+     },
+     "align": {
+      "median": -0.5392458898940211,
+      "mean": -0.48905866532362346,
+      "ci95_mean": [
+       -0.583092423337213,
+       -0.3941933743101839
+      ]
+     },
+     "errC_minus_M": {
+      "median": -0.0013041794300079346,
+      "mean": -0.00073084756731987,
+      "ci95_mean": [
+       -0.0018714058101177219,
+       0.000505196627229452
+      ]
+     }
+    },
+    "damped_joint": {
+     "n": 20,
+     "med_alpha": {
+      "median": 0.6499999999999999,
+      "mean": 0.6100000000000001,
+      "ci95_mean": [
+       0.45999999999999996,
+       0.7550624999999992
+      ]
+     },
+     "frac_low": {
+      "median": 0.6,
+      "mean": 0.6200000000000001,
+      "ci95_mean": [
+       0.5,
+       0.7300000000000002
+      ]
+     },
+     "peak_d": {
+      "median": 0.1590458196290508,
+      "mean": 0.16167363698254028,
+      "ci95_mean": [
+       0.14409962408655788,
+       0.17926517998842723
+      ]
+     },
+     "dur_d": {
+      "median": 0.0,
+      "mean": 0.45,
+      "ci95_mean": [
+       0.2,
+       0.7
+      ]
+     },
+     "align": {
+      "median": -0.5511150876778322,
+      "mean": -0.5142114700648779,
+      "ci95_mean": [
+       -0.6138255003107425,
+       -0.40235328473373494
+      ]
+     },
+     "errC_minus_M": {
+      "median": -0.0007513821125030517,
+      "mean": -0.0008899006247520446,
+      "ci95_mean": [
+       -0.0018839969262480743,
+       0.00015107199549674997
+      ]
+     }
+    },
+    "shove": {
+     "n": 20,
+     "med_alpha": {
+      "median": 0.55,
+      "mean": 0.5275000000000001,
+      "ci95_mean": [
+       0.35250000000000004,
+       0.7075
+      ]
+     },
+     "frac_low": {
+      "median": 0.6,
+      "mean": 0.66,
+      "ci95_mean": [
+       0.55,
+       0.76
+      ]
+     },
+     "peak_d": {
+      "median": 0.15354610765496063,
+      "mean": 0.15568788365950134,
+      "ci95_mean": [
+       0.13954249392216297,
+       0.17197389771289848
+      ]
+     },
+     "dur_d": {
+      "median": 0.0,
+      "mean": 0.3,
+      "ci95_mean": [
+       0.1,
+       0.5
+      ]
+     },
+     "align": {
+      "median": -0.5363312426299571,
+      "mean": -0.5355687170119829,
+      "ci95_mean": [
+       -0.6200507904501008,
+       -0.4503473196387478
+      ]
+     },
+     "errC_minus_M": {
+      "median": 0.00040212273597717285,
+      "mean": 0.00025805130600929264,
+      "ci95_mean": [
+       -0.0006834102980792523,
+       0.0012245815470814706
+      ]
+     }
+    },
+    "push": {
+     "n": 20,
+     "med_alpha": {
+      "median": 0.625,
+      "mean": 0.6549999999999999,
+      "ci95_mean": [
+       0.465,
+       0.8450000000000001
+      ]
+     },
+     "frac_low": {
+      "median": 0.6,
+      "mean": 0.5800000000000001,
+      "ci95_mean": [
+       0.4600000000000001,
+       0.6902499999999965
+      ]
+     },
+     "peak_d": {
+      "median": 0.18011151731910632,
+      "mean": 0.18236733839591926,
+      "ci95_mean": [
+       0.16052101815171005,
+       0.2044139986720685
+      ]
+     },
+     "dur_d": {
+      "median": 1.0,
+      "mean": 1.15,
+      "ci95_mean": [
+       0.65,
+       1.7
+      ]
+     },
+     "align": {
+      "median": -0.49237516297815453,
+      "mean": -0.4701766802484597,
+      "ci95_mean": [
+       -0.5772560358880401,
+       -0.3535966111954759
+      ]
+     },
+     "errC_minus_M": {
+      "median": -0.0003886997699737549,
+      "mean": 0.0001262815296649933,
+      "ci95_mean": [
+       -0.0010383702740073206,
+       0.00145427680760622
+      ]
+     }
+    },
+    "payload": {
+     "n": 20,
+     "med_alpha": {
+      "median": 0.525,
+      "mean": 0.5575,
+      "ci95_mean": [
+       0.4149999999999999,
+       0.705
+      ]
+     },
+     "frac_low": {
+      "median": 0.6,
+      "mean": 0.6399999999999999,
+      "ci95_mean": [
+       0.53,
+       0.75
+      ]
+     },
+     "peak_d": {
+      "median": 0.1539979351179161,
+      "mean": 0.14919621644863537,
+      "ci95_mean": [
+       0.13100283338200952,
+       0.16802135746300986
+      ]
+     },
+     "dur_d": {
+      "median": 0.0,
+      "mean": 0.3,
+      "ci95_mean": [
+       0.1,
+       0.5
+      ]
+     },
+     "align": {
+      "median": -0.5117478256298194,
+      "mean": -0.52029593402363,
+      "ci95_mean": [
+       -0.6176462563571601,
+       -0.41919543067516396
+      ]
+     },
+     "errC_minus_M": {
+      "median": -0.0006326615810394287,
+      "mean": -0.0005504132807254791,
+      "ci95_mean": [
+       -0.0016207049973309042,
+       0.0005001993849873538
+      ]
+     }
+    }
+   },
+   "episodes": {
+    "ep00_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 0,
+     "med_alpha": 0.8,
+     "frac_low": 0.4,
+     "peak_d": 0.08179658347331112,
+     "dur_d": 0,
+     "align": -0.5423984792508029,
+     "errC_minus_M": -0.0011832296848297119,
+     "n_post": 5
+    },
+    "ep00_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 0,
+     "med_alpha": 0.9,
+     "frac_low": 0.4,
+     "peak_d": 0.07621570773209625,
+     "dur_d": 0,
+     "align": -0.48958626701942487,
+     "errC_minus_M": -0.002156168222427368,
+     "n_post": 5
+    },
+    "ep00_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 0,
+     "med_alpha": 0.55,
+     "frac_low": 0.6,
+     "peak_d": 0.08267061775261397,
+     "dur_d": 0,
+     "align": -0.52902262480035,
+     "errC_minus_M": -0.0009318888187408447,
+     "n_post": 5
+    },
+    "ep00_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 0,
+     "med_alpha": 0.7,
+     "frac_low": 0.6,
+     "peak_d": 0.0800384421867085,
+     "dur_d": 0,
+     "align": -0.45860008504559835,
+     "errC_minus_M": -0.0029830098152160644,
+     "n_post": 5
+    },
+    "ep00_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 0,
+     "med_alpha": 0.55,
+     "frac_low": 0.6,
+     "peak_d": 0.08191044269360133,
+     "dur_d": 0,
+     "align": -0.5362147646358131,
+     "errC_minus_M": 0.0006040871143341064,
+     "n_post": 5
+    },
+    "ep00_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 0,
+     "med_alpha": 0.6,
+     "frac_low": 0.6,
+     "peak_d": 0.08975024009900151,
+     "dur_d": 0,
+     "align": -0.5164553155710012,
+     "errC_minus_M": 0.001272130012512207,
+     "n_post": 5
+    },
+    "ep00_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 0,
+     "med_alpha": 0.55,
+     "frac_low": 0.6,
+     "peak_d": 0.09328515342742352,
+     "dur_d": 0,
+     "align": -0.4727868902646993,
+     "errC_minus_M": -0.0007956922054290771,
+     "n_post": 5
+    },
+    "ep01_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 1,
+     "med_alpha": 0.0,
+     "frac_low": 0.8,
+     "peak_d": 0.16628964806229204,
+     "dur_d": 0,
+     "align": -0.7066321689555706,
+     "errC_minus_M": 0.002382916212081909,
+     "n_post": 5
+    },
+    "ep01_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 1,
+     "med_alpha": 0.0,
+     "frac_low": 0.8,
+     "peak_d": 0.17670887566678858,
+     "dur_d": 2,
+     "align": -0.5924661741104394,
+     "errC_minus_M": 0.000544130802154541,
+     "n_post": 5
+    },
+    "ep01_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 1,
+     "med_alpha": 0.05,
+     "frac_low": 0.6,
+     "peak_d": 0.2136562192243346,
+     "dur_d": 1,
+     "align": -0.18955215353077048,
+     "errC_minus_M": 0.004297006130218506,
+     "n_post": 5
+    },
+    "ep01_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 1,
+     "med_alpha": 0.0,
+     "frac_low": 0.8,
+     "peak_d": 0.1843025839477129,
+     "dur_d": 1,
+     "align": -0.689476969317297,
+     "errC_minus_M": 0.0022679626941680907,
+     "n_post": 5
+    },
+    "ep01_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 1,
+     "med_alpha": 0.0,
+     "frac_low": 1.0,
+     "peak_d": 0.17024609281586994,
+     "dur_d": 1,
+     "align": -0.8206127184972457,
+     "errC_minus_M": -0.0034124433994293215,
+     "n_post": 5
+    },
+    "ep01_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 1,
+     "med_alpha": 0.95,
+     "frac_low": 0.4,
+     "peak_d": 0.19149864757239882,
+     "dur_d": 1,
+     "align": -0.4682950103853079,
+     "errC_minus_M": 0.007836532592773438,
+     "n_post": 5
+    },
+    "ep01_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 1,
+     "med_alpha": 0.5,
+     "frac_low": 0.6,
+     "peak_d": 0.1681474075501547,
+     "dur_d": 1,
+     "align": -0.43781006184634774,
+     "errC_minus_M": 0.0018497645854949952,
+     "n_post": 5
+    },
+    "ep02_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 2,
+     "med_alpha": 0.45,
+     "frac_low": 1.0,
+     "peak_d": 0.13625906347120895,
+     "dur_d": 0,
+     "align": -0.6304632655341887,
+     "errC_minus_M": -0.0019213497638702393,
+     "n_post": 5
+    },
+    "ep02_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 2,
+     "med_alpha": 0.55,
+     "frac_low": 0.6,
+     "peak_d": 0.1327455589791912,
+     "dur_d": 0,
+     "align": -0.585659895226683,
+     "errC_minus_M": -0.0036344468593597413,
+     "n_post": 5
+    },
+    "ep02_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 2,
+     "med_alpha": 0.4,
+     "frac_low": 1.0,
+     "peak_d": 0.15123683143532934,
+     "dur_d": 0,
+     "align": -0.6216658290505107,
+     "errC_minus_M": -0.003353399038314819,
+     "n_post": 5
+    },
+    "ep02_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 2,
+     "med_alpha": 0.7,
+     "frac_low": 0.8,
+     "peak_d": 0.15762471393564878,
+     "dur_d": 0,
+     "align": -0.5212690076462995,
+     "errC_minus_M": 0.0025591909885406493,
+     "n_post": 5
+    },
+    "ep02_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 2,
+     "med_alpha": 0.35,
+     "frac_low": 0.8,
+     "peak_d": 0.13800191160957875,
+     "dur_d": 0,
+     "align": -0.4594945265865495,
+     "errC_minus_M": 0.004890471696853638,
+     "n_post": 5
+    },
+    "ep02_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 2,
+     "med_alpha": 0.3,
+     "frac_low": 1.0,
+     "peak_d": 0.11710539550601755,
+     "dur_d": 0,
+     "align": -0.5357177758847309,
+     "errC_minus_M": -0.004055017232894897,
+     "n_post": 5
+    },
+    "ep02_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 2,
+     "med_alpha": 0.1,
+     "frac_low": 1.0,
+     "peak_d": 0.11885501414707833,
+     "dur_d": 0,
+     "align": -0.6745125864197157,
+     "errC_minus_M": -0.002181518077850342,
+     "n_post": 5
+    },
+    "ep03_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 3,
+     "med_alpha": 0.75,
+     "frac_low": 0.6,
+     "peak_d": 0.17201104921767607,
+     "dur_d": 1,
+     "align": -0.6338809404377441,
+     "errC_minus_M": -0.0013738930225372314,
+     "n_post": 5
+    },
+    "ep03_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 3,
+     "med_alpha": 0.85,
+     "frac_low": 0.4,
+     "peak_d": 0.16519374003850848,
+     "dur_d": 0,
+     "align": -0.597635864260851,
+     "errC_minus_M": -0.0012757956981658935,
+     "n_post": 5
+    },
+    "ep03_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 3,
+     "med_alpha": 0.6,
+     "frac_low": 0.6,
+     "peak_d": 0.192638545160002,
+     "dur_d": 1,
+     "align": -0.2775250801474687,
+     "errC_minus_M": -0.004820674657821655,
+     "n_post": 5
+    },
+    "ep03_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 3,
+     "med_alpha": 0.8,
+     "frac_low": 0.4,
+     "peak_d": 0.16827711644998897,
+     "dur_d": 1,
+     "align": -0.532503082325019,
+     "errC_minus_M": -0.004024136066436768,
+     "n_post": 5
+    },
+    "ep03_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 3,
+     "med_alpha": 0.95,
+     "frac_low": 0.4,
+     "peak_d": 0.16725543996573566,
+     "dur_d": 1,
+     "align": -0.24917283979123397,
+     "errC_minus_M": 0.0008804023265838623,
+     "n_post": 5
+    },
+    "ep03_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 3,
+     "med_alpha": 0.65,
+     "frac_low": 0.6,
+     "peak_d": 0.15057484772485802,
+     "dur_d": 0,
+     "align": -0.621191835602655,
+     "errC_minus_M": -0.000995635986328125,
+     "n_post": 5
+    },
+    "ep03_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 3,
+     "med_alpha": 0.85,
+     "frac_low": 0.4,
+     "peak_d": 0.1618229610969483,
+     "dur_d": 0,
+     "align": -0.753510649058585,
+     "errC_minus_M": -0.0018837034702301025,
+     "n_post": 5
+    },
+    "ep04_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 4,
+     "med_alpha": 0.6,
+     "frac_low": 0.8,
+     "peak_d": 0.22883058144316132,
+     "dur_d": 1,
+     "align": -0.6377822220812078,
+     "errC_minus_M": -0.0025692641735076903,
+     "n_post": 5
+    },
+    "ep04_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 4,
+     "med_alpha": 1.25,
+     "frac_low": 0.2,
+     "peak_d": 0.21317871660993426,
+     "dur_d": 1,
+     "align": -0.08747689808376605,
+     "errC_minus_M": -0.0011906981468200683,
+     "n_post": 5
+    },
+    "ep04_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 4,
+     "med_alpha": 0.65,
+     "frac_low": 0.6,
+     "peak_d": 0.19440160049653776,
+     "dur_d": 1,
+     "align": -0.66410497210051,
+     "errC_minus_M": -0.002850174903869629,
+     "n_post": 5
+    },
+    "ep04_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 4,
+     "med_alpha": 0.85,
+     "frac_low": 0.4,
+     "peak_d": 0.16988767007517888,
+     "dur_d": 1,
+     "align": -0.5697270930306455,
+     "errC_minus_M": -0.004951387643814087,
+     "n_post": 5
+    },
+    "ep04_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 4,
+     "med_alpha": 0.55,
+     "frac_low": 0.6,
+     "peak_d": 0.21538335317376062,
+     "dur_d": 1,
+     "align": -0.4788171496130119,
+     "errC_minus_M": -0.0034264147281646727,
+     "n_post": 5
+    },
+    "ep04_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 4,
+     "med_alpha": 0.5,
+     "frac_low": 0.8,
+     "peak_d": 0.175731488316516,
+     "dur_d": 1,
+     "align": -0.6836640148646996,
+     "errC_minus_M": -0.003451693058013916,
+     "n_post": 5
+    },
+    "ep04_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 4,
+     "med_alpha": 1.0,
+     "frac_low": 0.4,
+     "peak_d": 0.18959382181438147,
+     "dur_d": 1,
+     "align": -0.6619460416982512,
+     "errC_minus_M": -0.002949005365371704,
+     "n_post": 5
+    },
+    "ep05_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 5,
+     "med_alpha": 0.05,
+     "frac_low": 0.8,
+     "peak_d": 0.20057270214593245,
+     "dur_d": 1,
+     "align": -0.529962017907593,
+     "errC_minus_M": 0.004090958833694458,
+     "n_post": 5
+    },
+    "ep05_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 5,
+     "med_alpha": 1.4,
+     "frac_low": 0.4,
+     "peak_d": 0.25939598617168014,
+     "dur_d": 3,
+     "align": -0.12169068209565097,
+     "errC_minus_M": 3.014206886291504e-05,
+     "n_post": 5
+    },
+    "ep05_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 5,
+     "med_alpha": 0.05,
+     "frac_low": 0.8,
+     "peak_d": 0.2057425837908744,
+     "dur_d": 1,
+     "align": -0.5494691549876923,
+     "errC_minus_M": 0.0033828318119049072,
+     "n_post": 5
+    },
+    "ep05_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 5,
+     "med_alpha": 0.9,
+     "frac_low": 0.4,
+     "peak_d": 0.20333178569854357,
+     "dur_d": 1,
+     "align": -0.42891944492769635,
+     "errC_minus_M": -0.0006452322006225586,
+     "n_post": 5
+    },
+    "ep05_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 5,
+     "med_alpha": 0.0,
+     "frac_low": 0.8,
+     "peak_d": 0.2062642754641199,
+     "dur_d": 1,
+     "align": -0.5364477206241012,
+     "errC_minus_M": 0.004210209846496582,
+     "n_post": 5
+    },
+    "ep05_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 5,
+     "med_alpha": 0.15,
+     "frac_low": 0.8,
+     "peak_d": 0.19167505741390492,
+     "dur_d": 1,
+     "align": -0.6256277648454607,
+     "errC_minus_M": 0.0008001983165740967,
+     "n_post": 5
+    },
+    "ep05_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 5,
+     "med_alpha": 0.05,
+     "frac_low": 0.8,
+     "peak_d": 0.20421058320130644,
+     "dur_d": 1,
+     "align": -0.5507087609949395,
+     "errC_minus_M": 0.0038536131381988526,
+     "n_post": 5
+    },
+    "ep06_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 6,
+     "med_alpha": 0.6,
+     "frac_low": 0.8,
+     "peak_d": 0.15840065986854024,
+     "dur_d": 0,
+     "align": -0.69569633997449,
+     "errC_minus_M": -0.0012387454509735108,
+     "n_post": 5
+    },
+    "ep06_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 6,
+     "med_alpha": 0.6,
+     "frac_low": 0.8,
+     "peak_d": 0.1581888368002895,
+     "dur_d": 0,
+     "align": -0.7032241373232109,
+     "errC_minus_M": -0.0016465306282043457,
+     "n_post": 5
+    },
+    "ep06_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 6,
+     "med_alpha": 0.4,
+     "frac_low": 0.8,
+     "peak_d": 0.12559142817625107,
+     "dur_d": 0,
+     "align": -0.6849879267319697,
+     "errC_minus_M": -0.001539766788482666,
+     "n_post": 5
+    },
+    "ep06_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 6,
+     "med_alpha": 0.35,
+     "frac_low": 0.8,
+     "peak_d": 0.13112160089991234,
+     "dur_d": 0,
+     "align": -0.7614866200996032,
+     "errC_minus_M": -0.0015351355075836181,
+     "n_post": 5
+    },
+    "ep06_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 6,
+     "med_alpha": 0.5,
+     "frac_low": 0.6,
+     "peak_d": 0.1572122511713723,
+     "dur_d": 0,
+     "align": -0.7571257395439371,
+     "errC_minus_M": -0.00021705031394958496,
+     "n_post": 5
+    },
+    "ep06_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 6,
+     "med_alpha": 0.5,
+     "frac_low": 0.8,
+     "peak_d": 0.14770344955931453,
+     "dur_d": 0,
+     "align": -0.745261707526487,
+     "errC_minus_M": -0.0016628146171569825,
+     "n_post": 5
+    },
+    "ep06_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 6,
+     "med_alpha": 0.4,
+     "frac_low": 0.6,
+     "peak_d": 0.17167768183762536,
+     "dur_d": 1,
+     "align": -0.7575537541424671,
+     "errC_minus_M": -0.001581895351409912,
+     "n_post": 5
+    },
+    "ep07_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 7,
+     "med_alpha": 0.7,
+     "frac_low": 0.8,
+     "peak_d": 0.13347926158576198,
+     "dur_d": 0,
+     "align": -0.5157883186080462,
+     "errC_minus_M": -0.0014067351818084716,
+     "n_post": 5
+    },
+    "ep07_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 7,
+     "med_alpha": 0.75,
+     "frac_low": 0.6,
+     "peak_d": 0.15166083668034563,
+     "dur_d": 0,
+     "align": -0.5539997870695575,
+     "errC_minus_M": -0.0013235032558441163,
+     "n_post": 5
+    },
+    "ep07_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 7,
+     "med_alpha": 0.8,
+     "frac_low": 0.4,
+     "peak_d": 0.13390326214884257,
+     "dur_d": 0,
+     "align": -0.209376395196252,
+     "errC_minus_M": -0.0012802660465240478,
+     "n_post": 5
+    },
+    "ep07_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 7,
+     "med_alpha": 0.6,
+     "frac_low": 0.6,
+     "peak_d": 0.1905124601679463,
+     "dur_d": 1,
+     "align": -0.6147046985604167,
+     "errC_minus_M": -0.0015089094638824462,
+     "n_post": 5
+    },
+    "ep07_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 7,
+     "med_alpha": 0.65,
+     "frac_low": 0.6,
+     "peak_d": 0.15092588978218285,
+     "dur_d": 0,
+     "align": -0.5677389444949755,
+     "errC_minus_M": 0.0012070715427398681,
+     "n_post": 5
+    },
+    "ep07_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 7,
+     "med_alpha": 1.05,
+     "frac_low": 0.2,
+     "peak_d": 0.17325352660546314,
+     "dur_d": 1,
+     "align": -0.1885017664624626,
+     "errC_minus_M": 0.0015328407287597656,
+     "n_post": 5
+    },
+    "ep07_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 7,
+     "med_alpha": 0.65,
+     "frac_low": 0.8,
+     "peak_d": 0.15746670154655726,
+     "dur_d": 0,
+     "align": -0.3648146224823372,
+     "errC_minus_M": -0.005447524785995484,
+     "n_post": 5
+    },
+    "ep08_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 8,
+     "med_alpha": 0.3,
+     "frac_low": 1.0,
+     "peak_d": 0.1334661919051368,
+     "dur_d": 0,
+     "align": -0.7844556485186078,
+     "errC_minus_M": -0.0008915722370147705,
+     "n_post": 5
+    },
+    "ep08_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 8,
+     "med_alpha": 0.05,
+     "frac_low": 0.8,
+     "peak_d": 0.14851427637731074,
+     "dur_d": 0,
+     "align": -0.8165421631358928,
+     "errC_minus_M": -0.002064526081085205,
+     "n_post": 5
+    },
+    "ep08_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 8,
+     "med_alpha": 0.0,
+     "frac_low": 1.0,
+     "peak_d": 0.12444188948183509,
+     "dur_d": 0,
+     "align": -0.8037981699744436,
+     "errC_minus_M": -0.002148592472076416,
+     "n_post": 5
+    },
+    "ep08_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 8,
+     "med_alpha": 0.4,
+     "frac_low": 0.8,
+     "peak_d": 0.16046692532245282,
+     "dur_d": 0,
+     "align": -0.7698602923699424,
+     "errC_minus_M": -0.000821375846862793,
+     "n_post": 5
+    },
+    "ep08_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 8,
+     "med_alpha": 0.25,
+     "frac_low": 1.0,
+     "peak_d": 0.11894351332893408,
+     "dur_d": 0,
+     "align": -0.7339108222783641,
+     "errC_minus_M": -0.0006175994873046875,
+     "n_post": 5
+    },
+    "ep08_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 8,
+     "med_alpha": 0.65,
+     "frac_low": 0.6,
+     "peak_d": 0.22482940213700897,
+     "dur_d": 2,
+     "align": -0.40486133297089777,
+     "errC_minus_M": 0.0010920703411102296,
+     "n_post": 5
+    },
+    "ep08_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 8,
+     "med_alpha": 0.2,
+     "frac_low": 0.8,
+     "peak_d": 0.11792083340392576,
+     "dur_d": 0,
+     "align": -0.7572132629758126,
+     "errC_minus_M": -0.00038506388664245607,
+     "n_post": 5
+    },
+    "ep09_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 9,
+     "med_alpha": 0.95,
+     "frac_low": 0.4,
+     "peak_d": 0.16364970662184297,
+     "dur_d": 0,
+     "align": -0.2896476174179771,
+     "errC_minus_M": -0.0009579122066497803,
+     "n_post": 5
+    },
+    "ep09_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 9,
+     "med_alpha": 1.0,
+     "frac_low": 0.4,
+     "peak_d": 0.16060790691855936,
+     "dur_d": 0,
+     "align": -0.194892884828182,
+     "errC_minus_M": -0.001013284921646118,
+     "n_post": 5
+    },
+    "ep09_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 9,
+     "med_alpha": 1.1,
+     "frac_low": 0.2,
+     "peak_d": 0.1565781844780647,
+     "dur_d": 0,
+     "align": -0.24325651236873216,
+     "errC_minus_M": -0.0005498528480529785,
+     "n_post": 5
+    },
+    "ep09_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 9,
+     "med_alpha": 0.8,
+     "frac_low": 0.2,
+     "peak_d": 0.146647341409628,
+     "dur_d": 0,
+     "align": -0.21767356313265265,
+     "errC_minus_M": -0.00040877461433410647,
+     "n_post": 5
+    },
+    "ep09_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 9,
+     "med_alpha": 1.35,
+     "frac_low": 0.4,
+     "peak_d": 0.15714601667928707,
+     "dur_d": 0,
+     "align": -0.2720584835600309,
+     "errC_minus_M": 0.00020015835762023925,
+     "n_post": 5
+    },
+    "ep09_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 9,
+     "med_alpha": 1.2,
+     "frac_low": 0.4,
+     "peak_d": 0.1356460667149276,
+     "dur_d": 0,
+     "align": -0.21152506018319395,
+     "errC_minus_M": 4.4858455657958986e-05,
+     "n_post": 5
+    },
+    "ep09_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 9,
+     "med_alpha": 1.05,
+     "frac_low": 0.4,
+     "peak_d": 0.1656729153408523,
+     "dur_d": 0,
+     "align": -0.17844419470494785,
+     "errC_minus_M": -0.0005714654922485352,
+     "n_post": 5
+    },
+    "ep10_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 10,
+     "med_alpha": 0.5,
+     "frac_low": 0.8,
+     "peak_d": 0.21159839930500488,
+     "dur_d": 1,
+     "align": -0.7950651442439396,
+     "errC_minus_M": 0.0026620984077453612,
+     "n_post": 5
+    },
+    "ep10_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 10,
+     "med_alpha": 0.0,
+     "frac_low": 1.0,
+     "peak_d": 0.24461233498727022,
+     "dur_d": 2,
+     "align": -0.7024763820772442,
+     "errC_minus_M": -0.0011180996894836425,
+     "n_post": 5
+    },
+    "ep10_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 10,
+     "med_alpha": 0.0,
+     "frac_low": 0.8,
+     "peak_d": 0.23657414675927935,
+     "dur_d": 2,
+     "align": -0.45456819823065253,
+     "errC_minus_M": -0.0026453912258148195,
+     "n_post": 5
+    },
+    "ep10_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 10,
+     "med_alpha": 0.3,
+     "frac_low": 1.0,
+     "peak_d": 0.21088100510272914,
+     "dur_d": 1,
+     "align": -0.7337563893351475,
+     "errC_minus_M": -0.0006537020206451416,
+     "n_post": 5
+    },
+    "ep10_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 10,
+     "med_alpha": 0.7,
+     "frac_low": 0.6,
+     "peak_d": 0.21762890530926796,
+     "dur_d": 1,
+     "align": -0.6017028832601555,
+     "errC_minus_M": 0.002126896381378174,
+     "n_post": 5
+    },
+    "ep10_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 10,
+     "med_alpha": 0.0,
+     "frac_low": 0.8,
+     "peak_d": 0.20713294861241555,
+     "dur_d": 3,
+     "align": -0.7810629101389396,
+     "errC_minus_M": -0.0019804179668426515,
+     "n_post": 5
+    },
+    "ep10_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 10,
+     "med_alpha": 0.45,
+     "frac_low": 0.8,
+     "peak_d": 0.22618492928186115,
+     "dur_d": 1,
+     "align": -0.773444830067065,
+     "errC_minus_M": 0.002676844596862793,
+     "n_post": 5
+    },
+    "ep11_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 11,
+     "med_alpha": 0.65,
+     "frac_low": 0.6,
+     "peak_d": 0.14281812398476115,
+     "dur_d": 0,
+     "align": -0.27581459399570873,
+     "errC_minus_M": 0.0012323856353759766,
+     "n_post": 5
+    },
+    "ep11_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 11,
+     "med_alpha": 1.1,
+     "frac_low": 0.2,
+     "peak_d": 0.18991993201961568,
+     "dur_d": 1,
+     "align": -0.21358247619162643,
+     "errC_minus_M": 0.0009833574295043945,
+     "n_post": 5
+    },
+    "ep11_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 11,
+     "med_alpha": 0.0,
+     "frac_low": 0.6,
+     "peak_d": 0.2298671632480478,
+     "dur_d": 2,
+     "align": -0.37803796637854836,
+     "errC_minus_M": -0.0006815552711486817,
+     "n_post": 5
+    },
+    "ep11_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 11,
+     "med_alpha": 1.15,
+     "frac_low": 0.4,
+     "peak_d": 0.22574812695153773,
+     "dur_d": 1,
+     "align": -0.1541739366961049,
+     "errC_minus_M": -0.0010662436485290526,
+     "n_post": 5
+    },
+    "ep11_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 11,
+     "med_alpha": 0.65,
+     "frac_low": 0.6,
+     "peak_d": 0.15541674791317903,
+     "dur_d": 0,
+     "align": -0.3763893743977645,
+     "errC_minus_M": 0.0011262953281402587,
+     "n_post": 5
+    },
+    "ep11_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 11,
+     "med_alpha": 0.6,
+     "frac_low": 0.6,
+     "peak_d": 0.2463628814645614,
+     "dur_d": 3,
+     "align": -0.5291138339070377,
+     "errC_minus_M": -0.0016626238822937012,
+     "n_post": 5
+    },
+    "ep11_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 11,
+     "med_alpha": 0.7,
+     "frac_low": 0.6,
+     "peak_d": 0.14090705198554604,
+     "dur_d": 0,
+     "align": -0.36116457134529484,
+     "errC_minus_M": 0.0011283457279205322,
+     "n_post": 5
+    },
+    "ep12_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 12,
+     "med_alpha": 0.05,
+     "frac_low": 1.0,
+     "peak_d": 0.13294211668355793,
+     "dur_d": 0,
+     "align": -0.619956871032788,
+     "errC_minus_M": -0.002696424722671509,
+     "n_post": 5
+    },
+    "ep12_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 12,
+     "med_alpha": 0.05,
+     "frac_low": 1.0,
+     "peak_d": 0.14033450094751812,
+     "dur_d": 0,
+     "align": -0.5174223681672621,
+     "errC_minus_M": -0.002860456705093384,
+     "n_post": 5
+    },
+    "ep12_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 12,
+     "med_alpha": 0.15,
+     "frac_low": 1.0,
+     "peak_d": 0.12385283938793444,
+     "dur_d": 0,
+     "align": -0.604008294816573,
+     "errC_minus_M": -0.0030236005783081054,
+     "n_post": 5
+    },
+    "ep12_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 12,
+     "med_alpha": 0.0,
+     "frac_low": 1.0,
+     "peak_d": 0.15447999776275012,
+     "dur_d": 0,
+     "align": -0.48656554966502386,
+     "errC_minus_M": -0.0042506992816925045,
+     "n_post": 5
+    },
+    "ep12_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 12,
+     "med_alpha": 0.1,
+     "frac_low": 0.8,
+     "peak_d": 0.13882069581659434,
+     "dur_d": 0,
+     "align": -0.5315651498964307,
+     "errC_minus_M": 0.0007963478565216064,
+     "n_post": 5
+    },
+    "ep12_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 12,
+     "med_alpha": 0.05,
+     "frac_low": 0.8,
+     "peak_d": 0.1476799137493143,
+     "dur_d": 0,
+     "align": -0.45922648068227484,
+     "errC_minus_M": -0.0007376968860626221,
+     "n_post": 5
+    },
+    "ep12_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 12,
+     "med_alpha": 0.3,
+     "frac_low": 1.0,
+     "peak_d": 0.11057374820788023,
+     "dur_d": 0,
+     "align": -0.629473823286906,
+     "errC_minus_M": -0.0019712865352630613,
+     "n_post": 5
+    },
+    "ep13_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 13,
+     "med_alpha": 0.0,
+     "frac_low": 0.8,
+     "peak_d": 0.24207990388199277,
+     "dur_d": 1,
+     "align": -0.8377387544500966,
+     "errC_minus_M": 0.0017951130867004395,
+     "n_post": 5
+    },
+    "ep13_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 13,
+     "med_alpha": 0.5,
+     "frac_low": 0.6,
+     "peak_d": 0.2297933579780902,
+     "dur_d": 1,
+     "align": -0.5424419025979101,
+     "errC_minus_M": 0.0008013248443603516,
+     "n_post": 5
+    },
+    "ep13_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 13,
+     "med_alpha": 0.65,
+     "frac_low": 0.8,
+     "peak_d": 0.18856347900609036,
+     "dur_d": 2,
+     "align": -0.6562442796654371,
+     "errC_minus_M": 0.0013447701930999756,
+     "n_post": 5
+    },
+    "ep13_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 13,
+     "med_alpha": 0.6,
+     "frac_low": 0.6,
+     "peak_d": 0.2392174159824788,
+     "dur_d": 2,
+     "align": -0.6351322099713562,
+     "errC_minus_M": 0.0014452457427978516,
+     "n_post": 5
+    },
+    "ep13_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 13,
+     "med_alpha": 0.0,
+     "frac_low": 0.8,
+     "peak_d": 0.226518206652283,
+     "dur_d": 1,
+     "align": -0.7103787617289123,
+     "errC_minus_M": 0.0013626337051391602,
+     "n_post": 5
+    },
+    "ep13_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 13,
+     "med_alpha": 0.0,
+     "frac_low": 0.8,
+     "peak_d": 0.2587368900257848,
+     "dur_d": 1,
+     "align": -0.6817402151557219,
+     "errC_minus_M": 0.003644198179244995,
+     "n_post": 5
+    },
+    "ep13_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 13,
+     "med_alpha": 0.7,
+     "frac_low": 0.6,
+     "peak_d": 0.23180569390475445,
+     "dur_d": 1,
+     "align": -0.4543554372934645,
+     "errC_minus_M": 0.0019754648208618166,
+     "n_post": 5
+    },
+    "ep14_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 14,
+     "med_alpha": 1.25,
+     "frac_low": 0.2,
+     "peak_d": 0.06700313659500588,
+     "dur_d": 0,
+     "align": -0.14420147443065606,
+     "errC_minus_M": -0.005572819709777832,
+     "n_post": 5
+    },
+    "ep14_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 14,
+     "med_alpha": 1.25,
+     "frac_low": 0.2,
+     "peak_d": 0.11157558362238575,
+     "dur_d": 0,
+     "align": -0.1798536314648695,
+     "errC_minus_M": -0.00477476716041565,
+     "n_post": 5
+    },
+    "ep14_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 14,
+     "med_alpha": 1.15,
+     "frac_low": 0.2,
+     "peak_d": 0.10309967798154628,
+     "dur_d": 0,
+     "align": -0.16754626830474037,
+     "errC_minus_M": -0.0047516882419586185,
+     "n_post": 5
+    },
+    "ep14_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 14,
+     "med_alpha": 0.75,
+     "frac_low": 0.6,
+     "peak_d": 0.13201112385493036,
+     "dur_d": 0,
+     "align": -0.25945326783486544,
+     "errC_minus_M": -0.004173511266708374,
+     "n_post": 5
+    },
+    "ep14_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 14,
+     "med_alpha": 1.3,
+     "frac_low": 0.0,
+     "peak_d": 0.12561402318121742,
+     "dur_d": 0,
+     "align": -0.22183780154291002,
+     "errC_minus_M": -0.0005380153656005859,
+     "n_post": 5
+    },
+    "ep14_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 14,
+     "med_alpha": 1.05,
+     "frac_low": 0.2,
+     "peak_d": 0.13249783583233873,
+     "dur_d": 0,
+     "align": -0.328553305485635,
+     "errC_minus_M": -0.0030573010444641113,
+     "n_post": 5
+    },
+    "ep14_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 14,
+     "med_alpha": 1.2,
+     "frac_low": 0.2,
+     "peak_d": 0.0735851048797462,
+     "dur_d": 0,
+     "align": -0.13008252188838904,
+     "errC_minus_M": -0.005382579565048218,
+     "n_post": 5
+    },
+    "ep15_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 15,
+     "med_alpha": 1.45,
+     "frac_low": 0.4,
+     "peak_d": 0.13175669341818483,
+     "dur_d": 0,
+     "align": -0.07740269489387899,
+     "errC_minus_M": 0.0005003213882446289,
+     "n_post": 5
+    },
+    "ep15_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 15,
+     "med_alpha": 1.25,
+     "frac_low": 0.4,
+     "peak_d": 0.13263234646234814,
+     "dur_d": 0,
+     "align": -0.06401296773977763,
+     "errC_minus_M": 0.0006310224533081054,
+     "n_post": 5
+    },
+    "ep15_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 15,
+     "med_alpha": 0.8,
+     "frac_low": 0.4,
+     "peak_d": 0.12515690212715133,
+     "dur_d": 0,
+     "align": -0.18732627266527657,
+     "errC_minus_M": -0.0013280928134918213,
+     "n_post": 5
+    },
+    "ep15_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 15,
+     "med_alpha": 1.3,
+     "frac_low": 0.0,
+     "peak_d": 0.16566200519093646,
+     "dur_d": 0,
+     "align": 0.17179717469533617,
+     "errC_minus_M": -0.000992584228515625,
+     "n_post": 5
+    },
+    "ep15_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 15,
+     "med_alpha": 0.75,
+     "frac_low": 0.6,
+     "peak_d": 0.12467020019708647,
+     "dur_d": 0,
+     "align": -0.26174083692945427,
+     "errC_minus_M": -0.0011316597461700439,
+     "n_post": 5
+    },
+    "ep15_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 15,
+     "med_alpha": 1.2,
+     "frac_low": 0.4,
+     "peak_d": 0.2592518340070289,
+     "dur_d": 3,
+     "align": -0.13816632020200295,
+     "errC_minus_M": 0.0006115913391113281,
+     "n_post": 5
+    },
+    "ep15_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 15,
+     "med_alpha": 0.85,
+     "frac_low": 0.2,
+     "peak_d": 0.13012267933638627,
+     "dur_d": 0,
+     "align": -0.1279295418747094,
+     "errC_minus_M": -0.0004428386688232422,
+     "n_post": 5
+    },
+    "ep16_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 16,
+     "med_alpha": 0.5,
+     "frac_low": 0.8,
+     "peak_d": 0.16411384744084165,
+     "dur_d": 0,
+     "align": -0.567528618694111,
+     "errC_minus_M": -9.009242057800293e-05,
+     "n_post": 5
+    },
+    "ep16_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 16,
+     "med_alpha": 0.45,
+     "frac_low": 0.8,
+     "peak_d": 0.1530108502488338,
+     "dur_d": 0,
+     "align": -0.5743783306751646,
+     "errC_minus_M": 0.0003889024257659912,
+     "n_post": 5
+    },
+    "ep16_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 16,
+     "med_alpha": 0.1,
+     "frac_low": 0.6,
+     "peak_d": 0.17440459414974185,
+     "dur_d": 1,
+     "align": -0.7110945861586345,
+     "errC_minus_M": 0.005123820900917053,
+     "n_post": 5
+    },
+    "ep16_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 16,
+     "med_alpha": 0.55,
+     "frac_low": 0.8,
+     "peak_d": 0.1565491693574638,
+     "dur_d": 0,
+     "align": -0.6117964869397515,
+     "errC_minus_M": -0.00022199153900146485,
+     "n_post": 5
+    },
+    "ep16_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 16,
+     "med_alpha": 0.65,
+     "frac_low": 0.8,
+     "peak_d": 0.15811306229121078,
+     "dur_d": 0,
+     "align": -0.6043818250134011,
+     "errC_minus_M": -0.0031438648700714113,
+     "n_post": 5
+    },
+    "ep16_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 16,
+     "med_alpha": 1.5,
+     "frac_low": 0.0,
+     "peak_d": 0.25747854363334827,
+     "dur_d": 3,
+     "align": 0.23269850476641202,
+     "errC_minus_M": -0.0003284096717834473,
+     "n_post": 5
+    },
+    "ep16_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 16,
+     "med_alpha": 0.35,
+     "frac_low": 0.6,
+     "peak_d": 0.1540115442277667,
+     "dur_d": 0,
+     "align": -0.3299450080649026,
+     "errC_minus_M": -0.0006775379180908204,
+     "n_post": 5
+    },
+    "ep17_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 17,
+     "med_alpha": 0.1,
+     "frac_low": 1.0,
+     "peak_d": 0.12895739359409725,
+     "dur_d": 0,
+     "align": -0.864124705722617,
+     "errC_minus_M": 0.004378387331962585,
+     "n_post": 5
+    },
+    "ep17_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 17,
+     "med_alpha": 0.0,
+     "frac_low": 1.0,
+     "peak_d": 0.14458060888839688,
+     "dur_d": 0,
+     "align": -0.8813679772060189,
+     "errC_minus_M": 0.0037937194108963014,
+     "n_post": 5
+    },
+    "ep17_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 17,
+     "med_alpha": 0.0,
+     "frac_low": 1.0,
+     "peak_d": 0.11786280694083393,
+     "dur_d": 0,
+     "align": -0.8113242637730078,
+     "errC_minus_M": 0.0005137324333190918,
+     "n_post": 5
+    },
+    "ep17_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 17,
+     "med_alpha": 0.3,
+     "frac_low": 1.0,
+     "peak_d": 0.12701327073435123,
+     "dur_d": 0,
+     "align": -0.8521734958486601,
+     "errC_minus_M": 0.0046358764171600345,
+     "n_post": 5
+    },
+    "ep17_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 17,
+     "med_alpha": 0.05,
+     "frac_low": 1.0,
+     "peak_d": 0.1415182267763068,
+     "dur_d": 0,
+     "align": -0.888413909710018,
+     "errC_minus_M": 0.00251564085483551,
+     "n_post": 5
+    },
+    "ep17_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 17,
+     "med_alpha": 0.25,
+     "frac_low": 1.0,
+     "peak_d": 0.18449154632169665,
+     "dur_d": 1,
+     "align": -0.90053441267557,
+     "errC_minus_M": 0.005800554156303405,
+     "n_post": 5
+    },
+    "ep17_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 17,
+     "med_alpha": 0.2,
+     "frac_low": 1.0,
+     "peak_d": 0.1272659424871009,
+     "dur_d": 0,
+     "align": -0.9110371170524015,
+     "errC_minus_M": 0.00319996178150177,
+     "n_post": 5
+    },
+    "ep18_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 18,
+     "med_alpha": 0.2,
+     "frac_low": 0.8,
+     "peak_d": 0.14511237553251322,
+     "dur_d": 0,
+     "align": -0.713908611888461,
+     "errC_minus_M": -0.0009006381034851075,
+     "n_post": 5
+    },
+    "ep18_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 18,
+     "med_alpha": 0.0,
+     "frac_low": 1.0,
+     "peak_d": 0.14865990977158272,
+     "dur_d": 0,
+     "align": -0.7250795459614859,
+     "errC_minus_M": -0.003889298439025879,
+     "n_post": 5
+    },
+    "ep18_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 18,
+     "med_alpha": 0.35,
+     "frac_low": 0.8,
+     "peak_d": 0.1333905943659733,
+     "dur_d": 0,
+     "align": -0.7023925015310131,
+     "errC_minus_M": -0.0015539228916168213,
+     "n_post": 5
+    },
+    "ep18_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 18,
+     "med_alpha": 0.25,
+     "frac_low": 0.8,
+     "peak_d": 0.146254441464347,
+     "dur_d": 0,
+     "align": -0.7347088691965429,
+     "errC_minus_M": -0.0006813883781433105,
+     "n_post": 5
+    },
+    "ep18_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 18,
+     "med_alpha": 0.2,
+     "frac_low": 0.8,
+     "peak_d": 0.15167546739674226,
+     "dur_d": 0,
+     "align": -0.7208171878310023,
+     "errC_minus_M": -0.0007818758487701416,
+     "n_post": 5
+    },
+    "ep18_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 18,
+     "med_alpha": 0.95,
+     "frac_low": 0.4,
+     "peak_d": 0.22420262230367108,
+     "dur_d": 3,
+     "align": -0.398729203497128,
+     "errC_minus_M": -0.0004489898681640625,
+     "n_post": 5
+    },
+    "ep18_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 18,
+     "med_alpha": 0.15,
+     "frac_low": 1.0,
+     "peak_d": 0.1539843260080655,
+     "dur_d": 0,
+     "align": -0.742062589832284,
+     "errC_minus_M": -0.0008343636989593505,
+     "n_post": 5
+    },
+    "ep19_none": {
+     "condition": "none",
+     "group": "none",
+     "base": 19,
+     "med_alpha": 0.75,
+     "frac_low": 0.6,
+     "peak_d": 0.07860243399379906,
+     "dur_d": 0,
+     "align": -0.3814218544487996,
+     "errC_minus_M": -0.0004892110824584961,
+     "n_post": 5
+    },
+    "ep19_weak_motor": {
+     "condition": "weak_motor",
+     "group": "body",
+     "base": 19,
+     "med_alpha": 0.65,
+     "frac_low": 0.6,
+     "peak_d": 0.13057311931834698,
+     "dur_d": 0,
+     "align": -0.40467900714979754,
+     "errC_minus_M": 0.001765286922454834,
+     "n_post": 5
+    },
+    "ep19_heavy_link": {
+     "condition": "heavy_link",
+     "group": "body",
+     "base": 19,
+     "med_alpha": 0.7,
+     "frac_low": 0.6,
+     "peak_d": 0.08213873891564694,
+     "dur_d": 0,
+     "align": -0.3358718560598851,
+     "errC_minus_M": 0.00217975378036499,
+     "n_post": 5
+    },
+    "ep19_damped_joint": {
+     "condition": "damped_joint",
+     "group": "body",
+     "base": 19,
+     "med_alpha": 0.9,
+     "frac_low": 0.4,
+     "peak_d": 0.08344554315556038,
+     "dur_d": 0,
+     "align": -0.4240455140502711,
+     "errC_minus_M": 0.00021179318428039552,
+     "n_post": 5
+    },
+    "ep19_shove": {
+     "condition": "shove",
+     "group": "world",
+     "base": 19,
+     "med_alpha": 1.0,
+     "frac_low": 0.4,
+     "peak_d": 0.11049295097169683,
+     "dur_d": 0,
+     "align": -0.3825529003043483,
+     "errC_minus_M": -0.001490265130996704,
+     "n_post": 5
+    },
+    "ep19_push": {
+     "condition": "push",
+     "group": "world",
+     "base": 19,
+     "med_alpha": 0.95,
+     "frac_low": 0.4,
+     "peak_d": 0.13174363031881367,
+     "dur_d": 0,
+     "align": -0.4180038436943999,
+     "errC_minus_M": -0.001728743314743042,
+     "n_post": 5
+    },
+    "ep19_payload": {
+     "condition": "payload",
+     "group": "world",
+     "base": 19,
+     "med_alpha": 0.9,
+     "frac_low": 0.4,
+     "peak_d": 0.08683023528734703,
+     "dur_d": 0,
+     "align": -0.33712241517908026,
+     "errC_minus_M": -0.0005877852439880371,
+     "n_post": 5
+    }
+   }
+  }
+ }
+}

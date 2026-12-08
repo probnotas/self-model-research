@@ -1,0 +1,8 @@
+{
+ "oracle_measured_gain_auroc": 0.5452777777777778,
+ "ci95": [
+  0.43972222222222224,
+  0.6494444444444445
+ ],
+ "definition": "median over post-onset steps with |c|>1 cm of (m.c)/|c|^2, m = measured position delta, c = commanded; lower = body; no model"
+}
