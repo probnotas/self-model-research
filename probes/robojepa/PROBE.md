@@ -119,6 +119,8 @@ no change, three body changes and three world events.
 - The error ranks events by how far the hand moved: push (28 cm) and weak motor (4 cm) raise it clearly, the
   rest barely.
 - Feeding the model the commanded poses instead of the measured motion did not change this.
+  The audit ([PHASE4_AUDIT.md](PHASE4_AUDIT.md)) found no bug, but that comparison changed five things at once
+  (stream, absolute vs delta, step length, embodiment, pose input), so it is not a clean commanded-vs-measured test.
 - **Limit:** lossy video compression leaks each event into the frames just before it. That sets a noise floor,
   and heavy link, damped joint and payload sit at it. So the test cannot say what happens at matched hand
   movement.

@@ -96,6 +96,10 @@ to 0.63 across the four rows) and scores what is left.
   image change here, as it did on real data in Phase 2.
 - The command input was meant to keep the arm's actual motion out of the model's input. It did not change the
   picture.
+  - Caveat from the audit ([PHASE4_AUDIT.md](PHASE4_AUDIT.md)): the two runs differ in five ways, not only the
+    stream: absolute vs delta, step length (0.533 vs 0.8 s), embodiment, and whether the measured pose is also
+    fed. So this does not isolate commanded vs measured. There was no bug, and the commanded stream is the
+    controller's target before tracking.
 
 ![Body vs world](figs/p4_body_vs_world.png)
 

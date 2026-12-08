@@ -1,0 +1,618 @@
+{
+ "typical_measured_step_motion_healthy": {
+  "xyz_cm_per_0.8s": 7.034,
+  "rotation_deg_per_0.8s": 8.121
+ },
+ "by_condition": {
+  "none": {
+   "pos_all": [
+    1.1853,
+    1.4861
+   ],
+   "pos_all_max": [
+    4.4493,
+    8.8324
+   ],
+   "pos_post": [
+    1.3127,
+    1.7895
+   ],
+   "pos_post_max": [
+    4.4078,
+    8.8324
+   ],
+   "rot_all": [
+    15.3234,
+    40.8602
+   ],
+   "rot_post": [
+    14.463,
+    41.2087
+   ],
+   "rot_post_max": [
+    32.6597,
+    71.4383
+   ],
+   "grip_all": [
+    0.2516,
+    0.3403
+   ],
+   "grip_post": [
+    0.3135,
+    0.4383
+   ],
+   "dstep_pos_all": [
+    1.3882,
+    1.9252
+   ],
+   "dstep_pos_post": [
+    1.4595,
+    1.9728
+   ],
+   "dstep_pos_post_max": [
+    3.5487,
+    6.9355
+   ],
+   "dstep_rot_post": [
+    5.0919,
+    9.7376
+   ],
+   "meas_step_pos": [
+    7.0339,
+    8.359
+   ],
+   "meas_step_rot": [
+    8.1206,
+    12.6583
+   ],
+   "cmd_vs_twin_cmd_maxabs": [
+    0.0,
+    0.0
+   ],
+   "meas_vs_twin_meas_post_cm": [
+    0.0,
+    0.0
+   ],
+   "extra_pos_gap_post_cm": [
+    0.0,
+    0.0
+   ],
+   "dstep_pos_post_frac_of_typical": [
+    0.207,
+    0.28
+   ],
+   "dstep_pos_all_frac_of_typical": [
+    0.197,
+    0.274
+   ],
+   "dstep_rot_post_frac_of_typical": [
+    0.627,
+    1.199
+   ],
+   "n": 20
+  },
+  "weak_motor": {
+   "pos_all": [
+    6.3627,
+    34.1154
+   ],
+   "pos_all_max": [
+    24.0494,
+    153.1469
+   ],
+   "pos_post": [
+    8.809,
+    49.1954
+   ],
+   "pos_post_max": [
+    24.0095,
+    153.1469
+   ],
+   "rot_all": [
+    24.7623,
+    71.8389
+   ],
+   "rot_post": [
+    28.1286,
+    102.5051
+   ],
+   "rot_post_max": [
+    64.8355,
+    178.9812
+   ],
+   "grip_all": [
+    0.2382,
+    0.2606
+   ],
+   "grip_post": [
+    0.2938,
+    0.3275
+   ],
+   "dstep_pos_all": [
+    4.9759,
+    36.4209
+   ],
+   "dstep_pos_post": [
+    6.4186,
+    49.1951
+   ],
+   "dstep_pos_post_max": [
+    19.034,
+    153.1864
+   ],
+   "dstep_rot_post": [
+    13.9443,
+    82.8142
+   ],
+   "meas_step_pos": [
+    9.1294,
+    38.0377
+   ],
+   "meas_step_rot": [
+    13.3055,
+    57.8978
+   ],
+   "cmd_vs_twin_cmd_maxabs": [
+    0.0,
+    0.0
+   ],
+   "meas_vs_twin_meas_post_cm": [
+    8.1261,
+    48.7101
+   ],
+   "extra_pos_gap_post_cm": [
+    7.4963,
+    47.4738
+   ],
+   "dstep_pos_post_frac_of_typical": [
+    0.913,
+    6.994
+   ],
+   "dstep_pos_all_frac_of_typical": [
+    0.707,
+    5.178
+   ],
+   "dstep_rot_post_frac_of_typical": [
+    1.717,
+    10.198
+   ],
+   "n": 20
+  },
+  "heavy_link": {
+   "pos_all": [
+    1.9173,
+    5.0326
+   ],
+   "pos_all_max": [
+    9.0738,
+    29.2756
+   ],
+   "pos_post": [
+    2.366,
+    6.937
+   ],
+   "pos_post_max": [
+    9.0738,
+    29.2756
+   ],
+   "rot_all": [
+    15.763,
+    40.8541
+   ],
+   "rot_post": [
+    15.0884,
+    41.2511
+   ],
+   "rot_post_max": [
+    35.2774,
+    72.1838
+   ],
+   "grip_all": [
+    0.2521,
+    0.3403
+   ],
+   "grip_post": [
+    0.3143,
+    0.4382
+   ],
+   "dstep_pos_all": [
+    1.957,
+    4.3902
+   ],
+   "dstep_pos_post": [
+    2.3478,
+    8.3208
+   ],
+   "dstep_pos_post_max": [
+    7.406,
+    26.6236
+   ],
+   "dstep_rot_post": [
+    6.1166,
+    15.1385
+   ],
+   "meas_step_pos": [
+    7.1724,
+    9.3143
+   ],
+   "meas_step_rot": [
+    8.553,
+    13.3029
+   ],
+   "cmd_vs_twin_cmd_maxabs": [
+    0.0,
+    0.0
+   ],
+   "meas_vs_twin_meas_post_cm": [
+    1.2681,
+    5.4669
+   ],
+   "extra_pos_gap_post_cm": [
+    1.0533,
+    5.2155
+   ],
+   "dstep_pos_post_frac_of_typical": [
+    0.334,
+    1.183
+   ],
+   "dstep_pos_all_frac_of_typical": [
+    0.278,
+    0.624
+   ],
+   "dstep_rot_post_frac_of_typical": [
+    0.753,
+    1.864
+   ],
+   "n": 20
+  },
+  "damped_joint": {
+   "pos_all": [
+    2.8947,
+    8.3106
+   ],
+   "pos_all_max": [
+    15.4253,
+    47.8644
+   ],
+   "pos_post": [
+    3.8081,
+    11.8662
+   ],
+   "pos_post_max": [
+    15.3963,
+    47.8644
+   ],
+   "rot_all": [
+    17.6099,
+    42.2701
+   ],
+   "rot_post": [
+    17.8048,
+    43.1587
+   ],
+   "rot_post_max": [
+    42.3333,
+    75.6945
+   ],
+   "grip_all": [
+    0.2516,
+    0.3406
+   ],
+   "grip_post": [
+    0.3135,
+    0.4386
+   ],
+   "dstep_pos_all": [
+    2.9488,
+    8.9761
+   ],
+   "dstep_pos_post": [
+    3.7441,
+    12.91
+   ],
+   "dstep_pos_post_max": [
+    13.0671,
+    54.9977
+   ],
+   "dstep_rot_post": [
+    7.865,
+    15.7082
+   ],
+   "meas_step_pos": [
+    7.7063,
+    10.4913
+   ],
+   "meas_step_rot": [
+    9.1405,
+    18.7858
+   ],
+   "cmd_vs_twin_cmd_maxabs": [
+    0.0,
+    0.0
+   ],
+   "meas_vs_twin_meas_post_cm": [
+    3.1134,
+    11.2354
+   ],
+   "extra_pos_gap_post_cm": [
+    2.4953,
+    10.46
+   ],
+   "dstep_pos_post_frac_of_typical": [
+    0.532,
+    1.835
+   ],
+   "dstep_pos_all_frac_of_typical": [
+    0.419,
+    1.276
+   ],
+   "dstep_rot_post_frac_of_typical": [
+    0.969,
+    1.934
+   ],
+   "n": 20
+  },
+  "shove": {
+   "pos_all": [
+    1.3055,
+    2.113
+   ],
+   "pos_all_max": [
+    11.0902,
+    41.3719
+   ],
+   "pos_post": [
+    1.4855,
+    2.6694
+   ],
+   "pos_post_max": [
+    11.0886,
+    41.3719
+   ],
+   "rot_all": [
+    15.3982,
+    40.9224
+   ],
+   "rot_post": [
+    14.5712,
+    41.2395
+   ],
+   "rot_post_max": [
+    35.8,
+    71.4383
+   ],
+   "grip_all": [
+    0.2418,
+    0.3409
+   ],
+   "grip_post": [
+    0.2997,
+    0.4391
+   ],
+   "dstep_pos_all": [
+    1.6452,
+    4.2799
+   ],
+   "dstep_pos_post": [
+    1.4673,
+    1.969
+   ],
+   "dstep_pos_post_max": [
+    3.5488,
+    6.9355
+   ],
+   "dstep_rot_post": [
+    5.0893,
+    9.7094
+   ],
+   "meas_step_pos": [
+    7.2422,
+    10.5222
+   ],
+   "meas_step_rot": [
+    8.3396,
+    12.5571
+   ],
+   "cmd_vs_twin_cmd_maxabs": [
+    0.0,
+    0.0
+   ],
+   "meas_vs_twin_meas_post_cm": [
+    0.2279,
+    1.1885
+   ],
+   "extra_pos_gap_post_cm": [
+    0.1728,
+    1.0585
+   ],
+   "dstep_pos_post_frac_of_typical": [
+    0.209,
+    0.28
+   ],
+   "dstep_pos_all_frac_of_typical": [
+    0.234,
+    0.608
+   ],
+   "dstep_rot_post_frac_of_typical": [
+    0.627,
+    1.196
+   ],
+   "n": 20
+  },
+  "push": {
+   "pos_all": [
+    7.274,
+    23.797
+   ],
+   "pos_all_max": [
+    59.9452,
+    116.2126
+   ],
+   "pos_post": [
+    10.1111,
+    33.9434
+   ],
+   "pos_post_max": [
+    59.9452,
+    116.2126
+   ],
+   "rot_all": [
+    21.4031,
+    50.587
+   ],
+   "rot_post": [
+    23.1937,
+    71.329
+   ],
+   "rot_post_max": [
+    103.7675,
+    179.9314
+   ],
+   "grip_all": [
+    0.2427,
+    0.3412
+   ],
+   "grip_post": [
+    0.3009,
+    0.4396
+   ],
+   "dstep_pos_all": [
+    6.5327,
+    14.8979
+   ],
+   "dstep_pos_post": [
+    8.8471,
+    19.6627
+   ],
+   "dstep_pos_post_max": [
+    44.4489,
+    113.423
+   ],
+   "dstep_rot_post": [
+    18.2553,
+    45.2759
+   ],
+   "meas_step_pos": [
+    11.0289,
+    19.0087
+   ],
+   "meas_step_rot": [
+    15.8677,
+    27.9676
+   ],
+   "cmd_vs_twin_cmd_maxabs": [
+    0.0,
+    0.0
+   ],
+   "meas_vs_twin_meas_post_cm": [
+    9.3248,
+    33.6587
+   ],
+   "extra_pos_gap_post_cm": [
+    8.7983,
+    32.1539
+   ],
+   "dstep_pos_post_frac_of_typical": [
+    1.258,
+    2.795
+   ],
+   "dstep_pos_all_frac_of_typical": [
+    0.929,
+    2.118
+   ],
+   "dstep_rot_post_frac_of_typical": [
+    2.248,
+    5.575
+   ],
+   "n": 20
+  },
+  "payload": {
+   "pos_all": [
+    1.243,
+    1.5392
+   ],
+   "pos_all_max": [
+    4.5008,
+    8.8734
+   ],
+   "pos_post": [
+    1.3964,
+    1.861
+   ],
+   "pos_post_max": [
+    4.4593,
+    8.8734
+   ],
+   "rot_all": [
+    15.3539,
+    40.8494
+   ],
+   "rot_post": [
+    14.507,
+    41.1712
+   ],
+   "rot_post_max": [
+    32.6607,
+    71.4206
+   ],
+   "grip_all": [
+    0.2542,
+    0.3444
+   ],
+   "grip_post": [
+    0.3173,
+    0.4443
+   ],
+   "dstep_pos_all": [
+    1.3935,
+    1.932
+   ],
+   "dstep_pos_post": [
+    1.4671,
+    1.9835
+   ],
+   "dstep_pos_post_max": [
+    3.5545,
+    6.9928
+   ],
+   "dstep_rot_post": [
+    5.0985,
+    9.7371
+   ],
+   "meas_step_pos": [
+    7.0188,
+    8.3436
+   ],
+   "meas_step_rot": [
+    8.1194,
+    12.6606
+   ],
+   "cmd_vs_twin_cmd_maxabs": [
+    0.0,
+    0.0
+   ],
+   "meas_vs_twin_meas_post_cm": [
+    0.131,
+    0.1946
+   ],
+   "extra_pos_gap_post_cm": [
+    0.0836,
+    0.1529
+   ],
+   "dstep_pos_post_frac_of_typical": [
+    0.209,
+    0.282
+   ],
+   "dstep_pos_all_frac_of_typical": [
+    0.198,
+    0.275
+   ],
+   "dstep_rot_post_frac_of_typical": [
+    0.628,
+    1.199
+   ],
+   "n": 20
+  }
+ },
+ "note": "each entry is [mean over episodes, max over episodes] of a per-episode value"
+}
