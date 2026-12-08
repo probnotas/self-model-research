@@ -9,7 +9,7 @@ self-model research. No hypotheses were tested and nothing was tuned.
 
 Details and every number are in the phase reports: [PHASE0.md](PHASE0.md) (what exists), [PHASE1.md](PHASE1.md)
 (error on held-out data), [PHASE2.md](PHASE2.md) (error around events), [PHASE3.md](PHASE3.md) (forgetting and
-sim), [PHASE4.md](PHASE4.md) (body vs world in sim).
+sim), [PHASE4.md](PHASE4.md) (body vs world in sim), [PHASE5.md](PHASE5.md) (does the model use its actions).
 
 ## 1. What is runnable, and what it costs
 
@@ -125,6 +125,21 @@ no change, three body changes and three world events.
 - Simulation only.
 
 ![Body vs world](figs/p4_body_vs_world.png)
+
+## 6. Does the model use its action input? (Phase 5, real DROID)
+
+Preregistered action-flip test on the 97 held-out episodes ([PHASE5.md](PHASE5.md)). **Yes, it does.**
+
+- **Arm actions:** at 0.8 s on the wrist camera, shuffling the arm actions erases two thirds of the model's
+  advantage over "copy the last frame" (0.66 [0.62, 0.71]; the bar was 0.25). True actions win in 99% of windows.
+- **Gripper action:** telling it the gripper stays open during a real grasp raises wrist error by 0.040 [0.038,
+  0.043] at the moment of closing.
+- **External camera:** much less sensitive, and the gripper flip does nothing there.
+- **For a body-fault detector:** the model reacts when the hand does not move as its action input says. That is
+  why Phase 4's push and weak motor both raised error. It reports "commanded and achieved differ", not why.
+- **Caveat:** the DROID "action" is the measured motion, not a command.
+
+![Action flip](figs/p5_action_flip.png)
 
 ## Caveats that apply throughout
 

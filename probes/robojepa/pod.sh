@@ -27,7 +27,7 @@ case "$cmd" in
   check)
     "${SSH[@]}" 'echo "connected to $(hostname)"; nvidia-smi --query-gpu=name,memory.used,memory.total --format=csv,noheader; df -h /workspace | tail -1; ls '"$OUT"' 2>/dev/null | head -20 || echo "(no outputs yet)"' ;;
   push)
-    COPYFILE_DISABLE=1 tar czf - --no-xattrs --exclude=pod.env --exclude=results --exclude=figs --exclude=__pycache__ . \
+    COPYFILE_DISABLE=1 tar czf - --no-xattrs --exclude=pod.env --exclude=results --exclude=figs --exclude=__pycache__ ${NO_SIM:+--exclude=sim_data} . \
       | "${SSH[@]}" "mkdir -p $REMOTE && tar xzf - --no-same-owner -C $REMOTE && echo pushed to $REMOTE" ;;
   setup)
     "${SSH[@]}" "cd $REMOTE && bash setup.sh" ;;

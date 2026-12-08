@@ -7,7 +7,8 @@ V-JEPA 2.1 ViT-G/384 encoder. No hardware of our own. Weights used under CC BY-N
 tracks how far the hand moved. Is the prediction driven by the action input at all, or mostly by the video
 context? If the model ignores actions, no "commanded vs achieved" body-fault detector can be built on it.
 
-Status: action spec and preregistration written 2026-12-07, before any perturbed rollout. Results below once run.
+Status: action spec and preregistration written and committed 2026-12-07 (610c6ef) before any perturbed rollout;
+run the same day. Nothing was changed after the run.
 
 ## Step 0: the DROID action format, from the code (robo_jepa at f93106f)
 
@@ -109,6 +110,101 @@ The full text is the header of `phase5_action_flip.py`. The statistics and decis
   rollout took 218 s on an A40, so this should be about 30 minutes, inside the 1 GPU-hour budget.
 - **Disk:** about 70 GB.
 
-## Results
+## Results (run 2026-12-07, one A40)
 
-Not run yet.
+**Decision (preregistered rule): the model uses its arm actions AND its gripper action.** Both pass by a wide
+margin. The rule's call is "uses arm actions and uses the gripper action".
+
+- **Sanity check passed exactly.** Condition A reproduces Phase 1 on the same 2418 windows, with identical mean
+  wrist L1 at every horizon; the largest per-window difference is 6e-8. A from the two passes is bit-identical.
+- **Run:** 97 episodes, 2418 windows; 828 grasp event-windows (123 grasps) and 635 release event-windows (123
+  releases), in 92 episodes. GPU rollouts 1960 s, script total 2537 s, peak 20.8 GB. The whole run script took 2747 s (46 min) including
+  downloads; with environment setup, about an hour of pod time.
+- **Numbers:** `results/phase5_numbers.json`. Raw per-window outputs: `results/phase5/`.
+
+![Action flip](figs/p5_action_flip.png)
+
+### Wrist camera (primary): error vs the real future, mean over episodes [95% CI]
+
+| Condition | 0.8 s | 1.6 s | 3.2 s | 6.4 s |
+|---|---|---|---|---|
+| A true actions | 0.289 [0.285, 0.292] | 0.313 [0.309, 0.316] | 0.338 [0.334, 0.341] | 0.364 [0.361, 0.368] |
+| C arm shuffled (3 draws) | 0.334 [0.330, 0.338] | 0.359 [0.355, 0.363] | 0.380 [0.376, 0.385] | 0.401 [0.397, 0.405] |
+| D null arm | 0.335 [0.329, 0.340] | 0.367 [0.361, 0.373] | 0.397 [0.390, 0.403] | 0.430 [0.423, 0.436] |
+| E shifted +4 steps | 0.344 [0.340, 0.349] | 0.374 [0.369, 0.379] | 0.402 [0.397, 0.408] | 0.409 [0.405, 0.414] |
+| copy last frame | 0.358 [0.350, 0.365] | 0.405 [0.397, 0.412] | 0.451 [0.442, 0.459] | 0.500 [0.491, 0.508] |
+
+| Measure (wrist) | 0.8 s | 1.6 s | 3.2 s | 6.4 s |
+|---|---|---|---|---|
+| **Action benefit, C** (decision: >= 0.25, CI > 0) | **0.66 [0.62, 0.71]** | 0.50 [0.47, 0.54] | 0.38 [0.35, 0.41] | 0.27 [0.25, 0.29] |
+| Same formula, D | 0.67 [0.65, 0.69] | 0.59 [0.57, 0.61] | 0.52 [0.50, 0.54] | 0.48 [0.46, 0.50] |
+| Same formula, E | 0.81 [0.77, 0.86] | 0.67 [0.63, 0.70] | 0.57 [0.55, 0.60] | 0.33 [0.32, 0.35] |
+| Sensitivity, C | 0.53 [0.51, 0.54] | 0.53 [0.51, 0.54] | 0.50 [0.48, 0.51] | 0.44 [0.43, 0.45] |
+| Sensitivity, D | 0.54 [0.52, 0.56] | 0.60 [0.58, 0.62] | 0.63 [0.62, 0.65] | 0.65 [0.63, 0.66] |
+| Sensitivity, E | 0.60 [0.58, 0.61] | 0.61 [0.59, 0.63] | 0.61 [0.59, 0.63] | 0.49 [0.47, 0.50] |
+| Windows where A beats C | 99.4% | 99.2% | 98.7% | 97.9% |
+
+- **Reading it:**
+  - At 0.8 s, shuffling the arm actions erases two thirds of the model's advantage over copying the last frame.
+  - Changing the actions moves the prediction by about half as much as the prediction's own error.
+  - True actions win in 99% of windows.
+  - Zeroing the arm (D) and using the wrong time's actions (E) hurt about as much as, or more than, shuffling.
+- **Longer horizons:** the benefit shrinks. That is expected, partly because from 1.6 s on the model is also fed
+  the true measured pose (see Step 0), which carries the real motion whatever the actions say.
+
+### Gripper flip (B), at the first frame past the crossing, wrist [95% CI]
+
+| Event | err A | err B | B minus A | Sensitivity | Windows where B is worse |
+|---|---|---|---|---|---|
+| grasp ("stay open"), decision | 0.329 | 0.369 | **+0.040 [0.038, 0.043]** | 0.39 | 98.2% |
+| grasp, only k* = 1 (117 windows) | | | +0.044 [0.041, 0.046] | | |
+| release ("stay closed") | 0.361 | 0.397 | +0.035 [0.033, 0.038] | 0.33 | 97.8% |
+| release, only k* = 1 (47 windows) | | | +0.044 [0.040, 0.048] | | |
+
+Telling the model the gripper will not close (or not open) makes its wrist prediction clearly worse at the moment
+the gripper actually moves. The wrist camera sees the fingers, so this is where the gripper action should matter.
+
+### External camera (reported, not used for the decision)
+
+- **The actions matter much less here.** Sensitivity to C is 0.20 at 0.8 s and 0.29 at 6.4 s (wrist: 0.53 and
+  0.44). C adds 0.008 to the error at 0.8 s (wrist: 0.046). A still beats C in 96% of windows.
+- **The gripper flip does nothing on this view:** B minus A is 0.000 for grasp and release, sensitivity 0.03.
+- **The "action benefit" ratio is not meaningful on this view.** The model is worse than copying the last frame
+  at every horizon (as in Phase 1), so the denominator is negative.
+
+### Confounds and limits
+
+1. **Off-distribution inputs.**
+   - C, D and E pair the real video and pose with actions that do not match them. A worse prediction shows that
+     the action changes the output, but part of the damage could come from the mismatch itself rather than from
+     "following" the action.
+   - D (a pause) and E (the same episode's own actions, 3.2 s later) are kinds of motion the model has seen, and
+     they hurt as much as C. That argues against a pure mismatch effect, but does not rule it out.
+2. **The state input leaks the true motion from 1.6 s on.** The official rollout feeds the measured pose at each
+   step. So beyond 0.8 s these numbers understate how much the model relies on actions when the pose is unknown.
+3. **The "action" is achieved motion, not a command.** For DROID, `franka` actions are differences of the
+   measured pose. The model has learned "given how the hand actually moved, predict the view". It was never
+   trained here on what the robot was *told* to do. (The commanded-pose embodiment exists; Phase 4 used it in
+   sim.)
+4. **Wrist camera geometry.** The wrist camera moves with the hand, so hand motion decides most of its next
+   view. Strong action use on this view is partly a property of where the camera sits.
+5. One model size (22M), one lab's held-out episodes, 0.8 s steps.
+
+### What this means for a commanded-vs-achieved body-fault detector
+
+- **The basic requirement holds.** The model does condition on its action input, strongly on the wrist view. A
+  detector that feeds the commanded motion and compares the prediction with what the camera then shows is not
+  ruled out by "the model ignores actions". It doesn't.
+- **But this test shows why Phase 4 could not separate body from world.** When the hand does not move as
+  commanded, prediction error rises, whatever the cause:
+  - a weak motor (body), or
+  - a push (world).
+
+  The model reports that commanded and achieved motion differ. It has no separate signal for *why*.
+- **So error alone cannot be the detector.** A body-fault detector would need a second ingredient that tells the
+  two causes apart. One option: compare predictions under the commanded actions and under the measured
+  (achieved) motion. That locates *how* the motion differed, but not yet *why*. Telling a weak joint from an
+  external force would still need information about the body (for example, which joint lagged), which the image
+  model does not provide.
+- Simulation and real-data results agree: the model is a good "where will the hand and view be" predictor, not a
+  body-vs-world attributor.
