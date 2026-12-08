@@ -242,4 +242,4 @@ anyway (true-gain AUROC 0.55).
   - `phase6_sanity.json`
   - `phase6_numbers.json`
   - `phase6_oracle.json`
-  - `run.log`
+  - `run.log` (the pod log, kept locally; git-ignored)
