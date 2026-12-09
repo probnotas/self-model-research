@@ -1,0 +1,61 @@
+target |size| = 0.0191 (weak x0.85 size -0.0191)
+  damp            1.5 size -0.0006 ratio 0.03 fall-visits 0.09
+  damp              2 size -0.0044 ratio 0.23 fall-visits 0.09
+  damp              3 size -0.0112 ratio 0.59 fall-visits 0.09
+  damp              4 size -0.0074 ratio 0.39 fall-visits 0.06
+  damp              6 size -0.0129 ratio 0.68 fall-visits 0.08
+  damp              8 size -0.0187 ratio 0.97 fall-visits 0.09
+  damp             12 size -0.0323 ratio 1.69 fall-visits 0.11
+  damp             16 size -0.0386 ratio 2.02 fall-visits 0.09
+  damp             24 size -0.0585 ratio 3.06 fall-visits 0.10
+  payload        1.25 size +0.0048 ratio 0.25 fall-visits 0.09
+  payload         1.5 size +0.0088 ratio 0.46 fall-visits 0.06
+  payload           2 size +0.0183 ratio 0.96 fall-visits 0.03
+  payload         2.5 size +0.0332 ratio 1.74 fall-visits 0.01
+  payload           3 size +0.0536 ratio 2.80 fall-visits 0.01
+  payload           4 size +0.0852 ratio 4.45 fall-visits 0.01
+  weak_slope     0.85 size -0.0222 ratio 1.16 fall-visits 0.06
+  weak_slope      0.7 size -0.0305 ratio 1.59 fall-visits 0.11
+  weak_slope     0.55 size -0.0296 ratio 1.55 fall-visits 0.10
+  weak_slope      0.4 size -0.0410 ratio 2.14 fall-visits 0.13
+  weak_slope     0.25 size -0.0827 ratio 4.32 fall-visits 0.16
+  fric_local      0.9 size -0.0022 ratio 0.12 fall-visits 0.10
+  fric_local      0.8 size -0.0012 ratio 0.06 fall-visits 0.03
+  fric_local      0.7 size +0.0166 ratio 0.87 fall-visits 0.03
+  fric_local      0.6 size +0.0283 ratio 1.48 fall-visits 0.03
+  fric_local      0.5 size +0.0466 ratio 2.43 fall-visits 0.02
+  fric_local      0.4 size +0.0437 ratio 2.28 fall-visits 0.02
+  fric_local      0.3 size +0.0445 ratio 2.33 fall-visits 0.02
+  fric_global     0.9 size +0.0050 ratio 0.26 fall-visits 0.09
+  fric_global     0.8 size +0.0055 ratio 0.29 fall-visits 0.04
+  fric_global     0.7 size +0.0159 ratio 0.83 fall-visits 0.04
+  fric_global     0.6 size +0.0301 ratio 1.57 fall-visits 0.02
+  fric_global     0.5 size +0.0425 ratio 2.22 fall-visits 0.02
+  fric_global     0.4 size +0.0485 ratio 2.54 fall-visits 0.02
+  force_local    0.05 size -0.0137 ratio 0.71 fall-visits 0.10
+  force_local     0.1 size +0.0097 ratio 0.50 fall-visits 0.12
+  force_local     0.2 size +0.0214 ratio 1.12 fall-visits 0.23
+  force_local     0.3 size +0.0343 ratio 1.79 fall-visits 0.35
+  force_local     0.5 size +0.0404 ratio 2.11 fall-visits 0.63
+  force_local     0.8 size -0.0259 ratio 1.35 fall-visits 1.00
+{
+ "chosen": {
+  "weak": 0.85,
+  "damp": 8,
+  "payload": 2,
+  "weak_slope": 0.85,
+  "fric_local": 0.7,
+  "fric_global": 0.7,
+  "force_local": 0.2
+ },
+ "ratio": {
+  "damp": 0.974603604740079,
+  "payload": 0.9560612927290029,
+  "weak_slope": 1.1623363375429645,
+  "fric_local": 0.8675905117435162,
+  "fric_global": 0.8312861412336727,
+  "force_local": 1.1192946882022865,
+  "weak": 1.0
+ }
+}
+tune 741s
