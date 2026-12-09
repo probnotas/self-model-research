@@ -89,8 +89,9 @@ Many swings are 1 to 2 samples long: brief losses of contact that the rule count
 | Ant | 360 | 225 | 136 | 0.50 s |
 | humanoid | 180 | 180 | 175 | 0.315 s |
 
-The 360 Ant slots are 30 episodes x 3 probe times x 4 legs; the 180 humanoid slots are 30 x 3 x 2 legs. Most
-invalid Ant probes are ones where one fork touched down before a full cycle.
+The 360 Ant slots are 30 episodes x 3 probe times x 4 legs; the 180 humanoid slots are 30 x 3 x 2 legs. A
+possible probe is invalid when a fork touched down before one full cycle, the main run had fallen, or a fork
+fell.
 
 **Healthy spread, before gating (Rung 13 step 2 reference, shortened window) vs after gating (13b reference).**
 The 13b reference episodes are the same seeds, but the snapshots and fork noise differ.
@@ -110,5 +111,6 @@ The 13b reference episodes are the same seeds, but the snapshots and fork noise 
 - **Humanoid legs:** steadier. Phase SD fell from 0.73 to 0.78 rad to 0.29 to 0.47 rad, and the direction is much
   more consistent. The gain spread fell a little.
 - **Ant legs:** no clear improvement. The gain SD went up on two legs and down on two, and the phase SD barely
-  moved. The Ant is in contact only about 9% of the time (its stance is usually a single 0.05 s sample), so most
-  of its Rung 13 probes were already in the air.
+  moved. A quick check on the reference seeds (not saved as an output) found the Ant feet in contact only
+  about 9% of the time, with a median stance of a single 0.05 s sample. So most of its Rung 13 probes were
+  already in the air.
