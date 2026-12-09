@@ -329,3 +329,84 @@ The shorter window mostly tightens the phase and the response direction. The gai
 - **Exclusions, reported per condition:** a probe is invalid if the main run has fallen before that probe starts.
   An episode with no valid 2 s or 5 s probe is excluded from the AUROC. For each condition, the number of held-out
   episodes that fell before the 0.5 s, 2 s and 5 s probes is reported.
+
+## Step 2 results (held-out seeds 13300000+; simulation only)
+
+### Decision: NO-GO (unchanged from step 1)
+
+| | body vs world AUROC (95% CI) | n body / world | probe-caused falls | passes |
+|---|---|---|---|---|
+| Ant | 0.678 (0.594 to 0.755) | 83 / 82 | -0.13 pp (0.73% probe vs 0.86% no-probe) | no: below 0.80 and CI lower bound below 0.60 |
+| humanoid | 0.493 (0.408 to 0.580) | 83 / 90 | +0.33 pp (1.30% vs 0.98%) | no |
+
+The probes are safe, but neither body separates body faults from world events at the pre-registered bar.
+- **Ant:** up from 0.492 in step 1 to 0.678 with the shorter window and new seeds. Its CI lower bound (0.594)
+  is just under 0.60, and the AUROC is well under 0.80.
+- **Humanoid:** no change.
+
+### AUROC per pair (2 s and 5 s probes; 95% bootstrap CI)
+
+| Ant | push | force | friction |
+|---|---|---|---|
+| payload x8 | 0.629 (0.480 to 0.771) | 0.566 (0.411 to 0.716) | 0.589 (0.437 to 0.740) |
+| dead motor | 0.768 (0.634 to 0.883) | 0.730 (0.590 to 0.858) | 0.736 (0.598 to 0.857) |
+| damping x64 | 0.725 (0.587 to 0.848) | 0.676 (0.525 to 0.809) | 0.677 (0.524 to 0.818) |
+
+| humanoid | push | force | friction |
+|---|---|---|---|
+| payload x1.25 | 0.546 (0.396 to 0.693) | 0.487 (0.341 to 0.637) | 0.302 (0.174 to 0.442) |
+| weak x0.85 | 0.543 (0.392 to 0.697) | 0.512 (0.360 to 0.664) | 0.381 (0.240 to 0.529) |
+| stiffness x4 | 0.658 (0.503 to 0.806) | 0.622 (0.461 to 0.771) | 0.445 (0.287 to 0.606) |
+
+- **Each condition vs healthy:**
+  - Ant: dead motor 0.770, damping 0.741, payload 0.647; push 0.531, force 0.590, friction 0.571.
+  - Humanoid: 0.389 to 0.642, with the friction drop highest. As in step 1, the friction drop looks more
+    "changed" to the probe than any humanoid body fault, so humanoid pairs with friction fall below 0.5.
+- **0.5 s probe alone (secondary):** Ant 0.536 (0.449 to 0.625), humanoid 0.472 (0.386 to 0.559).
+- **Ant's reading:** the shorter window helps on Ant only where the fault is at a probed joint (dead motor,
+  damping). The whole-body payload stays close to the world events.
+
+### Exclusions: held-out episodes fallen before each probe (0.5 s / 2 s / 5 s after onset)
+
+| condition | Ant | humanoid |
+|---|---|---|
+| healthy | 2 / 2 / 2 | 0 / 0 / 0 |
+| payload | 2 / 2 / 2 | 0 / 0 / 0 |
+| weak | 2 / 2 / 2 | 0 / 0 / 0 |
+| joint | 2 / 3 / 3 | 1 / 7 / 8 |
+| push | 1 / 1 / 1 | 0 / 0 / 0 |
+| force | 3 / 3 / 3 | 0 / 0 / 0 |
+| friction | 4 / 4 / 4 | 0 / 0 / 0 |
+
+Episodes left in the AUROC (out of 30 per condition):
+- Ant: 26 to 29 per condition.
+- Humanoid: 30, except stiffness, which has 23.
+
+Ant healthy episodes also fall early (2 of 30), so these early falls come partly from the walking policy and
+not only from the condition. Fall times before onset were not saved separately.
+
+### Other numbers
+- **Healthy reference SD** (2 s / 5 s / 0.5 s probes pooled, chosen window):
+  - Ant: log gain 0.46 to 0.63, phase 0.40 to 0.81 rad.
+  - Humanoid: legs 0.36 to 0.39 and 0.72 to 0.86 rad; arms 0.14 to 0.20 and 0.18 to 0.26 rad.
+- **Probe-induced torso displacement** over the 1 s probe (median): Ant 0.27 to 0.52 m, humanoid 0.06 m.
+- **Humanoid probe clipping:** 11 to 18%.
+
+### Confounds (step 2)
+- **Ant's window ends after the median divergence.** The one-cycle floor (0.5 s) is longer than the 0.35 s median
+  divergence, so the Ant lock-in still includes gait divergence for about half its probes.
+- **New seeds and a new window at once.** Both changed together, so the gain from 0.49 to 0.68 on Ant cannot be
+  split between them. Since step 1 on 13200000+ was at chance with the 1 s window, the window is the likely cause.
+  This was not tested separately.
+- **Different reference counts.** The `diag` pass counted 300 valid Ant reference probes; the `run` pass counted
+  288 (72 per group). The two passes are the same episodes, batched differently (reference alone vs together with
+  the held-out runs). The Ant gait is chaotic enough that tiny numerical differences between batch shapes can
+  change which forks fall. The humanoid counts match (360 in both). The window choice used the `diag` numbers.
+- **Step 1's confounds still apply:** single policy per body, matched displacement rather than matched energy,
+  and humanoid probe clipping.
+
+## Plain-words summary, step 2 (simulation only)
+Cutting the measurement window to before the probe knocks the gait off course made the Ant better at telling
+body faults from world events (0.68 vs 0.49 in step 1), mostly for broken joints, but not enough to pass the
+0.80 bar. The humanoid did not improve (0.49). The decision stays NO-GO; the probe is still safe on both
+bodies.

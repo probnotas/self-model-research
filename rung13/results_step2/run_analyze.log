@@ -1,0 +1,7 @@
+  ant: 240 episodes, 3600 forks, 67 s
+  humanoid: 240 episodes, 3600 forks, 141 s
+ant: AUROC body vs world 0.678 [0.5937408169262416, 0.7553629150749339], probe falls +-0.1 pp
+humanoid: AUROC body vs world 0.493 [0.4078982597054886, 0.5800568942436413], probe falls +0.3 pp
+DECISION: NO-GO
+ant fell before probe (held-out, per condition, at 0.5/2/5 s): {'healthy': [2, 2, 2], 'payload': [2, 2, 2], 'weak': [2, 2, 2], 'joint': [2, 3, 3], 'push': [1, 1, 1], 'force': [3, 3, 3], 'friction': [4, 4, 4]}
+humanoid fell before probe (held-out, per condition, at 0.5/2/5 s): {'healthy': [0, 0, 0], 'payload': [0, 0, 0], 'weak': [0, 0, 0], 'joint': [1, 7, 8], 'push': [0, 0, 0], 'force': [0, 0, 0], 'friction': [0, 0, 0]}
