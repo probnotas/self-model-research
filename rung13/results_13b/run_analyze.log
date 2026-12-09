@@ -1,0 +1,5 @@
+  ant: 210 held-out episodes done
+  humanoid: 210 held-out episodes done
+ant: AUROC body vs world 0.496 [0.40207090207090207, 0.5888074763074763], probe falls +0.13 pp
+humanoid: AUROC body vs world 0.479 [0.39341085271317827, 0.5657622739018088], probe falls -0.08 pp
+DECISION: NO-GO (stop rule: the simulation track for attribution ends)

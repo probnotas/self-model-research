@@ -114,3 +114,95 @@ The 13b reference episodes are the same seeds, but the snapshots and fork noise 
   moved. A quick check on the reference seeds (not saved as an output) found the Ant feet in contact only
   about 9% of the time, with a median stance of a single 0.05 s sample. So most of its Rung 13 probes were
   already in the air.
+
+## Results (held-out seeds 13400000+; simulation only)
+
+### Decision: NO-GO on both bodies. The stop rule applies: the simulation track for attribution ends.
+
+| | body vs world AUROC (95% CI) | n body / world | probe-caused falls | passes |
+|---|---|---|---|---|
+| Ant | 0.496 (0.402 to 0.589) | 74 / 77 | +0.13 pp (0.58% vs 0.45%, 1552 pairs) | no |
+| humanoid | 0.479 (0.393 to 0.566) | 86 / 90 | -0.08 pp (0.61% vs 0.69%, 2470 pairs) | no |
+
+Both are at chance. The probes are safe. For comparison, Rung 13 step 2 (ungated, max score) had Ant 0.678 and
+humanoid 0.493.
+
+### AUROC per pair (2 s and 5 s probes; 95% bootstrap CI)
+
+| Ant | push | force | friction |
+|---|---|---|---|
+| payload x8 | 0.363 (0.210 to 0.529) | 0.326 (0.173 to 0.491) | 0.383 (0.225 to 0.554) |
+| dead motor | 0.616 (0.457 to 0.769) | 0.565 (0.397 to 0.723) | 0.602 (0.437 to 0.753) |
+| damping x64 | 0.530 (0.375 to 0.682) | 0.497 (0.342 to 0.652) | 0.519 (0.364 to 0.674) |
+
+| humanoid | push | force | friction |
+|---|---|---|---|
+| payload x1.25 | 0.382 (0.242 to 0.527) | 0.429 (0.288 to 0.577) | 0.362 (0.226 to 0.504) |
+| weak x0.85 | 0.411 (0.263 to 0.559) | 0.473 (0.323 to 0.624) | 0.397 (0.254 to 0.547) |
+| stiffness x4 | 0.640 (0.486 to 0.781) | 0.667 (0.518 to 0.803) | 0.615 (0.464 to 0.759) |
+
+**Each condition vs healthy:**
+
+| | payload | weak | joint | push | force | friction |
+|---|---|---|---|---|---|---|
+| Ant | 0.408 | 0.649 | 0.571 | 0.538 | 0.586 | 0.529 |
+| humanoid | 0.490 | 0.592 | 0.777 | 0.657 | 0.594 | 0.676 |
+
+On the humanoid, the push and the friction drop move the score more than the payload or the weak motor do. Only
+stiffness x4 stands out.
+
+**0.5 s probe alone (secondary):** Ant 0.561 (0.464 to 0.658), humanoid 0.450 (0.368 to 0.537).
+
+### Probes possible and valid per episode (held-out)
+
+| | leg slots per episode | possible, median (min) | valid, median (min) | leg swings after onset, median | median leg window |
+|---|---|---|---|---|---|
+| Ant healthy | 12 | 8.5 (2) | 5 (0) | 40 | 0.50 s |
+| Ant payload | 12 | 7 (0) | 2 (0) | 67 | 0.45 s |
+| Ant weak | 12 | 8 (2) | 4 (0) | 55.5 | 0.55 s |
+| Ant joint | 12 | 9 (3) | 5 (1) | 45 | 0.50 s |
+| Ant push | 12 | 8.5 (0) | 6 (0) | 40 | 0.50 s |
+| Ant force | 12 | 9 (0) | 6 (0) | 42 | 0.50 s |
+| Ant friction | 12 | 7 (1) | 2 (0) | 62.5 | 0.45 s |
+| humanoid, all conditions except joint | 6 | 6 (6) | 6 (4 to 5) | 50 to 59 | 0.30 to 0.315 s |
+| humanoid joint | 6 | 6 (1) | 6 (0) | 53 | 0.315 s |
+
+**Ant: the gating rule removes the most probes in the payload and friction conditions.** Their feet make more,
+shorter swings (67 and 62.5 per episode), so fewer swings last a full cycle. Those two conditions have a median
+of 2 valid leg probes per episode and a median of 0.5 to 1 valid groups per 2 s / 5 s probe time. Episodes
+excluded for having no valid 2 s or 5 s probe:
+- Ant: payload 9, weak 6, force 5, friction 5, push 3, healthy 2, joint 1.
+- Humanoid: joint 4, all others 0.
+
+### Episodes fallen before each probe (0.5 s / 2 s / 5 s after onset)
+
+| | healthy | payload | weak | joint | push | force | friction |
+|---|---|---|---|---|---|---|---|
+| Ant | 2/2/2 | 3/3/3 | 2/4/5 | 0/0/0 | 3/3/3 | 5/5/6 | 2/2/2 |
+| humanoid | 0/0/0 | 0/0/0 | 0/0/0 | 3/4/5 | 0/0/0 | 0/0/0 | 0/0/0 |
+
+### Other numbers
+- **Probe-induced torso displacement** (median, within the lock-in window):
+  - Ant: 0.05 to 0.14 m. In Rung 13 it was 0.27 to 0.52 m over the full 1 s; gating and the shorter window keep
+    the disturbance small.
+  - Humanoid: about 0.01 m.
+- **Humanoid probe clipping:** 14 to 17%. Ant: under 0.2%.
+
+### Confounds and limits
+- **Ant contact is sparse and flickery.** With stance usually a single 0.05 s sample, "swing" covers most of
+  the gait, so gating changes little about when the Ant is probed. It does change which probes survive, and it
+  removes more probes from some conditions than others: payload and friction lose the most.
+- **Many 1 to 2 sample swings.** They pull the median swing down, which raised the Ant frequency to 2.5 Hz. A
+  debounced contact rule would give a longer median, but it was not pre-registered.
+- **Two changes at once.** Gating and the new score (top-2 mean of per-group z instead of max of raw values)
+  changed together, so their separate effects cannot be told apart. Ant fell from 0.678 (Rung 13 step 2) to
+  0.496, and new held-out seeds changed too.
+- **Matched displacement, not energy.** The world events were matched in Rung 13 by torso displacement in 1 s.
+- **Single policy per body; simulation only.** This is the same as Rung 13.
+
+## Plain-words summary (simulation only)
+Probing legs only while the foot is in the air made the humanoid's healthy leg responses steadier, but the
+robots still cannot tell their own body faults from outside events. Both scores are at chance (Ant 0.50,
+humanoid 0.48) and the bar was 0.80.
+Under the stop rule written before the run, the simulation track for attribution ends. The next test belongs on
+hardware with motor current sensing.
