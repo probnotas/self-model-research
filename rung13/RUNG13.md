@@ -261,3 +261,71 @@ that probing works.
    time, depending on the gait. That noise is bigger than what the faults change.
 3. Per the pre-registered rule this is a NO-GO: stop this line, or redesign the probe (for example per
    joint, phase-locked, or while standing) as a new pre-registered test.
+
+# Rung 13, step 2: the same test with a shortened lock-in window, on fresh held-out seeds (simulation only)
+
+## Why a step 2
+
+After step 1 was recorded, two checks were asked for "before the held-out probe runs": (a) how much the probe
+response varies across healthy forks, and (b) when the probe and no-probe forks' torso positions start to
+differ. A shorter lock-in window was also asked for if they diverge inside the 1 s probe. Step 1's held-out
+probes had already run, so changing its window now would be a design change made after seeing results. Step 1's
+NO-GO stands as recorded. These checks are applied here instead, set on the reference seeds only, and then the
+test runs on held-out seeds that have never been used.
+
+## Pre-run change (set on the 30 healthy reference seeds only, before any step 2 held-out probe)
+
+Code: `step2.py` (phase `diag`). Output: `results_step2/diag.json`. Reference seeds are the same 13100000+
+healthy episodes used as step 1's reference. Each body has 3 probe times x 4 groups x 30 episodes = 360 probes.
+Valid probes: Ant 300 (14 reference probe slots began after the main run had fallen), humanoid 360.
+
+**(b) Divergence time.** This is the first control step at which the probe fork's torso position (x, y, z)
+differs from the no-probe fork's by more than 2 cm.
+
+| | median | IQR | within the 1 s probe | never within 2 s |
+|---|---|---|---|---|
+| Ant | 0.35 s | 0.25 to 0.45 s | 100% | 0% |
+| humanoid | 0.54 s | 0.405 to 0.675 s | 97% | 0% |
+
+The per-group medians are Ant 0.30 to 0.35 s and humanoid 0.435 to 0.66 s (legs earlier than arms). The medians
+at the three probe times are similar (Ant 0.30 to 0.35 s; humanoid 0.51 to 0.55 s).
+
+**Window rule.** The rule was written in `step2.py` before `diag` ran. If the median divergence falls inside the
+1 s window, the lock-in uses only the samples before it, but never less than one full probe cycle.
+- **Humanoid:** 35 samples = 0.525 s, ending before the 0.54 s median. That is about 2.1 cycles of the 4 Hz probe.
+- **Ant:** one cycle = 10 samples = 0.5 s. The 0.35 s median divergence is shorter than one 2 Hz cycle, so the
+  one-cycle floor wins. Ant's window is 0.5 s, and it ends after the median divergence: about half of Ant's
+  probes have already moved the torso by more than 2 cm inside the window. Meeting both conditions on Ant would
+  need a higher probe frequency, which is not part of this change.
+
+The probe itself still runs 1 s at the same amplitude and frequency. The validity rule (neither fork falls in the
+1 s probe), the score, the reference construction, the thresholds and the decision rule are unchanged from step 1.
+
+**(a) Spread across healthy forks, per joint group.** The table pools the 3 probe times; per-time values are in
+`diag.json`. CV is the SD of |H| divided by its mean. Phase SD is in radians. Coherence is the length of the mean
+unit response direction, where 1 means every fork responds in the same direction.
+
+| body | group | gain CV, 1 s / chosen | SD log gain, 1 s / chosen | phase SD, 1 s / chosen | coherence, 1 s / chosen |
+|---|---|---|---|---|---|
+| Ant | leg A | 0.46 / 0.51 | 0.46 / 0.42 | 0.86 / 0.40 | 0.58 / 0.80 |
+| Ant | leg B | 0.53 / 0.38 | 0.54 / 0.40 | 1.25 / 0.78 | 0.41 / 0.64 |
+| Ant | leg C | 0.49 / 0.52 | 0.50 / 0.63 | 0.97 / 0.79 | 0.54 / 0.60 |
+| Ant | leg D | 0.53 / 0.56 | 0.53 / 0.55 | 1.01 / 0.81 | 0.57 / 0.63 |
+| humanoid | right leg | 0.45 / 0.41 | 0.43 / 0.39 | 0.94 / 0.78 | 0.60 / 0.59 |
+| humanoid | left leg | 0.43 / 0.35 | 0.42 / 0.31 | 0.89 / 0.73 | 0.59 / 0.64 |
+| humanoid | right arm | 0.28 / 0.19 | 0.25 / 0.18 | 0.36 / 0.30 | 0.78 / 0.87 |
+| humanoid | left arm | 0.19 / 0.13 | 0.18 / 0.12 | 0.21 / 0.17 | 0.86 / 0.93 |
+
+The shorter window mostly tightens the phase and the response direction. The gain spread stays at 0.3 to 0.6
+(log units) on every leg group. For scale, step 1's exploratory own-joint check gave the faulted joint's gain a z of
+-2.76 (Ant dead motor), -1.33 (Ant damping), -1.93 (humanoid stiffness) and -0.07 (humanoid weak motor).
+
+## Step 2 run (fixed now)
+
+- **Held-out seeds:** 13300000+ (Ant +500000), never used in Rungs 10 to 13 step 1; 7 conditions x 30.
+- **World-event strengths:** step 1's `tune.json` (tuning seeds), unchanged.
+- **Scoring:** the pre-registered score, AUROC, bootstrap, falls and decision rule from step 1, unchanged
+  (`probe13.analyze`).
+- **Exclusions, reported per condition:** a probe is invalid if the main run has fallen before that probe starts.
+  An episode with no valid 2 s or 5 s probe is excluded from the AUROC. For each condition, the number of held-out
+  episodes that fell before the 0.5 s, 2 s and 5 s probes is reported.
