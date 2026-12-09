@@ -1,0 +1,7 @@
+  tune turn=True: 210 episodes, 79 s
+tuning episodes usable: {'healthy': 27, 'weak': 26, 'damp': 24, 'payload': 26, 'fric_local': 28, 'fric_global': 27, 'force_local': 25}
+  logistic all: coef [-0.201, 1.08, 2.364, -0.635, -0.364, 0.325] on ['slip', 'share', 'asym', 'acc_persist', 'acc_consist', 'step']
+  logistic 1 foot slip: coef [-0.127] on ['slip']
+  logistic 2 leg locality: coef [1.162, 2.3] on ['share', 'asym']
+  logistic 3 whole-body push: coef [-1.154, -0.052] on ['acc_persist', 'acc_consist']
+  logistic 4 step-elsewhere: coef [0.561] on ['step']
