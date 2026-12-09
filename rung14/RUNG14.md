@@ -163,5 +163,136 @@ episodes use a pseudo-onset drawn the same way as the others.
 - **Friction dominates the healthy residual.** It is about 7 Nm RMS. The weak-motor smoke sizes were 1.0 to
   1.8 Nm.
 
-## Results
-(Filled in after the held-out run.)
+## Results (held-out seeds, simulation only)
+
+**Decision: NO-GO.** Body vs world AUROC is 0.445 (95% CI 0.366 to 0.525). That is no better than a coin
+flip, and the CI lies under the 0.70 floor. Leave-one-fault-out detection fails for joint friction (0.67),
+and every world event raises false alarms at 90 to 100%. Nothing was changed after the held-out run. Two
+code fixes were made before the prereg commit, both before any tuning run: a MuJoCo 3.17 API name, and
+overlapping seed ranges.
+
+### Matched strengths (tuning seeds, `results/strengths.json`)
+- **Target:** 1.445 Nm, the median size over the 90 body-fault tuning episodes.
+- **Body-fault medians:** weak motor 1.496, joint friction 0.748, link mass 2.550 Nm.
+
+| world event | frozen strength | tuning median / target |
+|---|---|---|
+| bump | 7.81 N peak (half-sine, 0.2 s) | 0.92 |
+| pull | 2.31 N | 1.00 |
+| heavy object | box x1.456 (0.73 kg) | 1.00 |
+| slip | not tunable (0.5 kg box) | **2.29, outside +-25%** |
+
+**Held-out median sizes (Nm):**
+
+| condition | size |
+|---|---|
+| weak motor | 0.94 |
+| joint friction | 6.87 |
+| link mass | 0.27 |
+| bump | 1.25 |
+| pull | 1.35 |
+| heavy object | 1.49 |
+| slip | 3.24 |
+
+The body-fault sizes swing widely between the tuning and held-out sets. They depend mostly on which joint
+is drawn. For example, link mass on joints 1 and 2 gives about 0 Nm, and 14 of the 30 held-out link-mass
+episodes drew those joints.
+
+### AUROC, body (90) vs world (120)
+| feature | AUROC | 95% CI | role |
+|---|---|---|---|
+| **score (6D wrench), with current** | **0.445** | 0.366 to 0.525 | decision |
+| score (6D wrench), commanded torque only | 0.491 | 0.418 to 0.574 | without current |
+| largest-joint share of \|r\| | 0.480 | 0.395 to 0.573 | secondary |
+| persistence of \|r\| | 0.591 | 0.513 to 0.666 | secondary |
+| 3D force-only fit | 0.590 | 0.510 to 0.667 | exploratory |
+| baseline-subtracted 6D fit | 0.418 | 0.343 to 0.499 | exploratory |
+
+**Body vs healthy (decision score):** weak motor 0.58, joint friction 0.49, link mass 0.46. So the score does
+not even tell a faulty arm from a healthy one.
+
+### Per pair (decision score, with current; without current in brackets)
+| body \ world | bump | pull | heavy object | slip |
+|---|---|---|---|---|
+| weak motor | 0.533 (0.616) | 0.610 (0.694) | **0.102** (0.102) | 0.712 (0.712) |
+| joint friction | 0.483 (0.559) | 0.524 (0.612) | **0.246** (0.247) | 0.561 (0.630) |
+| link mass | 0.404 (0.491) | 0.500 (0.598) | **0.026** (0.021) | 0.636 (0.614) |
+
+**Where it fails:**
+- **Heavy object is backwards against every body fault.** Its AUROCs are 0.03 to 0.25: heavy-object
+  episodes look more "body-like" than the body faults. This includes the expected hard case, link mass vs
+  heavy object, at 0.026.
+- **Slip is the easiest pair** for every fault (0.56 to 0.71). It is also the one event left at 2.3x the
+  matched size.
+- **Everything else** sits between 0.40 and 0.61.
+
+### Leave-one-fault-out detection (threshold = 10th percentile of the other two faults)
+| held-out fault | threshold | detection | world false alarm | healthy false alarm |
+|---|---|---|---|---|
+| weak motor | 0.00029 | 0.97 | 1.00 (every event 1.00) | 1.00 |
+| joint friction | 0.00054 | **0.67** | 0.975 (slip 0.90, others 1.00) | 1.00 |
+| link mass | 0.00027 | 1.00 | 1.00 (every event 1.00) | 1.00 |
+
+The thresholds sit at the floor of the score, so "detection" here means flagging nearly everything,
+healthy included. That is why two faults reach 90% detection.
+
+### With vs without current
+Current made things slightly worse (0.445 vs 0.491 overall, and lower in 9 of the 12 pairs). That was
+expected before running. Under this spec, current is the command / nominal Kt plus 2% noise, so it carries
+no information that the command does not, and it adds noise. A weak motor draws the same current for the
+same command and simply makes less torque. In this setup, current could only help if it measured something
+the command does not, such as the drive's own saturation or a torque sensor's output. The spec includes
+neither.
+
+### Figure
+`figs/r2_wrench_by_condition.png` shows the median R2_wrench per held-out episode, by condition. Healthy and
+every condition sit at R2 of about 0.999. There are two exceptions:
+- 9 joint-friction episodes at about 0.72 to 0.78. These are faults on joints 1 and 3.
+- a spread of heavy-object episodes down to 0.68.
+
+`figs/r2_force3_by_condition_exploratory.png` is the same plot for the exploratory 3D force-only fit.
+
+### Median score by joint (body faults, decision score)
+- **Joint friction:** joints 1 and 3 have medians of 0.27 and 0.29; all other joints are below 0.002.
+- **Weak motor:** every joint is below 0.023.
+- **Link mass:** every joint is below 0.002.
+
+## Confounds and why it failed
+1. **One unexplained direction (structural, and known before running).** With 7 joints and a 6D wrench, the
+   fit leaves only the null-space direction of J unexplained.
+   - A residual is called "not a hand wrench" only to the extent that it points along that one direction.
+   - On the Panda with the hand pointing down, that direction is mostly the elbow self-motion (joints 1, 3,
+     5, 7). That is why friction faults on joints 1 and 3 are the only body faults the score sees.
+2. **Unmodeled friction dominates r.** Healthy |r| is about 7 Nm, against matched fault sizes of about 1.4 Nm.
+   So R2 mostly measures how the always-present friction residual lines up with the null direction in the
+   current arm pose. It does not measure the condition.
+3. **Heavy object's window is a different phase of the task.** It is scored from 0.2 to 2.0 s after the grasp
+   (the lift and early move), while every other condition is scored mid-move.
+   - Its lower R2 almost certainly reflects pose and phase, not physics: a heavier box is exactly a hand
+     wrench.
+   - This drives the backward pairs. The design choice was mine, made in the prereg.
+4. **Current is the command plus noise,** as described above, so the with-current comparison cannot show a
+   gain.
+5. **The matched size does not control the per-episode size.** Fault size depends heavily on the joint drawn
+   (link mass on joints 1 and 2 is about 0; weak motor on joint 5 is 0.08 Nm). Slip could not be tuned and is
+   2.3x the target.
+6. **Simulation simplifications:**
+   - no contact (the grasp is a payload mass switch);
+   - exact joint position and velocity;
+   - a nominal model that is exact apart from friction;
+   - torque output exactly as commanded apart from the weak-motor fault.
+
+   Each of these favours the method, and it still failed.
+
+## What this means
+As preregistered, "is the residual one force at the hand?" does not separate body faults from world events
+on this simulated 7-joint arm. AUROC is 0.445, and the score cannot tell faults from healthy either.
+
+The main reason is geometric: a 6D wrench explains 6 of the 7 joint directions. On top of that, unmodeled
+friction swamps the signal. The best exploratory variants (3D force-only fit, persistence) reach only 0.59.
+
+A version worth testing would need two changes:
+- a residual with the healthy baseline removed by a better friction model (this is a new spec, not tested
+  here);
+- a test in which the hand-wrench hypothesis is actually restrictive, for example a force-only fit, or
+  more joints than wrench dimensions by a wide margin.

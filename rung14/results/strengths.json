@@ -1,0 +1,68 @@
+{
+ "target": 1.4447531499346253,
+ "body_median": {
+  "weak_motor": 1.4955571511648211,
+  "joint_friction": 0.7478688338039853,
+  "link_mass": 2.5503806766054673
+ },
+ "events": {
+  "bump": {
+   "strength": 7.805472495649975,
+   "ratio": 0.9196583771822183,
+   "history": [
+    {
+     "strength": 200.0,
+     "median_size": 37.018979971802935,
+     "ratio": 25.623048458816672
+    },
+    {
+     "strength": 7.805472495649975,
+     "median_size": 1.3286793372977757,
+     "ratio": 0.9196583771822183
+    }
+   ],
+   "within_25pct": true
+  },
+  "pull": {
+   "strength": 2.3139632000253267,
+   "ratio": 0.9952244318175651,
+   "history": [
+    {
+     "strength": 20.0,
+     "median_size": 12.487261248742522,
+     "ratio": 8.643179805012066
+    },
+    {
+     "strength": 2.3139632000253267,
+     "median_size": 1.437853632760325,
+     "ratio": 0.9952244318175651
+    }
+   ],
+   "within_25pct": true
+  },
+  "heavy_object": {
+   "strength": 1.4558847395005454,
+   "ratio": 1.0003979943981705,
+   "history": [
+    {
+     "strength": 2.0,
+     "median_size": 3.1691193513462554,
+     "ratio": 2.1935369038576984
+    },
+    {
+     "strength": 1.4558847395005454,
+     "median_size": 1.4453281535950384,
+     "ratio": 1.0003979943981705
+    }
+   ],
+   "within_25pct": true
+  },
+  "slip": {
+   "strength": null,
+   "ratio": 2.284877787512208,
+   "median_size": 3.3010843807239203,
+   "within_25pct": false,
+   "note": "not tunable: fixed by the 0.5 kg box"
+  }
+ }
+}
