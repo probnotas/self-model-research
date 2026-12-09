@@ -1,0 +1,10 @@
+ant: median swing 8 samples (0.400 s, n=1297); leg probe 2.500 Hz, cycle 8 samples; ref leg probes possible 225/360, valid 136
+  leg A      gated=True  SD log gain 0.42 -> 0.47  SD phase 0.40 -> 0.63  coherence 0.80 -> 0.67  (n 75 -> 27)
+  leg B      gated=True  SD log gain 0.40 -> 0.51  SD phase 0.78 -> 0.76  coherence 0.64 -> 0.69  (n 75 -> 41)
+  leg C      gated=True  SD log gain 0.63 -> 0.36  SD phase 0.79 -> 0.76  coherence 0.60 -> 0.61  (n 75 -> 38)
+  leg D      gated=True  SD log gain 0.55 -> 0.45  SD phase 0.81 -> 0.82  coherence 0.63 -> 0.68  (n 75 -> 30)
+humanoid: median swing 21 samples (0.315 s, n=1536); leg probe 4.000 Hz, cycle 17 samples; ref leg probes possible 180/180, valid 175
+  right leg  gated=True  SD log gain 0.39 -> 0.35  SD phase 0.78 -> 0.47  coherence 0.59 -> 0.82  (n 90 -> 87)
+  left leg   gated=True  SD log gain 0.31 -> 0.23  SD phase 0.73 -> 0.29  coherence 0.64 -> 0.94  (n 90 -> 88)
+  right arm  gated=False  SD log gain 0.18 -> 0.22  SD phase 0.30 -> 0.24  coherence 0.87 -> 0.88  (n 90 -> 90)
+  left arm   gated=False  SD log gain 0.12 -> 0.14  SD phase 0.17 -> 0.15  coherence 0.93 -> 0.93  (n 90 -> 90)

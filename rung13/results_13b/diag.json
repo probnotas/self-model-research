@@ -1,0 +1,189 @@
+{
+ "rule": "see probe13b.py header",
+ "bodies": {
+  "ant": {
+   "swing": {
+    "n": 1297,
+    "median_samples": 8,
+    "median_s": 0.4,
+    "q25_s": 0.1,
+    "q75_s": 0.55,
+    "frac_ge_C": 0.5366229760986893
+   },
+   "leg_freq_hz": 2.5,
+   "cycle_samples": 8,
+   "cycle_s": 0.4,
+   "freq_note": "one 2.0 Hz cycle (10 samples) is longer than the median swing (8 samples): raised to 1/(D dt)",
+   "ref_leg_slots": 360,
+   "ref_leg_possible": 225,
+   "ref_leg_valid": 136,
+   "ref_leg_window_median_s": 0.5,
+   "spread": [
+    {
+     "group": "leg A",
+     "gated": true,
+     "after": {
+      "n": 27,
+      "sd_log_gain": 0.474482452962395,
+      "sd_phase_rad": 0.6258755076429082,
+      "gain_cv": 0.4959327601287895,
+      "direction_coherence": 0.6702180995448431
+     },
+     "before_rung13_step2": {
+      "n": 75,
+      "sd_log_gain": 0.41668329604406057,
+      "sd_phase_rad": 0.40143302955171095,
+      "gain_cv": 0.5139260675229377,
+      "direction_coherence": 0.80408384581094
+     }
+    },
+    {
+     "group": "leg B",
+     "gated": true,
+     "after": {
+      "n": 41,
+      "sd_log_gain": 0.5132471534851796,
+      "sd_phase_rad": 0.7636402741458075,
+      "gain_cv": 0.45258054922325125,
+      "direction_coherence": 0.6866124949317725
+     },
+     "before_rung13_step2": {
+      "n": 75,
+      "sd_log_gain": 0.39992533577667433,
+      "sd_phase_rad": 0.7805428654930776,
+      "gain_cv": 0.38347900501039917,
+      "direction_coherence": 0.6373537458624716
+     }
+    },
+    {
+     "group": "leg C",
+     "gated": true,
+     "after": {
+      "n": 38,
+      "sd_log_gain": 0.3561121937864368,
+      "sd_phase_rad": 0.7619324198303674,
+      "gain_cv": 0.30933589776809806,
+      "direction_coherence": 0.6095506332638928
+     },
+     "before_rung13_step2": {
+      "n": 75,
+      "sd_log_gain": 0.6322752672220667,
+      "sd_phase_rad": 0.7886786165940063,
+      "gain_cv": 0.5172893257313775,
+      "direction_coherence": 0.5991256750988143
+     }
+    },
+    {
+     "group": "leg D",
+     "gated": true,
+     "after": {
+      "n": 30,
+      "sd_log_gain": 0.45046959267885545,
+      "sd_phase_rad": 0.8227163382612225,
+      "gain_cv": 0.41191727676080403,
+      "direction_coherence": 0.6823082464347708
+     },
+     "before_rung13_step2": {
+      "n": 75,
+      "sd_log_gain": 0.5457493558687848,
+      "sd_phase_rad": 0.8149236996748678,
+      "gain_cv": 0.5601866404274953,
+      "direction_coherence": 0.6302636246442382
+     }
+    }
+   ]
+  },
+  "humanoid": {
+   "swing": {
+    "n": 1536,
+    "median_samples": 21,
+    "median_s": 0.315,
+    "q25_s": 0.015,
+    "q75_s": 0.32999999999999996,
+    "frac_ge_C": 0.65234375
+   },
+   "leg_freq_hz": 4.0,
+   "cycle_samples": 17,
+   "cycle_s": 0.255,
+   "freq_note": "one 4.0 Hz cycle (17 samples) fits in the median swing (21 samples): kept",
+   "ref_leg_slots": 180,
+   "ref_leg_possible": 180,
+   "ref_leg_valid": 175,
+   "ref_leg_window_median_s": 0.315,
+   "spread": [
+    {
+     "group": "right leg",
+     "gated": true,
+     "after": {
+      "n": 87,
+      "sd_log_gain": 0.34636414809925486,
+      "sd_phase_rad": 0.46736207822831494,
+      "gain_cv": 0.36441460102451184,
+      "direction_coherence": 0.8216723721689496
+     },
+     "before_rung13_step2": {
+      "n": 90,
+      "sd_log_gain": 0.38806714352035715,
+      "sd_phase_rad": 0.7835944241040432,
+      "gain_cv": 0.41465687658586187,
+      "direction_coherence": 0.5915257516904556
+     }
+    },
+    {
+     "group": "left leg",
+     "gated": true,
+     "after": {
+      "n": 88,
+      "sd_log_gain": 0.2270054270512392,
+      "sd_phase_rad": 0.2862371390488703,
+      "gain_cv": 0.2142665066844769,
+      "direction_coherence": 0.9406011180415312
+     },
+     "before_rung13_step2": {
+      "n": 90,
+      "sd_log_gain": 0.3110618411342027,
+      "sd_phase_rad": 0.7291543891022706,
+      "gain_cv": 0.3493965906652273,
+      "direction_coherence": 0.6432069078794861
+     }
+    },
+    {
+     "group": "right arm",
+     "gated": false,
+     "after": {
+      "n": 90,
+      "sd_log_gain": 0.2157014941939298,
+      "sd_phase_rad": 0.23717776192540574,
+      "gain_cv": 0.24760452411874562,
+      "direction_coherence": 0.8812864675401996
+     },
+     "before_rung13_step2": {
+      "n": 90,
+      "sd_log_gain": 0.18274562290053084,
+      "sd_phase_rad": 0.29575821397536534,
+      "gain_cv": 0.19222040130718782,
+      "direction_coherence": 0.8673877726047383
+     }
+    },
+    {
+     "group": "left arm",
+     "gated": false,
+     "after": {
+      "n": 90,
+      "sd_log_gain": 0.1388638271117194,
+      "sd_phase_rad": 0.15345664623248997,
+      "gain_cv": 0.13988329929438217,
+      "direction_coherence": 0.932162271839836
+     },
+     "before_rung13_step2": {
+      "n": 90,
+      "sd_log_gain": 0.12115475519098627,
+      "sd_phase_rad": 0.17354201593878482,
+      "gain_cv": 0.1256879059944102,
+      "direction_coherence": 0.9296966092993222
+     }
+    }
+   ]
+  }
+ }
+}
