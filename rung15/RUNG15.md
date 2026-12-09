@@ -177,5 +177,135 @@ smallest horizon where it reaches 0.85, or "not reached by 12".
     calls "high" body will read them as "lower than peers". The preregistered scores are run as specified
     anyway, and the two-sided variants are exploratory.
 
-## Results
-(Filled in after the held-out run.)
+## Results (held-out seeds 1510000+, simulation only)
+
+**Decision: NO-GO.** At 8 visits:
+- The combined body vs world AUROC is **0.564** (95% CI 0.487 to 0.640).
+- Body vs global friction: **0.493**.
+- Slope-only fault vs world: **0.629**.
+
+The combined score never reaches 0.85 at any horizon up to 12 visits, so the visit cost to 0.85 is "not
+reached by 12" (240 s per robot, 1200 s across the fleet). Nothing was changed after the held-out run.
+
+### Matched strengths (tuning seeds, `results/strengths.json`)
+The target |size| is 0.0192, from weak x0.85. All changes landed within +-25%:
+
+| change | frozen strength | \|size\| / target | spec value |
+|---|---|---|---|
+| weak | x0.85 (anchor) | 1.00 | x0.85 |
+| damp | x8 | 0.97 | x8 |
+| payload | x2 | 0.96 | x1.5 |
+| weak_slope | x0.85, slope rooms only | 1.16 | x0.85 |
+| fric_local | x0.7 | 0.87 | x0.5 |
+| fric_global | x0.7 | 0.83 | x0.7 |
+| force_local | 0.2 x body weight | 1.12 | none |
+
+**Signs of the matched sizes:** weak, damp and weak_slope LOWER detector B (-0.019 to -0.022). Payload,
+the two frictions and the force RAISE it (+0.016 to +0.021).
+
+**Fall rate (held-out):** the share of the target robot's visits with a fall was 1% (payload) to 12%
+(force_local), and 8% when healthy.
+
+### AUROC vs visits (held-out, body 120 vs world 90)
+| visits | recurrence | contrast | **combined** (95% CI) | combined2, exploratory (95% CI) |
+|---|---|---|---|---|
+| 1 | 0.539 | 0.452 | **0.525** (0.457 to 0.595) | 0.524 (0.451 to 0.595) |
+| 2 | 0.499 | 0.422 | **0.577** (0.499 to 0.652) | 0.630 (0.549 to 0.704) |
+| 4 | 0.492 | 0.432 | **0.574** (0.497 to 0.652) | 0.594 (0.521 to 0.670) |
+| 8 | 0.494 | 0.439 | **0.564** (0.487 to 0.640) | 0.688 (0.612 to 0.756) |
+| 12 | 0.507 | 0.431 | **0.605** (0.529 to 0.686) | 0.697 (0.631 to 0.764) |
+
+See `figs/auroc_vs_visits.png`.
+
+### The two hard cases (combined score)
+| visits | all body vs global friction | slope-only fault vs all world |
+|---|---|---|
+| 1 | 0.593 | 0.486 |
+| 2 | 0.584 | 0.647 |
+| 4 | 0.539 | 0.649 |
+| 8 | **0.493** | **0.629** |
+| 12 | 0.563 | 0.612 |
+
+Exploratory combined2 at 8 visits: 0.691 and 0.677.
+
+### Per pair at 8 visits (recurrence / contrast / combined)
+| body \ world | fric_local | fric_global | force_local |
+|---|---|---|---|
+| weak | 0.42 / 0.20 / 0.76 | 0.28 / 0.18 / 0.65 | 0.40 / 0.24 / 0.73 |
+| damp | 0.60 / 0.41 / 0.75 | 0.49 / 0.39 / 0.66 | 0.59 / 0.43 / 0.73 |
+| payload | 0.68 / 0.81 / **0.23** | 0.53 / 0.83 / **0.12** | 0.67 / 0.79 / **0.24** |
+| weak_slope | 0.48 / 0.33 / 0.68 | 0.34 / 0.33 / 0.54 | 0.47 / 0.33 / 0.67 |
+
+**Body vs healthy at 8 visits (combined):**
+
+| change | AUROC |
+|---|---|
+| weak | 0.73 |
+| damp | 0.75 |
+| payload | 0.19 |
+| weak_slope | 0.65 |
+
+### Where one feature rescues the other
+The rule is a pair under 0.70 on one feature and at least 0.85 on the other.
+- **Contrast rescues recurrence** only at 12 visits, and only for payload:
+
+  | pair | contrast | recurrence |
+  |---|---|---|
+  | payload vs fric_local | 0.85 | 0.64 |
+  | payload vs fric_global | 0.89 | 0.53 |
+  | payload vs force_local | 0.87 | 0.61 |
+
+- **Recurrence never rescues contrast.** Its best pair at any horizon is 0.68.
+
+## Why it failed
+1. **The signal is small next to the noise, by design of the matching.** The matched size is 0.019 in log
+   residual, about half of one healthy visit's SD (0.04).
+   - So the healthy 95th-percentile threshold almost never trips. The median recurrence is 0 for every
+     condition except payload (0.17).
+   - Recurrence alone stays at 0.49 to 0.54.
+2. **Detector B is inverted for three of the four body changes.** Weak, damp and weak_slope make the robot
+   quieter, so its residual goes down: the Rung 10 "inverted signature". The preregistered one-sided
+   recurrence cannot fire for them. Contrast reads them as "lower than peers", which the spec calls
+   world-like.
+3. **The combined score learned that "lower than peers" means body,** and that sank payload. The frozen
+   logistic at 8 visits put weight -0.25 on contrast (and +0.13 on recurrence), because 3 of 4 tuning
+   body changes lower B.
+   - That makes weak and damp separable from world (0.65 to 0.76).
+   - It turns payload, the one body change that raises B, backwards (0.12 to 0.24).
+   - A single linear score cannot serve both signs.
+4. **Global friction is hard for the reason the spec predicted.** Everyone's residual rises together, so
+   contrast is near 0 and recurrence fires in every room. On top of that, the body faults mostly do not fire
+   recurrence at all. The result is 0.49 at 8 visits.
+5. **The slope-only fault** appears in only 3 of 6 rooms and is inverted. It sits at 0.61 to 0.65.
+6. **The exploratory two-sided version** (combined2) handles both signs and does better, but it is still
+   well short:
+
+   | | 8 visits | 12 visits |
+   |---|---|---|
+   | combined2 | 0.688 (CI 0.612 to 0.756) | 0.697 |
+
+   Weak motor stays near chance under it (0.55 to 0.56).
+
+## Confounds
+- **Slope is tilted gravity.** The policy does not see a tilted torso, which a real incline would show it.
+- **Rooms are parameter regimes, not places.** No terrain geometry is simulated, and room switches are
+  instant.
+- **The slope-only fault is stylized:** a gear change gated by room, not a load-dependent weakness.
+- **The fleet median includes the target robot,** and at small n some rooms have only 1 or 2 robots with
+  data, so the median sits closer to the target itself.
+- **Detector B was fit on the flat, nominal Rung 11 world.** It is reused unchanged, as specified.
+- **Wall time:** the held-out run took 4273 s, because the laptop slept mid-run. The process was paused,
+  not restarted, so the results are unaffected.
+
+## What this means
+In this simulated Ant fleet, two findings hold.
+- **Recurrence plus peer contrast on Rung 10's detector B does not separate persistent body changes from
+  persistent world changes** at matched size: 0.56 at 8 visits, 0.61 at 12, against a 0.85 bar. More
+  visits barely help.
+- **The limit is the detector, not the cross-context logic.** Its residual moves by about half a visit's
+  noise, and in opposite directions for different body changes. Peer contrast does carry real information
+  for payload (0.79 to 0.89). But no single-sign score can use it alongside the faults that make the robot
+  quieter.
+
+A rung worth trying next would need a residual that moves one way for every body change, at well above
+visit noise, before cross-context logic can add anything.

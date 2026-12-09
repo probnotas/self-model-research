@@ -1,0 +1,1074 @@
+{
+ "strengths": {
+  "weak": 0.85,
+  "damp": 8,
+  "payload": 2,
+  "weak_slope": 0.85,
+  "fric_local": 0.7,
+  "fric_global": 0.7,
+  "force_local": 0.2
+ },
+ "ratio": {
+  "damp": 0.974603604740079,
+  "payload": 0.9560612927290029,
+  "weak_slope": 1.1623363375429645,
+  "fric_local": 0.8675905117435162,
+  "fric_global": 0.8312861412336727,
+  "force_local": 1.1192946882022865,
+  "weak": 1.0
+ },
+ "horizons": {
+  "1": {
+   "recurrence": {
+    "auroc": 0.5388888888888889,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.4666666666666667,
+     "weak|fric_global": 0.4666666666666667,
+     "weak|force_local": 0.48333333333333334,
+     "damp|fric_local": 0.6,
+     "damp|fric_global": 0.6,
+     "damp|force_local": 0.6166666666666667,
+     "payload|fric_local": 0.55,
+     "payload|fric_global": 0.55,
+     "payload|force_local": 0.5666666666666667,
+     "weak_slope|fric_local": 0.5166666666666667,
+     "weak_slope|fric_global": 0.5166666666666667,
+     "weak_slope|force_local": 0.5333333333333334
+    },
+    "body_vs_fric_global": 0.5333333333333333,
+    "slope_only_vs_world": 0.5222222222222223,
+    "body_vs_healthy": {
+     "weak": 0.45,
+     "damp": 0.5833333333333333,
+     "payload": 0.5333333333333333,
+     "weak_slope": 0.5
+    }
+   },
+   "contrast": {
+    "auroc": 0.4519444444444445,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.4083333333333332,
+     "weak|fric_global": 0.32,
+     "weak|force_local": 0.4316666666666666,
+     "damp|fric_local": 0.4094444444444444,
+     "damp|fric_global": 0.33444444444444443,
+     "damp|force_local": 0.44388888888888883,
+     "payload|fric_local": 0.5394444444444444,
+     "payload|fric_global": 0.45555555555555566,
+     "payload|force_local": 0.5705555555555555,
+     "weak_slope|fric_local": 0.5255555555555556,
+     "weak_slope|fric_global": 0.4366666666666667,
+     "weak_slope|force_local": 0.5477777777777778
+    },
+    "body_vs_fric_global": 0.3866666666666667,
+    "slope_only_vs_world": 0.5033333333333334,
+    "body_vs_healthy": {
+     "weak": 0.42499999999999993,
+     "damp": 0.4238888888888888,
+     "payload": 0.5538888888888889,
+     "weak_slope": 0.5322222222222223
+    }
+   },
+   "combined": {
+    "auroc": 0.5245833333333334,
+    "ci95": [
+     0.4566527777777778,
+     0.5946354166666666
+    ],
+    "pairs": {
+     "weak|fric_local": 0.5916666666666668,
+     "weak|fric_global": 0.6950000000000001,
+     "weak|force_local": 0.5683333333333334,
+     "damp|fric_local": 0.5527777777777778,
+     "damp|fric_global": 0.6238888888888889,
+     "damp|force_local": 0.5194444444444444,
+     "payload|fric_local": 0.41666666666666663,
+     "payload|fric_global": 0.49166666666666664,
+     "payload|force_local": 0.37666666666666665,
+     "weak_slope|fric_local": 0.46277777777777773,
+     "weak_slope|fric_global": 0.56,
+     "weak_slope|force_local": 0.4361111111111111
+    },
+    "body_vs_fric_global": 0.5926388888888889,
+    "slope_only_vs_world": 0.4862962962962963,
+    "body_vs_healthy": {
+     "weak": 0.575,
+     "damp": 0.5394444444444444,
+     "payload": 0.4211111111111111,
+     "weak_slope": 0.45833333333333337
+    }
+   },
+   "recurrence2": {
+    "auroc": 0.5416666666666666,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.5166666666666667,
+     "weak|fric_global": 0.5166666666666667,
+     "weak|force_local": 0.5166666666666667,
+     "damp|fric_local": 0.5666666666666667,
+     "damp|fric_global": 0.5666666666666667,
+     "damp|force_local": 0.5666666666666667,
+     "payload|fric_local": 0.5333333333333333,
+     "payload|fric_global": 0.5333333333333333,
+     "payload|force_local": 0.5333333333333333,
+     "weak_slope|fric_local": 0.55,
+     "weak_slope|fric_global": 0.55,
+     "weak_slope|force_local": 0.55
+    },
+    "body_vs_fric_global": 0.5416666666666666,
+    "slope_only_vs_world": 0.55,
+    "body_vs_healthy": {
+     "weak": 0.4833333333333334,
+     "damp": 0.5333333333333333,
+     "payload": 0.5,
+     "weak_slope": 0.5166666666666667
+    }
+   },
+   "contrast_abs": {
+    "auroc": 0.5375925925925926,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.5116666666666666,
+     "weak|fric_global": 0.53,
+     "weak|force_local": 0.4738888888888889,
+     "damp|fric_local": 0.6016666666666667,
+     "damp|fric_global": 0.6266666666666667,
+     "damp|force_local": 0.565,
+     "payload|fric_local": 0.525,
+     "payload|fric_global": 0.55,
+     "payload|force_local": 0.4905555555555555,
+     "weak_slope|fric_local": 0.5333333333333333,
+     "weak_slope|fric_global": 0.55,
+     "weak_slope|force_local": 0.49333333333333335
+    },
+    "body_vs_fric_global": 0.5641666666666667,
+    "slope_only_vs_world": 0.5255555555555556,
+    "body_vs_healthy": {
+     "weak": 0.4627777777777778,
+     "damp": 0.5438888888888889,
+     "payload": 0.47833333333333333,
+     "weak_slope": 0.47444444444444445
+    }
+   },
+   "combined2": {
+    "auroc": 0.5237962962962963,
+    "ci95": [
+     0.4512939814814814,
+     0.5950925925925925
+    ],
+    "pairs": {
+     "weak|fric_local": 0.5138888888888888,
+     "weak|fric_global": 0.5394444444444444,
+     "weak|force_local": 0.48444444444444446,
+     "damp|fric_local": 0.5922222222222222,
+     "damp|fric_global": 0.6127777777777778,
+     "damp|force_local": 0.5549999999999999,
+     "payload|fric_local": 0.4927777777777778,
+     "payload|fric_global": 0.515,
+     "payload|force_local": 0.46555555555555556,
+     "weak_slope|fric_local": 0.5116666666666667,
+     "weak_slope|fric_global": 0.5277777777777778,
+     "weak_slope|force_local": 0.47500000000000003
+    },
+    "body_vs_fric_global": 0.54875,
+    "slope_only_vs_world": 0.5048148148148148,
+    "body_vs_healthy": {
+     "weak": 0.47888888888888886,
+     "damp": 0.5416666666666666,
+     "payload": 0.4577777777777778,
+     "weak_slope": 0.4683333333333333
+    }
+   },
+   "median_features": {
+    "healthy": {
+     "recurrence": 0.0,
+     "contrast": 0.0,
+     "recurrence2": 0.0
+    },
+    "weak": {
+     "recurrence": 0.0,
+     "contrast": 0.0,
+     "recurrence2": 0.0
+    },
+    "damp": {
+     "recurrence": 0.0,
+     "contrast": 0.0,
+     "recurrence2": 0.0
+    },
+    "payload": {
+     "recurrence": 0.0,
+     "contrast": 0.0,
+     "recurrence2": 0.0
+    },
+    "weak_slope": {
+     "recurrence": 0.0,
+     "contrast": 0.0,
+     "recurrence2": 0.0
+    },
+    "fric_local": {
+     "recurrence": 0.0,
+     "contrast": 0.0,
+     "recurrence2": 0.0
+    },
+    "fric_global": {
+     "recurrence": 0.0,
+     "contrast": 0.0,
+     "recurrence2": 0.0
+    },
+    "force_local": {
+     "recurrence": 0.0,
+     "contrast": 0.0,
+     "recurrence2": 0.0
+    }
+   }
+  },
+  "2": {
+   "recurrence": {
+    "auroc": 0.49921296296296297,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.43333333333333335,
+     "weak|fric_global": 0.4,
+     "weak|force_local": 0.45,
+     "damp|fric_local": 0.5666666666666667,
+     "damp|fric_global": 0.5333333333333333,
+     "damp|force_local": 0.5833333333333333,
+     "payload|fric_local": 0.5355555555555556,
+     "payload|fric_global": 0.5033333333333333,
+     "payload|force_local": 0.5516666666666667,
+     "weak_slope|fric_local": 0.4833333333333334,
+     "weak_slope|fric_global": 0.45000000000000007,
+     "weak_slope|force_local": 0.5
+    },
+    "body_vs_fric_global": 0.4716666666666667,
+    "slope_only_vs_world": 0.47777777777777786,
+    "body_vs_healthy": {
+     "weak": 0.43333333333333335,
+     "damp": 0.5666666666666667,
+     "payload": 0.5355555555555556,
+     "weak_slope": 0.4833333333333334
+    }
+   },
+   "contrast": {
+    "auroc": 0.42203703703703704,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.295,
+     "weak|fric_global": 0.29888888888888887,
+     "weak|force_local": 0.32944444444444443,
+     "damp|fric_local": 0.4211111111111111,
+     "damp|fric_global": 0.43333333333333335,
+     "damp|force_local": 0.46444444444444444,
+     "payload|fric_local": 0.5683333333333334,
+     "payload|fric_global": 0.5866666666666667,
+     "payload|force_local": 0.6127777777777778,
+     "weak_slope|fric_local": 0.33444444444444443,
+     "weak_slope|fric_global": 0.3311111111111111,
+     "weak_slope|force_local": 0.3888888888888889
+    },
+    "body_vs_fric_global": 0.41250000000000003,
+    "slope_only_vs_world": 0.35148148148148145,
+    "body_vs_healthy": {
+     "weak": 0.30833333333333335,
+     "damp": 0.4388888888888889,
+     "payload": 0.5561111111111111,
+     "weak_slope": 0.35777777777777775
+    }
+   },
+   "combined": {
+    "auroc": 0.5768518518518518,
+    "ci95": [
+     0.49924074074074076,
+     0.6524097222222223
+    ],
+    "pairs": {
+     "weak|fric_local": 0.6983333333333333,
+     "weak|fric_global": 0.6966666666666667,
+     "weak|force_local": 0.6616666666666666,
+     "damp|fric_local": 0.5811111111111111,
+     "damp|fric_global": 0.5655555555555556,
+     "damp|force_local": 0.5366666666666666,
+     "payload|fric_local": 0.4344444444444444,
+     "payload|fric_global": 0.41,
+     "payload|force_local": 0.39555555555555555,
+     "weak_slope|fric_local": 0.6666666666666666,
+     "weak_slope|fric_global": 0.6633333333333333,
+     "weak_slope|force_local": 0.6122222222222222
+    },
+    "body_vs_fric_global": 0.5838888888888889,
+    "slope_only_vs_world": 0.6474074074074074,
+    "body_vs_healthy": {
+     "weak": 0.6916666666666667,
+     "damp": 0.5711111111111111,
+     "payload": 0.44444444444444436,
+     "weak_slope": 0.6411111111111112
+    }
+   },
+   "recurrence2": {
+    "auroc": 0.5369444444444444,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.5333333333333333,
+     "weak|fric_global": 0.5166666666666667,
+     "weak|force_local": 0.5305555555555556,
+     "damp|fric_local": 0.5683333333333334,
+     "damp|fric_global": 0.5522222222222223,
+     "damp|force_local": 0.5644444444444445,
+     "payload|fric_local": 0.535,
+     "payload|fric_global": 0.518888888888889,
+     "payload|force_local": 0.5322222222222223,
+     "weak_slope|fric_local": 0.5366666666666667,
+     "weak_slope|fric_global": 0.5211111111111112,
+     "weak_slope|force_local": 0.5338888888888889
+    },
+    "body_vs_fric_global": 0.5272222222222223,
+    "slope_only_vs_world": 0.5305555555555556,
+    "body_vs_healthy": {
+     "weak": 0.5166666666666667,
+     "damp": 0.5522222222222223,
+     "payload": 0.518888888888889,
+     "weak_slope": 0.5211111111111112
+    }
+   },
+   "contrast_abs": {
+    "auroc": 0.6337037037037038,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.5538888888888889,
+     "weak|fric_global": 0.5800000000000001,
+     "weak|force_local": 0.5738888888888889,
+     "damp|fric_local": 0.7077777777777777,
+     "damp|fric_global": 0.7144444444444444,
+     "damp|force_local": 0.6933333333333334,
+     "payload|fric_local": 0.5772222222222222,
+     "payload|fric_global": 0.6144444444444443,
+     "payload|force_local": 0.575,
+     "weak_slope|fric_local": 0.6622222222222223,
+     "weak_slope|fric_global": 0.6811111111111112,
+     "weak_slope|force_local": 0.6711111111111111
+    },
+    "body_vs_fric_global": 0.6475000000000001,
+    "slope_only_vs_world": 0.6714814814814816,
+    "body_vs_healthy": {
+     "weak": 0.4927777777777778,
+     "damp": 0.6177777777777778,
+     "payload": 0.48500000000000004,
+     "weak_slope": 0.5822222222222222
+    }
+   },
+   "combined2": {
+    "auroc": 0.6300000000000001,
+    "ci95": [
+     0.5492094907407408,
+     0.7041388888888888
+    ],
+    "pairs": {
+     "weak|fric_local": 0.5572222222222222,
+     "weak|fric_global": 0.5922222222222223,
+     "weak|force_local": 0.5761111111111111,
+     "damp|fric_local": 0.6911111111111111,
+     "damp|fric_global": 0.7,
+     "damp|force_local": 0.6755555555555556,
+     "payload|fric_local": 0.5755555555555556,
+     "payload|fric_global": 0.6122222222222222,
+     "payload|force_local": 0.5666666666666667,
+     "weak_slope|fric_local": 0.6666666666666666,
+     "weak_slope|fric_global": 0.6844444444444444,
+     "weak_slope|force_local": 0.6622222222222223
+    },
+    "body_vs_fric_global": 0.6472222222222224,
+    "slope_only_vs_world": 0.6711111111111111,
+    "body_vs_healthy": {
+     "weak": 0.5027777777777778,
+     "damp": 0.6122222222222222,
+     "payload": 0.4888888888888888,
+     "weak_slope": 0.5911111111111111
+    }
+   },
+   "median_features": {
+    "healthy": {
+     "recurrence": 0.0,
+     "contrast": 0.000805385410785675,
+     "recurrence2": 0.0
+    },
+    "weak": {
+     "recurrence": 0.0,
+     "contrast": -0.006214328110218048,
+     "recurrence2": 0.0
+    },
+    "damp": {
+     "recurrence": 0.0,
+     "contrast": -0.006990842521190643,
+     "recurrence2": 0.0
+    },
+    "payload": {
+     "recurrence": 0.0,
+     "contrast": 0.00789283961057663,
+     "recurrence2": 0.0
+    },
+    "weak_slope": {
+     "recurrence": 0.0,
+     "contrast": -0.009595297276973724,
+     "recurrence2": 0.0
+    },
+    "fric_local": {
+     "recurrence": 0.0,
+     "contrast": 1.3515353202819824e-05,
+     "recurrence2": 0.0
+    },
+    "fric_global": {
+     "recurrence": 0.0,
+     "contrast": 0.00016172975301742554,
+     "recurrence2": 0.0
+    },
+    "force_local": {
+     "recurrence": 0.0,
+     "contrast": 0.0002803802490234375,
+     "recurrence2": 0.0
+    }
+   }
+  },
+  "4": {
+   "recurrence": {
+    "auroc": 0.49212962962962964,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.35,
+     "weak|fric_global": 0.33333333333333337,
+     "weak|force_local": 0.4,
+     "damp|fric_local": 0.5683333333333334,
+     "damp|fric_global": 0.5372222222222223,
+     "damp|force_local": 0.6005555555555556,
+     "payload|fric_local": 0.5816666666666666,
+     "payload|fric_global": 0.545,
+     "payload|force_local": 0.6194444444444445,
+     "weak_slope|fric_local": 0.44999999999999996,
+     "weak_slope|fric_global": 0.42333333333333334,
+     "weak_slope|force_local": 0.49666666666666665
+    },
+    "body_vs_fric_global": 0.4597222222222223,
+    "slope_only_vs_world": 0.4566666666666666,
+    "body_vs_healthy": {
+     "weak": 0.3833333333333333,
+     "damp": 0.5877777777777777,
+     "payload": 0.6044444444444445,
+     "weak_slope": 0.48
+    }
+   },
+   "contrast": {
+    "auroc": 0.43194444444444446,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.2044444444444444,
+     "weak|fric_global": 0.30666666666666664,
+     "weak|force_local": 0.19888888888888884,
+     "damp|fric_local": 0.4222222222222222,
+     "damp|fric_global": 0.45666666666666667,
+     "damp|force_local": 0.4155555555555555,
+     "payload|fric_local": 0.6844444444444444,
+     "payload|fric_global": 0.7622222222222222,
+     "payload|force_local": 0.6866666666666666,
+     "weak_slope|fric_local": 0.31555555555555553,
+     "weak_slope|fric_global": 0.4122222222222222,
+     "weak_slope|force_local": 0.3177777777777777
+    },
+    "body_vs_fric_global": 0.48444444444444446,
+    "slope_only_vs_world": 0.3485185185185185,
+    "body_vs_healthy": {
+     "weak": 0.20222222222222222,
+     "damp": 0.4311111111111111,
+     "payload": 0.7388888888888889,
+     "weak_slope": 0.3188888888888889
+    }
+   },
+   "combined": {
+    "auroc": 0.5743518518518519,
+    "ci95": [
+     0.496849537037037,
+     0.6519560185185186
+    ],
+    "pairs": {
+     "weak|fric_local": 0.8122222222222222,
+     "weak|fric_global": 0.7255555555555555,
+     "weak|force_local": 0.8066666666666666,
+     "damp|fric_local": 0.5633333333333334,
+     "damp|fric_global": 0.5511111111111111,
+     "damp|force_local": 0.5700000000000001,
+     "payload|fric_local": 0.32888888888888884,
+     "payload|fric_global": 0.2777777777777778,
+     "payload|force_local": 0.3088888888888889,
+     "weak_slope|fric_local": 0.6833333333333335,
+     "weak_slope|fric_global": 0.6022222222222223,
+     "weak_slope|force_local": 0.6622222222222222
+    },
+    "body_vs_fric_global": 0.5391666666666667,
+    "slope_only_vs_world": 0.6492592592592593,
+    "body_vs_healthy": {
+     "weak": 0.8122222222222222,
+     "damp": 0.5611111111111111,
+     "payload": 0.2811111111111111,
+     "weak_slope": 0.6677777777777777
+    }
+   },
+   "recurrence2": {
+    "auroc": 0.5384722222222222,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.49999999999999994,
+     "weak|fric_global": 0.4794444444444445,
+     "weak|force_local": 0.5255555555555557,
+     "damp|fric_local": 0.6027777777777777,
+     "damp|fric_global": 0.5827777777777777,
+     "damp|force_local": 0.6183333333333334,
+     "payload|fric_local": 0.5244444444444444,
+     "payload|fric_global": 0.5044444444444445,
+     "payload|force_local": 0.5466666666666666,
+     "weak_slope|fric_local": 0.5244444444444444,
+     "weak_slope|fric_global": 0.505,
+     "weak_slope|force_local": 0.5477777777777778
+    },
+    "body_vs_fric_global": 0.5179166666666667,
+    "slope_only_vs_world": 0.5257407407407407,
+    "body_vs_healthy": {
+     "weak": 0.5294444444444445,
+     "damp": 0.6244444444444445,
+     "payload": 0.5511111111111111,
+     "weak_slope": 0.5516666666666666
+    }
+   },
+   "contrast_abs": {
+    "auroc": 0.5925925925925927,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.5455555555555556,
+     "weak|fric_global": 0.4955555555555555,
+     "weak|force_local": 0.5511111111111111,
+     "damp|fric_local": 0.6533333333333333,
+     "damp|fric_global": 0.6022222222222222,
+     "damp|force_local": 0.6766666666666666,
+     "payload|fric_local": 0.56,
+     "payload|fric_global": 0.5255555555555556,
+     "payload|force_local": 0.5877777777777777,
+     "weak_slope|fric_local": 0.6466666666666667,
+     "weak_slope|fric_global": 0.6055555555555556,
+     "weak_slope|force_local": 0.6611111111111111
+    },
+    "body_vs_fric_global": 0.5572222222222222,
+    "slope_only_vs_world": 0.6377777777777778,
+    "body_vs_healthy": {
+     "weak": 0.6488888888888888,
+     "damp": 0.7488888888888889,
+     "payload": 0.6833333333333333,
+     "weak_slope": 0.7355555555555555
+    }
+   },
+   "combined2": {
+    "auroc": 0.5937037037037036,
+    "ci95": [
+     0.5212962962962963,
+     0.6701041666666667
+    ],
+    "pairs": {
+     "weak|fric_local": 0.5455555555555556,
+     "weak|fric_global": 0.4988888888888889,
+     "weak|force_local": 0.5499999999999999,
+     "damp|fric_local": 0.6555555555555556,
+     "damp|fric_global": 0.6044444444444445,
+     "damp|force_local": 0.6811111111111111,
+     "payload|fric_local": 0.5566666666666666,
+     "payload|fric_global": 0.5255555555555556,
+     "payload|force_local": 0.59,
+     "weak_slope|fric_local": 0.6488888888888888,
+     "weak_slope|fric_global": 0.6033333333333334,
+     "weak_slope|force_local": 0.6644444444444444
+    },
+    "body_vs_fric_global": 0.5580555555555555,
+    "slope_only_vs_world": 0.6388888888888888,
+    "body_vs_healthy": {
+     "weak": 0.65,
+     "damp": 0.7522222222222222,
+     "payload": 0.6822222222222222,
+     "weak_slope": 0.7333333333333334
+    }
+   },
+   "median_features": {
+    "healthy": {
+     "recurrence": 0.0,
+     "contrast": -5.745142698287964e-05,
+     "recurrence2": 0.0
+    },
+    "weak": {
+     "recurrence": 0.0,
+     "contrast": -0.012984741479158401,
+     "recurrence2": 0.0
+    },
+    "damp": {
+     "recurrence": 0.0,
+     "contrast": -0.0099930539727211,
+     "recurrence2": 0.0
+    },
+    "payload": {
+     "recurrence": 0.0,
+     "contrast": 0.013334397226572037,
+     "recurrence2": 0.0
+    },
+    "weak_slope": {
+     "recurrence": 0.0,
+     "contrast": -0.011325988918542862,
+     "recurrence2": 0.0
+    },
+    "fric_local": {
+     "recurrence": 0.0,
+     "contrast": 0.003793381154537201,
+     "recurrence2": 0.0
+    },
+    "fric_global": {
+     "recurrence": 0.0,
+     "contrast": -0.004727121442556381,
+     "recurrence2": 0.0
+    },
+    "force_local": {
+     "recurrence": 0.0,
+     "contrast": 0.00103093683719635,
+     "recurrence2": 0.0
+    }
+   }
+  },
+  "8": {
+   "recurrence": {
+    "auroc": 0.49361111111111106,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.41611111111111115,
+     "weak|fric_global": 0.28055555555555556,
+     "weak|force_local": 0.4,
+     "damp|fric_local": 0.595,
+     "damp|fric_global": 0.49111111111111105,
+     "damp|force_local": 0.585,
+     "payload|fric_local": 0.6749999999999999,
+     "payload|fric_global": 0.5277777777777778,
+     "payload|force_local": 0.6694444444444444,
+     "weak_slope|fric_local": 0.4805555555555556,
+     "weak_slope|fric_global": 0.33611111111111114,
+     "weak_slope|force_local": 0.4666666666666667
+    },
+    "body_vs_fric_global": 0.40888888888888886,
+    "slope_only_vs_world": 0.42777777777777776,
+    "body_vs_healthy": {
+     "weak": 0.38333333333333336,
+     "damp": 0.5733333333333334,
+     "payload": 0.6555555555555554,
+     "weak_slope": 0.45
+    }
+   },
+   "contrast": {
+    "auroc": 0.4392592592592593,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.20222222222222225,
+     "weak|fric_global": 0.18333333333333332,
+     "weak|force_local": 0.23888888888888885,
+     "damp|fric_local": 0.4088888888888889,
+     "damp|fric_global": 0.39333333333333337,
+     "damp|force_local": 0.4266666666666666,
+     "payload|fric_local": 0.8066666666666666,
+     "payload|fric_global": 0.8255555555555556,
+     "payload|force_local": 0.7944444444444444,
+     "weak_slope|fric_local": 0.3255555555555555,
+     "weak_slope|fric_global": 0.33111111111111113,
+     "weak_slope|force_local": 0.33444444444444443
+    },
+    "body_vs_fric_global": 0.43333333333333335,
+    "slope_only_vs_world": 0.3303703703703704,
+    "body_vs_healthy": {
+     "weak": 0.21111111111111108,
+     "damp": 0.39555555555555555,
+     "payload": 0.838888888888889,
+     "weak_slope": 0.3433333333333333
+    }
+   },
+   "combined": {
+    "auroc": 0.5641666666666666,
+    "ci95": [
+     0.48693749999999997,
+     0.6397268518518519
+    ],
+    "pairs": {
+     "weak|fric_local": 0.7644444444444445,
+     "weak|fric_global": 0.6466666666666666,
+     "weak|force_local": 0.7288888888888889,
+     "damp|fric_local": 0.7544444444444446,
+     "damp|fric_global": 0.6577777777777779,
+     "damp|force_local": 0.7333333333333333,
+     "payload|fric_local": 0.2311111111111111,
+     "payload|fric_global": 0.1222222222222222,
+     "payload|force_local": 0.2444444444444444,
+     "weak_slope|fric_local": 0.6755555555555556,
+     "weak_slope|fric_global": 0.5444444444444445,
+     "weak_slope|force_local": 0.6666666666666666
+    },
+    "body_vs_fric_global": 0.4927777777777778,
+    "slope_only_vs_world": 0.6288888888888888,
+    "body_vs_healthy": {
+     "weak": 0.7288888888888889,
+     "damp": 0.7455555555555555,
+     "payload": 0.18888888888888888,
+     "weak_slope": 0.6488888888888888
+    }
+   },
+   "recurrence2": {
+    "auroc": 0.5437962962962962,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.5116666666666667,
+     "weak|fric_global": 0.44,
+     "weak|force_local": 0.5066666666666667,
+     "damp|fric_local": 0.6855555555555557,
+     "damp|fric_global": 0.63,
+     "damp|force_local": 0.6783333333333335,
+     "payload|fric_local": 0.5755555555555555,
+     "payload|fric_global": 0.5144444444444445,
+     "payload|force_local": 0.57,
+     "weak_slope|fric_local": 0.49222222222222234,
+     "weak_slope|fric_global": 0.4311111111111111,
+     "weak_slope|force_local": 0.4900000000000001
+    },
+    "body_vs_fric_global": 0.5038888888888888,
+    "slope_only_vs_world": 0.4711111111111111,
+    "body_vs_healthy": {
+     "weak": 0.55,
+     "damp": 0.7233333333333335,
+     "payload": 0.6133333333333333,
+     "weak_slope": 0.5266666666666667
+    }
+   },
+   "contrast_abs": {
+    "auroc": 0.6822222222222222,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.5700000000000001,
+     "weak|fric_global": 0.538888888888889,
+     "weak|force_local": 0.5622222222222223,
+     "damp|fric_local": 0.8233333333333333,
+     "damp|fric_global": 0.82,
+     "damp|force_local": 0.8155555555555556,
+     "payload|fric_local": 0.7066666666666667,
+     "payload|fric_global": 0.6666666666666667,
+     "payload|force_local": 0.6977777777777778,
+     "weak_slope|fric_local": 0.6677777777777778,
+     "weak_slope|fric_global": 0.6344444444444445,
+     "weak_slope|force_local": 0.6833333333333333
+    },
+    "body_vs_fric_global": 0.6649999999999999,
+    "slope_only_vs_world": 0.6618518518518519,
+    "body_vs_healthy": {
+     "weak": 0.6022222222222222,
+     "damp": 0.8577777777777779,
+     "payload": 0.7266666666666667,
+     "weak_slope": 0.6977777777777778
+    }
+   },
+   "combined2": {
+    "auroc": 0.688425925925926,
+    "ci95": [
+     0.6123101851851851,
+     0.7560300925925926
+    ],
+    "pairs": {
+     "weak|fric_local": 0.5577777777777777,
+     "weak|fric_global": 0.5511111111111111,
+     "weak|force_local": 0.56,
+     "damp|fric_local": 0.82,
+     "damp|fric_global": 0.8277777777777778,
+     "damp|force_local": 0.7999999999999999,
+     "payload|fric_local": 0.7033333333333334,
+     "payload|fric_global": 0.7066666666666667,
+     "payload|force_local": 0.7033333333333334,
+     "weak_slope|fric_local": 0.6722222222222222,
+     "weak_slope|fric_global": 0.6777777777777778,
+     "weak_slope|force_local": 0.6811111111111111
+    },
+    "body_vs_fric_global": 0.6908333333333334,
+    "slope_only_vs_world": 0.677037037037037,
+    "body_vs_healthy": {
+     "weak": 0.59,
+     "damp": 0.8344444444444444,
+     "payload": 0.7244444444444444,
+     "weak_slope": 0.6944444444444444
+    }
+   },
+   "median_features": {
+    "healthy": {
+     "recurrence": 0.0,
+     "contrast": -0.0003115534782409668,
+     "recurrence2": 0.0
+    },
+    "weak": {
+     "recurrence": 0.0,
+     "contrast": -0.01336075117190679,
+     "recurrence2": 0.0
+    },
+    "damp": {
+     "recurrence": 0.0,
+     "contrast": -0.013975655039151508,
+     "recurrence2": 0.16666666666666666
+    },
+    "payload": {
+     "recurrence": 0.16666666666666666,
+     "contrast": 0.016507950921853386,
+     "recurrence2": 0.0
+    },
+    "weak_slope": {
+     "recurrence": 0.0,
+     "contrast": -0.004233757654825846,
+     "recurrence2": 0.0
+    },
+    "fric_local": {
+     "recurrence": 0.0,
+     "contrast": 0.0018004526694615683,
+     "recurrence2": 0.0
+    },
+    "fric_global": {
+     "recurrence": 0.0,
+     "contrast": -0.0002550631761550904,
+     "recurrence2": 0.0
+    },
+    "force_local": {
+     "recurrence": 0.0,
+     "contrast": 0.001289804776509603,
+     "recurrence2": 0.0
+    }
+   }
+  },
+  "12": {
+   "recurrence": {
+    "auroc": 0.5068981481481482,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.4666666666666667,
+     "weak|fric_global": 0.35,
+     "weak|force_local": 0.43333333333333335,
+     "damp|fric_local": 0.6255555555555555,
+     "damp|fric_global": 0.5372222222222222,
+     "damp|force_local": 0.6011111111111112,
+     "payload|fric_local": 0.6366666666666667,
+     "payload|fric_global": 0.5261111111111111,
+     "payload|force_local": 0.6066666666666666,
+     "weak_slope|fric_local": 0.4833333333333334,
+     "weak_slope|fric_global": 0.3661111111111111,
+     "weak_slope|force_local": 0.45000000000000007
+    },
+    "body_vs_fric_global": 0.4448611111111111,
+    "slope_only_vs_world": 0.4331481481481482,
+    "body_vs_healthy": {
+     "weak": 0.5,
+     "damp": 0.65,
+     "payload": 0.6666666666666666,
+     "weak_slope": 0.5166666666666667
+    }
+   },
+   "contrast": {
+    "auroc": 0.4308333333333333,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.15888888888888889,
+     "weak|fric_global": 0.11444444444444443,
+     "weak|force_local": 0.23444444444444443,
+     "damp|fric_local": 0.4222222222222222,
+     "damp|fric_global": 0.40555555555555556,
+     "damp|force_local": 0.4511111111111111,
+     "payload|fric_local": 0.8522222222222222,
+     "payload|fric_global": 0.8888888888888888,
+     "payload|force_local": 0.8700000000000001,
+     "weak_slope|fric_local": 0.2422222222222222,
+     "weak_slope|fric_global": 0.22666666666666666,
+     "weak_slope|force_local": 0.3033333333333333
+    },
+    "body_vs_fric_global": 0.4088888888888888,
+    "slope_only_vs_world": 0.2574074074074074,
+    "body_vs_healthy": {
+     "weak": 0.11333333333333333,
+     "damp": 0.4,
+     "payload": 0.9022222222222223,
+     "weak_slope": 0.20111111111111107
+    }
+   },
+   "combined": {
+    "auroc": 0.6048148148148148,
+    "ci95": [
+     0.5294374999999999,
+     0.6858333333333334
+    ],
+    "pairs": {
+     "weak|fric_local": 0.7922222222222223,
+     "weak|fric_global": 0.6511111111111111,
+     "weak|force_local": 0.67,
+     "damp|fric_local": 0.8144444444444443,
+     "damp|fric_global": 0.75,
+     "damp|force_local": 0.74,
+     "payload|fric_local": 0.3844444444444444,
+     "payload|fric_global": 0.2977777777777778,
+     "payload|force_local": 0.32111111111111107,
+     "weak_slope|fric_local": 0.7011111111111111,
+     "weak_slope|fric_global": 0.5522222222222222,
+     "weak_slope|force_local": 0.5833333333333334
+    },
+    "body_vs_fric_global": 0.5627777777777777,
+    "slope_only_vs_world": 0.6122222222222222,
+    "body_vs_healthy": {
+     "weak": 0.8866666666666667,
+     "damp": 0.8700000000000001,
+     "payload": 0.38666666666666666,
+     "weak_slope": 0.7988888888888889
+    }
+   },
+   "recurrence2": {
+    "auroc": 0.5493055555555555,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.5311111111111111,
+     "weak|fric_global": 0.4477777777777777,
+     "weak|force_local": 0.4266666666666667,
+     "damp|fric_local": 0.745,
+     "damp|fric_global": 0.69,
+     "damp|force_local": 0.6472222222222224,
+     "payload|fric_local": 0.5811111111111111,
+     "payload|fric_global": 0.5083333333333333,
+     "payload|force_local": 0.48222222222222233,
+     "weak_slope|fric_local": 0.566111111111111,
+     "weak_slope|fric_global": 0.4933333333333333,
+     "weak_slope|force_local": 0.4727777777777778
+    },
+    "body_vs_fric_global": 0.534861111111111,
+    "slope_only_vs_world": 0.5107407407407407,
+    "body_vs_healthy": {
+     "weak": 0.55,
+     "damp": 0.7711111111111111,
+     "payload": 0.6016666666666667,
+     "weak_slope": 0.585
+    }
+   },
+   "contrast_abs": {
+    "auroc": 0.6955555555555555,
+    "ci95": null,
+    "pairs": {
+     "weak|fric_local": 0.648888888888889,
+     "weak|fric_global": 0.7555555555555556,
+     "weak|force_local": 0.6088888888888888,
+     "damp|fric_local": 0.8355555555555556,
+     "damp|fric_global": 0.8977777777777778,
+     "damp|force_local": 0.7711111111111111,
+     "payload|fric_local": 0.6822222222222223,
+     "payload|fric_global": 0.7744444444444445,
+     "payload|force_local": 0.62,
+     "weak_slope|fric_local": 0.5700000000000001,
+     "weak_slope|fric_global": 0.6555555555555556,
+     "weak_slope|force_local": 0.5266666666666666
+    },
+    "body_vs_fric_global": 0.7708333333333334,
+    "slope_only_vs_world": 0.5840740740740741,
+    "body_vs_healthy": {
+     "weak": 0.7311111111111112,
+     "damp": 0.8955555555555557,
+     "payload": 0.7655555555555555,
+     "weak_slope": 0.6355555555555555
+    }
+   },
+   "combined2": {
+    "auroc": 0.6972222222222221,
+    "ci95": [
+     0.6305509259259259,
+     0.7639884259259259
+    ],
+    "pairs": {
+     "weak|fric_local": 0.6377777777777778,
+     "weak|fric_global": 0.8022222222222222,
+     "weak|force_local": 0.6244444444444445,
+     "damp|fric_local": 0.8066666666666666,
+     "damp|fric_global": 0.9066666666666667,
+     "damp|force_local": 0.758888888888889,
+     "payload|fric_local": 0.6399999999999999,
+     "payload|fric_global": 0.7833333333333333,
+     "payload|force_local": 0.6044444444444445,
+     "weak_slope|fric_local": 0.5533333333333332,
+     "weak_slope|fric_global": 0.7033333333333334,
+     "weak_slope|force_local": 0.5455555555555556
+    },
+    "body_vs_fric_global": 0.798888888888889,
+    "slope_only_vs_world": 0.6007407407407407,
+    "body_vs_healthy": {
+     "weak": 0.7211111111111111,
+     "damp": 0.87,
+     "payload": 0.7222222222222222,
+     "weak_slope": 0.6266666666666666
+    }
+   },
+   "median_features": {
+    "healthy": {
+     "recurrence": 0.0,
+     "contrast": -8.138765891393024e-05,
+     "recurrence2": 0.0
+    },
+    "weak": {
+     "recurrence": 0.0,
+     "contrast": -0.018977475663026176,
+     "recurrence2": 0.0
+    },
+    "damp": {
+     "recurrence": 0.0,
+     "contrast": -0.012667596340179443,
+     "recurrence2": 0.16666666666666666
+    },
+    "payload": {
+     "recurrence": 0.0,
+     "contrast": 0.01675140609343847,
+     "recurrence2": 0.0
+    },
+    "weak_slope": {
+     "recurrence": 0.0,
+     "contrast": -0.007337649663289389,
+     "recurrence2": 0.0
+    },
+    "fric_local": {
+     "recurrence": 0.0,
+     "contrast": 0.004065590600172679,
+     "recurrence2": 0.0
+    },
+    "fric_global": {
+     "recurrence": 0.0,
+     "contrast": -0.00010567158460617065,
+     "recurrence2": 0.0
+    },
+    "force_local": {
+     "recurrence": 0.0,
+     "contrast": 0.000708619753519694,
+     "recurrence2": 0.0
+    }
+   }
+  }
+ },
+ "visits_to_085": {
+  "combined": null,
+  "combined2": null,
+  "recurrence": null,
+  "contrast": null
+ },
+ "decision": {
+  "overall": false,
+  "global_friction": false,
+  "slope_only": false,
+  "go": false
+ },
+ "target_fall_visit_frac": {
+  "healthy": 0.07777777777777778,
+  "weak": 0.08055555555555556,
+  "damp": 0.075,
+  "payload": 0.011111111111111112,
+  "weak_slope": 0.07777777777777778,
+  "fric_local": 0.09166666666666666,
+  "fric_global": 0.03888888888888889,
+  "force_local": 0.11944444444444445
+ }
+}

@@ -1,0 +1,15 @@
+heldout healthy done; target-robot fall visits 0.08
+heldout weak done; target-robot fall visits 0.08
+heldout damp done; target-robot fall visits 0.07
+heldout payload done; target-robot fall visits 0.01
+heldout weak_slope done; target-robot fall visits 0.08
+heldout fric_local done; target-robot fall visits 0.09
+heldout fric_global done; target-robot fall visits 0.04
+heldout force_local done; target-robot fall visits 0.12
+heldout 4273s
+1 {'recurrence': 0.539, 'contrast': 0.452, 'combined': 0.525, 'combined2': 0.524} CI [0.457, 0.595]
+2 {'recurrence': 0.499, 'contrast': 0.422, 'combined': 0.577, 'combined2': 0.63} CI [0.499, 0.652]
+4 {'recurrence': 0.492, 'contrast': 0.432, 'combined': 0.574, 'combined2': 0.594} CI [0.497, 0.652]
+8 {'recurrence': 0.494, 'contrast': 0.439, 'combined': 0.564, 'combined2': 0.688} CI [0.487, 0.64]
+12 {'recurrence': 0.507, 'contrast': 0.431, 'combined': 0.605, 'combined2': 0.697} CI [0.529, 0.686]
+reach {'combined': None, 'combined2': None, 'recurrence': None, 'contrast': None} decision {'overall': False, 'global_friction': False, 'slope_only': False, 'go': False}
