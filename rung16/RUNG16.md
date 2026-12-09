@@ -176,3 +176,133 @@ calibrated thresholds cannot be applied.
 In the smoke test, the torso spent a median of 38% to 100% of the before window inside the 1.5 m corridor,
 because the walking line drifts. So local changes act for only part of the window. This is reported per
 condition.
+
+## Frozen classifier (tuning seeds, `results/frozen.json`, committed in 82ee676 before the held-out run)
+- **Usable tuning episodes:** healthy 27, weak 26, damp 24, payload 26, fric_local 28, fric_global 27,
+  force_local 25. The fit set is 50 body vs 80 world.
+- **Standardized coefficients** (positive = body):
+
+  | slip | share | asym | acc_persist | acc_consist | step |
+  |---|---|---|---|---|---|
+  | -0.20 | +1.08 | **+2.36** | -0.64 | -0.36 | +0.32 |
+
+## Results (held-out seeds 1610000+; simulation only)
+
+### Decision: GO
+Both pre-registered criteria pass. Nothing was changed after the held-out run.
+
+| | AUROC (95% CI) | n | bar | pass |
+|---|---|---|---|---|
+| **overall: body (weak + damp) vs world (all three)** | **0.976** (0.952 to 0.994) | 51 / 78 | >= 0.85, CI low > 0.70 | yes |
+| fric_local vs weak | 0.956 (0.901 to 0.992) | 27 / 28 | >= 0.80 | yes |
+| fric_local vs damp | 0.999 (0.991 to 1.000) | 24 / 28 | >= 0.80 | yes |
+| force_local vs weak | 0.956 (0.899 to 0.991) | 27 / 25 | >= 0.80 | yes |
+| force_local vs damp | 1.000 (1.000 to 1.000) | 24 / 25 | >= 0.80 | yes |
+
+### Each feature alone (its own frozen logistic), per pair
+| pair | 1 foot slip | 2 leg locality | 3 whole-body push | 4 step-elsewhere | all |
+|---|---|---|---|---|---|
+| fric_local vs weak | 0.46 | **0.96** | 0.82 | 0.70 | 0.956 |
+| fric_local vs damp | 0.58 | **1.00** | 0.77 | 0.70 | 0.999 |
+| force_local vs weak | 0.38 | **0.97** | 0.77 | 0.73 | 0.956 |
+| force_local vs damp | 0.52 | **1.00** | 0.73 | 0.71 | 1.000 |
+| fric_global vs weak | 0.56 | **0.95** | 0.85 | 0.53 | 0.959 |
+| fric_global vs damp | 0.74 | **1.00** | 0.82 | 0.54 | 0.997 |
+| **overall body vs world** | 0.54 | **0.98** | 0.80 | 0.65 | 0.976 |
+
+**Which fingerprint does which job:**
+- **Leg locality does almost all of the work.** A one-leg fault concentrates detector B's residual in one leg:
+  median share 0.64 (weak) and 0.75 (damp), against 0.43 to 0.44 for healthy and every world change. It also
+  makes left and right differ: median asym 0.17 and 0.35, against 0.04 to 0.07.
+- **Whole-body push is second** (0.73 to 0.85). The world changes leave a more persistent, more consistently
+  directed torso acceleration residual (median acc_persist +0.10 to +0.24, against -0.46 to -0.64 for the body
+  faults).
+- **The step test is weak** (0.65 overall).
+- **Foot slip carries almost nothing** (0.54 overall).
+
+### Global friction (reported separately)
+- **Body vs fric_global:** classifier 0.976 (0.944 to 0.997), n 51 / 25.
+- **Per feature:** slip 0.64, locality 0.97, push 0.84, step 0.53.
+
+As expected, **the step test fails** on global friction: the median step ratio is 0.97, so it follows the
+robot. **Foot slip does not rescue it** (0.64). It is rescued by leg locality instead: global friction acts on
+all four legs alike, while the body faults act on one.
+
+### Payload (own category, not in the main score)
+| comparison | AUROC |
+|---|---|
+| payload vs world, pooled | 0.714 (0.592 to 0.822) |
+| payload vs fric_local | 0.70 |
+| payload vs fric_global | 0.71 |
+| payload vs force_local | 0.73 |
+| payload vs body | 0.06 |
+| payload vs healthy | 0.51 |
+
+- **The classifier sees payload as not body-like:** median P(body) is 0.19, and on the classifier score payload
+  is indistinguishable from healthy (0.51).
+- **Per feature, payload vs world:** slip 0.31, locality 0.51, push 0.82, step 0.62.
+- **Why:** a torso payload is whole-body, so the leg-locality fingerprint is blind to it. Telling payload from
+  world would need its own fingerprint, which whole-body push (0.82) hints at.
+
+### Step-elsewhere test
+| | healthy | weak | damp | payload | fric_local | fric_global | force_local |
+|---|---|---|---|---|---|---|---|
+| median step ratio (after / before) | 1.09 | 1.07 | 0.99 | 0.98 | **0.75** | 0.97 | **0.67** |
+| missing (imputed 1) | 2 | 0 | 2 | 0 | 1 | 0 | 5 |
+| median time to move 2.5 m | 1.88 s | 1.85 s | 1.98 s | 1.95 s | 1.90 s | 2.00 s | 1.73 s |
+
+- **Direction right, size short:** local changes drop the most, and everything that follows the robot stays near
+  1. But the local medians (0.75, 0.67) are above the 0.5 "stayed behind" mark.
+  - One reason is that the before window is only partly inside the patch. The median fraction is 1.00 for
+    fric_local and 0.81 for force_local, but much lower in some episodes.
+  - Another is the noise floor: healthy episodes give a ratio near 1, and the deviation vector has 7 noisy
+    components.
+- **Falls caused by the step walk** (same seeds, upright at the step time in both runs): 7 of 182 fell with the
+  walk, against 9 of 182 without it, i.e. **-1.1 pp**. Per condition this ranges from -8 pp (fric_global, 0 vs 2)
+  to +4 pp (force_local, 3 vs 2). The walk did not add falls.
+
+### Usable episodes and falls before the step
+| | healthy | weak | damp | payload | fric_local | fric_global | force_local |
+|---|---|---|---|---|---|---|---|
+| usable of 30 | 26 | 27 | 24 | 27 | 28 | 25 | 25 |
+| fell before the step (t_c + 6 s) | 4 | 3 | 6 | 3 | 2 | 5 | 5 |
+| median share of the before window inside the patch | 0.75 | 0.63 | 0.92 | 1.00 | 1.00 | 0.50 | 0.81 |
+
+The patch share is computed for every condition, but only acts for fric_local and force_local.
+
+**Each condition vs healthy (classifier score):**
+
+| weak | damp | payload | fric_local | fric_global | force_local |
+|---|---|---|---|---|---|
+| 0.87 | 0.99 | 0.51 | 0.32 | 0.32 | 0.28 |
+
+World changes score lower than healthy, i.e. more "world-like" than doing nothing.
+
+Figure: `figs/slip_and_step.png`, showing foot slip and the step ratio per held-out episode by condition.
+
+## Confounds and limits
+- **The win comes from locality, which matches how the faults were built.** Every body fault in this rung hits
+  one leg, while every world change hits the whole robot (or, for local friction, whichever feet are in the
+  patch). A body change that is whole-body, like payload, is not caught (P(body) 0.19). The same goes for a
+  world change that is one-sided, such as one foot on ice or a snag on one leg, which was not tested and would
+  likely be called "body". So this shows that **leg locality separates one-leg faults from whole-body world
+  changes**. It does not show that body and world are separable in general.
+- **Detector B was un-normalized here.** Rung 10 and Rung 15 used the normalized output. Whether Rung 15's
+  per-leg signal would have shown the same locality under the old scaling was not tested.
+- **Strengths are Rung 15's**, matched on whole-body detector B in rooms, not on these features. They are not
+  re-matched.
+- **Idealized sensing:** there is no sensor noise, and foot velocity is exact (perfect kinematics and base
+  velocity). On hardware, IMU drift would hurt foot slip and the acceleration residual most. Contact flags are
+  exact MJX contacts.
+- **The step test is steered by rotating the observation.** That is a stand-in for a heading command the policy
+  does not have. The corridor patch also only partly contains the robot before the step.
+- **No rooms or fleet; flat ground; one policy; Ant only.** The humanoid was not tested.
+- **The careful-mode trigger was not tested.** The step test ran at a fixed time, and Rung 12's ladder could not
+  be reproduced (its gain model is missing).
+
+## Plain-words summary (simulation only)
+In a simulated Ant, a simple fingerprint (does the problem sit in one leg?) tells one-leg motor and joint faults
+from friction changes and outside pushes almost perfectly (0.98 against a 0.85 bar; every required pair at least
+0.96). That is a pre-registered GO.
+But it works because those faults are one-legged: a heavier torso is not recognized as a body change (P(body)
+0.19), foot slip added nothing, and the step-elsewhere test points the right way but is weak (0.65).

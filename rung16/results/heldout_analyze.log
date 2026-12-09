@@ -1,0 +1,12 @@
+  heldout turn=True: 210 episodes, 82 s
+  heldout turn=False: 210 episodes, 42 s
+overall body vs world AUROC 0.976 [0.952, 0.994]  DECISION GO
+  fric_local vs weak           0.956 [0.901, 0.992]  per feature 1:0.46 2:0.96 3:0.82 4:0.70
+  fric_global vs weak          0.959 [0.905, 0.994]  per feature 1:0.56 2:0.95 3:0.85 4:0.53
+  force_local vs weak          0.956 [0.899, 0.991]  per feature 1:0.38 2:0.97 3:0.77 4:0.73
+  fric_local vs damp           0.999 [0.991, 1.0]  per feature 1:0.58 2:1.00 3:0.77 4:0.70
+  fric_global vs damp          0.997 [0.985, 1.0]  per feature 1:0.74 2:1.00 3:0.82 4:0.54
+  force_local vs damp          1.000 [1.0, 1.0]  per feature 1:0.52 2:1.00 3:0.73 4:0.71
+  global friction 0.976 {'1 foot slip': 0.6447058823529411, '2 leg locality': 0.971764705882353, '3 whole-body push': 0.8376470588235294, '4 step-elsewhere': 0.5349019607843137}
+  payload vs world {'fric_local': 0.7037037037037037, 'fric_global': 0.7051851851851851, 'force_local': 0.7333333333333333} p(body) median 0.189
+  step falls {'healthy': (0, 1, 26), 'weak': (1, 1, 27), 'damp': (2, 2, 24), 'payload': (0, 0, 27), 'fric_local': (1, 1, 28), 'fric_global': (0, 2, 25), 'force_local': (3, 2, 25), 'all': (7, 9, 182)}
