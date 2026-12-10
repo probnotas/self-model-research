@@ -64,7 +64,11 @@ class Cache:
         m = np.load(os.path.join(d, "meta.npz"))
         self.name = name
         self.shape = tuple(int(x) for x in m["shape"])
-        self.feats = np.memmap(os.path.join(d, "feats.u16"), dtype=np.uint16, mode="r", shape=self.shape)
+        # read the whole file into RAM in one sequential pass: memory-mapped page faults on the pod's network
+        # volume were ~100x too slow (Phase 7 fix 5). HYDRA is ~89 GB; the pod has 1 TB of RAM.
+        t0 = time.time()
+        self.feats = np.fromfile(os.path.join(d, "feats.u16"), dtype=np.uint16).reshape(self.shape)
+        print(f"cache {name}: {self.feats.nbytes / 1e9:.1f} GB loaded in {time.time() - t0:.0f}s", flush=True)
         self.ep_start, self.ep_len = m["ep_start"], m["ep_len"]
         self.action, self.state, self.dt = m["action"], m["state"], m["dt"]
         self.views = torch.from_numpy(m["views"])
@@ -335,7 +339,7 @@ def main():
                             "hydra_val_w7": len(val_sets["hydra_val"][1]), "droid_val_w7": len(val_sets["droid_val"][1]),
                             "droid_test_w14": len(test_sets["droid_test"][1]),
                             "hydra_test_w14_stride4": len(test_sets["hydra_test"][1])},
-                "missing_hydra_source_episodes": sorted(set(sum(split.values(), [])) - set(src_index))}
+                "missing_hydra_source_episodes": sorted(set(split["train"] + split["val"] + split["test"]) - set(src_index))}
         print(json.dumps(info, indent=1), flush=True)
         M.fresh()
         # sanity 1: the frozen model reproduces Phase 1 on the DROID holdout (same rows, horizon means within 0.001)

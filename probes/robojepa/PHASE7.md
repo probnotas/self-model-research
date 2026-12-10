@@ -192,3 +192,16 @@ No hypothesis, threshold, window set or metric changes after the test evaluation
    so before the timing benchmark and before any training). Reason: the pod had already used about 2 GPU-hours on
    the env install over the network volume, three fix-restarts and caching; 3.0 more hours of training and
    evaluation would have exceeded the 5 GPU-hour cap. Only the step count N can change because of this.
+5. **Split-file key** (`p7_lifelong.py prep`). The info printout summed every value of the split file, including its
+   `_note` text, and crashed before any check ran. It now uses train/val/test only. No data changed.
+6. **Cache reading** (`p7_lifelong.py`). The feature caches were memory-mapped; on the pod's network volume each page
+   fault is a network round trip, and sanity check 2 stalled at 20% CPU with the GPU idle. Each cache is now read
+   into RAM in one sequential pass (the pod has 1 TB). Same bytes, same results; sanity check 1 had already passed
+   (max mean difference from Phase 1: 0.000003) and is rerun.
+7. **Compute cap raised; design unchanged** (user decision, 2026-12-10, before any training). The timing benchmark
+   (0.65 s per training step, 0.10 s per rollout window) projected 6.64 GPU-hours for training and evaluation even at
+   the smallest step count, so no N fits the 2.0 (or the original 3.0) hour budget and the rule falls back to its
+   smallest value, **N = 600** (N_short = 431 for D and E short). This is the same N the original 3.0-hour rule gives.
+   The user chose to run the preregistered design as written and accept the extra GPU time (about 10.5 GPU-hours for
+   the whole pod session, over the 5-hour cap in the brief) rather than cut conditions. Nothing else changes.
+   The finished prep is reused on restart rather than rerun.

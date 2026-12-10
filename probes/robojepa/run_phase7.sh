@@ -69,7 +69,7 @@ if [ "${TAG:-}" = a ]; then
   $C --name hydra --data $HD --raw-fps 1.25 --no-holdout-filter --check-video
   du -sh $CACHE/*
   stamp "prep: sanity checks, gate, timing, N"
-  $L7 prep
+  [ -f $OUT/p7_plan.json ] && echo "prep already done (p7_plan.json present), skipping" || $L7 prep
   stamp "lr search (validation only)"
   $L7 search
   $L7 choose --choices $OUT/p7_choices_proposed.json   # proposal only: part b reads the committed copy in p7ref/
