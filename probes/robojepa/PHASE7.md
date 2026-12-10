@@ -101,7 +101,7 @@ What it writes (one episode directory in the RoboJEPA format, read by the offici
   ("D short", "E short"). Both versions are reported.
 - **N** is fixed by a rule decided now and applied to a timing benchmark only, before any training result exists:
   the largest of {2000, 1500, 1000, 600} whose projected time for all training and evaluation fits 3.0 GPU-hours
-  (the pod cap is 5).
+  (the pod cap is 5). **Changed to 2.0 GPU-hours before any training, with the user's approval (section 9, item 4).**
 - **Learning rate**, per condition, from {1e-5, 3e-5, 1e-4}, seed 0, using validation only. Pick the lowest HYDRA val
   wrist error among the rates with DROID val wrist forgetting under 5%; if none qualifies, the lowest HYDRA val
   error. D short and E short use D's and E's rate. The choices file (`results/phase7/p7_choices.json`) is
@@ -165,3 +165,30 @@ No hypothesis, threshold, window set or metric changes after the test evaluation
 4. **Gate.** The gate uses wrist error only, and DROID val is from other labs than the test building.
 5. **One step budget N** for all conditions. More steps could change the ranking.
 6. **Gripper conversion.** HYDRA's width-to-closedness conversion is ours (linear, 0.08 m = open).
+
+## 9. Fixes during the run (logged as they happen; nothing above was changed)
+
+1. **DROID download retries** (`fetch_holdout.py`). One replay file download died with a BrokenPipe. The fetcher
+   now retries each file up to 6 times and checks its size. Already-finished files were kept. No data changed.
+2. **HYDRA video placement** (`p7_convert_hydra.py`). On the real data the LeRobot per-episode video metadata is
+   wrong at file boundaries: the last episode listed for each mp4 file actually starts the next file (e.g. image
+   file 0 has 97,352 frames but its metadata claims 97,877; file 1's first listed episode starts at 52.5 s = the
+   525 frames of that missing episode). Each camera's files, read in order, hold exactly the dataset's 358,234
+   frames, all episodes back to back in episode order. The converter now places episodes cumulatively, reports
+   which episodes the metadata would have misplaced, and asserts from the pixels that episode boundaries are scene
+   cuts (frame difference at boundaries vs within episodes). Nothing had been trained or cached from HYDRA before.
+   On the real data: the metadata timestamps agree with the cumulative placement for every episode (only the file
+   assignment overflows). Boundary jump / median in-episode jump: external camera median 19.4, 568 of 569 boundaries
+   above 3x; wrist median 4.7, 566 of 569 above 3x, and 0.09% of in-episode jumps exceed the median boundary jump.
+   My first check (median ratio > 5) was too strict for the wrist view, whose start and end frames look alike; it
+   was replaced by "at least 99% of boundaries above 3x and under 1% of in-episode jumps above the median boundary
+   jump", which both cameras pass.
+3. **HYDRA frame-count check** (`p7_cache.py --check-video`). The loader's frames equal the source frames exactly
+   (max difference 0.0000 in normalized units), but it keeps T - 1 of T frames: with video and state both T long
+   there are T - 1 actions, and the loader trims to that. DROID's mp4s are already one frame short of the state
+   file, so it loses nothing there. Each HYDRA episode therefore uses its first T - 1 step frames. The check
+   required equal counts; it now allows exactly this one-frame trim. No data or model changed.
+4. **Training budget for the N rule cut from 3.0 to 2.0 GPU-hours** (user-approved, 2026-12-10, before prep ran,
+   so before the timing benchmark and before any training). Reason: the pod had already used about 2 GPU-hours on
+   the env install over the network volume, three fix-restarts and caching; 3.0 more hours of training and
+   evaluation would have exceeded the 5 GPU-hour cap. Only the step count N can change because of this.

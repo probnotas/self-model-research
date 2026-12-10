@@ -3,7 +3,7 @@ from the public DROID raw 1.0.1 bucket: trajectory.h5, metadata_*.json and the m
 
     python fetch_holdout.py --index data/droid_holdout_setup_room.json --dst /workspace/rj/droid_raw/1.0.1
 """
-import argparse, concurrent.futures as cf, json, os, re, urllib.parse, urllib.request
+import argparse, concurrent.futures as cf, json, os, re, time, urllib.parse, urllib.request
 
 API = "https://storage.googleapis.com/storage/v1/b/gresearch/o"
 BASE = "https://storage.googleapis.com/gresearch/"
@@ -28,7 +28,16 @@ def fetch(item, dst):
     if os.path.exists(out) and os.path.getsize(out) == int(item["size"]):
         return 0
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    urllib.request.urlretrieve(BASE + urllib.parse.quote(item["name"]), out + ".part")
+    for attempt in range(6):  # retry transient network errors (Phase 7: one BrokenPipe mid-download)
+        try:
+            urllib.request.urlretrieve(BASE + urllib.parse.quote(item["name"]), out + ".part")
+            if os.path.getsize(out + ".part") == int(item["size"]):
+                break
+        except OSError as e:
+            print(f"  retry {attempt + 1} {item['name']}: {e!r}", flush=True)
+        time.sleep(5 * (attempt + 1))
+    else:
+        raise RuntimeError(f"download failed: {item['name']}")
     os.replace(out + ".part", out)
     return int(item["size"])
 

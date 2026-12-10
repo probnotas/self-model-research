@@ -116,27 +116,63 @@ def main():
                    "source": "lerobot/stanford_hydra_dataset"}, open(os.path.join(d, "metadata_hydra.json"), "w"))
         r["done"] = True
 
+    # Layout: each camera's mp4 files, read in order, are all episodes back to back in episode order (frame totals
+    # match the dataset exactly). The per-episode file/timestamp metadata is NOT used for placement: in this copy the
+    # last episode listed for each file actually starts the next file (found on the pod, Phase 7 fix 2). The
+    # metadata placement is compared with the cumulative one and the mismatches reported; every episode boundary
+    # must also be a scene cut (large frame difference), which checks the layout from the pixels themselves.
+    order = sorted(info)
+    starts = np.concatenate([[0], np.cumsum([info[i]["L"] for i in order])[:-1]])
+    gstart = dict(zip(order, starts.tolist()))
     for key in CAMS:
-        files = sorted({(v[key][0], v[key][1]) for v in info.values()})
-        for c, fi in files:
-            members = sorted([(v[key][2], i) for i, v in info.items() if v[key][:2] == (c, fi)])
-            spans = {i: (f0, f0 + info[i]["L"]) for f0, i in members}
-            keepsets = {i: set((info[i]["keep"] + spans[i][0]).tolist()) for _, i in members}
-            for i in spans:
-                info[i]["frames"][key] = []
-            path = os.path.join(a.src, "videos", key, f"chunk-{c:03d}", f"file-{fi:03d}.mp4")
-            n = 0
-            for g, fr in enumerate(frames_of(path)):
-                for i in spans:  # few episodes per file: linear scan is fine
-                    if spans[i][0] <= g < spans[i][1]:
-                        if g in keepsets[i]:
-                            info[i]["frames"][key].append(fr.copy())
-                        break
-                n = g + 1
-            assert n >= max(s[1] for s in spans.values()), (path, n)
-            print(f"{key} {path}: {n} frames, {len(spans)} episodes", flush=True)
-            for i in spans:
-                write_cam(i, key)
+        files = sorted({v[key][:2] for v in info.values()})
+        paths = [os.path.join(a.src, "videos", key, f"chunk-{c:03d}", f"file-{fi:03d}.mp4") for c, fi in files]
+        # metadata placement vs cumulative placement
+        offs, mism = {}, []
+        for (c, fi), pth in zip(files, paths):
+            offs[(c, fi)] = None
+        n_file = []
+        diffs, g, k_ep = [], 0, 0
+        prev_small = None
+        cur = order[0]
+        info[cur]["frames"][key] = []
+        for pth in paths:
+            n0 = g
+            for fr in frames_of(pth):
+                while g >= gstart[cur] + info[cur]["L"]:
+                    write_cam(cur, key)
+                    k_ep += 1
+                    cur = order[k_ep]
+                    info[cur]["frames"][key] = []
+                if (g - gstart[cur]) % STEP == 0:
+                    info[cur]["frames"][key].append(fr.copy())
+                small = fr[::8, ::8].astype(np.int16)
+                if prev_small is not None:
+                    diffs.append(float(np.abs(small - prev_small).mean()))
+                prev_small = small
+                g += 1
+            n_file.append(g - n0)
+            print(f"{key} {pth}: {g - n0} frames", flush=True)
+        write_cam(cur, key)
+        assert k_ep == len(order) - 1 and g == sum(info[i]["L"] for i in order), (key, k_ep, g)
+        # metadata check: global start implied by (file, from_timestamp) vs cumulative
+        file_off = dict(zip(files, np.concatenate([[0], np.cumsum(n_file)[:-1]]).tolist()))
+        for i in order:
+            c, fi, f0 = info[i][key]
+            if file_off[(c, fi)] + f0 != gstart[i]:
+                mism.append(i)
+        diffs = np.array(diffs)  # diffs[j] = frame j+1 vs frame j
+        bnd = np.array([gstart[i] - 1 for i in order[1:]])
+        inner = np.delete(diffs, bnd)
+        ratio = diffs[bnd] / max(np.median(inner), 1e-6)
+        print(f"{key}: metadata placement differs from cumulative for {len(mism)} episodes {mism}; "
+              f"boundary frame diff / median in-episode diff: min {ratio.min():.1f}, median {np.median(ratio):.1f}; "
+              f"boundaries below 3x: {int((ratio < 3).sum())} of {len(ratio)}; in-episode diffs above the median "
+              f"boundary diff: {float((inner > np.median(diffs[bnd])).mean()):.4f}", flush=True)
+        # wrist views at an episode's end and the next one's start can look alike, so the test is: nearly every
+        # boundary is a clear jump, and almost no in-episode step is as large as a typical boundary
+        assert (ratio > 3).mean() >= 0.99 and (inner > np.median(diffs[bnd])).mean() < 0.01, \
+            "episode boundaries are not scene cuts: layout is wrong"
     for i in info:
         assert sorted(info[i].get("cams_done", [])) == sorted(CAMS), i
         write_h5(i)

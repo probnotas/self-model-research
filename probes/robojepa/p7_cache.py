@@ -143,7 +143,8 @@ def check_video(data, path, video):
         d = (fr[:, :n] - video[:, vi, :n].float()).abs().max().item()
         print(f"  check_video {path} {cam}: loader frames {video.shape[2]}, file frames {fr.shape[1]}, "
               f"max abs diff (normalized units) {d:.4f}", flush=True)
-        assert fr.shape[1] == video.shape[2] and d < 0.05, "HYDRA loader frames differ from the source"
+        # the loader keeps T - 1 frames when video and state both have T (T - 1 actions); DROID's mp4s are 1 short
+        assert fr.shape[1] - video.shape[2] in (0, 1) and d < 0.05, "HYDRA loader frames differ from the source"
 
 
 if __name__ == "__main__":
