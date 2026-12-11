@@ -1,0 +1,173 @@
+{
+ "frozen": {
+  "droid_wrist_0.8s": [
+   0.284441739320755,
+   0.8177241086959839
+  ],
+  "droid_wrist_6.4s": [
+   0.3595215082168579,
+   0.7446466684341431
+  ],
+  "droid_ext_0.8s": [
+   0.17461100220680237,
+   1.2498401403427124
+  ],
+  "droid_ext_6.4s": [
+   0.20827311277389526,
+   1.0380903482437134
+  ],
+  "hydra_wrist_0.8s": [
+   0.4032215178012848,
+   0.8516373038291931
+  ],
+  "hydra_wrist_6.4s": [
+   0.45905840396881104,
+   0.7867695689201355
+  ],
+  "hydra_ext_0.8s": [
+   0.22819726169109344,
+   1.0946966409683228
+  ],
+  "hydra_ext_6.4s": [
+   0.28284338116645813,
+   0.9752869606018066
+  ]
+ },
+ "gain_wrist_0.8s": {
+  "A": [
+   14.026876387347135,
+   13.915788837275512,
+   13.97109609856533
+  ],
+  "B": [
+   13.175803845550906,
+   13.142802786930162,
+   13.098715146465942
+  ],
+  "C": [
+   10.370883857042518,
+   10.436339036246396,
+   10.507914008627873
+  ],
+  "D": [
+   13.84875936344986,
+   13.729622954959874,
+   13.89635775483118
+  ],
+  "Dshort": [
+   13.313521365210557,
+   13.330476444376512,
+   13.519147894188777
+  ],
+  "E": [
+   13.036423338614734,
+   13.092794911761526,
+   13.183985742951391
+  ],
+  "Eshort": [
+   12.51550181306264,
+   12.499448442553287,
+   12.702990694144932
+  ]
+ },
+ "forget_wrist_0.8s": {
+  "A": [
+   15.716616055206254,
+   18.267473474429348,
+   17.614097908475244
+  ],
+  "B": [
+   4.773151586798419,
+   4.355561199424032,
+   4.06531408704333
+  ],
+  "C": [
+   6.6275081381195715,
+   6.7634429455712795,
+   6.712763381547546
+  ],
+  "D": [
+   17.348472870821805,
+   17.404244489448708,
+   17.42124943722843
+  ],
+  "Dshort": [
+   16.19536348521172,
+   16.691671169363097,
+   16.620749116669973
+  ],
+  "E": [
+   2.4635695449452926,
+   2.6333885182131582,
+   2.4584460579063
+  ],
+  "Eshort": [
+   2.7630787484148884,
+   2.2125082025560645,
+   2.2795535881644726
+  ]
+ },
+ "kept_fraction": 0.7179032930387661,
+ "lr": {
+  "A": 3e-05,
+  "B": 3e-05,
+  "C": 0.0001,
+  "D": 3e-05,
+  "E": 1e-05
+ },
+ "verdicts": {
+  "H1": {
+   "criterion": "forgetting_A > 5%",
+   "per_seed": [
+    true,
+    true,
+    true
+   ],
+   "mean": true,
+   "verdict": "pass"
+  },
+  "H2": {
+   "criterion": "forgetting_B < 2% and gain_B >= 0.8 x gain_A",
+   "per_seed": [
+    false,
+    false,
+    false
+   ],
+   "mean": false,
+   "verdict": "fail"
+  },
+  "H3": {
+   "criterion": "gain_D >= 0.8 x gain_A and kept fraction <= 0.5 (kept 0.718)",
+   "per_seed": [
+    false,
+    false,
+    false
+   ],
+   "mean": false,
+   "gain_clause_per_seed": [
+    true,
+    true,
+    true
+   ],
+   "gain_clause_mean": true,
+   "Dshort_gain_clause_per_seed": [
+    true,
+    true,
+    true
+   ],
+   "verdict": "fail"
+  },
+  "H4": {
+   "criterion": "forgetting_C < forgetting_A, judged only if mean gain_C >= 0.8 x mean gain_A",
+   "gain_similar": false,
+   "per_seed": [
+    true,
+    true,
+    true
+   ],
+   "mean": true,
+   "verdict": "inconclusive (gain not similar)"
+  }
+ },
+ "table_md": "\n**wrist camera, 0.8s** (frozen error: HYDRA 0.4032, DROID 0.2844; frozen/copy ratio: HYDRA 0.852, DROID 0.818)\n\n| Condition | lr | HYDRA gain % | DROID forgetting % | HYDRA err/copy | DROID err/copy |\n|---|---|---|---|---|---|\n| A full fine-tune | 3e-05 | +14.0 (+13.9 to +14.0) | +17.2 (+15.7 to +18.3) | 0.733 | 0.958 |\n| B + replay | 3e-05 | +13.1 (+13.1 to +13.2) | +4.4 (+4.1 to +4.8) | 0.740 | 0.854 |\n| C LoRA r8 | 0.0001 | +10.4 (+10.4 to +10.5) | +6.7 (+6.6 to +6.8) | 0.763 | 0.873 |\n| D gated | 3e-05 | +13.8 (+13.7 to +13.9) | +17.4 (+17.3 to +17.4) | 0.734 | 0.960 |\n| D gated, short | 3e-05 | +13.4 (+13.3 to +13.5) | +16.5 (+16.2 to +16.7) | 0.738 | 0.953 |\n| E gated + replay | 1e-05 | +13.1 (+13.0 to +13.2) | +2.5 (+2.5 to +2.6) | 0.740 | 0.838 |\n| E gated + replay, short | 1e-05 | +12.6 (+12.5 to +12.7) | +2.4 (+2.2 to +2.8) | 0.745 | 0.837 |\n\n**wrist camera, 6.4s** (frozen error: HYDRA 0.4591, DROID 0.3595; frozen/copy ratio: HYDRA 0.787, DROID 0.745)\n\n| Condition | lr | HYDRA gain % | DROID forgetting % | HYDRA err/copy | DROID err/copy |\n|---|---|---|---|---|---|\n| A full fine-tune | 3e-05 | +9.0 (+8.5 to +9.4) | +22.3 (+21.2 to +23.5) | 0.716 | 0.910 |\n| B + replay | 3e-05 | +7.7 (+7.4 to +8.2) | +7.4 (+6.5 to +8.1) | 0.726 | 0.800 |\n| C LoRA r8 | 0.0001 | +6.7 (+6.4 to +6.9) | +9.7 (+9.2 to +10.3) | 0.734 | 0.817 |\n| D gated | 3e-05 | +8.3 (+8.1 to +8.6) | +22.9 (+22.3 to +23.2) | 0.721 | 0.915 |\n| D gated, short | 3e-05 | +8.1 (+7.2 to +8.9) | +21.1 (+20.1 to +21.9) | 0.723 | 0.902 |\n| E gated + replay | 1e-05 | +8.3 (+8.1 to +8.6) | +4.4 (+4.1 to +4.8) | 0.721 | 0.777 |\n| E gated + replay, short | 1e-05 | +8.0 (+7.7 to +8.3) | +4.2 (+4.0 to +4.6) | 0.724 | 0.776 |\n\n**ext camera, 0.8s** (frozen error: HYDRA 0.2282, DROID 0.1746; frozen/copy ratio: HYDRA 1.095, DROID 1.250)\n\n| Condition | lr | HYDRA gain % | DROID forgetting % | HYDRA err/copy | DROID err/copy |\n|---|---|---|---|---|---|\n| A full fine-tune | 3e-05 | +18.2 (+18.1 to +18.2) | +18.2 (+17.9 to +18.5) | 0.896 | 1.478 |\n| B + replay | 3e-05 | +16.9 (+16.8 to +17.0) | +3.9 (+3.7 to +4.0) | 0.910 | 1.298 |\n| C LoRA r8 | 0.0001 | +5.5 (+5.5 to +5.5) | +3.3 (+3.2 to +3.4) | 1.035 | 1.291 |\n| D gated | 3e-05 | +18.2 (+18.1 to +18.2) | +18.6 (+18.3 to +19.2) | 0.896 | 1.483 |\n| D gated, short | 3e-05 | +17.5 (+17.4 to +17.5) | +17.0 (+16.5 to +17.6) | 0.903 | 1.463 |\n| E gated + replay | 1e-05 | +15.5 (+15.5 to +15.5) | +2.5 (+2.5 to +2.6) | 0.925 | 1.282 |\n| E gated + replay, short | 1e-05 | +14.8 (+14.8 to +14.8) | +2.3 (+2.3 to +2.4) | 0.933 | 1.279 |\n\n**ext camera, 6.4s** (frozen error: HYDRA 0.2828, DROID 0.2083; frozen/copy ratio: HYDRA 0.975, DROID 1.038)\n\n| Condition | lr | HYDRA gain % | DROID forgetting % | HYDRA err/copy | DROID err/copy |\n|---|---|---|---|---|---|\n| A full fine-tune | 3e-05 | +16.8 (+16.3 to +17.5) | +30.0 (+28.6 to +31.4) | 0.811 | 1.350 |\n| B + replay | 3e-05 | +15.8 (+15.3 to +16.3) | +6.7 (+6.2 to +7.2) | 0.821 | 1.108 |\n| C LoRA r8 | 0.0001 | +7.7 (+7.6 to +7.9) | +8.4 (+8.3 to +8.4) | 0.900 | 1.125 |\n| D gated | 3e-05 | +16.9 (+16.6 to +17.2) | +31.0 (+29.1 to +32.2) | 0.811 | 1.360 |\n| D gated, short | 3e-05 | +16.3 (+16.3 to +16.5) | +29.1 (+27.8 to +30.5) | 0.816 | 1.340 |\n| E gated + replay | 1e-05 | +15.3 (+15.1 to +15.4) | +3.9 (+3.7 to +4.2) | 0.826 | 1.079 |\n| E gated + replay, short | 1e-05 | +14.6 (+14.3 to +14.8) | +3.9 (+3.7 to +4.1) | 0.833 | 1.078 |"
+}

@@ -1,0 +1,621 @@
+=== run_phase7.sh Fri Dec 11 03:13:50 UTC 2026
+[03:13:50] downloads (model, encoder)
+[03:13:53] DROID: holdout, replay, val (download + official converter)
+102 episodes, 790 files, 13.9 GB
+downloaded 13.9 GB (rest already present)
+102 episodes with a trajectory.h5 under /workspace/rj/droid_raw/1.0.1
+kept 102 episodes, dropped 0 {}; index: /workspace/rj/droid/dataset_index.csv
+/workspace/rj/droid/dataset_index.csv: 102 episodes, columns ['path', 'metadata']
+70 episodes, 419 files, 14.9 GB
+downloaded 14.9 GB (rest already present)
+70 episodes with a trajectory.h5 under /workspace/rj/p7raw_replay
+kept 70 episodes, dropped 0 {}; index: /workspace/rj/droid_p7_replay/dataset_index.csv
+14 episodes, 87 files, 3.7 GB
+downloaded 3.7 GB (rest already present)
+14 episodes with a trajectory.h5 under /workspace/rj/p7raw_val
+kept 14 episodes, dropped 0 {}; index: /workspace/rj/droid_p7_val/dataset_index.csv
+[03:19:17] HYDRA: download (LeRobot copy) + convert
+3.0G	/workspace/hydra_src
+observation.images.image /workspace/hydra_src/videos/observation.images.image/chunk-000/file-000.mp4: 97352 frames
+observation.images.image /workspace/hydra_src/videos/observation.images.image/chunk-000/file-001.mp4: 97472 frames
+observation.images.image /workspace/hydra_src/videos/observation.images.image/chunk-000/file-002.mp4: 99649 frames
+observation.images.image /workspace/hydra_src/videos/observation.images.image/chunk-000/file-003.mp4: 63761 frames
+observation.images.image: metadata placement differs from cumulative for 0 episodes []; boundary frame diff / median in-episode diff: min 2.7, median 19.4; boundaries below 3x: 1 of 569; in-episode diffs above the median boundary diff: 0.0000
+observation.images.wrist_image /workspace/hydra_src/videos/observation.images.wrist_image/chunk-000/file-000.mp4: 158891 frames
+observation.images.wrist_image /workspace/hydra_src/videos/observation.images.wrist_image/chunk-000/file-001.mp4: 161126 frames
+observation.images.wrist_image /workspace/hydra_src/videos/observation.images.wrist_image/chunk-000/file-002.mp4: 38217 frames
+observation.images.wrist_image: metadata placement differs from cumulative for 0 episodes []; boundary frame diff / median in-episode diff: min 2.6, median 4.7; boundaries below 3x: 3 of 569; in-episode diffs above the median boundary diff: 0.0009
+converted 570 episodes; steps per episode min 52 median 75 max 156; total steps 45024
+11G	/workspace/hydra
+[03:33:54] feature cache (encoder runs once per frame)
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+wrote /workspace/rj/droid/aggregated_metadata.json (102 REAL episodes)
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+metadata not found in 0 trajs
+Downloading: "https://github.com/facebookresearch/vjepa2/zipball/main" to /workspace/cache/torch/hub/main.zip
+  episode 24 REAL/failure/2023-04-18/Tue_Apr_18_15_31_03_2023: load failed (ValueError("Video is too short vpath='/workspace/rj/droid/REAL/failure/2023-04-18/Tue_Apr_18_15_31_03_2023/recordings/MP4/23960472.mp4', nframes=2688, min_frames=192, vlen=104"))
+  25 episodes (33s encode, 165s total)
+  episode 27 REAL/failure/2023-04-18/Tue_Apr_18_16_13_37_2023: load failed (ValueError("Video is too short vpath='/workspace/rj/droid/REAL/failure/2023-04-18/Tue_Apr_18_16_13_37_2023/recordings/MP4/23960472.mp4', nframes=2688, min_frames=192, vlen=171"))
+  50 episodes (65s encode, 263s total)
+  episode 53 REAL/success/2023-04-17/Mon_Apr_17_14_59_48_2023: load failed (ValueError("Video is too short vpath='/workspace/rj/droid/REAL/success/2023-04-17/Mon_Apr_17_14_59_48_2023/recordings/MP4/23960472.mp4', nframes=2688, min_frames=192, vlen=188"))
+  episode 75 REAL/success/2023-04-18/Tue_Apr_18_15_19_52_2023: load failed (ValueError("Video is too short vpath='/workspace/rj/droid/REAL/success/2023-04-18/Tue_Apr_18_15_19_52_2023/recordings/MP4/23960472.mp4', nframes=2688, min_frames=192, vlen=176"))
+  75 episodes (84s encode, 334s total)
+  episode 88 REAL/success/2023-04-18/Tue_Apr_18_15_29_30_2023: load failed (ValueError("Video is too short vpath='/workspace/rj/droid/REAL/success/2023-04-18/Tue_Apr_18_15_29_30_2023/recordings/MP4/23960472.mp4', nframes=2688, min_frames=192, vlen=190"))
+droid_test: 97/102 episodes ok, 3679 frames x 2 views, encode 101s, total 396s
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+  25 episodes (32s encode, 160s total)
+  50 episodes (57s encode, 243s total)
+droid_replay: 70/70 episodes ok, 2855 frames x 2 views, encode 76s, total 310s
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+droid_val: 14/14 episodes ok, 569 frames x 2 views, encode 18s, total 111s
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+  check_video ep_0000 left: loader frames 68, file frames 69, max abs diff (normalized units) 0.0000
+  check_video ep_0000 wrist: loader frames 68, file frames 69, max abs diff (normalized units) 0.0000
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+  check_video ep_0001 left: loader frames 63, file frames 64, max abs diff (normalized units) 0.0000
+  check_video ep_0001 wrist: loader frames 63, file frames 64, max abs diff (normalized units) 0.0000
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+  check_video ep_0002 left: loader frames 64, file frames 65, max abs diff (normalized units) 0.0000
+  check_video ep_0002 wrist: loader frames 64, file frames 65, max abs diff (normalized units) 0.0000
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+  25 episodes (60s encode, 159s total)
+  50 episodes (120s encode, 256s total)
+  75 episodes (173s encode, 347s total)
+  100 episodes (229s encode, 441s total)
+  125 episodes (286s encode, 535s total)
+  150 episodes (338s encode, 624s total)
+  175 episodes (394s encode, 717s total)
+  200 episodes (449s encode, 808s total)
+  225 episodes (502s encode, 897s total)
+  250 episodes (559s encode, 991s total)
+  275 episodes (616s encode, 1085s total)
+  300 episodes (670s encode, 1173s total)
+  325 episodes (726s encode, 1266s total)
+  350 episodes (778s encode, 1352s total)
+  375 episodes (831s encode, 1440s total)
+  400 episodes (887s encode, 1533s total)
+  425 episodes (938s encode, 1620s total)
+  450 episodes (994s encode, 1713s total)
+  475 episodes (1055s encode, 1811s total)
+  500 episodes (1109s encode, 1900s total)
+  525 episodes (1165s encode, 1993s total)
+  550 episodes (1219s encode, 2083s total)
+hydra: 570/570 episodes ok, 44454 frames x 2 views, encode 1261s, total 2155s
+5.4G	/workspace/p7cache/droid_replay
+6.9G	/workspace/p7cache/droid_test
+1.1G	/workspace/p7cache/droid_val
+83G	/workspace/p7cache/hydra
+[04:33:14] prep: sanity checks, gate, timing, N
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+predictor params 25.54M dtypes ['torch.float32']; embodiment id 0
+cache droid_test: 7.3 GB loaded in 14s
+cache droid_replay: 5.7 GB loaded in 11s
+cache droid_val: 1.1 GB loaded in 2s
+cache hydra: 88.8 GB loaded in 1033s
+{
+ "episodes": {
+  "train": 399,
+  "val": 57,
+  "test": 114
+ },
+ "windows": {
+  "hydra_train_w7": 28788,
+  "droid_replay_w7": 2435,
+  "droid_replay_w14": 1945,
+  "hydra_val_w7": 4084,
+  "droid_val_w7": 485,
+  "droid_test_w14": 2418,
+  "hydra_test_w14_stride4": 1887
+ },
+ "missing_hydra_source_episodes": []
+}
+sanity 1 {"same_rows": true, "windows": 2418, "mean_l1_by_horizon_now": [0.22953000664710999, 0.24654999375343323, 0.2569200098514557, 0.2643600106239319, 0.2703799903392792, 0.27553001046180725, 0.2800000011920929, 0.2838999927043915], "mean_l1_by_horizon_phase1": [0.22953000664710999, 0.24654999375343323, 0.2569200098514557, 0.2643600106239319, 0.27039000391960144, 0.27553001046180725, 0.2800000011920929, 0.2838999927043915], "wrist_by_horizon_now": [0.2844400107860565, 0.3090600073337555, 0.32370999455451965, 0.33375000953674316, 0.3418000042438507, 0.34856998920440674, 0.35440999269485474, 0.35951998829841614], "wrist_by_horizon_phase1": [0.2844400107860565, 0.3090600073337555, 0.32370999455451965, 0.33375000953674316, 0.3418000042438507, 0.34856998920440674, 0.35440999269485474, 0.35951998829841614], "max_abs_mean_diff": 2.8014183044433594e-06, "max_abs_window_diff": 0.0038073360919952393, "seconds": 121.7, "pass": true}
+sanity 2 {"hydra_val": {"windows": 4084, "model_wrist": 0.4018678367137909, "copy_wrist": 0.4716828167438507, "model_ext": 0.22759488224983215, "copy_ext": 0.20714183151721954, "ratio_wrist": 0.8519874425106032, "ratio_ext": 1.098739354493505}, "droid_val": {"windows": 485, "model_wrist": 0.32029518485069275, "copy_wrist": 0.4276476800441742, "model_ext": 0.1912095546722412, "copy_ext": 0.16518700122833252, "ratio_wrist": 0.7489697706710524, "ratio_ext": 1.1575339055155955}, "hydra_harder": true}
+gate {"threshold_droid_val_p90": 0.3639613687992096, "frac_above": 0.7446158121439489, "kept_fraction": 0.7179032930387661, "kept_windows": 20667}
+  A lr 3e-05 seed 99 step 30/60 loss 0.2974 (19s)
+  A lr 3e-05 seed 99 step 60/60 loss 0.2853 (37s)
+PLAN N=600 N_short=431 projected 4.8 h
+PREP done
+[05:05:28] lr search (validation only)
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+predictor params 25.54M dtypes ['torch.float32']; embodiment id 0
+cache droid_test: 7.3 GB loaded in 14s
+cache droid_replay: 5.7 GB loaded in 14s
+cache droid_val: 1.1 GB loaded in 3s
+cache hydra: 88.8 GB loaded in 348s
+RUN A_lr1e-05_s0 steps 600
+  A lr 1e-05 seed 0 step 100/600 loss 0.2943 (62s)
+  A lr 1e-05 seed 0 step 200/600 loss 0.2795 (123s)
+  A lr 1e-05 seed 0 step 300/600 loss 0.2738 (184s)
+  A lr 1e-05 seed 0 step 400/600 loss 0.2721 (245s)
+  A lr 1e-05 seed 0 step 500/600 loss 0.2707 (306s)
+  A lr 1e-05 seed 0 step 600/600 loss 0.2695 (366s)
+  val {"hydra_val": {"model_wrist": 0.34638670086860657, "copy_wrist": 0.4716828167438507, "model_ext": 0.18941645324230194}, "droid_val": {"model_wrist": 0.35557428002357483, "copy_wrist": 0.4276476800441742, "model_ext": 0.21543137729167938}}
+RUN A_lr3e-05_s0 steps 600
+  A lr 3e-05 seed 0 step 100/600 loss 0.2905 (61s)
+  A lr 3e-05 seed 0 step 200/600 loss 0.2762 (122s)
+  A lr 3e-05 seed 0 step 300/600 loss 0.2712 (184s)
+  A lr 3e-05 seed 0 step 400/600 loss 0.2700 (245s)
+  A lr 3e-05 seed 0 step 500/600 loss 0.2681 (306s)
+  A lr 3e-05 seed 0 step 600/600 loss 0.2671 (367s)
+  val {"hydra_val": {"model_wrist": 0.34523898363113403, "copy_wrist": 0.4716828167438507, "model_ext": 0.18575863540172577}, "droid_val": {"model_wrist": 0.37446823716163635, "copy_wrist": 0.4276476800441742, "model_ext": 0.2302095592021942}}
+RUN A_lr0.0001_s0 steps 600
+  A lr 0.0001 seed 0 step 100/600 loss 0.2891 (61s)
+  A lr 0.0001 seed 0 step 200/600 loss 0.2775 (122s)
+  A lr 0.0001 seed 0 step 300/600 loss 0.2727 (182s)
+  A lr 0.0001 seed 0 step 400/600 loss 0.2712 (243s)
+  A lr 0.0001 seed 0 step 500/600 loss 0.2694 (304s)
+  A lr 0.0001 seed 0 step 600/600 loss 0.2678 (365s)
+  val {"hydra_val": {"model_wrist": 0.3489968180656433, "copy_wrist": 0.4716828167438507, "model_ext": 0.18502166867256165}, "droid_val": {"model_wrist": 0.38779163360595703, "copy_wrist": 0.4276476800441742, "model_ext": 0.25341540575027466}}
+RUN B_lr1e-05_s0 steps 600
+  B lr 1e-05 seed 0 step 100/600 loss 0.2851 (68s)
+  B lr 1e-05 seed 0 step 200/600 loss 0.2742 (136s)
+  B lr 1e-05 seed 0 step 300/600 loss 0.2712 (202s)
+  B lr 1e-05 seed 0 step 400/600 loss 0.2672 (271s)
+  B lr 1e-05 seed 0 step 500/600 loss 0.2672 (337s)
+  B lr 1e-05 seed 0 step 600/600 loss 0.2667 (405s)
+  val {"hydra_val": {"model_wrist": 0.3496119976043701, "copy_wrist": 0.4716828167438507, "model_ext": 0.19196124374866486}, "droid_val": {"model_wrist": 0.32246994972229004, "copy_wrist": 0.4276476800441742, "model_ext": 0.19159577786922455}}
+RUN B_lr3e-05_s0 steps 600
+  B lr 3e-05 seed 0 step 100/600 loss 0.2825 (67s)
+  B lr 3e-05 seed 0 step 200/600 loss 0.2727 (133s)
+  B lr 3e-05 seed 0 step 300/600 loss 0.2701 (199s)
+  B lr 3e-05 seed 0 step 400/600 loss 0.2659 (266s)
+  B lr 3e-05 seed 0 step 500/600 loss 0.2663 (333s)
+  B lr 3e-05 seed 0 step 600/600 loss 0.2655 (400s)
+  val {"hydra_val": {"model_wrist": 0.34912484884262085, "copy_wrist": 0.4716828167438507, "model_ext": 0.18903888761997223}, "droid_val": {"model_wrist": 0.3275466859340668, "copy_wrist": 0.4276476800441742, "model_ext": 0.19282247126102448}}
+RUN B_lr0.0001_s0 steps 600
+  B lr 0.0001 seed 0 step 100/600 loss 0.2829 (67s)
+  B lr 0.0001 seed 0 step 200/600 loss 0.2756 (134s)
+  B lr 0.0001 seed 0 step 300/600 loss 0.2728 (202s)
+  B lr 0.0001 seed 0 step 400/600 loss 0.2687 (268s)
+  B lr 0.0001 seed 0 step 500/600 loss 0.2685 (337s)
+  B lr 0.0001 seed 0 step 600/600 loss 0.2678 (403s)
+  val {"hydra_val": {"model_wrist": 0.3517739772796631, "copy_wrist": 0.4716828167438507, "model_ext": 0.18814684450626373}, "droid_val": {"model_wrist": 0.3352271616458893, "copy_wrist": 0.4276476800441742, "model_ext": 0.19701075553894043}}
+RUN C_lr1e-05_s0 steps 600
+Traceback (most recent call last):
+  File "/workspace/smr/probes/robojepa/p7_lifelong.py", line 532, in <module>
+    main()
+  File "/workspace/smr/probes/robojepa/p7_lifelong.py", line 468, in main
+    do_run(cond, lr, 0, N)
+  File "/workspace/smr/probes/robojepa/p7_lifelong.py", line 455, in do_run
+    tr = train(M, cond, lr, seed, steps, pools, ck)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/smr/probes/robojepa/p7_lifelong.py", line 234, in train
+    params, n_lora = apply_lora(tm, seed)
+                     ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/smr/probes/robojepa/p7_lifelong.py", line 160, in apply_lora
+    lora = LoRALinear(child, r, alpha, gen)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/smr/probes/robojepa/p7_lifelong.py", line 135, in __init__
+    nn.init.kaiming_uniform_(self.A, a=math.sqrt(5), generator=gen)
+  File "/workspace/miniforge3/envs/robo_jepa/lib/python3.11/site-packages/torch/nn/init.py", line 518, in kaiming_uniform_
+    return tensor.uniform_(-bound, bound, generator=generator)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Expected a 'cuda' device type for generator but found 'cpu'
+=== run_phase7.sh Fri Dec 11 06:02:46 UTC 2026
+[06:02:46] downloads (model, encoder)
+[06:02:46] DROID: holdout, replay, val (download + official converter)
+102 episodes, 790 files, 13.9 GB
+downloaded 0.0 GB (rest already present)
+/workspace/rj/droid/dataset_index.csv: 102 episodes, columns ['path', 'metadata']
+70 episodes, 419 files, 14.9 GB
+downloaded 0.0 GB (rest already present)
+14 episodes, 87 files, 3.7 GB
+downloaded 0.0 GB (rest already present)
+[06:03:11] HYDRA: download (LeRobot copy) + convert
+3.0G	/workspace/hydra_src
+11G	/workspace/hydra
+[06:03:22] feature cache (encoder runs once per frame)
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/workspace/p7cache/droid_test exists, skipping
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/workspace/p7cache/droid_replay exists, skipping
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/workspace/p7cache/droid_val exists, skipping
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/workspace/p7cache/hydra exists, skipping
+5.4G	/workspace/p7cache/droid_replay
+6.9G	/workspace/p7cache/droid_test
+1.1G	/workspace/p7cache/droid_val
+83G	/workspace/p7cache/hydra
+[06:22:38] prep: sanity checks, gate, timing, N
+prep already done (p7_plan.json present), skipping
+[06:22:38] lr search (validation only)
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+predictor params 25.54M dtypes ['torch.float32']; embodiment id 0
+cache droid_test: 7.3 GB loaded in 15s
+cache droid_replay: 5.7 GB loaded in 11s
+cache droid_val: 1.1 GB loaded in 3s
+cache hydra: 88.8 GB loaded in 234s
+RUN C_lr1e-05_s0 steps 600
+  LoRA on 28 linear layers, 0.459M trainable
+  C lr 1e-05 seed 0 step 100/600 loss 0.3119 (67s)
+  C lr 1e-05 seed 0 step 200/600 loss 0.3047 (131s)
+  C lr 1e-05 seed 0 step 300/600 loss 0.3006 (195s)
+  C lr 1e-05 seed 0 step 400/600 loss 0.2998 (260s)
+  C lr 1e-05 seed 0 step 500/600 loss 0.2988 (324s)
+  C lr 1e-05 seed 0 step 600/600 loss 0.2980 (388s)
+  val {"hydra_val": {"model_wrist": 0.3753630220890045, "copy_wrist": 0.4716828167438507, "model_ext": 0.21761704981327057}, "droid_val": {"model_wrist": 0.345953106880188, "copy_wrist": 0.4276476800441742, "model_ext": 0.19673319160938263}}
+RUN C_lr3e-05_s0 steps 600
+  LoRA on 28 linear layers, 0.459M trainable
+  C lr 3e-05 seed 0 step 100/600 loss 0.3085 (64s)
+  C lr 3e-05 seed 0 step 200/600 loss 0.2995 (128s)
+  C lr 3e-05 seed 0 step 300/600 loss 0.2958 (192s)
+  C lr 3e-05 seed 0 step 400/600 loss 0.2954 (257s)
+  C lr 3e-05 seed 0 step 500/600 loss 0.2948 (321s)
+  C lr 3e-05 seed 0 step 600/600 loss 0.2942 (385s)
+  val {"hydra_val": {"model_wrist": 0.3689807653427124, "copy_wrist": 0.4716828167438507, "model_ext": 0.21631555259227753}, "droid_val": {"model_wrist": 0.3459368646144867, "copy_wrist": 0.4276476800441742, "model_ext": 0.19839468598365784}}
+RUN C_lr0.0001_s0 steps 600
+  LoRA on 28 linear layers, 0.459M trainable
+  C lr 0.0001 seed 0 step 100/600 loss 0.3043 (64s)
+  C lr 0.0001 seed 0 step 200/600 loss 0.2953 (128s)
+  C lr 0.0001 seed 0 step 300/600 loss 0.2919 (193s)
+  C lr 0.0001 seed 0 step 400/600 loss 0.2912 (257s)
+  C lr 0.0001 seed 0 step 500/600 loss 0.2900 (321s)
+  C lr 0.0001 seed 0 step 600/600 loss 0.2893 (385s)
+  val {"hydra_val": {"model_wrist": 0.3603798449039459, "copy_wrist": 0.4716828167438507, "model_ext": 0.2150305062532425}, "droid_val": {"model_wrist": 0.3466656506061554, "copy_wrist": 0.4276476800441742, "model_ext": 0.20002447068691254}}
+RUN D_lr1e-05_s0 steps 600
+  D lr 1e-05 seed 0 step 100/600 loss 0.3025 (62s)
+  D lr 1e-05 seed 0 step 200/600 loss 0.2863 (123s)
+  D lr 1e-05 seed 0 step 300/600 loss 0.2807 (185s)
+  D lr 1e-05 seed 0 step 400/600 loss 0.2780 (246s)
+  D lr 1e-05 seed 0 step 500/600 loss 0.2764 (308s)
+  D lr 1e-05 seed 0 step 600/600 loss 0.2756 (370s)
+  val {"hydra_val": {"model_wrist": 0.3474215567111969, "copy_wrist": 0.4716828167438507, "model_ext": 0.1894347220659256}, "droid_val": {"model_wrist": 0.36101627349853516, "copy_wrist": 0.4276476800441742, "model_ext": 0.21565447747707367}}
+RUN D_lr3e-05_s0 steps 600
+  D lr 3e-05 seed 0 step 100/600 loss 0.2984 (61s)
+  D lr 3e-05 seed 0 step 200/600 loss 0.2828 (123s)
+  D lr 3e-05 seed 0 step 300/600 loss 0.2781 (184s)
+  D lr 3e-05 seed 0 step 400/600 loss 0.2757 (245s)
+  D lr 3e-05 seed 0 step 500/600 loss 0.2741 (307s)
+  D lr 3e-05 seed 0 step 600/600 loss 0.2733 (369s)
+  val {"hydra_val": {"model_wrist": 0.346283882856369, "copy_wrist": 0.4716828167438507, "model_ext": 0.1858837902545929}, "droid_val": {"model_wrist": 0.37515363097190857, "copy_wrist": 0.4276476800441742, "model_ext": 0.23056642711162567}}
+RUN D_lr0.0001_s0 steps 600
+  D lr 0.0001 seed 0 step 100/600 loss 0.2969 (62s)
+  D lr 0.0001 seed 0 step 200/600 loss 0.2840 (124s)
+  D lr 0.0001 seed 0 step 300/600 loss 0.2793 (185s)
+  D lr 0.0001 seed 0 step 400/600 loss 0.2766 (246s)
+  D lr 0.0001 seed 0 step 500/600 loss 0.2752 (308s)
+  D lr 0.0001 seed 0 step 600/600 loss 0.2741 (369s)
+  val {"hydra_val": {"model_wrist": 0.34940165281295776, "copy_wrist": 0.4716828167438507, "model_ext": 0.18514300882816315}, "droid_val": {"model_wrist": 0.39002007246017456, "copy_wrist": 0.4276476800441742, "model_ext": 0.25404927134513855}}
+RUN E_lr1e-05_s0 steps 600
+  E lr 1e-05 seed 0 step 100/600 loss 0.2905 (69s)
+  E lr 1e-05 seed 0 step 200/600 loss 0.2795 (139s)
+  E lr 1e-05 seed 0 step 300/600 loss 0.2757 (209s)
+  E lr 1e-05 seed 0 step 400/600 loss 0.2728 (279s)
+  E lr 1e-05 seed 0 step 500/600 loss 0.2719 (347s)
+  E lr 1e-05 seed 0 step 600/600 loss 0.2709 (415s)
+  val {"hydra_val": {"model_wrist": 0.3497428297996521, "copy_wrist": 0.4716828167438507, "model_ext": 0.1919967383146286}, "droid_val": {"model_wrist": 0.3234367370605469, "copy_wrist": 0.4276476800441742, "model_ext": 0.19147208333015442}}
+RUN E_lr3e-05_s0 steps 600
+  E lr 3e-05 seed 0 step 100/600 loss 0.2883 (67s)
+  E lr 3e-05 seed 0 step 200/600 loss 0.2781 (134s)
+  E lr 3e-05 seed 0 step 300/600 loss 0.2744 (202s)
+  E lr 3e-05 seed 0 step 400/600 loss 0.2719 (270s)
+  E lr 3e-05 seed 0 step 500/600 loss 0.2710 (337s)
+  E lr 3e-05 seed 0 step 600/600 loss 0.2697 (405s)
+  val {"hydra_val": {"model_wrist": 0.3505968749523163, "copy_wrist": 0.4716828167438507, "model_ext": 0.18875600397586823}, "droid_val": {"model_wrist": 0.3269670307636261, "copy_wrist": 0.4276476800441742, "model_ext": 0.19284455478191376}}
+RUN E_lr0.0001_s0 steps 600
+  E lr 0.0001 seed 0 step 100/600 loss 0.2886 (68s)
+  E lr 0.0001 seed 0 step 200/600 loss 0.2807 (135s)
+  E lr 0.0001 seed 0 step 300/600 loss 0.2772 (201s)
+  E lr 0.0001 seed 0 step 400/600 loss 0.2744 (267s)
+  E lr 0.0001 seed 0 step 500/600 loss 0.2732 (334s)
+  E lr 0.0001 seed 0 step 600/600 loss 0.2718 (400s)
+  val {"hydra_val": {"model_wrist": 0.35239923000335693, "copy_wrist": 0.4716828167438507, "model_ext": 0.18875060975551605}, "droid_val": {"model_wrist": 0.3366686999797821, "copy_wrist": 0.4276476800441742, "model_ext": 0.19746297597885132}}
+SEARCH done (72.4 min)
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+{
+ "rule": "lowest HYDRA val wrist error among lrs with DROID val wrist forgetting < 5%; if none qualifies, lowest HYDRA val wrist error",
+ "frozen_val": {
+  "hydra": 0.4018678367137909,
+  "droid": 0.32029518485069275
+ },
+ "N": 600,
+ "N_short": 431,
+ "lr": {
+  "A": 3e-05,
+  "B": 3e-05,
+  "C": 0.0001,
+  "D": 3e-05,
+  "E": 1e-05
+ },
+ "table": {
+  "A": {
+   "rows": [
+    {
+     "lr": 1e-05,
+     "hydra_val": 0.34638670086860657,
+     "droid_val": 0.35557428002357483,
+     "forget": 0.11014556834292595
+    },
+    {
+     "lr": 3e-05,
+     "hydra_val": 0.34523898363113403,
+     "droid_val": 0.37446823716163635,
+     "forget": 0.16913476965380123
+    },
+    {
+     "lr": 0.0001,
+     "hydra_val": 0.3489968180656433,
+     "droid_val": 0.38779163360595703,
+     "forget": 0.2107320120554672
+    }
+   ],
+   "qualified": false
+  },
+  "B": {
+   "rows": [
+    {
+     "lr": 1e-05,
+     "hydra_val": 0.3496119976043701,
+     "droid_val": 0.32246994972229004,
+     "forget": 0.006789876883759797
+    },
+    {
+     "lr": 3e-05,
+     "hydra_val": 0.34912484884262085,
+     "droid_val": 0.3275466859340668,
+     "forget": 0.02264005650523391
+    },
+    {
+     "lr": 0.0001,
+     "hydra_val": 0.3517739772796631,
+     "droid_val": 0.3352271616458893,
+     "forget": 0.04661942327405624
+    }
+   ],
+   "qualified": true
+  },
+  "C": {
+   "rows": [
+    {
+     "lr": 1e-05,
+     "hydra_val": 0.3753630220890045,
+     "droid_val": 0.345953106880188,
+     "forget": 0.08010711132437352
+    },
+    {
+     "lr": 3e-05,
+     "hydra_val": 0.3689807653427124,
+     "droid_val": 0.3459368646144867,
+     "forget": 0.08005640102191029
+    },
+    {
+     "lr": 0.0001,
+     "hydra_val": 0.3603798449039459,
+     "droid_val": 0.3466656506061554,
+     "forget": 0.08233175833647133
+    }
+   ],
+   "qualified": false
+  },
+  "D": {
+   "rows": [
+    {
+     "lr": 1e-05,
+     "hydra_val": 0.3474215567111969,
+     "droid_val": 0.36101627349853516,
+     "forget": 0.12713612496805018
+    },
+    {
+     "lr": 3e-05,
+     "hydra_val": 0.346283882856369,
+     "droid_val": 0.37515363097190857,
+     "forget": 0.1712746513713229
+    },
+    {
+     "lr": 0.0001,
+     "hydra_val": 0.34940165281295776,
+     "droid_val": 0.39002007246017456,
+     "forget": 0.217689465553422
+    }
+   ],
+   "qualified": false
+  },
+  "E": {
+   "rows": [
+    {
+     "lr": 1e-05,
+     "hydra_val": 0.3497428297996521,
+     "droid_val": 0.3234367370605469,
+     "forget": 0.009808302960653551
+    },
+    {
+     "lr": 3e-05,
+     "hydra_val": 0.3505968749523163,
+     "droid_val": 0.3269670307636261,
+     "forget": 0.020830303509069188
+    },
+    {
+     "lr": 0.0001,
+     "hydra_val": 0.35239923000335693,
+     "droid_val": 0.3366686999797821,
+     "forget": 0.05112007892570085
+    }
+   ],
+   "qualified": true
+  }
+ }
+}
+part a seconds: 5968
+[07:42:14] PART A done
+NVIDIA A100 80GB PCIe, 81920 MiB
+=== run_phase7.sh Fri Dec 11 07:42:38 UTC 2026
+[07:42:39] final seeds + test evaluation
+/workspace/miniforge3/envs/robo_jepa/lib/python3.11/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+predictor params 25.54M dtypes ['torch.float32']; embodiment id 0
+cache droid_test: 7.3 GB loaded in 17s
+cache droid_replay: 5.7 GB loaded in 13s
+cache droid_val: 1.1 GB loaded in 3s
+cache hydra: 88.8 GB loaded in 218s
+RUN A_lr3e-05_s1 steps 600
+  A lr 3e-05 seed 1 step 100/600 loss 0.2913 (64s)
+  A lr 3e-05 seed 1 step 200/600 loss 0.2762 (124s)
+  A lr 3e-05 seed 1 step 300/600 loss 0.2721 (185s)
+  A lr 3e-05 seed 1 step 400/600 loss 0.2702 (246s)
+  A lr 3e-05 seed 1 step 500/600 loss 0.2680 (306s)
+  A lr 3e-05 seed 1 step 600/600 loss 0.2676 (367s)
+  val {"hydra_val": {"model_wrist": 0.346100777387619, "copy_wrist": 0.4716828167438507, "model_ext": 0.18615108728408813}, "droid_val": {"model_wrist": 0.3801543116569519, "copy_wrist": 0.4276476800441742, "model_ext": 0.2297087013721466}}
+RUN A_lr3e-05_s2 steps 600
+  A lr 3e-05 seed 2 step 100/600 loss 0.2913 (61s)
+  A lr 3e-05 seed 2 step 200/600 loss 0.2770 (122s)
+  A lr 3e-05 seed 2 step 300/600 loss 0.2720 (182s)
+  A lr 3e-05 seed 2 step 400/600 loss 0.2696 (243s)
+  A lr 3e-05 seed 2 step 500/600 loss 0.2686 (303s)
+  A lr 3e-05 seed 2 step 600/600 loss 0.2663 (364s)
+  val {"hydra_val": {"model_wrist": 0.346121221780777, "copy_wrist": 0.4716828167438507, "model_ext": 0.18588954210281372}, "droid_val": {"model_wrist": 0.37690725922584534, "copy_wrist": 0.4276476800441742, "model_ext": 0.22863571345806122}}
+RUN B_lr3e-05_s1 steps 600
+  B lr 3e-05 seed 1 step 100/600 loss 0.2831 (66s)
+  B lr 3e-05 seed 1 step 200/600 loss 0.2738 (132s)
+  B lr 3e-05 seed 1 step 300/600 loss 0.2697 (197s)
+  B lr 3e-05 seed 1 step 400/600 loss 0.2674 (263s)
+  B lr 3e-05 seed 1 step 500/600 loss 0.2665 (330s)
+  B lr 3e-05 seed 1 step 600/600 loss 0.2656 (396s)
+  val {"hydra_val": {"model_wrist": 0.349082887172699, "copy_wrist": 0.4716828167438507, "model_ext": 0.18859416246414185}, "droid_val": {"model_wrist": 0.32675397396087646, "copy_wrist": 0.4276476800441742, "model_ext": 0.19237007200717926}}
+RUN B_lr3e-05_s2 steps 600
+  B lr 3e-05 seed 2 step 100/600 loss 0.2823 (66s)
+  B lr 3e-05 seed 2 step 200/600 loss 0.2732 (131s)
+  B lr 3e-05 seed 2 step 300/600 loss 0.2699 (197s)
+  B lr 3e-05 seed 2 step 400/600 loss 0.2675 (263s)
+  B lr 3e-05 seed 2 step 500/600 loss 0.2662 (328s)
+  B lr 3e-05 seed 2 step 600/600 loss 0.2661 (393s)
+  val {"hydra_val": {"model_wrist": 0.3495650589466095, "copy_wrist": 0.4716828167438507, "model_ext": 0.18910329043865204}, "droid_val": {"model_wrist": 0.3282664716243744, "copy_wrist": 0.4276476800441742, "model_ext": 0.19317960739135742}}
+RUN C_lr0.0001_s1 steps 600
+  LoRA on 28 linear layers, 0.459M trainable
+  C lr 0.0001 seed 1 step 100/600 loss 0.3053 (63s)
+  C lr 0.0001 seed 1 step 200/600 loss 0.2952 (126s)
+  C lr 0.0001 seed 1 step 300/600 loss 0.2925 (189s)
+  C lr 0.0001 seed 1 step 400/600 loss 0.2911 (252s)
+  C lr 0.0001 seed 1 step 500/600 loss 0.2894 (316s)
+  C lr 0.0001 seed 1 step 600/600 loss 0.2896 (379s)
+  val {"hydra_val": {"model_wrist": 0.3601379096508026, "copy_wrist": 0.4716828167438507, "model_ext": 0.21503856778144836}, "droid_val": {"model_wrist": 0.34748396277427673, "copy_wrist": 0.4276476800441742, "model_ext": 0.20092657208442688}}
+RUN C_lr0.0001_s2 steps 600
+  LoRA on 28 linear layers, 0.459M trainable
+  C lr 0.0001 seed 2 step 100/600 loss 0.3051 (64s)
+  C lr 0.0001 seed 2 step 200/600 loss 0.2958 (127s)
+  C lr 0.0001 seed 2 step 300/600 loss 0.2925 (191s)
+  C lr 0.0001 seed 2 step 400/600 loss 0.2902 (255s)
+  C lr 0.0001 seed 2 step 500/600 loss 0.2898 (319s)
+  C lr 0.0001 seed 2 step 600/600 loss 0.2882 (382s)
+  val {"hydra_val": {"model_wrist": 0.3599850535392761, "copy_wrist": 0.4716828167438507, "model_ext": 0.21506740152835846}, "droid_val": {"model_wrist": 0.34626704454421997, "copy_wrist": 0.4276476800441742, "model_ext": 0.20014192163944244}}
+RUN D_lr3e-05_s1 steps 600
+  D lr 3e-05 seed 1 step 100/600 loss 0.2974 (61s)
+  D lr 3e-05 seed 1 step 200/600 loss 0.2830 (121s)
+  D lr 3e-05 seed 1 step 300/600 loss 0.2782 (182s)
+  D lr 3e-05 seed 1 step 400/600 loss 0.2763 (243s)
+  D lr 3e-05 seed 1 step 500/600 loss 0.2739 (303s)
+  D lr 3e-05 seed 1 step 600/600 loss 0.2721 (364s)
+  val {"hydra_val": {"model_wrist": 0.3469807803630829, "copy_wrist": 0.4716828167438507, "model_ext": 0.18599626421928406}, "droid_val": {"model_wrist": 0.3804112672805786, "copy_wrist": 0.4276476800441742, "model_ext": 0.22893095016479492}}
+RUN D_lr3e-05_s2 steps 600
+  D lr 3e-05 seed 2 step 100/600 loss 0.2983 (61s)
+  D lr 3e-05 seed 2 step 200/600 loss 0.2825 (121s)
+  D lr 3e-05 seed 2 step 300/600 loss 0.2786 (182s)
+  D lr 3e-05 seed 2 step 400/600 loss 0.2760 (243s)
+  D lr 3e-05 seed 2 step 500/600 loss 0.2738 (304s)
+  D lr 3e-05 seed 2 step 600/600 loss 0.2724 (365s)
+  val {"hydra_val": {"model_wrist": 0.34625643491744995, "copy_wrist": 0.4716828167438507, "model_ext": 0.18572361767292023}, "droid_val": {"model_wrist": 0.37713152170181274, "copy_wrist": 0.4276476800441742, "model_ext": 0.22969980537891388}}
+RUN E_lr1e-05_s1 steps 600
+  E lr 1e-05 seed 1 step 100/600 loss 0.2907 (66s)
+  E lr 1e-05 seed 1 step 200/600 loss 0.2794 (131s)
+  E lr 1e-05 seed 1 step 300/600 loss 0.2750 (197s)
+  E lr 1e-05 seed 1 step 400/600 loss 0.2730 (262s)
+  E lr 1e-05 seed 1 step 500/600 loss 0.2725 (328s)
+  E lr 1e-05 seed 1 step 600/600 loss 0.2712 (393s)
+  val {"hydra_val": {"model_wrist": 0.34957224130630493, "copy_wrist": 0.4716828167438507, "model_ext": 0.19207386672496796}, "droid_val": {"model_wrist": 0.3236575722694397, "copy_wrist": 0.4276476800441742, "model_ext": 0.19158275425434113}}
+RUN E_lr1e-05_s2 steps 600
+  E lr 1e-05 seed 2 step 100/600 loss 0.2915 (65s)
+  E lr 1e-05 seed 2 step 200/600 loss 0.2785 (130s)
+  E lr 1e-05 seed 2 step 300/600 loss 0.2755 (195s)
+  E lr 1e-05 seed 2 step 400/600 loss 0.2735 (260s)
+  E lr 1e-05 seed 2 step 500/600 loss 0.2721 (325s)
+  E lr 1e-05 seed 2 step 600/600 loss 0.2711 (390s)
+  val {"hydra_val": {"model_wrist": 0.3493000864982605, "copy_wrist": 0.4716828167438507, "model_ext": 0.19198305904865265}, "droid_val": {"model_wrist": 0.3229663670063019, "copy_wrist": 0.4276476800441742, "model_ext": 0.19152256846427917}}
+RUN Dshort_lr3e-05_s0 steps 431
+  D lr 3e-05 seed 0 step 100/431 loss 0.2976 (60s)
+  D lr 3e-05 seed 0 step 200/431 loss 0.2825 (121s)
+  D lr 3e-05 seed 0 step 300/431 loss 0.2779 (182s)
+  D lr 3e-05 seed 0 step 400/431 loss 0.2756 (242s)
+  D lr 3e-05 seed 0 step 431/431 loss 0.2750 (261s)
+  val {"hydra_val": {"model_wrist": 0.3485894799232483, "copy_wrist": 0.4716828167438507, "model_ext": 0.18747453391551971}, "droid_val": {"model_wrist": 0.3754125237464905, "copy_wrist": 0.4276476800441742, "model_ext": 0.22675009071826935}}
+RUN Dshort_lr3e-05_s1 steps 431
+  D lr 3e-05 seed 1 step 100/431 loss 0.2964 (61s)
+  D lr 3e-05 seed 1 step 200/431 loss 0.2827 (121s)
+  D lr 3e-05 seed 1 step 300/431 loss 0.2779 (182s)
+  D lr 3e-05 seed 1 step 400/431 loss 0.2762 (243s)
+  D lr 3e-05 seed 1 step 431/431 loss 0.2757 (262s)
+  val {"hydra_val": {"model_wrist": 0.3485928773880005, "copy_wrist": 0.4716828167438507, "model_ext": 0.18751981854438782}, "droid_val": {"model_wrist": 0.3746836185455322, "copy_wrist": 0.4276476800441742, "model_ext": 0.22674024105072021}}
+RUN Dshort_lr3e-05_s2 steps 431
+  D lr 3e-05 seed 2 step 100/431 loss 0.2972 (61s)
+  D lr 3e-05 seed 2 step 200/431 loss 0.2822 (121s)
+  D lr 3e-05 seed 2 step 300/431 loss 0.2784 (182s)
+  D lr 3e-05 seed 2 step 400/431 loss 0.2760 (242s)
+  D lr 3e-05 seed 2 step 431/431 loss 0.2753 (261s)
+  val {"hydra_val": {"model_wrist": 0.3475567400455475, "copy_wrist": 0.4716828167438507, "model_ext": 0.18739332258701324}, "droid_val": {"model_wrist": 0.3765064775943756, "copy_wrist": 0.4276476800441742, "model_ext": 0.2252429723739624}}
+RUN Eshort_lr1e-05_s0 steps 431
+  E lr 1e-05 seed 0 step 100/431 loss 0.2896 (65s)
+  E lr 1e-05 seed 0 step 200/431 loss 0.2791 (130s)
+  E lr 1e-05 seed 0 step 300/431 loss 0.2755 (196s)
+  E lr 1e-05 seed 0 step 400/431 loss 0.2727 (262s)
+  E lr 1e-05 seed 0 step 431/431 loss 0.2723 (282s)
+  val {"hydra_val": {"model_wrist": 0.35202428698539734, "copy_wrist": 0.4716828167438507, "model_ext": 0.19371172785758972}, "droid_val": {"model_wrist": 0.32364216446876526, "copy_wrist": 0.4276476800441742, "model_ext": 0.19188380241394043}}
+RUN Eshort_lr1e-05_s1 steps 431
+  E lr 1e-05 seed 1 step 100/431 loss 0.2897 (66s)
+  E lr 1e-05 seed 1 step 200/431 loss 0.2791 (131s)
+  E lr 1e-05 seed 1 step 300/431 loss 0.2748 (198s)
+  E lr 1e-05 seed 1 step 400/431 loss 0.2728 (263s)
+  E lr 1e-05 seed 1 step 431/431 loss 0.2726 (283s)
+  val {"hydra_val": {"model_wrist": 0.3516682982444763, "copy_wrist": 0.4716828167438507, "model_ext": 0.19371387362480164}, "droid_val": {"model_wrist": 0.32368212938308716, "copy_wrist": 0.4276476800441742, "model_ext": 0.1916489452123642}}
+RUN Eshort_lr1e-05_s2 steps 431
+  E lr 1e-05 seed 2 step 100/431 loss 0.2906 (65s)
+  E lr 1e-05 seed 2 step 200/431 loss 0.2781 (129s)
+  E lr 1e-05 seed 2 step 300/431 loss 0.2753 (193s)
+  E lr 1e-05 seed 2 step 400/431 loss 0.2734 (259s)
+  E lr 1e-05 seed 2 step 431/431 loss 0.2731 (279s)
+  val {"hydra_val": {"model_wrist": 0.35100802779197693, "copy_wrist": 0.4716828167438507, "model_ext": 0.19363346695899963}, "droid_val": {"model_wrist": 0.3230252265930176, "copy_wrist": 0.4276476800441742, "model_ext": 0.19162419438362122}}
+TEST frozen: droid wrist h1 0.2844 hydra wrist h1 0.4032
+TEST A_lr3e-05_s0: droid wrist h1 0.3291 hydra wrist h1 0.3467
+TEST A_lr3e-05_s1: droid wrist h1 0.3364 hydra wrist h1 0.3471
+TEST A_lr3e-05_s2: droid wrist h1 0.3345 hydra wrist h1 0.3469
+TEST B_lr3e-05_s0: droid wrist h1 0.2980 hydra wrist h1 0.3501
+TEST B_lr3e-05_s1: droid wrist h1 0.2968 hydra wrist h1 0.3502
+TEST B_lr3e-05_s2: droid wrist h1 0.2960 hydra wrist h1 0.3504
+TEST C_lr0.0001_s0: droid wrist h1 0.3033 hydra wrist h1 0.3614
+TEST C_lr0.0001_s1: droid wrist h1 0.3037 hydra wrist h1 0.3611
+TEST C_lr0.0001_s2: droid wrist h1 0.3035 hydra wrist h1 0.3609
+TEST D_lr3e-05_s0: droid wrist h1 0.3338 hydra wrist h1 0.3474
+TEST D_lr3e-05_s1: droid wrist h1 0.3339 hydra wrist h1 0.3479
+TEST D_lr3e-05_s2: droid wrist h1 0.3340 hydra wrist h1 0.3472
+TEST E_lr1e-05_s0: droid wrist h1 0.2914 hydra wrist h1 0.3507
+TEST E_lr1e-05_s1: droid wrist h1 0.2919 hydra wrist h1 0.3504
+TEST E_lr1e-05_s2: droid wrist h1 0.2914 hydra wrist h1 0.3501
+TEST Dshort_lr3e-05_s0: droid wrist h1 0.3305 hydra wrist h1 0.3495
+TEST Dshort_lr3e-05_s1: droid wrist h1 0.3319 hydra wrist h1 0.3495
+TEST Dshort_lr3e-05_s2: droid wrist h1 0.3317 hydra wrist h1 0.3487
+TEST Eshort_lr1e-05_s0: droid wrist h1 0.2923 hydra wrist h1 0.3528
+TEST Eshort_lr1e-05_s1: droid wrist h1 0.2907 hydra wrist h1 0.3528
+TEST Eshort_lr1e-05_s2: droid wrist h1 0.2909 hydra wrist h1 0.3520
+FINAL done (190.4 min)
+part b seconds: 11579
+[10:55:38] PART B done
+NVIDIA A100 80GB PCIe, 81920 MiB

@@ -209,3 +209,134 @@ No hypothesis, threshold, window set or metric changes after the test evaluation
    cannot fill a tensor that already lives on the GPU. The LoRA A matrix is now drawn on the CPU with the same seeded
    generator and then moved to the GPU (same rank 8, alpha 16, Kaiming init, zero B). The six finished search runs
    (A and B) are unaffected and kept.
+
+## 10. Results (test sets; computed by `p7_analyze.py` from `results/phase7/runs/test_*.npz`)
+
+Real robot data only (DROID and Stanford HYDRA, both public); no hardware of our own was used. All numbers below are
+copied from `results/phase7/p7_summary.json`.
+
+**Sanity checks (rebuilt pod).**
+- Sanity 1 passed: same 2,418 DROID holdout windows as Phase 1, largest mean difference 0.000003.
+- Sanity 2 passed: HYDRA is harder than DROID for the frozen model. On the validation splits, wrist camera at 0.8 s:
+  - HYDRA: model 0.402, copy-last-frame 0.472, ratio 0.852.
+  - DROID: model 0.320, copy-last-frame 0.428, ratio 0.749.
+- The gate kept 71.8% of HYDRA train windows (20,667). Threshold: the 90th percentile of DROID val wrist error, 0.364.
+
+**Frozen choices** (committed in `p7ref/p7_choices.json`, 938abfe, before any test evaluation):
+- N = 600 steps, 431 for D short and E short.
+- Learning rates: A 3e-5, B 3e-5, C 1e-4, D 3e-5, E 1e-5.
+- A, C and D had no rate with DROID val forgetting under 5%, so each took its lowest HYDRA val error.
+
+Each cell is the mean over 3 seeds, with the min to max in brackets. Gain is a percent of the frozen HYDRA error, and
+forgetting is a percent increase of the frozen DROID error. The err/copy columns are the error over the
+copy-last-frame error, mean over seeds.
+
+**wrist camera, 0.8s** (frozen error: HYDRA 0.4032, DROID 0.2844; frozen/copy ratio: HYDRA 0.852, DROID 0.818)
+
+| Condition | lr | HYDRA gain % | DROID forgetting % | HYDRA err/copy | DROID err/copy |
+|---|---|---|---|---|---|
+| A full fine-tune | 3e-05 | +14.0 (+13.9 to +14.0) | +17.2 (+15.7 to +18.3) | 0.733 | 0.958 |
+| B + replay | 3e-05 | +13.1 (+13.1 to +13.2) | +4.4 (+4.1 to +4.8) | 0.740 | 0.854 |
+| C LoRA r8 | 0.0001 | +10.4 (+10.4 to +10.5) | +6.7 (+6.6 to +6.8) | 0.763 | 0.873 |
+| D gated | 3e-05 | +13.8 (+13.7 to +13.9) | +17.4 (+17.3 to +17.4) | 0.734 | 0.960 |
+| D gated, short | 3e-05 | +13.4 (+13.3 to +13.5) | +16.5 (+16.2 to +16.7) | 0.738 | 0.953 |
+| E gated + replay | 1e-05 | +13.1 (+13.0 to +13.2) | +2.5 (+2.5 to +2.6) | 0.740 | 0.838 |
+| E gated + replay, short | 1e-05 | +12.6 (+12.5 to +12.7) | +2.4 (+2.2 to +2.8) | 0.745 | 0.837 |
+
+**wrist camera, 6.4s** (frozen error: HYDRA 0.4591, DROID 0.3595; frozen/copy ratio: HYDRA 0.787, DROID 0.745)
+
+| Condition | lr | HYDRA gain % | DROID forgetting % | HYDRA err/copy | DROID err/copy |
+|---|---|---|---|---|---|
+| A full fine-tune | 3e-05 | +9.0 (+8.5 to +9.4) | +22.3 (+21.2 to +23.5) | 0.716 | 0.910 |
+| B + replay | 3e-05 | +7.7 (+7.4 to +8.2) | +7.4 (+6.5 to +8.1) | 0.726 | 0.800 |
+| C LoRA r8 | 0.0001 | +6.7 (+6.4 to +6.9) | +9.7 (+9.2 to +10.3) | 0.734 | 0.817 |
+| D gated | 3e-05 | +8.3 (+8.1 to +8.6) | +22.9 (+22.3 to +23.2) | 0.721 | 0.915 |
+| D gated, short | 3e-05 | +8.1 (+7.2 to +8.9) | +21.1 (+20.1 to +21.9) | 0.723 | 0.902 |
+| E gated + replay | 1e-05 | +8.3 (+8.1 to +8.6) | +4.4 (+4.1 to +4.8) | 0.721 | 0.777 |
+| E gated + replay, short | 1e-05 | +8.0 (+7.7 to +8.3) | +4.2 (+4.0 to +4.6) | 0.724 | 0.776 |
+
+**ext camera, 0.8s** (frozen error: HYDRA 0.2282, DROID 0.1746; frozen/copy ratio: HYDRA 1.095, DROID 1.250)
+
+| Condition | lr | HYDRA gain % | DROID forgetting % | HYDRA err/copy | DROID err/copy |
+|---|---|---|---|---|---|
+| A full fine-tune | 3e-05 | +18.2 (+18.1 to +18.2) | +18.2 (+17.9 to +18.5) | 0.896 | 1.478 |
+| B + replay | 3e-05 | +16.9 (+16.8 to +17.0) | +3.9 (+3.7 to +4.0) | 0.910 | 1.298 |
+| C LoRA r8 | 0.0001 | +5.5 (+5.5 to +5.5) | +3.3 (+3.2 to +3.4) | 1.035 | 1.291 |
+| D gated | 3e-05 | +18.2 (+18.1 to +18.2) | +18.6 (+18.3 to +19.2) | 0.896 | 1.483 |
+| D gated, short | 3e-05 | +17.5 (+17.4 to +17.5) | +17.0 (+16.5 to +17.6) | 0.903 | 1.463 |
+| E gated + replay | 1e-05 | +15.5 (+15.5 to +15.5) | +2.5 (+2.5 to +2.6) | 0.925 | 1.282 |
+| E gated + replay, short | 1e-05 | +14.8 (+14.8 to +14.8) | +2.3 (+2.3 to +2.4) | 0.933 | 1.279 |
+
+**ext camera, 6.4s** (frozen error: HYDRA 0.2828, DROID 0.2083; frozen/copy ratio: HYDRA 0.975, DROID 1.038)
+
+| Condition | lr | HYDRA gain % | DROID forgetting % | HYDRA err/copy | DROID err/copy |
+|---|---|---|---|---|---|
+| A full fine-tune | 3e-05 | +16.8 (+16.3 to +17.5) | +30.0 (+28.6 to +31.4) | 0.811 | 1.350 |
+| B + replay | 3e-05 | +15.8 (+15.3 to +16.3) | +6.7 (+6.2 to +7.2) | 0.821 | 1.108 |
+| C LoRA r8 | 0.0001 | +7.7 (+7.6 to +7.9) | +8.4 (+8.3 to +8.4) | 0.900 | 1.125 |
+| D gated | 3e-05 | +16.9 (+16.6 to +17.2) | +31.0 (+29.1 to +32.2) | 0.811 | 1.360 |
+| D gated, short | 3e-05 | +16.3 (+16.3 to +16.5) | +29.1 (+27.8 to +30.5) | 0.816 | 1.340 |
+| E gated + replay | 1e-05 | +15.3 (+15.1 to +15.4) | +3.9 (+3.7 to +4.2) | 0.826 | 1.079 |
+| E gated + replay, short | 1e-05 | +14.6 (+14.3 to +14.8) | +3.9 (+3.7 to +4.1) | 0.833 | 1.078 |
+
+![gain vs forgetting](results/phase7/figs/p7_gain_vs_forgetting.svg)
+
+## 11. Verdicts (wrist camera, 0.8 s; rule from section 6)
+
+| Hypothesis | Result | Numbers (mean; seeds) |
+|---|---|---|
+| H1: A forgets more than 5% | **pass** | forgetting_A 17.2% (15.7 to 18.3); all 3 seeds above 5 |
+| H2: B forgets under 2% and keeps >= 80% of A's gain | **fail** | forgetting_B 4.4% (4.1 to 4.8), above 2 on every seed. The gain part held: 13.1 vs 0.8 x 14.0 = 11.2 |
+| H3: D reaches >= 80% of A's gain with <= 50% of windows | **fail** | the gate kept 71.8% of windows, so the window part fails on every seed. The gain part held: gain_D 13.8 vs 11.2; D short 13.4 |
+| H4: C forgets less than A at similar gain | **inconclusive (gain not similar)** | gain_C 10.4 < 0.8 x 14.0 = 11.2, so not judged. C did forget less on every seed: 6.7% vs 17.2% |
+
+Seed spread is small. At the judged setting (wrist, 0.8 s), no condition's seed range is wider than 2.6 points (A's forgetting); across all cameras and horizons the widest is 3.1 points (D, external camera, 6.4 s forgetting).
+
+## 12. What the numbers say
+
+- **Fine-tuning on HYDRA helps HYDRA and hurts DROID.** Full fine-tuning (A) cuts HYDRA wrist error by 14.0% and
+  raises DROID wrist error by 17.2%. On DROID it ends up at 0.958 of copy-last-frame, against 0.818 frozen, so much
+  of the model's edge on its old data is gone after 600 steps.
+- **Replay is what limits forgetting.** Mixing 25% DROID replay into each batch (B, E) keeps about 94% of A's HYDRA
+  gain (13.1 vs 14.0) and cuts forgetting from about 17% to 4.4% (B) or 2.5% (E). E forgets less than B, but it also
+  ran at a lower learning rate (1e-5 vs 3e-5), so the gate and the rate are confounded there. Neither reaches H2's 2%.
+- **The surprise gate did nothing useful here.** It keeps 72% of HYDRA windows, because the frozen model finds most of
+  HYDRA surprising, so gated training (D) is almost the same as A: gain 13.8 vs 14.0, forgetting 17.4 vs 17.2. With
+  fewer steps (D short) it saves about 28% of the compute at a small cost (gain 13.4, forgetting 16.5). The gate did
+  not select a small, informative subset, which is what H3 asked for.
+- **LoRA trades gain for retention.** Rank-8 adapters (C) forget less than A (6.7% vs 17.2%) but gain less on
+  HYDRA (10.4% vs 14.0%), below the preregistered similarity bar. On the external camera, C's gain is only 5.5%,
+  against 18.2% for A.
+- **At 6.4 s** the same pattern holds, with larger forgetting for A and D (22 to 31%) and smaller for replay (4 to
+  7%). As set in section 5, 6.4 s is reported, not judged, because the fed measured state leaks the true motion.
+
+## 13. Confounds and limits (in addition to section 8)
+
+1. **One step budget, and a short one.** N = 600 steps was forced by compute (section 9, item 7). Longer training
+   might change the gain and forgetting levels and the ranking.
+2. **E's learning rate differs from B's** (1e-5 vs 3e-5), chosen by the preregistered rule. So "E forgets less than
+   B" cannot be credited to the gate alone.
+3. **The gate threshold comes from DROID val error,** which sits far below HYDRA's typical error. A threshold built
+   from HYDRA's own error distribution would select differently. That would be a new design, not tested here.
+4. **External camera gains may partly be image statistics** (section 8, item 3): HYDRA's 240x320 frames differ from
+   DROID's resized ones.
+5. **One target dataset, one old dataset, one model size.** This is a single real-data test, not a general claim.
+6. **Compute.** Phase 7 used far more than the 5 GPU-hour cap in the brief. This was the user's decision, logged in
+   section 9, item 7. About 4 GPU-hours went on the first pod (env, caching, fixes) and about 12 on the second (a
+   failed volume migration, a full rebuild, the search and the final runs).
+
+## 14. What this means for a lifelong recipe
+
+- **Replay is necessary in this setting.** Without it, 600 steps of HYDRA fine-tuning erased most of RoboJEPA's
+  advantage over copy-last-frame on DROID. A small replay share (25%) kept most of the new-task gain at a few percent
+  forgetting.
+- **Replay alone is not enough to reach "no forgetting."** Even the best condition (E) forgot 2.5% at 0.8 s and 4.4%
+  at 6.4 s. A lifelong recipe would need something more: a larger replay share, a lower rate, or a regularizer.
+  Those were not tested.
+- **A surprise gate based on the old data's error level does not cut data on a new setting that is surprising
+  almost everywhere.** If gating is to save compute, its threshold has to adapt to the new data. It should be judged
+  on how much compute it saves, not on whether it keeps the gain.
+- **LoRA is a cheap middle ground** (0.46M trainable parameters, 1.8% of the predictor). It forgets less, but in this
+  test it also learned less, especially on the external camera.
+
+Simulation was not used in this phase. The data are public real-robot recordings, and we ran no hardware of our own.

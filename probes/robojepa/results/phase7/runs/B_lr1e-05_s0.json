@@ -1,0 +1,22 @@
+{
+ "name": "B_lr1e-05_s0",
+ "cond": "B",
+ "lr": 1e-05,
+ "seed": 0,
+ "steps": 600,
+ "train_seconds": 404.9,
+ "loss_first100": 0.285104261636734,
+ "loss_last100": 0.26670571237802504,
+ "val": {
+  "hydra_val": {
+   "model_wrist": 0.3496119976043701,
+   "copy_wrist": 0.4716828167438507,
+   "model_ext": 0.19196124374866486
+  },
+  "droid_val": {
+   "model_wrist": 0.32246994972229004,
+   "copy_wrist": 0.4276476800441742,
+   "model_ext": 0.19159577786922455
+  }
+ }
+}

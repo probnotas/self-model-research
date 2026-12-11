@@ -1,0 +1,22 @@
+{
+ "name": "Eshort_lr1e-05_s1",
+ "cond": "E",
+ "lr": 1e-05,
+ "seed": 1,
+ "steps": 431,
+ "train_seconds": 283.7,
+ "loss_first100": 0.28973407685756686,
+ "loss_last100": 0.27263890862464907,
+ "val": {
+  "hydra_val": {
+   "model_wrist": 0.3516682982444763,
+   "copy_wrist": 0.4716828167438507,
+   "model_ext": 0.19371387362480164
+  },
+  "droid_val": {
+   "model_wrist": 0.32368212938308716,
+   "copy_wrist": 0.4276476800441742,
+   "model_ext": 0.1916489452123642
+  }
+ }
+}

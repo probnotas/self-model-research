@@ -1,0 +1,22 @@
+{
+ "name": "E_lr1e-05_s2",
+ "cond": "E",
+ "lr": 1e-05,
+ "seed": 2,
+ "steps": 600,
+ "train_seconds": 389.9,
+ "loss_first100": 0.2914994749426842,
+ "loss_last100": 0.27108212769031526,
+ "val": {
+  "hydra_val": {
+   "model_wrist": 0.3493000864982605,
+   "copy_wrist": 0.4716828167438507,
+   "model_ext": 0.19198305904865265
+  },
+  "droid_val": {
+   "model_wrist": 0.3229663670063019,
+   "copy_wrist": 0.4276476800441742,
+   "model_ext": 0.19152256846427917
+  }
+ }
+}

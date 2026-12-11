@@ -1,0 +1,22 @@
+{
+ "name": "Dshort_lr3e-05_s0",
+ "cond": "D",
+ "lr": 3e-05,
+ "seed": 0,
+ "steps": 431,
+ "train_seconds": 261.4,
+ "loss_first100": 0.29758118629455566,
+ "loss_last100": 0.27500119030475617,
+ "val": {
+  "hydra_val": {
+   "model_wrist": 0.3485894799232483,
+   "copy_wrist": 0.4716828167438507,
+   "model_ext": 0.18747453391551971
+  },
+  "droid_val": {
+   "model_wrist": 0.3754125237464905,
+   "copy_wrist": 0.4276476800441742,
+   "model_ext": 0.22675009071826935
+  }
+ }
+}
