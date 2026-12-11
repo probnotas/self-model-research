@@ -205,3 +205,7 @@ No hypothesis, threshold, window set or metric changes after the test evaluation
    The user chose to run the preregistered design as written and accept the extra GPU time (about 10.5 GPU-hours for
    the whole pod session, over the 5-hour cap in the brief) rather than cut conditions. Nothing else changes.
    The finished prep is reused on restart rather than rerun.
+8. **LoRA initialization** (`p7_lifelong.py`). The first LoRA search run crashed: the seeded CPU random generator
+   cannot fill a tensor that already lives on the GPU. The LoRA A matrix is now drawn on the CPU with the same seeded
+   generator and then moved to the GPU (same rank 8, alpha 16, Kaiming init, zero B). The six finished search runs
+   (A and B) are unaffected and kept.

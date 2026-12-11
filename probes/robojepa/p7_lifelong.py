@@ -131,8 +131,9 @@ class LoRALinear(nn.Module):
     def __init__(self, base, r, alpha, gen):
         super().__init__()
         self.base = base
-        self.A = nn.Parameter(torch.empty(r, base.in_features, device=base.weight.device))
-        nn.init.kaiming_uniform_(self.A, a=math.sqrt(5), generator=gen)
+        a = torch.empty(r, base.in_features)                  # init on CPU with the seeded CPU generator, then move
+        nn.init.kaiming_uniform_(a, a=math.sqrt(5), generator=gen)
+        self.A = nn.Parameter(a.to(base.weight.device))
         self.B = nn.Parameter(torch.zeros(base.out_features, r, device=base.weight.device))
         self.scale = alpha / r
 
