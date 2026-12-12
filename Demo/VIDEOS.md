@@ -39,10 +39,28 @@ Note that 14/71 is B2 (tracking error). The simple D0 threshold (B1) is 9/71.
 
 ## Clip A: safety ladder
 
-**Not rendered.** It needs the Rung 12 Ant gain model (`model_gain.pkl`) and fallback policy
-(`fallback_params.pkl`). Both were only ever on the Rung 12 pod, which no longer exists, and they were never
-copied into the repo (`rung12/results/ant/` holds only traces and outcomes). The ladder cannot be replayed
-without them.
+**Not rendered: the stop rule triggered on the rerun.**
+
+The original Rung 12 Ant gain model and fallback policy were lost with the old pod, so on 2026-12-12 Rung 12 was
+rebuilt for Ant only on an A40 (`rung12/run_rebuild_ant.sh`): same code, same seeds, same settings (gain and forward
+MLPs retrained, fallback PPO 20M steps retrained, eval reward 903.2; recalibrated, gate PASS; test re-run). Outputs
+are in `rung12/results_rebuild/`. Simulation only (Brax MJX Ant).
+
+| run | B0 falls (failing changes) | ladder falls | ladder false stops (controls, level 2+) |
+|---|---|---|---|
+| original (REPORT.md) | 7 / 107 | 0 / 107 | 3 / 71 |
+| rebuild, phase3_test | 2 / 106 | 1 / 107 | 7 / 73 |
+| rebuild, recording run (clip12.py, same specs) | 2 | 0 | not computed |
+
+In the rebuild, B0 itself fell far less often (2 instead of 7), so there is little left for the ladder to
+prevent, and the ladder's false stops rose from 3 to 7. Two vs one fall is not "clearly beats", so per the stop
+rule nothing was rendered. The two recorded runs of the same test list also disagree (ladder 1 vs 0 falls),
+consistent with the GPU nondeterminism seen before in Rung 12. Taken together, the original 7-vs-0 result does
+not reproduce at the same strength and should be quoted as a single run, not a robust effect.
+
+If a clip were still wanted, the recorded episodes are in `rung12/results_rebuild/ant/clipA_record.npz`
+(first weak seed where B0 falls: 3800122) and `Demo/clipA.py` renders them, but it would show a result the rerun
+does not support.
 
 ## Clip B: body vs world (`Demo/clipB.mp4`)
 

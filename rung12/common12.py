@@ -253,8 +253,9 @@ def make_rollout(body, env, walk, fallback, gain_m, fwd_m, method, record_state=
             xf = jnp.zeros_like(ps.xfrc_applied).at[torso, :3].set(jnp.where(push, ev["force"], 0.0))
 
             def frame(x, _):
-                return pipe.step(sys_t, x.replace(xfrc_applied=xf), to_ctrl(env, body, a)), None
-            ps2 = jax.lax.scan(frame, ps, (), nfr)[0]
+                x2 = pipe.step(sys_t, x.replace(xfrc_applied=xf), to_ctrl(env, body, a))
+                return x2, (x2.q if record_state else None)
+            ps2, qsub = jax.lax.scan(frame, ps, (), nfr)
             zt, up = ps.q[2], 1 - 2 * (ps.q[4] ** 2 + ps.q[5] ** 2)
             fell = (zt < fz) | ~jnp.isfinite(zt) | ~jnp.isfinite(up) | ~jnp.all(jnp.isfinite(s))
             if flip:
@@ -266,7 +267,7 @@ def make_rollout(body, env, walk, fallback, gain_m, fwd_m, method, record_state=
                        num_t=jnp.where(valid, num_t, 0.0), den_t=jnp.where(valid, den_t, 0.0), cr_t=jnp.where(valid, cr, 0.0),
                        valid=valid)
             if record_state:
-                out.update(q=ps.q, qd=ps.qd)
+                out.update(q=ps.q, qd=ps.qd, qsub=qsub)      # qsub: qpos after each physics substep (demo rendering)
             return nc, out
 
         return jax.lax.scan(step, carry0, jnp.arange(T))[1]

@@ -1,0 +1,29 @@
+{
+ "scale": "full",
+ "device": "cuda:0",
+ "bodies": {
+  "ant": {
+   "models": {
+    "train_episodes": 256,
+    "train_fell": 40,
+    "transitions": 90380
+   },
+   "bank": {
+    "bank_episodes": 64,
+    "bank_fell": 10,
+    "bank_states": 3050
+   },
+   "fallback": {
+    "final": {
+     "step": 20971520,
+     "eval_reward": 903.228515625,
+     "eval_episode_length": 938.4609375,
+     "t": 263.5523383617401
+    },
+    "train_seconds": 265.24541330337524
+   },
+   "seconds": 404.6452212333679
+  }
+ },
+ "total_seconds": 405.19829964637756
+}
