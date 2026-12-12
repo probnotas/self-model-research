@@ -1,0 +1,37 @@
+{
+ "runs": [
+  {
+   "cond": "weak",
+   "seed": 1611000,
+   "leg": 3,
+   "tc_s": 4.55,
+   "logit": 1.7815524989185458,
+   "p_body": 0.8558884622300336,
+   "decision": "BODY",
+   "step_s": 10.55,
+   "decision_s": 17.150000000000002,
+   "fell": false
+  },
+  {
+   "cond": "fric_global",
+   "seed": 1616000,
+   "leg": 2,
+   "tc_s": 4.6000000000000005,
+   "logit": -4.650641872700824,
+   "p_body": 0.009465023849594065,
+   "decision": "WORLD",
+   "step_s": 10.600000000000001,
+   "decision_s": 17.2,
+   "fell": false
+  }
+ ],
+ "clip": {
+  "pre_s": 1.5,
+  "len_s": 16.5,
+  "fps": 30,
+  "panel": [
+   1280,
+   720
+  ]
+ }
+}

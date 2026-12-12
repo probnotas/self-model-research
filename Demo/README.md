@@ -1,3 +1,5 @@
+> **Brax Ant demo videos** (body vs world clip, D0 check): see [VIDEOS.md](VIDEOS.md).
+
 # Investor demos
 
 **Use `story.html`** - detection and self-repair in one continuous run. The other
