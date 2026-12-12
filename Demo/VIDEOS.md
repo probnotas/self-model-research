@@ -39,7 +39,7 @@ Note that 14/71 is B2 (tracking error). The simple D0 threshold (B1) is 9/71.
 
 ## Clip A: safety ladder
 
-**Not rendered: the stop rule triggered on the rerun.**
+**The stop rule triggered on the rerun; the clip was then rendered anyway at the user's request (below).**
 
 The original Rung 12 Ant gain model and fallback policy were lost with the old pod, so on 2026-12-12 Rung 12 was
 rebuilt for Ant only on an A40 (`rung12/run_rebuild_ant.sh`): same code, same seeds, same settings (gain and forward
@@ -58,9 +58,40 @@ rule nothing was rendered. The two recorded runs of the same test list also disa
 consistent with the GPU nondeterminism seen before in Rung 12. Taken together, the original 7-vs-0 result does
 not reproduce at the same strength and should be quoted as a single run, not a robust effect.
 
-If a clip were still wanted, the recorded episodes are in `rung12/results_rebuild/ant/clipA_record.npz`
-(first weak seed where B0 falls: 3800122) and `Demo/clipA.py` renders them, but it would show a result the rerun
-does not support.
+### Rendered anyway at the user's request (`Demo/clipA.mp4`)
+
+The user asked on 2026-12-12 to render it despite the stop rule, with seed 3800122. **Quote it as one example
+episode, not as evidence that the ladder works**: the rerun totals are 2 vs 1 falls out of about 107.
+
+**Format:** 15 s at 30 fps, two 1280x720 panels side by side (2560x720), H.264. Left "Without EPI" (B0), right
+"With EPI" (ladder). Both panels have the same seed, the same fault (weak: actuator 1's gain set to 0) and the same
+onset (9.55 s sim time). The clip spans 6.55 to 21.55 s of sim time.
+
+**Episode choice:** 3800122 is the first weak test seed, in seed order, where B0 falls in the recorded run (weak seeds
+3800120 and 3800121 come before it; B0 did not fall in either). In that run the weak-fault totals are B0 2/40 falls and
+ladder 0/40.
+
+| panel | what happens |
+|---|---|
+| Without EPI | no alarm; flips over at 13.0 s (3.45 s after the fault) |
+| With EPI | jumps from level 0 straight to level 3 at 10.9 s (1.35 s after the fault), runs the fallback policy, does not fall |
+
+**Overlays:**
+- "Leg motor weakened" on both panels for 3 s from onset.
+- Right panel: "Normal" until 10.9 s, then "Something changed: switched to safe gait" plus "Flagged for repair".
+  The brief's middle stage, "walking carefully", is ladder level 2, and this episode never visits it (0 to 3 in one
+  step), so it does not appear. Level 3 means the fallback policy only, which here mostly holds the Ant in place.
+  In the rebuild level 3 can fire, unlike the original Ant run, where REPORT.md notes it never did.
+- Left panel: "Fell over at 13.0 s" from the fall onward.
+- A footer on both panels with the rerun totals.
+
+**One visual edit:** in Brax's Ant model the torso has no floor collision, so after flipping, the B0 torso sinks
+through the floor (z about -0.3 m, a simulator artifact). The left panel therefore holds the frame at 13.25 s, just
+before the torso reaches the floor, for the rest of the clip. The fall ends the episode in the scoring anyway. The
+right panel is not edited.
+
+**Reproduce:** `.venv/bin/python Demo/clipA.py` (reads `rung12/results_rebuild/ant/clipA_record.npz`; writes
+`Demo/clipA.mp4` and `Demo/clipA_info.json`).
 
 ## Clip B: body vs world (`Demo/clipB.mp4`)
 

@@ -1,0 +1,33 @@
+{
+ "seed": 3800122,
+ "test_index": 122,
+ "weak_rank": 2,
+ "actuator": 1,
+ "tc_s": 9.55,
+ "b0_fell": true,
+ "b0_fall_s": 13.0,
+ "ladder_fell": false,
+ "ladder_level_steps": {
+  "1": 10.9,
+  "2": 10.9,
+  "3": 10.9
+ },
+ "ladder_max_level": 3,
+ "weak_seeds_before": [
+  3800120,
+  3800121
+ ],
+ "b0_weak_falls": 2,
+ "ladder_weak_falls": 0,
+ "n_weak": 40,
+ "clip": {
+  "pre_s": 3.0,
+  "len_s": 15.0,
+  "fps": 30,
+  "panel": [
+   1280,
+   720
+  ],
+  "b0_frozen_from_s": 13.25
+ }
+}
