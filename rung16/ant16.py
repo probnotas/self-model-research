@@ -125,7 +125,9 @@ def heading_frame(ps, th):
                       qd=ps.qd.at[:3].set(jnp.array([c * v[0] - s * v[1], s * v[0] + c * v[1], v[2]])))
 
 
-def make_rollout():
+def make_rollout(record_q=False):
+    """record_q (demo rendering only; default off leaves the frozen rollout unchanged): also return qpos after
+    every physics substep, shape (T, n_frames, nq)."""
     E = setup()
     env, pol = E["env"], E["pol"]
     sys0, pipe, nfr = env.sys, env._pipeline, env._n_frames
@@ -181,10 +183,15 @@ def make_rollout():
             base = jnp.clip(pol(o), -1.0, 1.0)
             a = jnp.clip(base + ACTION_NOISE * jax.random.normal(kn, (env.action_size,)), -1.0, 1.0)
             ps1 = pipe.step(sys_t, ps.replace(xfrc_applied=xf), a)
-            ps2 = jax.lax.scan(lambda x, _: (pipe.step(sys_t, x.replace(xfrc_applied=xf), a), None), ps1, (), nfr - 1)[0]
+            def sub(x, _):
+                x2 = pipe.step(sys_t, x.replace(xfrc_applied=xf), a)
+                return x2, (x2.q if record_q else None)
+            ps2, qsub = jax.lax.scan(sub, ps1, (), nfr - 1)
             rec = dict(s=C10.proprio(hf), s_next=C10.proprio(heading_frame(ps2, th)), a=a, contact=ps.contact.dist < 0,
                        foot_v=(ps1.geom_xpos[fg, :2] - feet) / (DT / nfr), xy=xy, fell=fallen(ps), th=th,
                        torso_in=torso_in, feet_in=feet_in)
+            if record_q:
+                rec["q"] = jnp.concatenate([ps1.q[None], qsub])
             return dict(ps=ps2, k=k, pm=pm, pc=pc, u=u, th=th), rec
 
         c, rec = jax.lax.scan(step, c0, jnp.arange(T))
@@ -221,16 +228,17 @@ def ev_arrays(specs, turn):
                 turn=jnp.full(n, bool(turn)))
 
 
-def simulate(specs, turn, batch=105):
+def simulate(specs, turn, batch=105, record_q=False):
     E = setup()
-    if "roll" not in E:
-        E["roll"] = make_rollout()
+    key = "roll_q" if record_q else "roll"
+    if key not in E:
+        E[key] = make_rollout(record_q)
     ev = ev_arrays(specs, turn)
     keys = jnp.stack([jax.random.PRNGKey(sp["seed"]) for sp in specs])
     out = []
     for b in range(0, len(specs), batch):
         sl = slice(b, b + batch)
-        out.append(jax.tree_util.tree_map(np.asarray, E["roll"](keys[sl], {k: v[sl] for k, v in ev.items()})))
+        out.append(jax.tree_util.tree_map(np.asarray, E[key](keys[sl], {k: v[sl] for k, v in ev.items()})))
     return {k: np.concatenate([o[k] for o in out]) for k in out[0]}
 
 
