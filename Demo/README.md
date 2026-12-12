@@ -1,4 +1,4 @@
-> **Brax Ant demo videos** (body vs world clip, D0 check): see [VIDEOS.md](VIDEOS.md).
+> **Brax Ant demo videos** (safety ladder and body vs world clips, D0 check): see [VIDEOS.md](VIDEOS.md).
 
 # Investor demos
 
