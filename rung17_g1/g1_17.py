@@ -13,12 +13,14 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "rung10"))
 OUT = os.environ.get("OUT", "/workspace/g1_out")
-RES = os.path.join(HERE, "results")
+RES = os.path.join(HERE, "results" if os.environ.get("SCALE", "full") == "full" else "results_smoke")
 os.makedirs(RES, exist_ok=True)
 FULL = os.environ.get("SCALE", "full") == "full"
 
 import jax  # noqa: E402
 import jax.numpy as jnp  # noqa: E402
+jax.config.update("jax_compilation_cache_dir", os.path.join(OUT, "jax_cache"))     # reuse compiles across phases
+jax.config.update("jax_persistent_cache_min_compile_time_secs", 5.0)
 
 NAME = "G1JoystickFlatTerrain"
 DT = 0.02
@@ -76,8 +78,11 @@ def setup():
                                           policy_hidden_layer_sizes=nf.policy_hidden_layer_sizes,
                                           value_hidden_layer_sizes=nf.value_hidden_layer_sizes,
                                           policy_obs_key=nf.policy_obs_key, value_obs_key=nf.value_obs_key)
-    params = pickle.load(open(os.path.join(OUT, "g1_walk_params.pkl"), "rb"))
-    infer = ppo_networks.make_inference_fn(nets)(params, deterministic=True)
+    if os.environ.get("FAKE_POLICY") == "1":            # smoke test of the pipeline only: zero actions
+        infer = lambda o, k: (jnp.zeros(env.action_size), None)
+    else:
+        params = pickle.load(open(os.path.join(OUT, "g1_walk_params.pkl"), "rb"))
+        infer = ppo_networks.make_inference_fn(nets)(params, deterministic=True)
     mj = env.mj_model
     import mujoco
     names = [mujoco.mj_id2name(mj, mujoco.mjtObj.mjOBJ_ACTUATOR, a) for a in range(mj.nu)]

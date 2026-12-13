@@ -1,3 +1,4 @@
 pod.env
 __pycache__/
 results/*.pkl
+results_smoke/
