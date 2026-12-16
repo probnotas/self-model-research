@@ -1,0 +1,48 @@
+{
+ "note": "SIMULATION ONLY. World label; correct = logit < 0. Frozen classifier from the main run.",
+ "reference": {
+  "body_median_asym": 0.6150284159057635,
+  "world_median_asym": 0.03605154528260801
+ },
+ "per_strength": {
+  "0.25": {
+   "n": 30,
+   "usable": 26,
+   "correct_world": 26,
+   "falls": 6,
+   "step_missing": 15,
+   "median_logit": -5.089919222412972,
+   "median_p_body": 0.006123499043655901,
+   "median_asym": 0.05383957919378199,
+   "median_size": 66.09056460382507,
+   "auroc_body_vs_this": 1.0,
+   "auroc_asym_only": 1.0
+  },
+  "0.1": {
+   "n": 30,
+   "usable": 3,
+   "correct_world": 3,
+   "falls": 29,
+   "step_missing": 3,
+   "median_logit": -5.331194682040145,
+   "median_p_body": 0.00481499004373751,
+   "median_asym": 0.06116744129513885,
+   "median_size": 117.2024485350077,
+   "auroc_body_vs_this": 1.0,
+   "auroc_asym_only": 1.0
+  },
+  "0.5": {
+   "n": 30,
+   "usable": 30,
+   "correct_world": 16,
+   "falls": 0,
+   "step_missing": 30,
+   "median_logit": -0.15470556603681512,
+   "median_p_body": 0.4614413259029141,
+   "median_asym": 0.040008604474841156,
+   "median_size": 8.413848908040514,
+   "auroc_body_vs_this": 0.7044444444444444,
+   "auroc_asym_only": 1.0
+  }
+ }
+}

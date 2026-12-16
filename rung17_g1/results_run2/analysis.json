@@ -1,0 +1,48 @@
+{
+ "auroc": 0.999810606060606,
+ "auroc_ci": [
+  0.9988636363636364,
+  1.0
+ ],
+ "accuracy": 0.9797297297297297,
+ "n_body": 60,
+ "n_world": 88,
+ "per_condition": {
+  "healthy": {
+   "n": 30,
+   "usable": 30,
+   "correct": 16,
+   "falls": 0
+  },
+  "weak": {
+   "n": 30,
+   "usable": 30,
+   "correct": 27,
+   "falls": 0
+  },
+  "damp": {
+   "n": 30,
+   "usable": 30,
+   "correct": 30,
+   "falls": 0
+  },
+  "fric_local": {
+   "n": 30,
+   "usable": 29,
+   "correct": 29,
+   "falls": 14
+  },
+  "fric_global": {
+   "n": 30,
+   "usable": 29,
+   "correct": 29,
+   "falls": 14
+  },
+  "force_local": {
+   "n": 30,
+   "usable": 30,
+   "correct": 30,
+   "falls": 0
+  }
+ }
+}
