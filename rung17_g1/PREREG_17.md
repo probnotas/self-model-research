@@ -47,6 +47,11 @@ torque per unit of position error). This is the closest analogue of Rung 16's ge
 ## Strengths (tuning seeds only, before any held-out run)
 - **Anchor:** weak at kp x0.5. Rung 16's x0.85 was tuned for the Ant's direct-torque motors; a position servo
   hides small gain cuts, so a larger cut is used. The anchor is fixed here, not tuned.
+- **Amendment (2026-12-15, approved by the user before any held-out run):** on the tuning seeds kp x0.5 made the
+  G1 fall in 30 of 30 episodes before the step test (as did x0.35 and x0.25), so it gives no size to match. The
+  anchor is changed to kp x0.7, the only grid value with no falls (0/30, median size 85.5). Nothing else changes.
+  At their strongest grid value the friction changes reach only about 0.6 of the anchor's size; this is reported,
+  not fixed by widening the grid.
 - **Size:** the norm of the before-window stat vector (log slip, log per-leg inverse residual, mean
   forward-model velocity residual) in healthy z-units.
 - **Matching:** every other change takes the grid value whose median size (30 tuning seeds) is closest in log

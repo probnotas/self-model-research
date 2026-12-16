@@ -41,7 +41,7 @@ ACTION_NOISE = 0.05
 BOOT = 10000 if FULL else 200
 GRID = dict(weak=[0.7, 0.5, 0.35, 0.25], damp=[2, 4, 8, 16, 32], fric_local=[0.7, 0.5, 0.35, 0.25],
             fric_global=[0.7, 0.5, 0.35, 0.25], force_local=[0.05, 0.1, 0.2, 0.3])
-WEAK_ANCHOR = 0.5                            # kp x0.5 on one leg: the size target (see PREREG_17.md)
+WEAK_ANCHOR = 0.7                            # kp x0.7 on one leg (amended from x0.5, see PREREG_17.md)
 FALL_CAP = 0.3
 
 
@@ -379,7 +379,7 @@ def phase_strengths():
     anchor = [r for r in rows["weak"] if r["value"] == WEAK_ANCHOR][0]["median_size"]
     chosen = dict(weak=WEAK_ANCHOR)
     for c in ("damp", "fric_local", "fric_global", "force_local"):
-        ok = [r for r in rows[c] if r["median_size"] and r["fall_rate"] <= FALL_CAP]
+        ok = [r for r in rows[c] if r["median_size"] is not None and r["fall_rate"] <= FALL_CAP]
         best = min(ok, key=lambda r: abs(np.log(r["median_size"] / anchor))) if ok else None
         chosen[c] = best["value"] if best else None
     json.dump(dict(chosen=chosen, anchor_size=anchor, rows=rows, healthy_ref_n=ref["n"]),
