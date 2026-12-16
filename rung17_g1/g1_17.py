@@ -13,7 +13,7 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "rung10"))
 OUT = os.environ.get("OUT", "/workspace/g1_out")
-RES = os.path.join(HERE, "results" if os.environ.get("SCALE", "full") == "full" else "results_smoke")
+RES = os.path.join(HERE, os.environ.get("RES_NAME") or ("results" if os.environ.get("SCALE", "full") == "full" else "results_smoke"))
 os.makedirs(RES, exist_ok=True)
 FULL = os.environ.get("SCALE", "full") == "full"
 

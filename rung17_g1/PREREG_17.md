@@ -104,3 +104,10 @@ the `asym` feature alone separated them. This follow-up asks whether a world cha
   lopsided between the legs. A result of >= 90% called WORLD at x0.25 would mean the classifier is not just an
   asymmetry detector; anything lower is a known failure mode and is reported as one. This follow-up does not
   change the main GO verdict, which was on the pre-registered conditions.
+
+### Run 2 (added 2026-12-16, before running)
+The pod holding the trained policy could not start (no free GPU on its host for about 3 hours), so the user
+chose to retrain on a new pod. Run 2 repeats the whole pipeline unchanged (train with seed 17, self-models,
+strength matching with the x0.7 anchor, tune fit), writes to `results_run2/`, and commits its strengths and
+logistic before running both the main held-out test and the one-foot follow-up on the seeds above. The demo
+numbers in `results/` are from run 1 and are not changed.
