@@ -88,3 +88,19 @@ fric_global, force_local}, is fit on the tuning split (30 seeds per condition, s
 - **Bar (same reading as Rung 16):** AUROC >= 0.90 is a GO for "the method transfers to a humanoid";
   0.75 to 0.90 is partial; below 0.75 is NO-GO. All numbers are reported as they come, including a NO-GO.
 - **Demo clips** come only from held-out episodes the classifier got right, with the overall accuracy shown.
+
+## Follow-up: one-foot slippery patch (added 2026-12-16, after the main held-out result, before running it)
+The main test left a gap: every body change hit one leg and every world change hit both feet or the torso, and
+the `asym` feature alone separated them. This follow-up asks whether a world change under ONE foot fools it.
+- **Condition `fric_one` (world):** the same corridor as `fric_local`, but foot friction drops only for one foot
+  (the seed's `leg`, left or right at random) while that foot is in the corridor. Physically: a slippery strip
+  under one foot's track.
+- **Strengths:** friction x0.25 (primary, same as `fric_local`), plus x0.1 and x0.5 as descriptive variants. The
+  same 30 seeds (1736000 to 1736029) are used at each strength.
+- **Nothing is refit:** the frozen `logistic.json` and `healthy_ref.json` from the main run are applied as-is.
+- **Reported:** per strength, how many usable episodes are called WORLD (logit < 0), falls, unusable
+  episodes, median `asym`, and AUROC of the held-out body episodes vs these.
+- **Prediction, written before running:** many of these will be called BODY, because the self-model error is
+  lopsided between the legs. A result of >= 90% called WORLD at x0.25 would mean the classifier is not just an
+  asymmetry detector; anything lower is a known failure mode and is reported as one. This follow-up does not
+  change the main GO verdict, which was on the pre-registered conditions.

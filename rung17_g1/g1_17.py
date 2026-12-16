@@ -26,7 +26,7 @@ NAME = "G1JoystickFlatTerrain"
 DT = 0.02
 CONDS = ["healthy", "weak", "damp", "fric_local", "fric_global", "force_local"]
 BODYC, WORLDC = ["weak", "damp"], ["fric_local", "fric_global", "force_local"]
-SEED_BASE = dict(det=1700000, tune=1710000, heldout=1720000)    # + 1000 x condition index + i
+SEED_BASE = dict(det=1700000, tune=1710000, heldout=1720000, onefoot=1730000)    # + 1000 x condition index + i
 N = 30 if FULL else 3
 N_DET = 128 if FULL else 4
 VX = 0.8                                     # forward command (m/s)
@@ -45,8 +45,11 @@ WEAK_ANCHOR = 0.7                            # kp x0.7 on one leg (amended from 
 FALL_CAP = 0.3
 
 
+ONE_STRENGTHS = [0.25, 0.1, 0.5]             # follow-up: one-foot slippery patch; 0.25 (= fric_local) is primary
+
+
 def seed_of(split, cond, i):
-    return SEED_BASE[split] + 1000 * CONDS.index(cond) + i
+    return SEED_BASE[split] + 1000 * (CONDS + ["fric_one"]).index(cond) + i
 
 
 def spec(split, cond, i):
@@ -165,7 +168,8 @@ def make_rollout(record_q=False):
             bias = m0.actuator_biasprm.at[:, 1].multiply(g)
             damp = m0.dof_damping * jnp.where(on, ev["damp"], 1.0)
             local, glob = ev["fmode"] == 1, ev["fmode"] == 2
-            fm = jnp.where(glob & on, ev["fric"], jnp.where(local & feet_in, ev["fric"], 1.0))     # (2,)
+            one_ft = (ev["fmode"] == 3) & (jnp.arange(2) == ev["fleg"])                          # only that foot
+            fm = jnp.where(glob & on, ev["fric"], jnp.where((local | one_ft) & feet_in, ev["fric"], 1.0))     # (2,)
             pf = m0.pair_friction.at[fp, :2].multiply(fm[:, None])
             m_t = m0.replace(actuator_gainprm=gain, actuator_biasprm=bias, dof_damping=damp, pair_friction=pf)
             fon = on & ev["force_local"] & torso_in
@@ -204,6 +208,7 @@ def ev_arrays(specs, turn, strength):
     n = len(specs)
     kp, damp = np.ones((n, m.nu)), np.ones((n, m.nv))
     fmode, fric, force, flocal = np.zeros(n, np.int32), np.ones(n), np.zeros((n, 3)), np.zeros(n, bool)
+    fleg = np.zeros(n, np.int32)
     for i, sp in enumerate(specs):
         c, s = sp["cond"], strength.get(sp["cond"])
         if c == "weak":
@@ -214,12 +219,14 @@ def ev_arrays(specs, turn, strength):
             fmode[i], fric[i] = 1, s
         elif c == "fric_global":
             fmode[i], fric[i] = 2, s
+        elif c == "fric_one":
+            fmode[i], fric[i], fleg[i] = 3, sp.get("fric", s), sp["leg"]
         elif c == "force_local":
             flocal[i] = True
             force[i] = s * E["W"] * np.array([np.cos(sp["fang"]), np.sin(sp["fang"]), 0.0])
     f = lambda x, dt=jnp.float32: jnp.asarray(x, dt)
     return dict(tc=f([sp["tc"] for sp in specs], jnp.int32), kp=f(kp), damp=f(damp), fmode=f(fmode, jnp.int32),
-                fric=f(fric), force=f(force), force_local=jnp.asarray(flocal), turn=jnp.full(n, bool(turn)))
+                fric=f(fric), fleg=f(fleg, jnp.int32), force=f(force), force_local=jnp.asarray(flocal), turn=jnp.full(n, bool(turn)))
 
 
 BATCH = 192 if FULL else 8          # every call is padded to this batch size, so the rollout compiles once
@@ -454,6 +461,46 @@ def phase_analyze():
     print(json.dumps(out, indent=1))
 
 
+def phase_onefoot():
+    """Follow-up (PREREG_17.md, 'One-foot slippery patch'): a world change that hits ONE foot. Frozen logistic and
+    healthy reference from the main run; fresh seeds 1736000+; nothing is refit."""
+    lg = json.load(open(os.path.join(RES, "logistic.json")))
+    ref = json.load(open(os.path.join(RES, "healthy_ref.json")))
+    specs = [dict(spec("onefoot", "fric_one", i), fric=v) for v in ONE_STRENGTHS for i in range(N)]
+    t0 = time.time()
+    rec = simulate(specs, True, {})
+    wins = episode_windows(rec, specs, models())
+    print(f"  onefoot: {len(specs)} episodes, {time.time() - t0:.0f} s", flush=True)
+    rows = []
+    for sp, w in zip(specs, wins):
+        f = features(w, ref)
+        r = dict(sp, usable=f is not None, t_move=w["t_move"], fell_any=w["fell_any"], **(f or {}))
+        if f is not None:
+            r["logit"] = float(apply_logistic(lg, np.array([[f[k] for k in FEATURES]]))[0])
+        rows.append(r)
+    json.dump(rows, open(os.path.join(RES, "onefoot_rows.json"), "w"))
+    held = json.load(open(os.path.join(RES, "heldout_rows.json")))
+    body = [r for r in held if r.get("logit") is not None and r["cond"] in BODYC]
+    world = [r for r in held if r.get("logit") is not None and r["cond"] in WORLDC]
+    med = lambda x: float(np.median(x)) if len(x) else None
+    out = dict(note="SIMULATION ONLY. World label; correct = logit < 0. Frozen classifier from the main run.",
+               reference=dict(body_median_asym=med([r["asym"] for r in body]),
+                              world_median_asym=med([r["asym"] for r in world])), per_strength={})
+    for v in ONE_STRENGTHS:
+        rs = [r for r in rows if r["fric"] == v]
+        u = [r for r in rs if r.get("logit") is not None]
+        lo = [r["logit"] for r in u]
+        out["per_strength"][str(v)] = dict(
+            n=len(rs), usable=len(u), correct_world=sum(x < 0 for x in lo), falls=sum(r["fell_any"] for r in rs),
+            step_missing=sum(r["step_missing"] for r in u), median_logit=med(lo),
+            median_p_body=med([1 / (1 + np.exp(-x)) for x in lo]), median_asym=med([r["asym"] for r in u]),
+            median_size=med([r["size"] for r in u]),
+            auroc_body_vs_this=auroc([r["logit"] for r in body], lo) if lo else None,
+            auroc_asym_only=auroc([r["asym"] for r in body], [r["asym"] for r in u]) if u else None)
+    json.dump(out, open(os.path.join(RES, "onefoot_analysis.json"), "w"), indent=1)
+    print(json.dumps(out, indent=1))
+
+
 if __name__ == "__main__":
     dict(detectors=phase_detectors, strengths=phase_strengths, tune=phase_tune, heldout=phase_heldout,
-         analyze=phase_analyze)[sys.argv[1]]()
+         analyze=phase_analyze, onefoot=phase_onefoot)[sys.argv[1]]()
