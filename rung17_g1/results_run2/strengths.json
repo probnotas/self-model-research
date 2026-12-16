@@ -1,0 +1,149 @@
+{
+ "chosen": {
+  "weak": 0.7,
+  "damp": 8,
+  "fric_local": 0.25,
+  "fric_global": 0.25,
+  "force_local": 0.1
+ },
+ "anchor_size": 79.33096946618585,
+ "rows": {
+  "weak": [
+   {
+    "value": 0.7,
+    "median_size": 79.33096946618585,
+    "fall_rate": 0.0,
+    "n": 30
+   },
+   {
+    "value": 0.5,
+    "median_size": null,
+    "fall_rate": 1.0,
+    "n": 0
+   },
+   {
+    "value": 0.35,
+    "median_size": null,
+    "fall_rate": 1.0,
+    "n": 0
+   },
+   {
+    "value": 0.25,
+    "median_size": null,
+    "fall_rate": 1.0,
+    "n": 0
+   }
+  ],
+  "damp": [
+   {
+    "value": 2,
+    "median_size": 24.213319485467373,
+    "fall_rate": 0.0,
+    "n": 30
+   },
+   {
+    "value": 4,
+    "median_size": 54.7761834405766,
+    "fall_rate": 0.0,
+    "n": 30
+   },
+   {
+    "value": 8,
+    "median_size": 83.90411662313113,
+    "fall_rate": 0.0,
+    "n": 30
+   },
+   {
+    "value": 16,
+    "median_size": null,
+    "fall_rate": 1.0,
+    "n": 0
+   },
+   {
+    "value": 32,
+    "median_size": null,
+    "fall_rate": 1.0,
+    "n": 0
+   }
+  ],
+  "fric_local": [
+   {
+    "value": 0.7,
+    "median_size": 7.853058125686717,
+    "fall_rate": 0.0,
+    "n": 30
+   },
+   {
+    "value": 0.5,
+    "median_size": 13.242690494684918,
+    "fall_rate": 0.0,
+    "n": 30
+   },
+   {
+    "value": 0.35,
+    "median_size": 23.139855471671147,
+    "fall_rate": 0.0,
+    "n": 30
+   },
+   {
+    "value": 0.25,
+    "median_size": 42.72078609400237,
+    "fall_rate": 0.03333333333333333,
+    "n": 29
+   }
+  ],
+  "fric_global": [
+   {
+    "value": 0.7,
+    "median_size": 7.736429018368839,
+    "fall_rate": 0.0,
+    "n": 30
+   },
+   {
+    "value": 0.5,
+    "median_size": 13.176443867062074,
+    "fall_rate": 0.0,
+    "n": 30
+   },
+   {
+    "value": 0.35,
+    "median_size": 25.092899393556685,
+    "fall_rate": 0.0,
+    "n": 30
+   },
+   {
+    "value": 0.25,
+    "median_size": 44.11648275950656,
+    "fall_rate": 0.03333333333333333,
+    "n": 29
+   }
+  ],
+  "force_local": [
+   {
+    "value": 0.05,
+    "median_size": 67.05794317329801,
+    "fall_rate": 0.0,
+    "n": 30
+   },
+   {
+    "value": 0.1,
+    "median_size": 74.02115744611254,
+    "fall_rate": 0.0,
+    "n": 30
+   },
+   {
+    "value": 0.2,
+    "median_size": 76.7814972089551,
+    "fall_rate": 0.36666666666666664,
+    "n": 19
+   },
+   {
+    "value": 0.3,
+    "median_size": 113.13153350505911,
+    "fall_rate": 0.6666666666666666,
+    "n": 10
+   }
+  ]
+ },
+ "healthy_ref_n": 30
+}
