@@ -1,0 +1,167 @@
+{
+ "condition": "flat, noise none",
+ "short": {
+  "accuracy_end_to_end": 0.04666666666666667,
+  "correct": 7,
+  "total": 150,
+  "accuracy_ci95": [
+   0.013333333333333334,
+   0.08
+  ],
+  "normal_called_body": 0,
+  "normal_n": 30,
+  "normal_called_body_rate": 0.0,
+  "normal_called_body_ci95": [
+   0.0,
+   0.0
+  ],
+  "gate_pass_normal": 0.0,
+  "gate_detect_changes": 0.06666666666666667,
+  "accuracy_ungated": 0.9666666666666667,
+  "auroc_ungated": 1.0,
+  "per_condition": {
+   "healthy": {
+    "n": 30,
+    "detected": 0,
+    "attributed": 0,
+    "falls": 0,
+    "called_body": 0,
+    "correct_end_to_end": null,
+    "correct_ungated": null,
+    "usable_ungated": 30
+   },
+   "weak": {
+    "n": 30,
+    "detected": 0,
+    "attributed": 0,
+    "falls": 0,
+    "called_body": 0,
+    "correct_end_to_end": 0,
+    "correct_ungated": 30,
+    "usable_ungated": 30
+   },
+   "damp": {
+    "n": 30,
+    "detected": 7,
+    "attributed": 7,
+    "falls": 0,
+    "called_body": 7,
+    "correct_end_to_end": 7,
+    "correct_ungated": 30,
+    "usable_ungated": 30
+   },
+   "fric_local": {
+    "n": 30,
+    "detected": 2,
+    "attributed": 0,
+    "falls": 11,
+    "called_body": 0,
+    "correct_end_to_end": 0,
+    "correct_ungated": 28,
+    "usable_ungated": 28
+   },
+   "fric_global": {
+    "n": 30,
+    "detected": 1,
+    "attributed": 0,
+    "falls": 18,
+    "called_body": 0,
+    "correct_end_to_end": 0,
+    "correct_ungated": 29,
+    "usable_ungated": 29
+   },
+   "force_local": {
+    "n": 30,
+    "detected": 0,
+    "attributed": 0,
+    "falls": 0,
+    "called_body": 0,
+    "correct_end_to_end": 0,
+    "correct_ungated": 28,
+    "usable_ungated": 30
+   }
+  }
+ },
+ "long": {
+  "accuracy_end_to_end": 0.04666666666666667,
+  "correct": 7,
+  "total": 150,
+  "accuracy_ci95": [
+   0.013333333333333334,
+   0.08
+  ],
+  "normal_called_body": 0,
+  "normal_n": 30,
+  "normal_called_body_rate": 0.0,
+  "normal_called_body_ci95": [
+   0.0,
+   0.0
+  ],
+  "gate_pass_normal": 0.0,
+  "gate_detect_changes": 0.06666666666666667,
+  "accuracy_ungated": 0.9533333333333334,
+  "auroc_ungated": 1.0,
+  "per_condition": {
+   "healthy": {
+    "n": 30,
+    "detected": 0,
+    "attributed": 0,
+    "falls": 0,
+    "called_body": 0,
+    "correct_end_to_end": null,
+    "correct_ungated": null,
+    "usable_ungated": 30
+   },
+   "weak": {
+    "n": 30,
+    "detected": 0,
+    "attributed": 0,
+    "falls": 0,
+    "called_body": 0,
+    "correct_end_to_end": 0,
+    "correct_ungated": 30,
+    "usable_ungated": 30
+   },
+   "damp": {
+    "n": 30,
+    "detected": 7,
+    "attributed": 7,
+    "falls": 0,
+    "called_body": 7,
+    "correct_end_to_end": 7,
+    "correct_ungated": 30,
+    "usable_ungated": 30
+   },
+   "fric_local": {
+    "n": 30,
+    "detected": 2,
+    "attributed": 0,
+    "falls": 11,
+    "called_body": 0,
+    "correct_end_to_end": 0,
+    "correct_ungated": 27,
+    "usable_ungated": 27
+   },
+   "fric_global": {
+    "n": 30,
+    "detected": 1,
+    "attributed": 0,
+    "falls": 18,
+    "called_body": 0,
+    "correct_end_to_end": 0,
+    "correct_ungated": 26,
+    "usable_ungated": 26
+   },
+   "force_local": {
+    "n": 30,
+    "detected": 0,
+    "attributed": 0,
+    "falls": 0,
+    "called_body": 0,
+    "correct_end_to_end": 0,
+    "correct_ungated": 30,
+    "usable_ungated": 30
+   }
+  }
+ }
+}
