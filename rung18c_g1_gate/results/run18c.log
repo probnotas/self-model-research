@@ -1,0 +1,18 @@
+=== run18c_train.sh Sun Dec 20 19:49:55 UTC 2026
+=== train Sun Dec 20 19:49:55 UTC 2026
+  same-space check Rung 17 inverse MLP: median |mean offset|/sd 0.000, median sd ratio 0.995, R2 0.989 -> OK
+  same-space check Rung 17 forward MLP: median |mean offset|/sd 0.001, median sd ratio 0.997, R2 0.979 -> OK
+  cal: 128 normal walks, falls 0, 235 s
+  tune: 150 change episodes, falls 31, 267 s
+  noise none scored, 313 s
+  noise low scored, 349 s
+  noise realistic scored, 385 s
+  noise high scored, 420 s
+  chosen H 10, k 3, P 25 steps: training pass-through {'none': 0.0, 'low': 0.046875, 'realistic': 0.015625, 'high': 0.015625}; detection of body + lasting world {'none': 0.9833333333333333, 'low': 0.575, 'realistic': 0.13333333333333333, 'high': 0.03333333333333333}; by change {'none': {'weak': 0.9666666666666667, 'damp': 1.0, 'fric_local': 1.0, 'fric_global': 0.9666666666666667, 'force_local': 1.0}, 'low': {'weak': 0.6666666666666666, 'damp': 0.9, 'fric_local': 0.3, 'fric_global': 0.43333333333333335, 'force_local': 0.7}, 'realistic': {'weak': 0.1, 'damp': 0.16666666666666666, 'fric_local': 0.06666666666666667, 'fric_global': 0.2, 'force_local': 0.2}, 'high': {'weak': 0.06666666666666667, 'damp': 0.0, 'fric_local': 0.06666666666666667, 'fric_global': 0.0, 'force_local': 0.1}}
+RUNG18C TRAIN done
+=== run18c_test.sh Sun Dec 20 19:59:23 UTC 2026
+=== step 2 gate-only check, 1x Sun Dec 20 19:59:23 UTC 2026
+  flat rollouts: 180 episodes, 71 s (saved)
+  gatecheck 1x: normal walks passed 0/30, body changes detected 0.100; by change {'healthy': {'n': 30, 'detected': 0}, 'weak': {'n': 30, 'detected': 2}, 'damp': {'n': 30, 'detected': 4}, 'fric_local': {'n': 30, 'detected': 3}, 'fric_global': {'n': 30, 'detected': 6}, 'force_local': {'n': 30, 'detected': 8}}
+STOP RULE: normal-walk pass-through > 30% or body-change detection < 50% at 1x; stopping after step 2
+RUNG18C done (stopped after step 2)

@@ -1,0 +1,31 @@
+=== run18b.sh Sun Dec 20 17:50:23 UTC 2026
+=== train Sun Dec 20 17:50:23 UTC 2026
+  det rollouts: 128 episodes, 179456 transitions, 214 s
+    gain seed 0 epoch 1/30 loss 0.6286
+    gain seed 0 epoch 30/30 loss 0.1977
+  same-space check D0 gain MLP: median |mean offset|/sd 0.002, median sd ratio 0.938, R2 0.788 -> OK
+  same-space check Rung 17 inverse MLP: median |mean offset|/sd 0.000, median sd ratio 0.995, R2 0.990 -> OK
+  same-space check Rung 17 forward MLP: median |mean offset|/sd 0.001, median sd ratio 0.997, R2 0.982 -> OK
+  cal: 128 normal walks, falls 0; thresholds {12: 90.1117698230292, 25: 90.1117698230292, 50: 52.86867715730762, 100: 36.584096443021345}
+  logistic short: 588 training rows (noise shares {np.float64(0.0): np.int64(147), np.float64(0.5): np.int64(147), np.float64(1.0): np.int64(147), np.float64(2.0): np.int64(147)}), train AUROC 0.990
+  logistic long: 584 training rows (noise shares {np.float64(0.0): np.int64(146), np.float64(0.5): np.int64(146), np.float64(1.0): np.int64(146), np.float64(2.0): np.int64(146)}), train AUROC 0.996
+  gate: persistence 12 steps, threshold 90.112; training pass rates on normal walks {'none': 0.0, 'low': 0.0, 'realistic': 0.0, 'high': 0.28125}; training detection (0x, 0.5x, 1x) [0.06666666666666667, 0.06666666666666667, 0.11333333333333333]; 1727 s
+=== step 1 detector check Sun Dec 20 18:19:13 UTC 2026
+  flat rollouts: 180 episodes, 61 s (saved)
+  detcheck none: gate passes 0/30 normal walks
+  detcheck low: gate passes 0/30 normal walks
+  detcheck realistic: gate passes 0/30 normal walks
+  detcheck high: gate passes 5/30 normal walks
+=== step 2 flat, all noise levels, both windows Sun Dec 20 18:20:22 UTC 2026
+  flat, noise none [short]: end-to-end 7/150 = 0.047 CI [0.013333333333333334, 0.08], normal walks called body 0/30, gate passes 0.000 of normal walks and detects 0.067 of changes, AUROC 1.0
+  flat, noise none [long]: end-to-end 7/150 = 0.047 CI [0.013333333333333334, 0.08], normal walks called body 0/30, gate passes 0.000 of normal walks and detects 0.067 of changes, AUROC 1.0
+  flat, noise low [short]: end-to-end 11/150 = 0.073 CI [0.03333333333333333, 0.12], normal walks called body 0/30, gate passes 0.000 of normal walks and detects 0.093 of changes, AUROC 0.9984674329501916
+  flat, noise low [long]: end-to-end 11/150 = 0.073 CI [0.03333333333333333, 0.12], normal walks called body 0/30, gate passes 0.000 of normal walks and detects 0.093 of changes, AUROC 1.0
+  flat, noise realistic [short]: end-to-end 13/150 = 0.087 CI [0.04666666666666667, 0.13333333333333333], normal walks called body 0/30, gate passes 0.000 of normal walks and detects 0.107 of changes, AUROC 0.9978927203065134
+  flat, noise realistic [long]: end-to-end 13/150 = 0.087 CI [0.04666666666666667, 0.13333333333333333], normal walks called body 0/30, gate passes 0.000 of normal walks and detects 0.107 of changes, AUROC 0.9997991967871486
+  flat, noise high [short]: end-to-end 43/150 = 0.287 CI [0.22, 0.36], normal walks called body 1/30, gate passes 0.167 of normal walks and detects 0.353 of changes, AUROC 0.9413793103448276
+  flat, noise high [long]: end-to-end 44/150 = 0.293 CI [0.22, 0.36666666666666664], normal walks called body 0/30, gate passes 0.167 of normal walks and detects 0.353 of changes, AUROC 0.9590361445783132
+=== step 3 exploratory: mild terrain + 1x noise Sun Dec 20 18:38:19 UTC 2026
+  mild terrain + 1x noise (exploratory) [short]: end-to-end 14/150 = 0.093 CI [0.04666666666666667, 0.14], normal walks called body 0/30, gate passes 0.000 of normal walks and detects 0.107 of changes, AUROC 0.9936781609195402
+  mild terrain + 1x noise (exploratory) [long]: end-to-end 14/150 = 0.093 CI [0.04666666666666667, 0.14], normal walks called body 0/30, gate passes 0.000 of normal walks and detects 0.107 of changes, AUROC 0.9995934959349594
+RUNG18B done
