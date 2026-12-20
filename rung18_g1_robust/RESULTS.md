@@ -60,3 +60,28 @@ added. No test episode was used for the fit. Step 2 was then re-run once on the 
 ## Files
 `results/summary_flat_{none,low,realistic,high}[_refit].json`, `results/rows_*.json`, `results/sanity.json`,
 `results/logistic_noisy_refit.json`, `results/run18.log`.
+
+## Follow-up: terrain steps run after the stop rule (deviation, see DEVIATION_TERRAIN.md)
+
+SIMULATION ONLY. The stop rule had fired, so these steps were skipped in the pre-registered run. On 2026-12-20 the
+user asked to run them anyway. Same seeds, same frozen clean classifier (not the refit), same policy, PREREG.md
+unchanged. These are a labelled follow-up, not a confirmatory test.
+
+| Condition | Accuracy (correct/usable) | AUROC | Normal walks called body | Weak | Damped | Fric local | Fric global | Push |
+|---|---|---|---|---|---|---|---|---|
+| Flat, no noise (baseline) | 145/149 (97.3%) | 0.999 | 15/30 | 27/30 | 30/30 | 29/29 | 30/30 | 29/30 |
+| Mild terrain (2 cm), no noise | 145/147 (98.6%) | 1.000 | 12/30 | 28/30 | 30/30 | 28/28 | 29/29 | 30/30 |
+| Moderate terrain (4 cm), no noise | 144/147 (98.0%) | 0.999 | 4/30 | 27/30 | 30/30 | 27/27 | 30/30 | 30/30 |
+| Mild terrain + realistic noise | 111/147 (75.5%) | 0.996 | 0/30 | 0/30 | 24/30 | 28/28 | 29/29 | 30/30 |
+
+Falls (all from the floor changes, as on flat ground): mild 6 + 10, moderate 9 + 13 (+1 push), out of 30 each.
+No normal walk and no body-change episode fell on either terrain.
+
+- **H2 (terrain accuracy >= 90% and normal walks called body <= 10%): FAILS.** Accuracy passes on both levels
+  (98.6%, 98.0%). The false-flag bar fails: 12/30 (40%) on mild, 4/30 (13.3%) on moderate. This was the predicted
+  failure; it is already there on flat ground (15/30).
+- **H3 (combined >= 85%): FAILS**, 75.5%. Same pattern as flat ground at realistic noise: the weak leg is never
+  called body (0/30), world changes stay correct, and AUROC stays 0.996.
+- Reading: rough terrain by itself does not hurt the classifier. Sensor noise does, and the false-flag problem
+  on normal walks is a classifier-threshold problem that exists on flat ground too.
+- Pod time for this follow-up: about 25 minutes on the A40 ($0.59/hr).
