@@ -1,0 +1,3094 @@
+{
+ "scale": [
+  0.21834799647331238,
+  0.04615195095539093,
+  0.02998310886323452,
+  0.348192423582077,
+  0.13344156742095947,
+  0.03175678104162216,
+  0.23099717497825623,
+  0.03760113567113876,
+  0.02918054722249508,
+  0.3352538049221039,
+  0.13894955813884735,
+  0.05328935757279396,
+  0.08028535544872284,
+  0.03101738728582859,
+  0.03696255013346672,
+  0.11202915012836456,
+  0.13233068585395813,
+  0.07057112455368042,
+  0.06073536351323128,
+  0.018245453014969826,
+  0.0783306285738945,
+  0.05504336208105087,
+  0.10810625553131104,
+  0.2009986788034439,
+  0.07010549306869507,
+  0.0703209936618805,
+  0.011692754924297333,
+  0.05614783987402916,
+  0.05973886698484421,
+  2.099440813064575,
+  0.8149945735931396,
+  0.9026578068733215,
+  5.257906913757324,
+  2.6955456733703613,
+  1.147920846939087,
+  2.1884593963623047,
+  0.8210093379020691,
+  0.8883382678031921,
+  4.918938159942627,
+  2.445505142211914,
+  1.3805742263793945,
+  1.0792940855026245,
+  0.6511843204498291,
+  0.8651160001754761,
+  1.814361572265625,
+  1.5345168113708496,
+  1.3738864660263062,
+  1.4253684282302856,
+  0.29434940218925476,
+  1.7549564838409424,
+  0.8770148754119873,
+  1.5774879455566406,
+  2.449430465698242,
+  1.231356143951416,
+  1.4521386623382568,
+  0.21406030654907227,
+  1.3755230903625488,
+  1.068477988243103,
+  0.0471789613366127,
+  0.06579456478357315,
+  0.001844275975599885,
+  0.7358224987983704,
+  0.8722919821739197,
+  0.5029864311218262,
+  0.07092097401618958,
+  0.14234593510627747,
+  0.1993265450000763
+ ],
+ "checks": {
+  "inverse": {
+   "offset": 0.0008298750035464764,
+   "sd_ratio": 0.9965232610702515,
+   "r2": 0.9897979497909546
+  },
+  "forward": {
+   "offset": 0.0007795558194629848,
+   "sd_ratio": 0.9971608519554138,
+   "r2": 0.9814621210098267
+  }
+ },
+ "grid": [
+  {
+   "d": 0.25,
+   "h": 5,
+   "normal_triggers_per60s": {
+    "none": 1.3374711346561758,
+    "low": 1.3374711346561758,
+    "realistic": 1.3374711346561758,
+    "high": 1.3374711346561758
+   },
+   "detect_body_lastworld": {
+    "none": 1.0,
+    "low": 1.0,
+    "realistic": 1.0,
+    "high": 0.9952380952380953
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "realistic": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "high": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.9666666666666667
+    }
+   },
+   "eligible": false
+  },
+  {
+   "d": 0.25,
+   "h": 10,
+   "normal_triggers_per60s": {
+    "none": 1.2329812022611621,
+    "low": 1.1598382495846524,
+    "realistic": 1.1702872428241538,
+    "high": 1.1807362360636553
+   },
+   "detect_body_lastworld": {
+    "none": 1.0,
+    "low": 0.9952380952380953,
+    "realistic": 0.9428571428571428,
+    "high": 0.8904761904761904
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 0.9666666666666667,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "realistic": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 0.8333333333333334,
+     "fric_global": 0.9666666666666667,
+     "force_local": 0.9,
+     "weak_g": 0.9333333333333333,
+     "damp_g": 1.0,
+     "fric_global_g": 0.9
+    },
+    "high": {
+     "weak": 0.8,
+     "damp": 0.8666666666666667,
+     "fric_local": 0.9666666666666667,
+     "fric_global": 0.9333333333333333,
+     "force_local": 0.8333333333333334,
+     "weak_g": 0.8666666666666667,
+     "damp_g": 0.8666666666666667,
+     "fric_global_g": 0.9333333333333333
+    }
+   },
+   "eligible": false
+  },
+  {
+   "d": 0.25,
+   "h": 20,
+   "normal_triggers_per60s": {
+    "none": 0.7418785200045975,
+    "low": 0.49110268225656456,
+    "realistic": 0.36571476338254805,
+    "high": 0.3970617431010522
+   },
+   "detect_body_lastworld": {
+    "none": 1.0,
+    "low": 0.9142857142857143,
+    "realistic": 0.5333333333333333,
+    "high": 0.42857142857142855
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 0.7666666666666667,
+     "fric_global": 1.0,
+     "force_local": 0.9666666666666667,
+     "weak_g": 0.9666666666666667,
+     "damp_g": 1.0,
+     "fric_global_g": 0.6666666666666666
+    },
+    "realistic": {
+     "weak": 0.5333333333333333,
+     "damp": 0.7666666666666667,
+     "fric_local": 0.5333333333333333,
+     "fric_global": 0.7666666666666667,
+     "force_local": 0.6333333333333333,
+     "weak_g": 0.3333333333333333,
+     "damp_g": 0.5333333333333333,
+     "fric_global_g": 0.26666666666666666
+    },
+    "high": {
+     "weak": 0.4,
+     "damp": 0.4,
+     "fric_local": 0.5,
+     "fric_global": 0.5333333333333333,
+     "force_local": 0.43333333333333335,
+     "weak_g": 0.36666666666666664,
+     "damp_g": 0.43333333333333335,
+     "fric_global_g": 0.36666666666666664
+    }
+   },
+   "eligible": false
+  },
+  {
+   "d": 0.25,
+   "h": 40,
+   "normal_triggers_per60s": {
+    "none": 0.08359194591601099,
+    "low": 0.03134697971850412,
+    "realistic": 0.05224496619750687,
+    "high": 0.020897986479002748
+   },
+   "detect_body_lastworld": {
+    "none": 1.0,
+    "low": 0.819047619047619,
+    "realistic": 0.28095238095238095,
+    "high": 0.07142857142857142
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 0.6,
+     "fric_global": 0.8666666666666667,
+     "force_local": 0.8333333333333334,
+     "weak_g": 0.9333333333333333,
+     "damp_g": 1.0,
+     "fric_global_g": 0.3333333333333333
+    },
+    "realistic": {
+     "weak": 0.2,
+     "damp": 0.4,
+     "fric_local": 0.3,
+     "fric_global": 0.5333333333333333,
+     "force_local": 0.2,
+     "weak_g": 0.1,
+     "damp_g": 0.36666666666666664,
+     "fric_global_g": 0.06666666666666667
+    },
+    "high": {
+     "weak": 0.06666666666666667,
+     "damp": 0.16666666666666666,
+     "fric_local": 0.1,
+     "fric_global": 0.06666666666666667,
+     "force_local": 0.13333333333333333,
+     "weak_g": 0.03333333333333333,
+     "damp_g": 0.03333333333333333,
+     "fric_global_g": 0.03333333333333333
+    }
+   },
+   "eligible": false
+  },
+  {
+   "d": 0.25,
+   "h": 80,
+   "normal_triggers_per60s": {
+    "none": 0.020897986479002748,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 1.0,
+    "low": 0.7,
+    "realistic": 0.16666666666666666,
+    "high": 0.009523809523809525
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 0.4,
+     "fric_global": 0.8333333333333334,
+     "force_local": 0.4666666666666667,
+     "weak_g": 0.6333333333333333,
+     "damp_g": 1.0,
+     "fric_global_g": 0.06666666666666667
+    },
+    "realistic": {
+     "weak": 0.06666666666666667,
+     "damp": 0.23333333333333334,
+     "fric_local": 0.2,
+     "fric_global": 0.4666666666666667,
+     "force_local": 0.06666666666666667,
+     "weak_g": 0.0,
+     "damp_g": 0.16666666666666666,
+     "fric_global_g": 0.03333333333333333
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.06666666666666667,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 0.25,
+   "h": 160,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 1.0,
+    "low": 0.5714285714285714,
+    "realistic": 0.047619047619047616,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 0.26666666666666666,
+     "fric_global": 0.6333333333333333,
+     "force_local": 0.16666666666666666,
+     "weak_g": 0.23333333333333334,
+     "damp_g": 0.9,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.06666666666666667,
+     "damp": 0.1,
+     "fric_local": 0.06666666666666667,
+     "fric_global": 0.06666666666666667,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.03333333333333333,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 0.25,
+   "h": 320,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 1.0,
+    "low": 0.3952380952380952,
+    "realistic": 0.004761904761904762,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.8,
+     "damp": 1.0,
+     "fric_local": 0.16666666666666666,
+     "fric_global": 0.26666666666666666,
+     "force_local": 0.03333333333333333,
+     "weak_g": 0.06666666666666667,
+     "damp_g": 0.4666666666666667,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.03333333333333333,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 0.25,
+   "h": 640,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 1.0,
+    "low": 0.23333333333333334,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.5,
+     "damp": 0.9,
+     "fric_local": 0.03333333333333333,
+     "fric_global": 0.1,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.1,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 0.25,
+   "h": 1280,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9904761904761905,
+    "low": 0.01904761904761905,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 0.9666666666666667,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.9666666666666667
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.13333333333333333,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 0.25,
+   "h": 2560,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9238095238095239,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 0.9666666666666667,
+     "fric_global": 1.0,
+     "force_local": 0.36666666666666664,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.5333333333333333
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 0.5,
+   "h": 5,
+   "normal_triggers_per60s": {
+    "none": 1.316573148177173,
+    "low": 1.316573148177173,
+    "realistic": 1.2956751616981703,
+    "high": 1.3270221414166745
+   },
+   "detect_body_lastworld": {
+    "none": 1.0,
+    "low": 1.0,
+    "realistic": 0.9952380952380953,
+    "high": 0.9761904761904762
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "realistic": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 0.9666666666666667,
+     "fric_global": 1.0,
+     "force_local": 0.9333333333333333,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "high": {
+     "weak": 1.0,
+     "damp": 0.9666666666666667,
+     "fric_local": 0.9666666666666667,
+     "fric_global": 1.0,
+     "force_local": 0.9333333333333333,
+     "weak_g": 0.9666666666666667,
+     "damp_g": 0.9666666666666667,
+     "fric_global_g": 0.9666666666666667
+    }
+   },
+   "eligible": false
+  },
+  {
+   "d": 0.5,
+   "h": 10,
+   "normal_triggers_per60s": {
+    "none": 1.149389256345151,
+    "low": 0.6791845605675892,
+    "realistic": 0.4702046957775618,
+    "high": 0.5433476484540715
+   },
+   "detect_body_lastworld": {
+    "none": 1.0,
+    "low": 0.9380952380952381,
+    "realistic": 0.5428571428571428,
+    "high": 0.5238095238095238
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 0.8,
+     "fric_global": 1.0,
+     "force_local": 0.8666666666666667,
+     "weak_g": 0.9666666666666667,
+     "damp_g": 1.0,
+     "fric_global_g": 0.8
+    },
+    "realistic": {
+     "weak": 0.5333333333333333,
+     "damp": 0.7333333333333333,
+     "fric_local": 0.5666666666666667,
+     "fric_global": 0.7666666666666667,
+     "force_local": 0.6333333333333333,
+     "weak_g": 0.4,
+     "damp_g": 0.5666666666666667,
+     "fric_global_g": 0.23333333333333334
+    },
+    "high": {
+     "weak": 0.43333333333333335,
+     "damp": 0.5666666666666667,
+     "fric_local": 0.5666666666666667,
+     "fric_global": 0.6666666666666666,
+     "force_local": 0.5333333333333333,
+     "weak_g": 0.43333333333333335,
+     "damp_g": 0.4666666666666667,
+     "fric_global_g": 0.5333333333333333
+    }
+   },
+   "eligible": false
+  },
+  {
+   "d": 0.5,
+   "h": 20,
+   "normal_triggers_per60s": {
+    "none": 0.36571476338254805,
+    "low": 0.05224496619750687,
+    "realistic": 0.03134697971850412,
+    "high": 0.020897986479002748
+   },
+   "detect_body_lastworld": {
+    "none": 1.0,
+    "low": 0.6761904761904762,
+    "realistic": 0.1761904761904762,
+    "high": 0.1
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.9,
+     "damp": 0.9666666666666667,
+     "fric_local": 0.5,
+     "fric_global": 0.8333333333333334,
+     "force_local": 0.7,
+     "weak_g": 0.43333333333333335,
+     "damp_g": 0.9,
+     "fric_global_g": 0.2
+    },
+    "realistic": {
+     "weak": 0.06666666666666667,
+     "damp": 0.16666666666666666,
+     "fric_local": 0.23333333333333334,
+     "fric_global": 0.5333333333333333,
+     "force_local": 0.13333333333333333,
+     "weak_g": 0.03333333333333333,
+     "damp_g": 0.13333333333333333,
+     "fric_global_g": 0.06666666666666667
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.1,
+     "fric_local": 0.16666666666666666,
+     "fric_global": 0.36666666666666664,
+     "force_local": 0.1,
+     "weak_g": 0.03333333333333333,
+     "damp_g": 0.0,
+     "fric_global_g": 0.03333333333333333
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 0.5,
+   "h": 40,
+   "normal_triggers_per60s": {
+    "none": 0.010448993239501374,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 1.0,
+    "low": 0.5142857142857142,
+    "realistic": 0.09523809523809523,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.6666666666666666,
+     "damp": 0.9666666666666667,
+     "fric_local": 0.3,
+     "fric_global": 0.7666666666666667,
+     "force_local": 0.36666666666666664,
+     "weak_g": 0.2,
+     "damp_g": 0.6666666666666666,
+     "fric_global_g": 0.03333333333333333
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.03333333333333333,
+     "fric_local": 0.16666666666666666,
+     "fric_global": 0.4666666666666667,
+     "force_local": 0.03333333333333333,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 0.5,
+   "h": 80,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 1.0,
+    "low": 0.42857142857142855,
+    "realistic": 0.04285714285714286,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.6333333333333333,
+     "damp": 0.9333333333333333,
+     "fric_local": 0.23333333333333334,
+     "fric_global": 0.6333333333333333,
+     "force_local": 0.13333333333333333,
+     "weak_g": 0.06666666666666667,
+     "damp_g": 0.4666666666666667,
+     "fric_global_g": 0.03333333333333333
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.1,
+     "fric_global": 0.2,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 0.5,
+   "h": 160,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 1.0,
+    "low": 0.3142857142857143,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.36666666666666664,
+     "damp": 0.8333333333333334,
+     "fric_local": 0.23333333333333334,
+     "fric_global": 0.5333333333333333,
+     "force_local": 0.03333333333333333,
+     "weak_g": 0.03333333333333333,
+     "damp_g": 0.2,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 0.5,
+   "h": 320,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 1.0,
+    "low": 0.1523809523809524,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.16666666666666666,
+     "damp": 0.6333333333333333,
+     "fric_local": 0.06666666666666667,
+     "fric_global": 0.13333333333333333,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.06666666666666667,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 0.5,
+   "h": 640,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9904761904761905,
+    "low": 0.05238095238095238,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.9666666666666667
+    },
+    "low": {
+     "weak": 0.03333333333333333,
+     "damp": 0.26666666666666666,
+     "fric_local": 0.0,
+     "fric_global": 0.06666666666666667,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 0.5,
+   "h": 1280,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9809523809523809,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 0.9666666666666667,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.9
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 0.5,
+   "h": 2560,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.8714285714285714,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 0.9333333333333333,
+     "fric_global": 1.0,
+     "force_local": 0.36666666666666664,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.2
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 1.0,
+   "h": 5,
+   "normal_triggers_per60s": {
+    "none": 1.2643281819796661,
+    "low": 0.9404093915551236,
+    "realistic": 0.8463684523996112,
+    "high": 0.8359194591601099
+   },
+   "detect_body_lastworld": {
+    "none": 1.0,
+    "low": 0.9095238095238095,
+    "realistic": 0.6714285714285714,
+    "high": 0.6333333333333333
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 1.0,
+     "damp": 1.0,
+     "fric_local": 0.8666666666666667,
+     "fric_global": 0.9666666666666667,
+     "force_local": 0.9,
+     "weak_g": 0.8,
+     "damp_g": 0.9333333333333333,
+     "fric_global_g": 0.8
+    },
+    "realistic": {
+     "weak": 0.8,
+     "damp": 0.7,
+     "fric_local": 0.6333333333333333,
+     "fric_global": 0.8333333333333334,
+     "force_local": 0.7,
+     "weak_g": 0.6,
+     "damp_g": 0.6,
+     "fric_global_g": 0.5333333333333333
+    },
+    "high": {
+     "weak": 0.6333333333333333,
+     "damp": 0.6,
+     "fric_local": 0.7333333333333333,
+     "fric_global": 0.7333333333333333,
+     "force_local": 0.6333333333333333,
+     "weak_g": 0.5666666666666667,
+     "damp_g": 0.5666666666666667,
+     "fric_global_g": 0.6
+    }
+   },
+   "eligible": false
+  },
+  {
+   "d": 1.0,
+   "h": 10,
+   "normal_triggers_per60s": {
+    "none": 0.8463684523996112,
+    "low": 0.010448993239501374,
+    "realistic": 0.03134697971850412,
+    "high": 0.03134697971850412
+   },
+   "detect_body_lastworld": {
+    "none": 0.9952380952380953,
+    "low": 0.4380952380952381,
+    "realistic": 0.14285714285714285,
+    "high": 0.08095238095238096
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.6333333333333333,
+     "damp": 0.7,
+     "fric_local": 0.43333333333333335,
+     "fric_global": 0.7666666666666667,
+     "force_local": 0.4666666666666667,
+     "weak_g": 0.13333333333333333,
+     "damp_g": 0.26666666666666666,
+     "fric_global_g": 0.13333333333333333
+    },
+    "realistic": {
+     "weak": 0.06666666666666667,
+     "damp": 0.03333333333333333,
+     "fric_local": 0.16666666666666666,
+     "fric_global": 0.5,
+     "force_local": 0.1,
+     "weak_g": 0.1,
+     "damp_g": 0.1,
+     "fric_global_g": 0.03333333333333333
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.1,
+     "fric_global": 0.4,
+     "force_local": 0.03333333333333333,
+     "weak_g": 0.06666666666666667,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 1.0,
+   "h": 20,
+   "normal_triggers_per60s": {
+    "none": 0.05224496619750687,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9952380952380953,
+    "low": 0.18571428571428572,
+    "realistic": 0.08571428571428572,
+    "high": 0.03333333333333333
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.03333333333333333,
+     "damp": 0.2,
+     "fric_local": 0.3,
+     "fric_global": 0.6333333333333333,
+     "force_local": 0.16666666666666666,
+     "weak_g": 0.0,
+     "damp_g": 0.06666666666666667,
+     "fric_global_g": 0.06666666666666667
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.16666666666666666,
+     "fric_global": 0.43333333333333335,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.06666666666666667,
+     "fric_global": 0.16666666666666666,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 1.0,
+   "h": 40,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9952380952380953,
+    "low": 0.12857142857142856,
+    "realistic": 0.06190476190476191,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.06666666666666667,
+     "fric_local": 0.2,
+     "fric_global": 0.6333333333333333,
+     "force_local": 0.03333333333333333,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.1,
+     "fric_global": 0.3333333333333333,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 1.0,
+   "h": 80,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9952380952380953,
+    "low": 0.1,
+    "realistic": 0.023809523809523808,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.03333333333333333,
+     "fric_local": 0.16666666666666666,
+     "fric_global": 0.5,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.03333333333333333,
+     "fric_global": 0.13333333333333333,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 1.0,
+   "h": 160,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9952380952380953,
+    "low": 0.08095238095238096,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.13333333333333333,
+     "fric_global": 0.43333333333333335,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 1.0,
+   "h": 320,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9952380952380953,
+    "low": 0.014285714285714285,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.03333333333333333,
+     "fric_global": 0.06666666666666667,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 1.0,
+   "h": 640,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9904761904761905,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.9666666666666667
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 1.0,
+   "h": 1280,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9476190476190476,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 0.9666666666666667,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.6666666666666666
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 1.0,
+   "h": 2560,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.861904761904762,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 0.9333333333333333,
+     "fric_global": 0.9666666666666667,
+     "force_local": 0.36666666666666664,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.16666666666666666
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 1.5,
+   "h": 5,
+   "normal_triggers_per60s": {
+    "none": 1.2329812022611621,
+    "low": 0.3030208039455398,
+    "realistic": 0.29257181070603844,
+    "high": 0.25077583774803297
+   },
+   "detect_body_lastworld": {
+    "none": 0.9952380952380953,
+    "low": 0.5571428571428572,
+    "realistic": 0.3,
+    "high": 0.2857142857142857
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.5666666666666667,
+     "damp": 0.8,
+     "fric_local": 0.6,
+     "fric_global": 0.7666666666666667,
+     "force_local": 0.4666666666666667,
+     "weak_g": 0.3333333333333333,
+     "damp_g": 0.5333333333333333,
+     "fric_global_g": 0.3
+    },
+    "realistic": {
+     "weak": 0.2,
+     "damp": 0.3,
+     "fric_local": 0.3,
+     "fric_global": 0.5666666666666667,
+     "force_local": 0.43333333333333335,
+     "weak_g": 0.16666666666666666,
+     "damp_g": 0.36666666666666664,
+     "fric_global_g": 0.2
+    },
+    "high": {
+     "weak": 0.2,
+     "damp": 0.3333333333333333,
+     "fric_local": 0.36666666666666664,
+     "fric_global": 0.43333333333333335,
+     "force_local": 0.4,
+     "weak_g": 0.23333333333333334,
+     "damp_g": 0.2,
+     "fric_global_g": 0.23333333333333334
+    }
+   },
+   "eligible": false
+  },
+  {
+   "d": 1.5,
+   "h": 10,
+   "normal_triggers_per60s": {
+    "none": 0.5120006687355673,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9952380952380953,
+    "low": 0.16666666666666666,
+    "realistic": 0.08095238095238096,
+    "high": 0.06190476190476191
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.06666666666666667,
+     "damp": 0.1,
+     "fric_local": 0.3,
+     "fric_global": 0.6333333333333333,
+     "force_local": 0.16666666666666666,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.06666666666666667
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.13333333333333333,
+     "fric_global": 0.43333333333333335,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.1,
+     "fric_global": 0.3333333333333333,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 1.5,
+   "h": 20,
+   "normal_triggers_per60s": {
+    "none": 0.010448993239501374,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9952380952380953,
+    "low": 0.11904761904761904,
+    "realistic": 0.07142857142857142,
+    "high": 0.01904761904761905
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.2,
+     "fric_global": 0.6333333333333333,
+     "force_local": 0.03333333333333333,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.13333333333333333,
+     "fric_global": 0.36666666666666664,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.03333333333333333,
+     "fric_global": 0.1,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 1.5,
+   "h": 40,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9952380952380953,
+    "low": 0.09523809523809523,
+    "realistic": 0.06190476190476191,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.16666666666666666,
+     "fric_global": 0.5,
+     "force_local": 0.03333333333333333,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.1,
+     "fric_global": 0.3333333333333333,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 1.5,
+   "h": 80,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9952380952380953,
+    "low": 0.09523809523809523,
+    "realistic": 0.014285714285714285,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.16666666666666666,
+     "fric_global": 0.5,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.03333333333333333,
+     "fric_global": 0.06666666666666667,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 1.5,
+   "h": 160,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9952380952380953,
+    "low": 0.05238095238095238,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.06666666666666667,
+     "fric_global": 0.3,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 1.5,
+   "h": 320,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9904761904761905,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.9666666666666667
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 1.5,
+   "h": 640,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9809523809523809,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.9
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 1.5,
+   "h": 1280,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9285714285714286,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 0.9666666666666667,
+     "force_local": 0.9666666666666667,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.5666666666666667
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 1.5,
+   "h": 2560,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.8523809523809524,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 0.9,
+     "fric_global": 0.9666666666666667,
+     "force_local": 0.36666666666666664,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.13333333333333333
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 2.0,
+   "h": 5,
+   "normal_triggers_per60s": {
+    "none": 1.1389402631056498,
+    "low": 0.08359194591601099,
+    "realistic": 0.09404093915551236,
+    "high": 0.07314295267650961
+   },
+   "detect_body_lastworld": {
+    "none": 0.9952380952380953,
+    "low": 0.24285714285714285,
+    "realistic": 0.1380952380952381,
+    "high": 0.1
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.23333333333333334,
+     "damp": 0.3,
+     "fric_local": 0.3,
+     "fric_global": 0.6333333333333333,
+     "force_local": 0.2,
+     "weak_g": 0.16666666666666666,
+     "damp_g": 0.03333333333333333,
+     "fric_global_g": 0.03333333333333333
+    },
+    "realistic": {
+     "weak": 0.06666666666666667,
+     "damp": 0.06666666666666667,
+     "fric_local": 0.16666666666666666,
+     "fric_global": 0.43333333333333335,
+     "force_local": 0.1,
+     "weak_g": 0.06666666666666667,
+     "damp_g": 0.1,
+     "fric_global_g": 0.06666666666666667
+    },
+    "high": {
+     "weak": 0.03333333333333333,
+     "damp": 0.1,
+     "fric_local": 0.13333333333333333,
+     "fric_global": 0.3333333333333333,
+     "force_local": 0.13333333333333333,
+     "weak_g": 0.0,
+     "damp_g": 0.06666666666666667,
+     "fric_global_g": 0.03333333333333333
+    }
+   },
+   "eligible": false
+  },
+  {
+   "d": 2.0,
+   "h": 10,
+   "normal_triggers_per60s": {
+    "none": 0.27167382422703573,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9952380952380953,
+    "low": 0.12380952380952381,
+    "realistic": 0.0761904761904762,
+    "high": 0.03333333333333333
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.23333333333333334,
+     "fric_global": 0.6333333333333333,
+     "force_local": 0.06666666666666667,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.13333333333333333,
+     "fric_global": 0.4,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.03333333333333333,
+     "fric_global": 0.2,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 2.0,
+   "h": 20,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9952380952380953,
+    "low": 0.09523809523809523,
+    "realistic": 0.07142857142857142,
+    "high": 0.004761904761904762
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.16666666666666666,
+     "fric_global": 0.5,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.13333333333333333,
+     "fric_global": 0.36666666666666664,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.03333333333333333,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 2.0,
+   "h": 40,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9952380952380953,
+    "low": 0.08571428571428572,
+    "realistic": 0.05238095238095238,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 1.0
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.16666666666666666,
+     "fric_global": 0.43333333333333335,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.1,
+     "fric_global": 0.26666666666666666,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 2.0,
+   "h": 80,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9904761904761905,
+    "low": 0.08095238095238096,
+    "realistic": 0.004761904761904762,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.9666666666666667
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.13333333333333333,
+     "fric_global": 0.43333333333333335,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.03333333333333333,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 2.0,
+   "h": 160,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9904761904761905,
+    "low": 0.0380952380952381,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.9666666666666667
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.06666666666666667,
+     "fric_global": 0.2,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 2.0,
+   "h": 320,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9857142857142858,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 1.0,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.9333333333333333
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 2.0,
+   "h": 640,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.9523809523809523,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 1.0,
+     "fric_global": 0.9666666666666667,
+     "force_local": 1.0,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.7333333333333333
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 2.0,
+   "h": 1280,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.8857142857142857,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 0.9666666666666667,
+     "fric_global": 0.9666666666666667,
+     "force_local": 0.9,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.3
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  },
+  {
+   "d": 2.0,
+   "h": 2560,
+   "normal_triggers_per60s": {
+    "none": 0.0,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_body_lastworld": {
+    "none": 0.8238095238095238,
+    "low": 0.0,
+    "realistic": 0.0,
+    "high": 0.0
+   },
+   "detect_by_change": {
+    "none": {
+     "weak": 0.9666666666666667,
+     "damp": 1.0,
+     "fric_local": 0.7333333333333333,
+     "fric_global": 0.9666666666666667,
+     "force_local": 0.36666666666666664,
+     "weak_g": 1.0,
+     "damp_g": 1.0,
+     "fric_global_g": 0.1
+    },
+    "low": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "realistic": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    },
+    "high": {
+     "weak": 0.0,
+     "damp": 0.0,
+     "fric_local": 0.0,
+     "fric_global": 0.0,
+     "force_local": 0.0,
+     "weak_g": 0.0,
+     "damp_g": 0.0,
+     "fric_global_g": 0.0
+    }
+   },
+   "eligible": true
+  }
+ ],
+ "cal_span_s": 44.86078125,
+ "chosen": {
+  "d": 0.5,
+  "h": 20,
+  "normal_triggers_per60s": {
+   "none": 0.36571476338254805,
+   "low": 0.05224496619750687,
+   "realistic": 0.03134697971850412,
+   "high": 0.020897986479002748
+  },
+  "detect_body_lastworld": {
+   "none": 1.0,
+   "low": 0.6761904761904762,
+   "realistic": 0.1761904761904762,
+   "high": 0.1
+  },
+  "detect_by_change": {
+   "none": {
+    "weak": 1.0,
+    "damp": 1.0,
+    "fric_local": 1.0,
+    "fric_global": 1.0,
+    "force_local": 1.0,
+    "weak_g": 1.0,
+    "damp_g": 1.0,
+    "fric_global_g": 1.0
+   },
+   "low": {
+    "weak": 0.9,
+    "damp": 0.9666666666666667,
+    "fric_local": 0.5,
+    "fric_global": 0.8333333333333334,
+    "force_local": 0.7,
+    "weak_g": 0.43333333333333335,
+    "damp_g": 0.9,
+    "fric_global_g": 0.2
+   },
+   "realistic": {
+    "weak": 0.06666666666666667,
+    "damp": 0.16666666666666666,
+    "fric_local": 0.23333333333333334,
+    "fric_global": 0.5333333333333333,
+    "force_local": 0.13333333333333333,
+    "weak_g": 0.03333333333333333,
+    "damp_g": 0.13333333333333333,
+    "fric_global_g": 0.06666666666666667
+   },
+   "high": {
+    "weak": 0.0,
+    "damp": 0.1,
+    "fric_local": 0.16666666666666666,
+    "fric_global": 0.36666666666666664,
+    "force_local": 0.1,
+    "weak_g": 0.03333333333333333,
+    "damp_g": 0.0,
+    "fric_global_g": 0.03333333333333333
+   }
+  }
+ }
+}
