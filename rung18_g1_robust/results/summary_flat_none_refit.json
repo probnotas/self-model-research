@@ -1,0 +1,60 @@
+{
+ "condition": "flat, noise none, REFIT classifier",
+ "accuracy": 0.9463087248322147,
+ "correct": 141,
+ "usable": 149,
+ "accuracy_all": 0.94,
+ "total": 150,
+ "auroc": 0.998876404494382,
+ "false_body_rate_normal": 0.8,
+ "per_condition": {
+  "healthy": {
+   "n": 30,
+   "usable": 30,
+   "correct": null,
+   "falls": 0,
+   "called_body": 24,
+   "median_logit": 18.136444335137845
+  },
+  "weak": {
+   "n": 30,
+   "usable": 30,
+   "correct": 30,
+   "falls": 0,
+   "called_body": 30,
+   "median_logit": 25.61533395767909
+  },
+  "damp": {
+   "n": 30,
+   "usable": 30,
+   "correct": 30,
+   "falls": 0,
+   "called_body": 30,
+   "median_logit": 36.37394771086872
+  },
+  "fric_local": {
+   "n": 30,
+   "usable": 29,
+   "correct": 29,
+   "falls": 13,
+   "called_body": 0,
+   "median_logit": -7.128871150408904
+  },
+  "fric_global": {
+   "n": 30,
+   "usable": 30,
+   "correct": 29,
+   "falls": 17,
+   "called_body": 1,
+   "median_logit": -5.337060681775473
+  },
+  "force_local": {
+   "n": 30,
+   "usable": 30,
+   "correct": 23,
+   "falls": 1,
+   "called_body": 7,
+   "median_logit": -3.117080614199104
+  }
+ }
+}

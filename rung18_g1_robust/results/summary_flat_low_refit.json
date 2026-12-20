@@ -1,0 +1,60 @@
+{
+ "condition": "flat, noise low, REFIT classifier",
+ "accuracy": 0.9395973154362416,
+ "correct": 140,
+ "usable": 149,
+ "accuracy_all": 0.9333333333333333,
+ "total": 150,
+ "auroc": 0.999812734082397,
+ "false_body_rate_normal": 0.5333333333333333,
+ "per_condition": {
+  "healthy": {
+   "n": 30,
+   "usable": 30,
+   "correct": null,
+   "falls": 0,
+   "called_body": 16,
+   "median_logit": 0.4787591866617916
+  },
+  "weak": {
+   "n": 30,
+   "usable": 30,
+   "correct": 30,
+   "falls": 0,
+   "called_body": 30,
+   "median_logit": 7.461761701407456
+  },
+  "damp": {
+   "n": 30,
+   "usable": 30,
+   "correct": 30,
+   "falls": 0,
+   "called_body": 30,
+   "median_logit": 17.867860886500694
+  },
+  "fric_local": {
+   "n": 30,
+   "usable": 29,
+   "correct": 29,
+   "falls": 13,
+   "called_body": 0,
+   "median_logit": -5.845653506487016
+  },
+  "fric_global": {
+   "n": 30,
+   "usable": 30,
+   "correct": 30,
+   "falls": 17,
+   "called_body": 0,
+   "median_logit": -5.479613380497655
+  },
+  "force_local": {
+   "n": 30,
+   "usable": 30,
+   "correct": 21,
+   "falls": 1,
+   "called_body": 9,
+   "median_logit": -1.8550764079590751
+  }
+ }
+}

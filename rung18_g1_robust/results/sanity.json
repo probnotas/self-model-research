@@ -1,0 +1,16 @@
+{
+ "mild": {
+  "n": 128,
+  "falls": 0,
+  "fall_rate": 0.0,
+  "falls_before_step_test": 0,
+  "seconds": 244
+ },
+ "moderate": {
+  "n": 128,
+  "falls": 0,
+  "fall_rate": 0.0,
+  "falls_before_step_test": 0,
+  "seconds": 201
+ }
+}

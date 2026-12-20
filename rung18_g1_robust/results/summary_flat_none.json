@@ -1,0 +1,60 @@
+{
+ "condition": "flat, noise none",
+ "accuracy": 0.9731543624161074,
+ "correct": 145,
+ "usable": 149,
+ "accuracy_all": 0.9666666666666667,
+ "total": 150,
+ "auroc": 0.998876404494382,
+ "false_body_rate_normal": 0.5,
+ "per_condition": {
+  "healthy": {
+   "n": 30,
+   "usable": 30,
+   "correct": null,
+   "falls": 0,
+   "called_body": 15,
+   "median_logit": -0.07911471990482316
+  },
+  "weak": {
+   "n": 30,
+   "usable": 30,
+   "correct": 27,
+   "falls": 0,
+   "called_body": 27,
+   "median_logit": 4.609474320855705
+  },
+  "damp": {
+   "n": 30,
+   "usable": 30,
+   "correct": 30,
+   "falls": 0,
+   "called_body": 30,
+   "median_logit": 7.9540659562784235
+  },
+  "fric_local": {
+   "n": 30,
+   "usable": 29,
+   "correct": 29,
+   "falls": 13,
+   "called_body": 0,
+   "median_logit": -5.253617686005249
+  },
+  "fric_global": {
+   "n": 30,
+   "usable": 30,
+   "correct": 30,
+   "falls": 17,
+   "called_body": 0,
+   "median_logit": -4.974143243472062
+  },
+  "force_local": {
+   "n": 30,
+   "usable": 30,
+   "correct": 29,
+   "falls": 1,
+   "called_body": 1,
+   "median_logit": -3.5569505556101664
+  }
+ }
+}
