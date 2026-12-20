@@ -1,0 +1,102 @@
+{
+ "gatecheck": {
+  "by_cond": {
+   "healthy": {
+    "n": 30,
+    "detected": 0
+   },
+   "weak": {
+    "n": 30,
+    "detected": 4
+   },
+   "damp": {
+    "n": 30,
+    "detected": 6
+   },
+   "fric_local": {
+    "n": 30,
+    "detected": 10
+   },
+   "fric_global": {
+    "n": 30,
+    "detected": 13
+   },
+   "force_local": {
+    "n": 30,
+    "detected": 3
+   },
+   "weak_g": {
+    "n": 30,
+    "detected": 1
+   },
+   "damp_g": {
+    "n": 30,
+    "detected": 2
+   },
+   "fric_global_g": {
+    "n": 30,
+    "detected": 1
+   }
+  },
+  "normal_triggered": 0.0,
+  "body_detection": 0.10833333333333334
+ },
+ "train_gate_chosen": {
+  "d": 0.5,
+  "h": 20,
+  "normal_triggers_per60s": {
+   "none": 0.36571476338254805,
+   "low": 0.05224496619750687,
+   "realistic": 0.03134697971850412,
+   "high": 0.020897986479002748
+  },
+  "detect_body_lastworld": {
+   "none": 1.0,
+   "low": 0.6761904761904762,
+   "realistic": 0.1761904761904762,
+   "high": 0.1
+  },
+  "detect_by_change": {
+   "none": {
+    "weak": 1.0,
+    "damp": 1.0,
+    "fric_local": 1.0,
+    "fric_global": 1.0,
+    "force_local": 1.0,
+    "weak_g": 1.0,
+    "damp_g": 1.0,
+    "fric_global_g": 1.0
+   },
+   "low": {
+    "weak": 0.9,
+    "damp": 0.9666666666666667,
+    "fric_local": 0.5,
+    "fric_global": 0.8333333333333334,
+    "force_local": 0.7,
+    "weak_g": 0.43333333333333335,
+    "damp_g": 0.9,
+    "fric_global_g": 0.2
+   },
+   "realistic": {
+    "weak": 0.06666666666666667,
+    "damp": 0.16666666666666666,
+    "fric_local": 0.23333333333333334,
+    "fric_global": 0.5333333333333333,
+    "force_local": 0.13333333333333333,
+    "weak_g": 0.03333333333333333,
+    "damp_g": 0.13333333333333333,
+    "fric_global_g": 0.06666666666666667
+   },
+   "high": {
+    "weak": 0.0,
+    "damp": 0.1,
+    "fric_local": 0.16666666666666666,
+    "fric_global": 0.36666666666666664,
+    "force_local": 0.1,
+    "weak_g": 0.03333333333333333,
+    "damp_g": 0.0,
+    "fric_global_g": 0.03333333333333333
+   }
+  }
+ }
+}
