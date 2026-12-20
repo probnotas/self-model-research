@@ -1,0 +1,79 @@
+{
+ "gatecheck": {
+  "by_cond": {
+   "healthy": {
+    "n": 30,
+    "detected": 0
+   },
+   "weak": {
+    "n": 30,
+    "detected": 2
+   },
+   "damp": {
+    "n": 30,
+    "detected": 4
+   },
+   "fric_local": {
+    "n": 30,
+    "detected": 3
+   },
+   "fric_global": {
+    "n": 30,
+    "detected": 6
+   },
+   "force_local": {
+    "n": 30,
+    "detected": 8
+   }
+  },
+  "normal_pass": 0.0,
+  "body_detection": 0.1
+ },
+ "train_gate_chosen": {
+  "H": 10,
+  "k": 3,
+  "P": 25,
+  "pass_normal": {
+   "none": 0.0,
+   "low": 0.046875,
+   "realistic": 0.015625,
+   "high": 0.015625
+  },
+  "detect_body_lastworld": {
+   "none": 0.9833333333333333,
+   "low": 0.575,
+   "realistic": 0.13333333333333333,
+   "high": 0.03333333333333333
+  },
+  "detect_by_change": {
+   "none": {
+    "weak": 0.9666666666666667,
+    "damp": 1.0,
+    "fric_local": 1.0,
+    "fric_global": 0.9666666666666667,
+    "force_local": 1.0
+   },
+   "low": {
+    "weak": 0.6666666666666666,
+    "damp": 0.9,
+    "fric_local": 0.3,
+    "fric_global": 0.43333333333333335,
+    "force_local": 0.7
+   },
+   "realistic": {
+    "weak": 0.1,
+    "damp": 0.16666666666666666,
+    "fric_local": 0.06666666666666667,
+    "fric_global": 0.2,
+    "force_local": 0.2
+   },
+   "high": {
+    "weak": 0.06666666666666667,
+    "damp": 0.0,
+    "fric_local": 0.06666666666666667,
+    "fric_global": 0.0,
+    "force_local": 0.1
+   }
+  }
+ }
+}
