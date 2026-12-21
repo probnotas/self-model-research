@@ -10,7 +10,8 @@ body was at fault. At our standard (1x) sensor-noise setting (joint position 0.0
 end-to-end claim does not pass.** Of the 33 faults that got no repair request, 30 were never noticed. Slow 40-second
 faults were the weak spot: it noticed 37 of 60. When it did notice a fault, it blamed its body 87 times out of 90. The
 main classifier uses a perfect foot-slip reading that a real G1 does not have, but a version without that reading did
-just as well (88 of 120, also with no false repairs).
+just as well (88 of 120, also with no false repairs). Every version still uses the robot's own body velocity from the
+simulator (with noise added), which a real G1 would have to estimate.
 
 ## Hypotheses (arm A, 1x noise, 95% Wilson CIs)
 | | Bar | Result | |
@@ -97,6 +98,9 @@ pass. It says noise near 1x is what breaks the pipeline, by hiding faults from t
 - Body or world only. It does not say which leg.
 - One change per episode. The push is a steady force along the whole straight, not a brief shove.
 - Whether 1x is realistic is open: no public G1 data found records joint velocity or gyro noise.
+- **Body linear velocity comes from the simulator** (with noise added). It is part of the self-models' input, so the
+  detector and all three arms depend on it. A real G1 does not measure it directly and would need a state estimator.
+  Arm B removes only the foot-slip signal, not this one. (Added after the results were first committed.)
 - Policy inputs stay noise-free; noise is on the self-model, detector and classifier inputs.
 
 ## Files
