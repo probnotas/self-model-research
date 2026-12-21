@@ -5,7 +5,7 @@ SIMULATION ONLY (MuJoCo Playground Unitree G1, MJX, RunPod A40). Nothing here ra
 ## Plain-language summary (reusable)
 In simulation, a Unitree G1 humanoid's wear detector compares the robot's movements with what its own learned body
 model predicted. With the model predicting 0.5 s ahead instead of 0.2 s, it caught 53 of 60 sudden leg faults (88%)
-and 51 of 60 slow 40-second faults (85%). That was at our harshest standard sensor-noise setting (1x: joint position
+and 51 of 60 slow 40-second faults (85%). That was at our standard (1x) sensor-noise setting (joint position
 0.01 rad, joint velocity 0.1 rad/s, gyro 0.05 rad/s), on new test runs, with 1 false alarm in 30 normal one-minute
 walks. With the 0.2 s prediction used in Rungs 18b to 18d, it caught 11 of 60 sudden faults at the same noise. Both
 detectors were tuned on separate training runs to the same false-alarm budget. Detection is not diagnosis: the 0.5 s
