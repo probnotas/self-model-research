@@ -1,0 +1,37 @@
+=== run19_train.sh Mon Dec 21 01:24:43 UTC 2026
+=== train Mon Dec 21 01:24:43 UTC 2026
+  training rollouts: 128 normal walks (falls 0), 240 change episodes (falls 54), 435 s
+  same-space check Rung 17 inverse MLP: median |mean offset|/sd 0.001, median sd ratio 0.996, R2 0.990 -> OK
+  same-space check Rung 17 forward MLP: median |mean offset|/sd 0.001, median sd ratio 0.997, R2 0.981 -> OK
+  fast error check H=10: max relative difference 1.14e-03
+  fast error check H=25: max relative difference 2.41e-03
+     0x short : d 0.25, h 640, triggers/60 s 0.000, body detection 1.000, by change {'weak': 1.0, 'damp': 1.0, 'fric_local': 1.0, 'fric_global': 1.0, 'force_local': 1.0, 'weak_g': 1.0, 'damp_g': 1.0, 'fric_global_g': 1.0}  [505 s]
+     0x window: d 0.25, h 320, triggers/60 s 0.000, body detection 1.000, by change {'weak': 1.0, 'damp': 1.0, 'fric_local': 1.0, 'fric_global': 1.0, 'force_local': 1.0, 'weak_g': 1.0, 'damp_g': 1.0, 'fric_global_g': 1.0}  [511 s]
+  0.25x short : d 0.25, h 320, triggers/60 s 0.000, body detection 1.000, by change {'weak': 1.0, 'damp': 1.0, 'fric_local': 0.7, 'fric_global': 0.97, 'force_local': 0.43, 'weak_g': 1.0, 'damp_g': 1.0, 'fric_global_g': 0.0}  [515 s]
+  0.25x window: d 0.25, h 80, triggers/60 s 0.000, body detection 1.000, by change {'weak': 1.0, 'damp': 1.0, 'fric_local': 1.0, 'fric_global': 1.0, 'force_local': 1.0, 'weak_g': 1.0, 'damp_g': 1.0, 'fric_global_g': 0.97}  [520 s]
+   0.5x short : d 0.25, h 40, triggers/60 s 0.031, body detection 0.992, by change {'weak': 1.0, 'damp': 1.0, 'fric_local': 0.57, 'fric_global': 0.87, 'force_local': 0.83, 'weak_g': 0.97, 'damp_g': 1.0, 'fric_global_g': 0.17}  [525 s]
+   0.5x window: d 0.25, h 160, triggers/60 s 0.000, body detection 0.992, by change {'weak': 0.97, 'damp': 1.0, 'fric_local': 0.67, 'fric_global': 0.93, 'force_local': 0.87, 'weak_g': 1.0, 'damp_g': 1.0, 'fric_global_g': 0.0}  [530 s]
+  0.75x short : d 0.25, h 80, triggers/60 s 0.010, body detection 0.425, by change {'weak': 0.53, 'damp': 0.73, 'fric_local': 0.3, 'fric_global': 0.53, 'force_local': 0.13, 'weak_g': 0.07, 'damp_g': 0.37, 'fric_global_g': 0.0}  [534 s]
+  0.75x window: d 0.25, h 80, triggers/60 s 0.010, body detection 0.975, by change {'weak': 0.97, 'damp': 1.0, 'fric_local': 0.5, 'fric_global': 0.87, 'force_local': 0.6, 'weak_g': 0.93, 'damp_g': 1.0, 'fric_global_g': 0.0}  [540 s]
+     1x short : d 0.25, h 80, triggers/60 s 0.000, body detection 0.117, by change {'weak': 0.07, 'damp': 0.23, 'fric_local': 0.17, 'fric_global': 0.4, 'force_local': 0.07, 'weak_g': 0.0, 'damp_g': 0.17, 'fric_global_g': 0.03}  [544 s]
+     1x window: d 0.25, h 40, triggers/60 s 0.021, body detection 0.767, by change {'weak': 0.87, 'damp': 0.83, 'fric_local': 0.53, 'fric_global': 0.77, 'force_local': 0.67, 'weak_g': 0.63, 'damp_g': 0.73, 'fric_global_g': 0.0}  [550 s]
+   1.5x short : d 0.5, h 20, triggers/60 s 0.042, body detection 0.033, by change {'weak': 0.03, 'damp': 0.03, 'fric_local': 0.17, 'fric_global': 0.43, 'force_local': 0.0, 'weak_g': 0.07, 'damp_g': 0.0, 'fric_global_g': 0.03}  [554 s]
+   1.5x window: d 0.25, h 40, triggers/60 s 0.042, body detection 0.267, by change {'weak': 0.47, 'damp': 0.27, 'fric_local': 0.23, 'fric_global': 0.57, 'force_local': 0.17, 'weak_g': 0.27, 'damp_g': 0.07, 'fric_global_g': 0.07}  [560 s]
+RUNG19 TRAIN done
+=== run19_test.sh Mon Dec 21 01:34:45 UTC 2026
+=== test Mon Dec 21 01:34:45 UTC 2026
+  test rollouts: 270 episodes, falls 48, 185 s
+     0x short : normal 0/30; sudden_body 60/60, gradual_body 60/60, slippery_patch 30/30, slippery_floor 30/30, gradual_floor 29/30, push 30/30  [192 s]
+  0.25x short : normal 0/30; sudden_body 60/60, gradual_body 60/60, slippery_patch 26/30, slippery_floor 30/30, gradual_floor 2/30, push 9/30  [195 s]
+   0.5x short : normal 3/30; sudden_body 60/60, gradual_body 57/60, slippery_patch 21/30, slippery_floor 28/30, gradual_floor 7/30, push 24/30  [198 s]
+  0.75x short : normal 0/30; sudden_body 39/60, gradual_body 15/60, slippery_patch 8/30, slippery_floor 19/30, gradual_floor 0/30, push 3/30  [201 s]
+     1x short : normal 0/30; sudden_body 11/60, gradual_body 7/60, slippery_patch 5/30, slippery_floor 15/30, gradual_floor 2/30, push 2/30  [204 s]
+   1.5x short : normal 2/30; sudden_body 5/60, gradual_body 2/60, slippery_patch 8/30, slippery_floor 17/30, gradual_floor 1/30, push 2/30  [207 s]
+     0x window: normal 0/30; sudden_body 59/60, gradual_body 60/60, slippery_patch 30/30, slippery_floor 30/30, gradual_floor 28/30, push 30/30  [215 s]
+  0.25x window: normal 0/30; sudden_body 59/60, gradual_body 60/60, slippery_patch 30/30, slippery_floor 30/30, gradual_floor 28/30, push 30/30  [219 s]
+   0.5x window: normal 0/30; sudden_body 59/60, gradual_body 60/60, slippery_patch 24/30, slippery_floor 27/30, gradual_floor 2/30, push 26/30  [223 s]
+  0.75x window: normal 0/30; sudden_body 59/60, gradual_body 56/60, slippery_patch 12/30, slippery_floor 26/30, gradual_floor 2/30, push 25/30  [227 s]
+     1x window: normal 1/30; sudden_body 53/60, gradual_body 51/60, slippery_patch 17/30, slippery_floor 25/30, gradual_floor 6/30, push 22/30  [231 s]
+   1.5x window: normal 4/30; sudden_body 19/60, gradual_body 11/60, slippery_patch 8/30, slippery_floor 22/30, gradual_floor 1/30, push 12/30  [234 s]
+  breakdown (sudden body): short 0.5, window 1.0; H1 True, H2 False, H3 True (gradual body at 1.0: 0.85)
+RUNG19 TEST done

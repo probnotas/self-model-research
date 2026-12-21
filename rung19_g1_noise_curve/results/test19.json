@@ -1,0 +1,2233 @@
+{
+ "levels": [
+  0.0,
+  0.25,
+  0.5,
+  0.75,
+  1.0,
+  1.5
+ ],
+ "obs": {
+  "short": 10,
+  "window": 25
+ },
+ "results": {
+  "short": {
+   "H": 10,
+   "cells": {
+    "0x": {
+     "chosen": {
+      "d": 0.25,
+      "h": 640,
+      "train_rate60": 0.0
+     },
+     "normal": {
+      "detected": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci95": [
+       -1.3877787807814457e-17,
+       0.113517091390478
+      ],
+      "before_onset": 0,
+      "median_delay_s": null,
+      "triggers_per60s": 0.0
+     },
+     "sudden_body": {
+      "detected": 60,
+      "n": 60,
+      "rate": 1.0,
+      "ci95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "before_onset": 0,
+      "median_delay_s": 1.27
+     },
+     "gradual_body": {
+      "detected": 60,
+      "n": 60,
+      "rate": 1.0,
+      "ci95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "before_onset": 0,
+      "median_delay_s": 13.99
+     },
+     "slippery_patch": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 2.5300000000000002
+     },
+     "slippery_floor": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 2.2800000000000002
+     },
+     "gradual_floor": {
+      "detected": 29,
+      "n": 30,
+      "rate": 0.9666666666666667,
+      "ci95": [
+       0.8332924860304112,
+       0.9940915620051425
+      ],
+      "before_onset": 0,
+      "median_delay_s": 35.38
+     },
+     "push": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 1.31
+     },
+     "weak": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 1.56
+     },
+     "damp": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 1.05
+     },
+     "fric_local": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 2.5300000000000002
+     },
+     "fric_global": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 2.2800000000000002
+     },
+     "force_local": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 1.31
+     },
+     "weak_g": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 18.8
+     },
+     "damp_g": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 9.02
+     },
+     "fric_global_g": {
+      "detected": 29,
+      "n": 30,
+      "rate": 0.9666666666666667,
+      "ci95": [
+       0.8332924860304112,
+       0.9940915620051425
+      ],
+      "before_onset": 0,
+      "median_delay_s": 35.38
+     }
+    },
+    "0.25x": {
+     "chosen": {
+      "d": 0.25,
+      "h": 320,
+      "train_rate60": 0.0
+     },
+     "normal": {
+      "detected": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci95": [
+       -1.3877787807814457e-17,
+       0.113517091390478
+      ],
+      "before_onset": 0,
+      "median_delay_s": null,
+      "triggers_per60s": 0.0
+     },
+     "sudden_body": {
+      "detected": 60,
+      "n": 60,
+      "rate": 1.0,
+      "ci95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "before_onset": 0,
+      "median_delay_s": 4.46
+     },
+     "gradual_body": {
+      "detected": 60,
+      "n": 60,
+      "rate": 1.0,
+      "ci95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "before_onset": 0,
+      "median_delay_s": 29.880000000000003
+     },
+     "slippery_patch": {
+      "detected": 26,
+      "n": 30,
+      "rate": 0.8666666666666667,
+      "ci95": [
+       0.7031831605558306,
+       0.9469043057578189
+      ],
+      "before_onset": 0,
+      "median_delay_s": 11.280000000000001
+     },
+     "slippery_floor": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 8.33
+     },
+     "gradual_floor": {
+      "detected": 2,
+      "n": 30,
+      "rate": 0.06666666666666667,
+      "ci95": [
+       0.01847663532769335,
+       0.21323817721072091
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "push": {
+      "detected": 9,
+      "n": 30,
+      "rate": 0.3,
+      "ci95": [
+       0.16664562643958933,
+       0.4787612101166018
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "weak": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 5.630000000000001
+     },
+     "damp": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 3.96
+     },
+     "fric_local": {
+      "detected": 26,
+      "n": 30,
+      "rate": 0.8666666666666667,
+      "ci95": [
+       0.7031831605558306,
+       0.9469043057578189
+      ],
+      "before_onset": 0,
+      "median_delay_s": 11.280000000000001
+     },
+     "fric_global": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 8.33
+     },
+     "force_local": {
+      "detected": 9,
+      "n": 30,
+      "rate": 0.3,
+      "ci95": [
+       0.16664562643958933,
+       0.4787612101166018
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "weak_g": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 35.58
+     },
+     "damp_g": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 21.950000000000003
+     },
+     "fric_global_g": {
+      "detected": 2,
+      "n": 30,
+      "rate": 0.06666666666666667,
+      "ci95": [
+       0.01847663532769335,
+       0.21323817721072091
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     }
+    },
+    "0.5x": {
+     "chosen": {
+      "d": 0.25,
+      "h": 40,
+      "train_rate60": 0.03134697971850412
+     },
+     "normal": {
+      "detected": 3,
+      "n": 30,
+      "rate": 0.1,
+      "ci95": [
+       0.03459925995971615,
+       0.25621441315266624
+      ],
+      "before_onset": 0,
+      "median_delay_s": null,
+      "triggers_per60s": 0.13414815918914888
+     },
+     "sudden_body": {
+      "detected": 60,
+      "n": 60,
+      "rate": 1.0,
+      "ci95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "before_onset": 0,
+      "median_delay_s": 2.3200000000000003
+     },
+     "gradual_body": {
+      "detected": 57,
+      "n": 60,
+      "rate": 0.95,
+      "ci95": [
+       0.8629926537490016,
+       0.9828508088208587
+      ],
+      "before_onset": 0,
+      "median_delay_s": 29.55
+     },
+     "slippery_patch": {
+      "detected": 21,
+      "n": 30,
+      "rate": 0.7,
+      "ci95": [
+       0.5212387898833981,
+       0.8333543735604105
+      ],
+      "before_onset": 0,
+      "median_delay_s": 8.25
+     },
+     "slippery_floor": {
+      "detected": 28,
+      "n": 30,
+      "rate": 0.9333333333333333,
+      "ci95": [
+       0.7867618227892791,
+       0.9815233646723066
+      ],
+      "before_onset": 0,
+      "median_delay_s": 5.35
+     },
+     "gradual_floor": {
+      "detected": 7,
+      "n": 30,
+      "rate": 0.23333333333333334,
+      "ci95": [
+       0.11792239210501232,
+       0.40928672330324267
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "push": {
+      "detected": 24,
+      "n": 30,
+      "rate": 0.8,
+      "ci95": [
+       0.6269395261897256,
+       0.9049502189759876
+      ],
+      "before_onset": 0,
+      "median_delay_s": 2.41
+     },
+     "weak": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 2.88
+     },
+     "damp": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 1.9100000000000001
+     },
+     "fric_local": {
+      "detected": 21,
+      "n": 30,
+      "rate": 0.7,
+      "ci95": [
+       0.5212387898833981,
+       0.8333543735604105
+      ],
+      "before_onset": 0,
+      "median_delay_s": 8.25
+     },
+     "fric_global": {
+      "detected": 28,
+      "n": 30,
+      "rate": 0.9333333333333333,
+      "ci95": [
+       0.7867618227892791,
+       0.9815233646723066
+      ],
+      "before_onset": 0,
+      "median_delay_s": 5.35
+     },
+     "force_local": {
+      "detected": 24,
+      "n": 30,
+      "rate": 0.8,
+      "ci95": [
+       0.6269395261897256,
+       0.9049502189759876
+      ],
+      "before_onset": 0,
+      "median_delay_s": 2.41
+     },
+     "weak_g": {
+      "detected": 27,
+      "n": 30,
+      "rate": 0.9,
+      "ci95": [
+       0.7437855868473339,
+       0.9654007400402839
+      ],
+      "before_onset": 0,
+      "median_delay_s": 36.370000000000005
+     },
+     "damp_g": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 23.36
+     },
+     "fric_global_g": {
+      "detected": 7,
+      "n": 30,
+      "rate": 0.23333333333333334,
+      "ci95": [
+       0.11792239210501232,
+       0.40928672330324267
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     }
+    },
+    "0.75x": {
+     "chosen": {
+      "d": 0.25,
+      "h": 80,
+      "train_rate60": 0.010448993239501374
+     },
+     "normal": {
+      "detected": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci95": [
+       -1.3877787807814457e-17,
+       0.113517091390478
+      ],
+      "before_onset": 0,
+      "median_delay_s": null,
+      "triggers_per60s": 0.0
+     },
+     "sudden_body": {
+      "detected": 39,
+      "n": 60,
+      "rate": 0.65,
+      "ci95": [
+       0.5236238380947751,
+       0.7583239827618451
+      ],
+      "before_onset": 0,
+      "median_delay_s": 21.46
+     },
+     "gradual_body": {
+      "detected": 15,
+      "n": 60,
+      "rate": 0.25,
+      "ci95": [
+       0.1577638557841185,
+       0.372323109454848
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "slippery_patch": {
+      "detected": 8,
+      "n": 30,
+      "rate": 0.26666666666666666,
+      "ci95": [
+       0.14182495553910618,
+       0.4444830204431169
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "slippery_floor": {
+      "detected": 19,
+      "n": 30,
+      "rate": 0.6333333333333333,
+      "ci95": [
+       0.45513246433604937,
+       0.7812629779598231
+      ],
+      "before_onset": 0,
+      "median_delay_s": 16.83
+     },
+     "gradual_floor": {
+      "detected": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci95": [
+       -1.3877787807814457e-17,
+       0.113517091390478
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "push": {
+      "detected": 3,
+      "n": 30,
+      "rate": 0.1,
+      "ci95": [
+       0.03459925995971615,
+       0.25621441315266624
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "weak": {
+      "detected": 14,
+      "n": 30,
+      "rate": 0.4666666666666667,
+      "ci95": [
+       0.30232127224128236,
+       0.6385798671847496
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "damp": {
+      "detected": 25,
+      "n": 30,
+      "rate": 0.8333333333333334,
+      "ci95": [
+       0.6643529481431982,
+       0.9266356575964831
+      ],
+      "before_onset": 0,
+      "median_delay_s": 17.03
+     },
+     "fric_local": {
+      "detected": 8,
+      "n": 30,
+      "rate": 0.26666666666666666,
+      "ci95": [
+       0.14182495553910618,
+       0.4444830204431169
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "fric_global": {
+      "detected": 19,
+      "n": 30,
+      "rate": 0.6333333333333333,
+      "ci95": [
+       0.45513246433604937,
+       0.7812629779598231
+      ],
+      "before_onset": 0,
+      "median_delay_s": 16.83
+     },
+     "force_local": {
+      "detected": 3,
+      "n": 30,
+      "rate": 0.1,
+      "ci95": [
+       0.03459925995971615,
+       0.25621441315266624
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "weak_g": {
+      "detected": 5,
+      "n": 30,
+      "rate": 0.16666666666666666,
+      "ci95": [
+       0.07336434240351683,
+       0.33564705185680177
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "damp_g": {
+      "detected": 10,
+      "n": 30,
+      "rate": 0.3333333333333333,
+      "ci95": [
+       0.19230295526846194,
+       0.5122027418616973
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "fric_global_g": {
+      "detected": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci95": [
+       -1.3877787807814457e-17,
+       0.113517091390478
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     }
+    },
+    "1x": {
+     "chosen": {
+      "d": 0.25,
+      "h": 80,
+      "train_rate60": 0.0
+     },
+     "normal": {
+      "detected": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci95": [
+       -1.3877787807814457e-17,
+       0.113517091390478
+      ],
+      "before_onset": 0,
+      "median_delay_s": null,
+      "triggers_per60s": 0.0
+     },
+     "sudden_body": {
+      "detected": 11,
+      "n": 60,
+      "rate": 0.18333333333333332,
+      "ci95": [
+       0.1055768903713613,
+       0.29919993226466285
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "gradual_body": {
+      "detected": 7,
+      "n": 60,
+      "rate": 0.11666666666666667,
+      "ci95": [
+       0.05767647403450049,
+       0.2217902059985814
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "slippery_patch": {
+      "detected": 5,
+      "n": 30,
+      "rate": 0.16666666666666666,
+      "ci95": [
+       0.07336434240351683,
+       0.33564705185680177
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "slippery_floor": {
+      "detected": 15,
+      "n": 30,
+      "rate": 0.5,
+      "ci95": [
+       0.33153851227173764,
+       0.6684614877282624
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "gradual_floor": {
+      "detected": 2,
+      "n": 30,
+      "rate": 0.06666666666666667,
+      "ci95": [
+       0.01847663532769335,
+       0.21323817721072091
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "push": {
+      "detected": 2,
+      "n": 30,
+      "rate": 0.06666666666666667,
+      "ci95": [
+       0.01847663532769335,
+       0.21323817721072091
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "weak": {
+      "detected": 2,
+      "n": 30,
+      "rate": 0.06666666666666667,
+      "ci95": [
+       0.01847663532769335,
+       0.21323817721072091
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "damp": {
+      "detected": 9,
+      "n": 30,
+      "rate": 0.3,
+      "ci95": [
+       0.16664562643958933,
+       0.4787612101166018
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "fric_local": {
+      "detected": 5,
+      "n": 30,
+      "rate": 0.16666666666666666,
+      "ci95": [
+       0.07336434240351683,
+       0.33564705185680177
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "fric_global": {
+      "detected": 15,
+      "n": 30,
+      "rate": 0.5,
+      "ci95": [
+       0.33153851227173764,
+       0.6684614877282624
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "force_local": {
+      "detected": 2,
+      "n": 30,
+      "rate": 0.06666666666666667,
+      "ci95": [
+       0.01847663532769335,
+       0.21323817721072091
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "weak_g": {
+      "detected": 2,
+      "n": 30,
+      "rate": 0.06666666666666667,
+      "ci95": [
+       0.01847663532769335,
+       0.21323817721072091
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "damp_g": {
+      "detected": 5,
+      "n": 30,
+      "rate": 0.16666666666666666,
+      "ci95": [
+       0.07336434240351683,
+       0.33564705185680177
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "fric_global_g": {
+      "detected": 2,
+      "n": 30,
+      "rate": 0.06666666666666667,
+      "ci95": [
+       0.01847663532769335,
+       0.21323817721072091
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     }
+    },
+    "1.5x": {
+     "chosen": {
+      "d": 0.5,
+      "h": 20,
+      "train_rate60": 0.041795972958005495
+     },
+     "normal": {
+      "detected": 2,
+      "n": 30,
+      "rate": 0.06666666666666667,
+      "ci95": [
+       0.01847663532769335,
+       0.21323817721072091
+      ],
+      "before_onset": 0,
+      "median_delay_s": null,
+      "triggers_per60s": 0.08943210612609925
+     },
+     "sudden_body": {
+      "detected": 5,
+      "n": 60,
+      "rate": 0.08333333333333333,
+      "ci95": [
+       0.03611992405048589,
+       0.18069168468112481
+      ],
+      "before_onset": 1,
+      "median_delay_s": null
+     },
+     "gradual_body": {
+      "detected": 2,
+      "n": 60,
+      "rate": 0.03333333333333333,
+      "ci95": [
+       0.009189126490150246,
+       0.11363987528925378
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "slippery_patch": {
+      "detected": 8,
+      "n": 30,
+      "rate": 0.26666666666666666,
+      "ci95": [
+       0.14182495553910618,
+       0.4444830204431169
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "slippery_floor": {
+      "detected": 17,
+      "n": 30,
+      "rate": 0.5666666666666667,
+      "ci95": [
+       0.3919700954540873,
+       0.7262276256938489
+      ],
+      "before_onset": 0,
+      "median_delay_s": 26.66
+     },
+     "gradual_floor": {
+      "detected": 1,
+      "n": 30,
+      "rate": 0.03333333333333333,
+      "ci95": [
+       0.0059084379948573795,
+       0.16670751396958874
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "push": {
+      "detected": 2,
+      "n": 30,
+      "rate": 0.06666666666666667,
+      "ci95": [
+       0.01847663532769335,
+       0.21323817721072091
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "weak": {
+      "detected": 3,
+      "n": 30,
+      "rate": 0.1,
+      "ci95": [
+       0.03459925995971615,
+       0.25621441315266624
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "damp": {
+      "detected": 2,
+      "n": 30,
+      "rate": 0.06666666666666667,
+      "ci95": [
+       0.01847663532769335,
+       0.21323817721072091
+      ],
+      "before_onset": 1,
+      "median_delay_s": null
+     },
+     "fric_local": {
+      "detected": 8,
+      "n": 30,
+      "rate": 0.26666666666666666,
+      "ci95": [
+       0.14182495553910618,
+       0.4444830204431169
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "fric_global": {
+      "detected": 17,
+      "n": 30,
+      "rate": 0.5666666666666667,
+      "ci95": [
+       0.3919700954540873,
+       0.7262276256938489
+      ],
+      "before_onset": 0,
+      "median_delay_s": 26.66
+     },
+     "force_local": {
+      "detected": 2,
+      "n": 30,
+      "rate": 0.06666666666666667,
+      "ci95": [
+       0.01847663532769335,
+       0.21323817721072091
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "weak_g": {
+      "detected": 1,
+      "n": 30,
+      "rate": 0.03333333333333333,
+      "ci95": [
+       0.0059084379948573795,
+       0.16670751396958874
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "damp_g": {
+      "detected": 1,
+      "n": 30,
+      "rate": 0.03333333333333333,
+      "ci95": [
+       0.0059084379948573795,
+       0.16670751396958874
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "fric_global_g": {
+      "detected": 1,
+      "n": 30,
+      "rate": 0.03333333333333333,
+      "ci95": [
+       0.0059084379948573795,
+       0.16670751396958874
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     }
+    }
+   },
+   "breakdown": {
+    "sudden_body": 0.5,
+    "gradual_body": 0.5,
+    "slippery_patch": 0.25,
+    "slippery_floor": 0.5,
+    "gradual_floor": 0.0,
+    "push": 0.0
+   }
+  },
+  "window": {
+   "H": 25,
+   "cells": {
+    "0x": {
+     "chosen": {
+      "d": 0.25,
+      "h": 320,
+      "train_rate60": 0.0
+     },
+     "normal": {
+      "detected": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci95": [
+       -1.3877787807814457e-17,
+       0.113517091390478
+      ],
+      "before_onset": 0,
+      "median_delay_s": null,
+      "triggers_per60s": 0.0
+     },
+     "sudden_body": {
+      "detected": 59,
+      "n": 60,
+      "rate": 0.9833333333333333,
+      "ci95": [
+       0.9114466177322051,
+       0.9970519161391262
+      ],
+      "before_onset": 0,
+      "median_delay_s": 0.8200000000000001
+     },
+     "gradual_body": {
+      "detected": 60,
+      "n": 60,
+      "rate": 1.0,
+      "ci95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "before_onset": 0,
+      "median_delay_s": 11.43
+     },
+     "slippery_patch": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 1.3
+     },
+     "slippery_floor": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 1.3800000000000001
+     },
+     "gradual_floor": {
+      "detected": 28,
+      "n": 30,
+      "rate": 0.9333333333333333,
+      "ci95": [
+       0.7867618227892791,
+       0.9815233646723066
+      ],
+      "before_onset": 0,
+      "median_delay_s": 31.910000000000004
+     },
+     "push": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 0.74
+     },
+     "weak": {
+      "detected": 29,
+      "n": 30,
+      "rate": 0.9666666666666667,
+      "ci95": [
+       0.8332924860304112,
+       0.9940915620051425
+      ],
+      "before_onset": 0,
+      "median_delay_s": 0.91
+     },
+     "damp": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 0.72
+     },
+     "fric_local": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 1.3
+     },
+     "fric_global": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 1.3800000000000001
+     },
+     "force_local": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 0.74
+     },
+     "weak_g": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 14.350000000000001
+     },
+     "damp_g": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 8.440000000000001
+     },
+     "fric_global_g": {
+      "detected": 28,
+      "n": 30,
+      "rate": 0.9333333333333333,
+      "ci95": [
+       0.7867618227892791,
+       0.9815233646723066
+      ],
+      "before_onset": 0,
+      "median_delay_s": 31.910000000000004
+     }
+    },
+    "0.25x": {
+     "chosen": {
+      "d": 0.25,
+      "h": 80,
+      "train_rate60": 0.0
+     },
+     "normal": {
+      "detected": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci95": [
+       -1.3877787807814457e-17,
+       0.113517091390478
+      ],
+      "before_onset": 0,
+      "median_delay_s": null,
+      "triggers_per60s": 0.0
+     },
+     "sudden_body": {
+      "detected": 59,
+      "n": 60,
+      "rate": 0.9833333333333333,
+      "ci95": [
+       0.9114466177322051,
+       0.9970519161391262
+      ],
+      "before_onset": 0,
+      "median_delay_s": 0.86
+     },
+     "gradual_body": {
+      "detected": 60,
+      "n": 60,
+      "rate": 1.0,
+      "ci95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "before_onset": 0,
+      "median_delay_s": 13.91
+     },
+     "slippery_patch": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 1.84
+     },
+     "slippery_floor": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 1.55
+     },
+     "gradual_floor": {
+      "detected": 28,
+      "n": 30,
+      "rate": 0.9333333333333333,
+      "ci95": [
+       0.7867618227892791,
+       0.9815233646723066
+      ],
+      "before_onset": 0,
+      "median_delay_s": 39.2
+     },
+     "push": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 0.77
+     },
+     "weak": {
+      "detected": 29,
+      "n": 30,
+      "rate": 0.9666666666666667,
+      "ci95": [
+       0.8332924860304112,
+       0.9940915620051425
+      ],
+      "before_onset": 0,
+      "median_delay_s": 0.92
+     },
+     "damp": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 0.77
+     },
+     "fric_local": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 1.84
+     },
+     "fric_global": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 1.55
+     },
+     "force_local": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 0.77
+     },
+     "weak_g": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 19.240000000000002
+     },
+     "damp_g": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 11.68
+     },
+     "fric_global_g": {
+      "detected": 28,
+      "n": 30,
+      "rate": 0.9333333333333333,
+      "ci95": [
+       0.7867618227892791,
+       0.9815233646723066
+      ],
+      "before_onset": 0,
+      "median_delay_s": 39.2
+     }
+    },
+    "0.5x": {
+     "chosen": {
+      "d": 0.25,
+      "h": 160,
+      "train_rate60": 0.0
+     },
+     "normal": {
+      "detected": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci95": [
+       -1.3877787807814457e-17,
+       0.113517091390478
+      ],
+      "before_onset": 0,
+      "median_delay_s": null,
+      "triggers_per60s": 0.0
+     },
+     "sudden_body": {
+      "detected": 59,
+      "n": 60,
+      "rate": 0.9833333333333333,
+      "ci95": [
+       0.9114466177322051,
+       0.9970519161391262
+      ],
+      "before_onset": 0,
+      "median_delay_s": 3.2300000000000004
+     },
+     "gradual_body": {
+      "detected": 60,
+      "n": 60,
+      "rate": 1.0,
+      "ci95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "before_onset": 0,
+      "median_delay_s": 27.42
+     },
+     "slippery_patch": {
+      "detected": 24,
+      "n": 30,
+      "rate": 0.8,
+      "ci95": [
+       0.6269395261897256,
+       0.9049502189759876
+      ],
+      "before_onset": 0,
+      "median_delay_s": 12.100000000000001
+     },
+     "slippery_floor": {
+      "detected": 27,
+      "n": 30,
+      "rate": 0.9,
+      "ci95": [
+       0.7437855868473339,
+       0.9654007400402839
+      ],
+      "before_onset": 0,
+      "median_delay_s": 7.43
+     },
+     "gradual_floor": {
+      "detected": 2,
+      "n": 30,
+      "rate": 0.06666666666666667,
+      "ci95": [
+       0.01847663532769335,
+       0.21323817721072091
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "push": {
+      "detected": 26,
+      "n": 30,
+      "rate": 0.8666666666666667,
+      "ci95": [
+       0.7031831605558306,
+       0.9469043057578189
+      ],
+      "before_onset": 0,
+      "median_delay_s": 2.88
+     },
+     "weak": {
+      "detected": 29,
+      "n": 30,
+      "rate": 0.9666666666666667,
+      "ci95": [
+       0.8332924860304112,
+       0.9940915620051425
+      ],
+      "before_onset": 0,
+      "median_delay_s": 3.14
+     },
+     "damp": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 3.35
+     },
+     "fric_local": {
+      "detected": 24,
+      "n": 30,
+      "rate": 0.8,
+      "ci95": [
+       0.6269395261897256,
+       0.9049502189759876
+      ],
+      "before_onset": 0,
+      "median_delay_s": 12.100000000000001
+     },
+     "fric_global": {
+      "detected": 27,
+      "n": 30,
+      "rate": 0.9,
+      "ci95": [
+       0.7437855868473339,
+       0.9654007400402839
+      ],
+      "before_onset": 0,
+      "median_delay_s": 7.43
+     },
+     "force_local": {
+      "detected": 26,
+      "n": 30,
+      "rate": 0.8666666666666667,
+      "ci95": [
+       0.7031831605558306,
+       0.9469043057578189
+      ],
+      "before_onset": 0,
+      "median_delay_s": 2.88
+     },
+     "weak_g": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 31.44
+     },
+     "damp_g": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 23.9
+     },
+     "fric_global_g": {
+      "detected": 2,
+      "n": 30,
+      "rate": 0.06666666666666667,
+      "ci95": [
+       0.01847663532769335,
+       0.21323817721072091
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     }
+    },
+    "0.75x": {
+     "chosen": {
+      "d": 0.25,
+      "h": 80,
+      "train_rate60": 0.010448993239501374
+     },
+     "normal": {
+      "detected": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci95": [
+       -1.3877787807814457e-17,
+       0.113517091390478
+      ],
+      "before_onset": 0,
+      "median_delay_s": null,
+      "triggers_per60s": 0.0
+     },
+     "sudden_body": {
+      "detected": 59,
+      "n": 60,
+      "rate": 0.9833333333333333,
+      "ci95": [
+       0.9114466177322051,
+       0.9970519161391262
+      ],
+      "before_onset": 0,
+      "median_delay_s": 4.28
+     },
+     "gradual_body": {
+      "detected": 56,
+      "n": 60,
+      "rate": 0.9333333333333333,
+      "ci95": [
+       0.8407442010623228,
+       0.973771725856802
+      ],
+      "before_onset": 0,
+      "median_delay_s": 33.61
+     },
+     "slippery_patch": {
+      "detected": 12,
+      "n": 30,
+      "rate": 0.4,
+      "ci95": [
+       0.24590394326083403,
+       0.5767994750172616
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "slippery_floor": {
+      "detected": 26,
+      "n": 30,
+      "rate": 0.8666666666666667,
+      "ci95": [
+       0.7031831605558306,
+       0.9469043057578189
+      ],
+      "before_onset": 0,
+      "median_delay_s": 10.8
+     },
+     "gradual_floor": {
+      "detected": 2,
+      "n": 30,
+      "rate": 0.06666666666666667,
+      "ci95": [
+       0.01847663532769335,
+       0.21323817721072091
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "push": {
+      "detected": 25,
+      "n": 30,
+      "rate": 0.8333333333333334,
+      "ci95": [
+       0.6643529481431982,
+       0.9266356575964831
+      ],
+      "before_onset": 0,
+      "median_delay_s": 2.91
+     },
+     "weak": {
+      "detected": 29,
+      "n": 30,
+      "rate": 0.9666666666666667,
+      "ci95": [
+       0.8332924860304112,
+       0.9940915620051425
+      ],
+      "before_onset": 0,
+      "median_delay_s": 4.28
+     },
+     "damp": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 4.26
+     },
+     "fric_local": {
+      "detected": 12,
+      "n": 30,
+      "rate": 0.4,
+      "ci95": [
+       0.24590394326083403,
+       0.5767994750172616
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "fric_global": {
+      "detected": 26,
+      "n": 30,
+      "rate": 0.8666666666666667,
+      "ci95": [
+       0.7031831605558306,
+       0.9469043057578189
+      ],
+      "before_onset": 0,
+      "median_delay_s": 10.8
+     },
+     "force_local": {
+      "detected": 25,
+      "n": 30,
+      "rate": 0.8333333333333334,
+      "ci95": [
+       0.6643529481431982,
+       0.9266356575964831
+      ],
+      "before_onset": 0,
+      "median_delay_s": 2.91
+     },
+     "weak_g": {
+      "detected": 26,
+      "n": 30,
+      "rate": 0.8666666666666667,
+      "ci95": [
+       0.7031831605558306,
+       0.9469043057578189
+      ],
+      "before_onset": 0,
+      "median_delay_s": 37.650000000000006
+     },
+     "damp_g": {
+      "detected": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.8864829086095221,
+       1.0
+      ],
+      "before_onset": 0,
+      "median_delay_s": 29.11
+     },
+     "fric_global_g": {
+      "detected": 2,
+      "n": 30,
+      "rate": 0.06666666666666667,
+      "ci95": [
+       0.01847663532769335,
+       0.21323817721072091
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     }
+    },
+    "1x": {
+     "chosen": {
+      "d": 0.25,
+      "h": 40,
+      "train_rate60": 0.020897986479002748
+     },
+     "normal": {
+      "detected": 1,
+      "n": 30,
+      "rate": 0.03333333333333333,
+      "ci95": [
+       0.0059084379948573795,
+       0.16670751396958874
+      ],
+      "before_onset": 0,
+      "median_delay_s": null,
+      "triggers_per60s": 0.04471605306304963
+     },
+     "sudden_body": {
+      "detected": 53,
+      "n": 60,
+      "rate": 0.8833333333333333,
+      "ci95": [
+       0.7782097940014187,
+       0.9423235259654995
+      ],
+      "before_onset": 0,
+      "median_delay_s": 4.25
+     },
+     "gradual_body": {
+      "detected": 51,
+      "n": 60,
+      "rate": 0.85,
+      "ci95": [
+       0.7388517410884038,
+       0.9190265075770431
+      ],
+      "before_onset": 0,
+      "median_delay_s": 35.739999999999995
+     },
+     "slippery_patch": {
+      "detected": 17,
+      "n": 30,
+      "rate": 0.5666666666666667,
+      "ci95": [
+       0.3919700954540873,
+       0.7262276256938489
+      ],
+      "before_onset": 0,
+      "median_delay_s": 37.78
+     },
+     "slippery_floor": {
+      "detected": 25,
+      "n": 30,
+      "rate": 0.8333333333333334,
+      "ci95": [
+       0.6643529481431982,
+       0.9266356575964831
+      ],
+      "before_onset": 0,
+      "median_delay_s": 12.32
+     },
+     "gradual_floor": {
+      "detected": 6,
+      "n": 30,
+      "rate": 0.2,
+      "ci95": [
+       0.09504978102401235,
+       0.37306047381027446
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "push": {
+      "detected": 22,
+      "n": 30,
+      "rate": 0.7333333333333333,
+      "ci95": [
+       0.5555169795568831,
+       0.8581750444608938
+      ],
+      "before_onset": 0,
+      "median_delay_s": 2.59
+     },
+     "weak": {
+      "detected": 26,
+      "n": 30,
+      "rate": 0.8666666666666667,
+      "ci95": [
+       0.7031831605558306,
+       0.9469043057578189
+      ],
+      "before_onset": 0,
+      "median_delay_s": 3.35
+     },
+     "damp": {
+      "detected": 27,
+      "n": 30,
+      "rate": 0.9,
+      "ci95": [
+       0.7437855868473339,
+       0.9654007400402839
+      ],
+      "before_onset": 0,
+      "median_delay_s": 4.92
+     },
+     "fric_local": {
+      "detected": 17,
+      "n": 30,
+      "rate": 0.5666666666666667,
+      "ci95": [
+       0.3919700954540873,
+       0.7262276256938489
+      ],
+      "before_onset": 0,
+      "median_delay_s": 37.78
+     },
+     "fric_global": {
+      "detected": 25,
+      "n": 30,
+      "rate": 0.8333333333333334,
+      "ci95": [
+       0.6643529481431982,
+       0.9266356575964831
+      ],
+      "before_onset": 0,
+      "median_delay_s": 12.32
+     },
+     "force_local": {
+      "detected": 22,
+      "n": 30,
+      "rate": 0.7333333333333333,
+      "ci95": [
+       0.5555169795568831,
+       0.8581750444608938
+      ],
+      "before_onset": 0,
+      "median_delay_s": 2.59
+     },
+     "weak_g": {
+      "detected": 24,
+      "n": 30,
+      "rate": 0.8,
+      "ci95": [
+       0.6269395261897256,
+       0.9049502189759876
+      ],
+      "before_onset": 0,
+      "median_delay_s": 36.510000000000005
+     },
+     "damp_g": {
+      "detected": 27,
+      "n": 30,
+      "rate": 0.9,
+      "ci95": [
+       0.7437855868473339,
+       0.9654007400402839
+      ],
+      "before_onset": 0,
+      "median_delay_s": 33.91
+     },
+     "fric_global_g": {
+      "detected": 6,
+      "n": 30,
+      "rate": 0.2,
+      "ci95": [
+       0.09504978102401235,
+       0.37306047381027446
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     }
+    },
+    "1.5x": {
+     "chosen": {
+      "d": 0.25,
+      "h": 40,
+      "train_rate60": 0.041795972958005495
+     },
+     "normal": {
+      "detected": 4,
+      "n": 30,
+      "rate": 0.13333333333333333,
+      "ci95": [
+       0.05309569424218104,
+       0.2968168394441695
+      ],
+      "before_onset": 0,
+      "median_delay_s": null,
+      "triggers_per60s": 0.1788642122521985
+     },
+     "sudden_body": {
+      "detected": 19,
+      "n": 60,
+      "rate": 0.31666666666666665,
+      "ci95": [
+       0.21305705841174333,
+       0.4423400494301654
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "gradual_body": {
+      "detected": 11,
+      "n": 60,
+      "rate": 0.18333333333333332,
+      "ci95": [
+       0.1055768903713613,
+       0.29919993226466285
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "slippery_patch": {
+      "detected": 8,
+      "n": 30,
+      "rate": 0.26666666666666666,
+      "ci95": [
+       0.14182495553910618,
+       0.4444830204431169
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "slippery_floor": {
+      "detected": 22,
+      "n": 30,
+      "rate": 0.7333333333333333,
+      "ci95": [
+       0.5555169795568831,
+       0.8581750444608938
+      ],
+      "before_onset": 0,
+      "median_delay_s": 14.809999999999999
+     },
+     "gradual_floor": {
+      "detected": 1,
+      "n": 30,
+      "rate": 0.03333333333333333,
+      "ci95": [
+       0.0059084379948573795,
+       0.16670751396958874
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "push": {
+      "detected": 12,
+      "n": 30,
+      "rate": 0.4,
+      "ci95": [
+       0.24590394326083403,
+       0.5767994750172616
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "weak": {
+      "detected": 13,
+      "n": 30,
+      "rate": 0.43333333333333335,
+      "ci95": [
+       0.2737723743061511,
+       0.6080299045459127
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "damp": {
+      "detected": 6,
+      "n": 30,
+      "rate": 0.2,
+      "ci95": [
+       0.09504978102401235,
+       0.37306047381027446
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "fric_local": {
+      "detected": 8,
+      "n": 30,
+      "rate": 0.26666666666666666,
+      "ci95": [
+       0.14182495553910618,
+       0.4444830204431169
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "fric_global": {
+      "detected": 22,
+      "n": 30,
+      "rate": 0.7333333333333333,
+      "ci95": [
+       0.5555169795568831,
+       0.8581750444608938
+      ],
+      "before_onset": 0,
+      "median_delay_s": 14.809999999999999
+     },
+     "force_local": {
+      "detected": 12,
+      "n": 30,
+      "rate": 0.4,
+      "ci95": [
+       0.24590394326083403,
+       0.5767994750172616
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "weak_g": {
+      "detected": 6,
+      "n": 30,
+      "rate": 0.2,
+      "ci95": [
+       0.09504978102401235,
+       0.37306047381027446
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "damp_g": {
+      "detected": 5,
+      "n": 30,
+      "rate": 0.16666666666666666,
+      "ci95": [
+       0.07336434240351683,
+       0.33564705185680177
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     },
+     "fric_global_g": {
+      "detected": 1,
+      "n": 30,
+      "rate": 0.03333333333333333,
+      "ci95": [
+       0.0059084379948573795,
+       0.16670751396958874
+      ],
+      "before_onset": 0,
+      "median_delay_s": null
+     }
+    }
+   },
+   "breakdown": {
+    "sudden_body": 1.0,
+    "gradual_body": 1.0,
+    "slippery_patch": 0.25,
+    "slippery_floor": 0.75,
+    "gradual_floor": 0.25,
+    "push": 0.5
+   }
+  }
+ },
+ "hypotheses": {
+  "H1": {
+   "short": 0.5,
+   "window": 1.0,
+   "passed": true
+  },
+  "H2": {
+   "passed": false
+  },
+  "H3": {
+   "level": 1.0,
+   "gradual_body": {
+    "detected": 51,
+    "n": 60,
+    "rate": 0.85,
+    "ci95": [
+     0.7388517410884038,
+     0.9190265075770431
+    ],
+    "before_onset": 0,
+    "median_delay_s": 35.739999999999995
+   },
+   "passed": true
+  },
+  "H4": {
+   "short": {
+    "0x": {
+     "body": 1.0,
+     "slippery_patch": 1.0,
+     "slippery_floor": 1.0,
+     "gradual_floor": 0.9666666666666667,
+     "push": 1.0
+    },
+    "0.25x": {
+     "body": 1.0,
+     "slippery_patch": 0.8666666666666667,
+     "slippery_floor": 1.0,
+     "gradual_floor": 0.06666666666666667,
+     "push": 0.3
+    },
+    "0.5x": {
+     "body": 1.0,
+     "slippery_patch": 0.7,
+     "slippery_floor": 0.9333333333333333,
+     "gradual_floor": 0.23333333333333334,
+     "push": 0.8
+    },
+    "0.75x": {
+     "body": 0.65,
+     "slippery_patch": 0.26666666666666666,
+     "slippery_floor": 0.6333333333333333,
+     "gradual_floor": 0.0,
+     "push": 0.1
+    },
+    "1x": {
+     "body": 0.18333333333333332,
+     "slippery_patch": 0.16666666666666666,
+     "slippery_floor": 0.5,
+     "gradual_floor": 0.06666666666666667,
+     "push": 0.06666666666666667
+    },
+    "1.5x": {
+     "body": 0.08333333333333333,
+     "slippery_patch": 0.26666666666666666,
+     "slippery_floor": 0.5666666666666667,
+     "gradual_floor": 0.03333333333333333,
+     "push": 0.06666666666666667
+    }
+   },
+   "window": {
+    "0x": {
+     "body": 0.9833333333333333,
+     "slippery_patch": 1.0,
+     "slippery_floor": 1.0,
+     "gradual_floor": 0.9333333333333333,
+     "push": 1.0
+    },
+    "0.25x": {
+     "body": 0.9833333333333333,
+     "slippery_patch": 1.0,
+     "slippery_floor": 1.0,
+     "gradual_floor": 0.9333333333333333,
+     "push": 1.0
+    },
+    "0.5x": {
+     "body": 0.9833333333333333,
+     "slippery_patch": 0.8,
+     "slippery_floor": 0.9,
+     "gradual_floor": 0.06666666666666667,
+     "push": 0.8666666666666667
+    },
+    "0.75x": {
+     "body": 0.9833333333333333,
+     "slippery_patch": 0.4,
+     "slippery_floor": 0.8666666666666667,
+     "gradual_floor": 0.06666666666666667,
+     "push": 0.8333333333333334
+    },
+    "1x": {
+     "body": 0.8833333333333333,
+     "slippery_patch": 0.5666666666666667,
+     "slippery_floor": 0.8333333333333334,
+     "gradual_floor": 0.2,
+     "push": 0.7333333333333333
+    },
+    "1.5x": {
+     "body": 0.31666666666666665,
+     "slippery_patch": 0.26666666666666666,
+     "slippery_floor": 0.7333333333333333,
+     "gradual_floor": 0.03333333333333333,
+     "push": 0.4
+    }
+   }
+  }
+ }
+}
