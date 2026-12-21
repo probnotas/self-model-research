@@ -2,6 +2,10 @@
 
 SIMULATION ONLY (MuJoCo Playground Unitree G1, MJX, RunPod A40). Nothing here ran on hardware.
 
+**Update from Rung 20 (2026-12-21):** on a second set of new test seeds at 1x, the same 0.5 s detector caught 53/60
+sudden faults again, but only 37/60 (62%) gradual ones. Pooled over both tests, gradual detection at 1x is 88/120
+(73%). Quote that instead of the 85% below. The numbers below are this rung's own and are unchanged.
+
 ## Plain-language summary (reusable)
 In simulation, a Unitree G1 humanoid's wear detector compares the robot's movements with what its own learned body
 model predicted. With the model predicting 0.5 s ahead instead of 0.2 s, it caught 53 of 60 sudden leg faults (88%)

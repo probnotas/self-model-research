@@ -1,0 +1,2833 @@
+{
+ "results": {
+  "1x": {
+   "A": {
+    "name": "1x arm A",
+    "accuracy": 0.8625,
+    "correct": 207,
+    "total": 240,
+    "ci95": [
+     0.8166666666666667,
+     0.9041666666666667
+    ],
+    "body_called_body": {
+     "k": 87,
+     "n": 120,
+     "rate": 0.725,
+     "ci95": [
+      0.6390686764395932,
+      0.7969722015852385
+     ]
+    },
+    "world_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 4,
+    "body_loss": {
+     "missed": 30,
+     "called_world": 3,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": 15.120000000000001,
+     "gradual_body": 48.86
+    },
+    "classifier_on_detected": {
+     "k": 126,
+     "n": 129
+    },
+    "auroc_detected": 0.9977207977207977,
+    "score_18d": {
+     "correct": 135,
+     "ceiling": 158,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 4,
+      "called_body": 0,
+      "called_world": 4,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 24,
+      "called_body": 23,
+      "called_world": 1,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 29,
+      "called_body": 29,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 13,
+      "called_body": 0,
+      "called_world": 6,
+      "no_call": 7,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 21,
+      "called_body": 0,
+      "called_world": 10,
+      "no_call": 11,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 21,
+      "called_body": 0,
+      "called_world": 21,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 17,
+      "called_body": 15,
+      "called_world": 2,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 20,
+      "called_body": 20,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 4,
+      "called_body": 0,
+      "called_world": 2,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   },
+   "B": {
+    "name": "1x arm B",
+    "accuracy": 0.8666666666666667,
+    "correct": 208,
+    "total": 240,
+    "ci95": [
+     0.8208333333333333,
+     0.9083333333333333
+    ],
+    "body_called_body": {
+     "k": 88,
+     "n": 120,
+     "rate": 0.7333333333333333,
+     "ci95": [
+      0.6478739437150142,
+      0.8043165964588853
+     ]
+    },
+    "world_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 4,
+    "body_loss": {
+     "missed": 30,
+     "called_world": 2,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": 15.120000000000001,
+     "gradual_body": 48.86
+    },
+    "classifier_on_detected": {
+     "k": 127,
+     "n": 129
+    },
+    "auroc_detected": 0.9951566951566951,
+    "score_18d": {
+     "correct": 136,
+     "ceiling": 158,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 4,
+      "called_body": 0,
+      "called_world": 4,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 24,
+      "called_body": 24,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 29,
+      "called_body": 29,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 13,
+      "called_body": 0,
+      "called_world": 6,
+      "no_call": 7,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 21,
+      "called_body": 0,
+      "called_world": 10,
+      "no_call": 11,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 21,
+      "called_body": 0,
+      "called_world": 21,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 17,
+      "called_body": 15,
+      "called_world": 2,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 20,
+      "called_body": 20,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 4,
+      "called_body": 0,
+      "called_world": 2,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   },
+   "C": {
+    "name": "1x arm C",
+    "accuracy": 0.8666666666666667,
+    "correct": 208,
+    "total": 240,
+    "ci95": [
+     0.8208333333333333,
+     0.9083333333333333
+    ],
+    "body_called_body": {
+     "k": 88,
+     "n": 120,
+     "rate": 0.7333333333333333,
+     "ci95": [
+      0.6478739437150142,
+      0.8043165964588853
+     ]
+    },
+    "world_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 4,
+    "body_loss": {
+     "missed": 30,
+     "called_world": 2,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": 15.120000000000001,
+     "gradual_body": 48.86
+    },
+    "classifier_on_detected": {
+     "k": 127,
+     "n": 129
+    },
+    "auroc_detected": 0.9977207977207977,
+    "score_18d": {
+     "correct": 136,
+     "ceiling": 158,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 4,
+      "called_body": 0,
+      "called_world": 4,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 24,
+      "called_body": 24,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 29,
+      "called_body": 29,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 13,
+      "called_body": 0,
+      "called_world": 6,
+      "no_call": 7,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 21,
+      "called_body": 0,
+      "called_world": 10,
+      "no_call": 11,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 21,
+      "called_body": 0,
+      "called_world": 21,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 17,
+      "called_body": 15,
+      "called_world": 2,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 20,
+      "called_body": 20,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 4,
+      "called_body": 0,
+      "called_world": 2,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   },
+   "A_with_step": {
+    "name": "1x arm A with step (check)",
+    "accuracy": 0.8625,
+    "correct": 207,
+    "total": 240,
+    "ci95": [
+     0.8166666666666667,
+     0.9041666666666667
+    ],
+    "body_called_body": {
+     "k": 87,
+     "n": 120,
+     "rate": 0.725,
+     "ci95": [
+      0.6390686764395932,
+      0.7969722015852385
+     ]
+    },
+    "world_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 4,
+    "body_loss": {
+     "missed": 30,
+     "called_world": 3,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": 15.120000000000001,
+     "gradual_body": 48.86
+    },
+    "classifier_on_detected": {
+     "k": 126,
+     "n": 129
+    },
+    "auroc_detected": 0.9977207977207977,
+    "score_18d": {
+     "correct": 135,
+     "ceiling": 158,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 4,
+      "called_body": 0,
+      "called_world": 4,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 24,
+      "called_body": 23,
+      "called_world": 1,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 29,
+      "called_body": 29,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 13,
+      "called_body": 0,
+      "called_world": 6,
+      "no_call": 7,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 21,
+      "called_body": 0,
+      "called_world": 10,
+      "no_call": 11,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 21,
+      "called_body": 0,
+      "called_world": 21,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 17,
+      "called_body": 15,
+      "called_world": 2,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 20,
+      "called_body": 20,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 4,
+      "called_body": 0,
+      "called_world": 2,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   }
+  },
+  "0x": {
+   "A": {
+    "name": "0x (exploratory) arm A",
+    "accuracy": 0.9916666666666667,
+    "correct": 238,
+    "total": 240,
+    "ci95": [
+     0.9791666666666666,
+     1.0
+    ],
+    "body_called_body": {
+     "k": 119,
+     "n": 120,
+     "rate": 0.9916666666666667,
+     "ci95": [
+      0.9543025846256777,
+      0.9985274821693252
+     ]
+    },
+    "world_called_body": {
+     "k": 1,
+     "n": 120,
+     "rate": 0.008333333333333333,
+     "ci95": [
+      0.001472517830674952,
+      0.045697415374322405
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 1,
+    "body_loss": {
+     "missed": 0,
+     "called_world": 1,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": 10.76,
+     "gradual_body": 20.169999999999998
+    },
+    "classifier_on_detected": {
+     "k": 230,
+     "n": 232
+    },
+    "auroc_detected": 0.9999255952380952,
+    "score_18d": {
+     "correct": 230,
+     "ceiling": 240,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 1,
+      "called_body": 0,
+      "called_world": 1,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 29,
+      "called_world": 1,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 28,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 26,
+      "no_call": 4,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 1,
+      "called_world": 29,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 28,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   },
+   "B": {
+    "name": "0x (exploratory) arm B",
+    "accuracy": 1.0,
+    "correct": 240,
+    "total": 240,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "body_called_body": {
+     "k": 120,
+     "n": 120,
+     "rate": 1.0,
+     "ci95": [
+      0.9689797289440706,
+      1.0
+     ]
+    },
+    "world_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 1,
+    "body_loss": {
+     "missed": 0,
+     "called_world": 0,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": 10.76,
+     "gradual_body": 20.169999999999998
+    },
+    "classifier_on_detected": {
+     "k": 232,
+     "n": 232
+    },
+    "auroc_detected": 1.0,
+    "score_18d": {
+     "correct": 232,
+     "ceiling": 240,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 1,
+      "called_body": 0,
+      "called_world": 1,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 28,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 26,
+      "no_call": 4,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 30,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 28,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   },
+   "C": {
+    "name": "0x (exploratory) arm C",
+    "accuracy": 1.0,
+    "correct": 240,
+    "total": 240,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "body_called_body": {
+     "k": 120,
+     "n": 120,
+     "rate": 1.0,
+     "ci95": [
+      0.9689797289440706,
+      1.0
+     ]
+    },
+    "world_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 1,
+    "body_loss": {
+     "missed": 0,
+     "called_world": 0,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": 10.76,
+     "gradual_body": 20.169999999999998
+    },
+    "classifier_on_detected": {
+     "k": 232,
+     "n": 232
+    },
+    "auroc_detected": 1.0,
+    "score_18d": {
+     "correct": 232,
+     "ceiling": 240,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 1,
+      "called_body": 0,
+      "called_world": 1,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 28,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 26,
+      "no_call": 4,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 30,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 28,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   },
+   "A_with_step": {
+    "name": "0x (exploratory) arm A with step (check)",
+    "accuracy": 0.9916666666666667,
+    "correct": 238,
+    "total": 240,
+    "ci95": [
+     0.9791666666666666,
+     1.0
+    ],
+    "body_called_body": {
+     "k": 119,
+     "n": 120,
+     "rate": 0.9916666666666667,
+     "ci95": [
+      0.9543025846256777,
+      0.9985274821693252
+     ]
+    },
+    "world_called_body": {
+     "k": 1,
+     "n": 120,
+     "rate": 0.008333333333333333,
+     "ci95": [
+      0.001472517830674952,
+      0.045697415374322405
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 1,
+    "body_loss": {
+     "missed": 0,
+     "called_world": 1,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": 10.76,
+     "gradual_body": 20.169999999999998
+    },
+    "classifier_on_detected": {
+     "k": 230,
+     "n": 232
+    },
+    "auroc_detected": 0.9999255952380952,
+    "score_18d": {
+     "correct": 230,
+     "ceiling": 240,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 1,
+      "called_body": 0,
+      "called_world": 1,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 29,
+      "called_world": 1,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 28,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 26,
+      "no_call": 4,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 1,
+      "called_world": 29,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 28,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   }
+  },
+  "0.5x": {
+   "A": {
+    "name": "0.5x (exploratory) arm A",
+    "accuracy": 0.9958333333333333,
+    "correct": 239,
+    "total": 240,
+    "ci95": [
+     0.9875,
+     1.0
+    ],
+    "body_called_body": {
+     "k": 120,
+     "n": 120,
+     "rate": 1.0,
+     "ci95": [
+      0.9689797289440706,
+      1.0
+     ]
+    },
+    "world_called_body": {
+     "k": 1,
+     "n": 120,
+     "rate": 0.008333333333333333,
+     "ci95": [
+      0.001472517830674952,
+      0.045697415374322405
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 0,
+    "body_loss": {
+     "missed": 0,
+     "called_world": 0,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": 13.44,
+     "gradual_body": 35.379999999999995
+    },
+    "classifier_on_detected": {
+     "k": 171,
+     "n": 172
+    },
+    "auroc_detected": 1.0,
+    "score_18d": {
+     "correct": 176,
+     "ceiling": 195,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 0,
+      "called_body": 0,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 17,
+      "called_body": 0,
+      "called_world": 10,
+      "no_call": 7,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 25,
+      "called_body": 0,
+      "called_world": 16,
+      "no_call": 9,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 25,
+      "called_body": 1,
+      "called_world": 24,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 3,
+      "called_body": 0,
+      "called_world": 1,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   },
+   "B": {
+    "name": "0.5x (exploratory) arm B",
+    "accuracy": 1.0,
+    "correct": 240,
+    "total": 240,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "body_called_body": {
+     "k": 120,
+     "n": 120,
+     "rate": 1.0,
+     "ci95": [
+      0.9689797289440706,
+      1.0
+     ]
+    },
+    "world_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 0,
+    "body_loss": {
+     "missed": 0,
+     "called_world": 0,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": 13.44,
+     "gradual_body": 35.379999999999995
+    },
+    "classifier_on_detected": {
+     "k": 172,
+     "n": 172
+    },
+    "auroc_detected": 1.0,
+    "score_18d": {
+     "correct": 177,
+     "ceiling": 195,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 0,
+      "called_body": 0,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 17,
+      "called_body": 0,
+      "called_world": 10,
+      "no_call": 7,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 25,
+      "called_body": 0,
+      "called_world": 16,
+      "no_call": 9,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 25,
+      "called_body": 0,
+      "called_world": 25,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 3,
+      "called_body": 0,
+      "called_world": 1,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   },
+   "C": {
+    "name": "0.5x (exploratory) arm C",
+    "accuracy": 0.9916666666666667,
+    "correct": 238,
+    "total": 240,
+    "ci95": [
+     0.9791666666666666,
+     1.0
+    ],
+    "body_called_body": {
+     "k": 120,
+     "n": 120,
+     "rate": 1.0,
+     "ci95": [
+      0.9689797289440706,
+      1.0
+     ]
+    },
+    "world_called_body": {
+     "k": 2,
+     "n": 120,
+     "rate": 0.016666666666666666,
+     "ci95": [
+      0.004582468541151394,
+      0.058737126812913806
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 0,
+    "body_loss": {
+     "missed": 0,
+     "called_world": 0,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": 13.44,
+     "gradual_body": 35.379999999999995
+    },
+    "classifier_on_detected": {
+     "k": 170,
+     "n": 172
+    },
+    "auroc_detected": 1.0,
+    "score_18d": {
+     "correct": 175,
+     "ceiling": 195,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 0,
+      "called_body": 0,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 17,
+      "called_body": 0,
+      "called_world": 10,
+      "no_call": 7,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 25,
+      "called_body": 0,
+      "called_world": 16,
+      "no_call": 9,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 25,
+      "called_body": 2,
+      "called_world": 23,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 3,
+      "called_body": 0,
+      "called_world": 1,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   },
+   "A_with_step": {
+    "name": "0.5x (exploratory) arm A with step (check)",
+    "accuracy": 0.9958333333333333,
+    "correct": 239,
+    "total": 240,
+    "ci95": [
+     0.9875,
+     1.0
+    ],
+    "body_called_body": {
+     "k": 120,
+     "n": 120,
+     "rate": 1.0,
+     "ci95": [
+      0.9689797289440706,
+      1.0
+     ]
+    },
+    "world_called_body": {
+     "k": 1,
+     "n": 120,
+     "rate": 0.008333333333333333,
+     "ci95": [
+      0.001472517830674952,
+      0.045697415374322405
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 0,
+    "body_loss": {
+     "missed": 0,
+     "called_world": 0,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": 13.44,
+     "gradual_body": 35.379999999999995
+    },
+    "classifier_on_detected": {
+     "k": 171,
+     "n": 172
+    },
+    "auroc_detected": 1.0,
+    "score_18d": {
+     "correct": 176,
+     "ceiling": 195,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 0,
+      "called_body": 0,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 17,
+      "called_body": 0,
+      "called_world": 10,
+      "no_call": 7,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 25,
+      "called_body": 0,
+      "called_world": 16,
+      "no_call": 9,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 25,
+      "called_body": 1,
+      "called_world": 24,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 3,
+      "called_body": 0,
+      "called_world": 1,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   }
+  },
+  "0.75x": {
+   "A": {
+    "name": "0.75x (exploratory) arm A",
+    "accuracy": 0.9708333333333333,
+    "correct": 233,
+    "total": 240,
+    "ci95": [
+     0.9458333333333333,
+     0.9916666666666667
+    ],
+    "body_called_body": {
+     "k": 114,
+     "n": 120,
+     "rate": 0.95,
+     "ci95": [
+      0.8951958053541377,
+      0.9768859506955258
+     ]
+    },
+    "world_called_body": {
+     "k": 1,
+     "n": 120,
+     "rate": 0.008333333333333333,
+     "ci95": [
+      0.001472517830674952,
+      0.045697415374322405
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 1,
+    "body_loss": {
+     "missed": 6,
+     "called_world": 0,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": 14.27,
+     "gradual_body": 44.230000000000004
+    },
+    "classifier_on_detected": {
+     "k": 155,
+     "n": 156
+    },
+    "auroc_detected": 1.0,
+    "score_18d": {
+     "correct": 164,
+     "ceiling": 184,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 1,
+      "called_body": 0,
+      "called_world": 1,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 14,
+      "called_body": 0,
+      "called_world": 7,
+      "no_call": 7,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 22,
+      "called_body": 0,
+      "called_world": 12,
+      "no_call": 10,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 21,
+      "called_body": 1,
+      "called_world": 20,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 27,
+      "called_body": 27,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 27,
+      "called_body": 27,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 4,
+      "called_body": 0,
+      "called_world": 2,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   },
+   "B": {
+    "name": "0.75x (exploratory) arm B",
+    "accuracy": 0.9666666666666667,
+    "correct": 232,
+    "total": 240,
+    "ci95": [
+     0.9416666666666667,
+     0.9875
+    ],
+    "body_called_body": {
+     "k": 113,
+     "n": 120,
+     "rate": 0.9416666666666667,
+     "ci95": [
+      0.8844727405319686,
+      0.9714593533686271
+     ]
+    },
+    "world_called_body": {
+     "k": 1,
+     "n": 120,
+     "rate": 0.008333333333333333,
+     "ci95": [
+      0.001472517830674952,
+      0.045697415374322405
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 1,
+    "body_loss": {
+     "missed": 6,
+     "called_world": 1,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": 14.27,
+     "gradual_body": 44.230000000000004
+    },
+    "classifier_on_detected": {
+     "k": 154,
+     "n": 156
+    },
+    "auroc_detected": 0.9995822890559732,
+    "score_18d": {
+     "correct": 163,
+     "ceiling": 184,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 1,
+      "called_body": 0,
+      "called_world": 1,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 14,
+      "called_body": 0,
+      "called_world": 7,
+      "no_call": 7,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 22,
+      "called_body": 0,
+      "called_world": 12,
+      "no_call": 10,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 21,
+      "called_body": 1,
+      "called_world": 20,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 27,
+      "called_body": 26,
+      "called_world": 1,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 27,
+      "called_body": 27,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 4,
+      "called_body": 0,
+      "called_world": 2,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   },
+   "C": {
+    "name": "0.75x (exploratory) arm C",
+    "accuracy": 0.9666666666666667,
+    "correct": 232,
+    "total": 240,
+    "ci95": [
+     0.9416666666666667,
+     0.9875
+    ],
+    "body_called_body": {
+     "k": 114,
+     "n": 120,
+     "rate": 0.95,
+     "ci95": [
+      0.8951958053541377,
+      0.9768859506955258
+     ]
+    },
+    "world_called_body": {
+     "k": 2,
+     "n": 120,
+     "rate": 0.016666666666666666,
+     "ci95": [
+      0.004582468541151394,
+      0.058737126812913806
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 1,
+    "body_loss": {
+     "missed": 6,
+     "called_world": 0,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": 14.27,
+     "gradual_body": 44.230000000000004
+    },
+    "classifier_on_detected": {
+     "k": 154,
+     "n": 156
+    },
+    "auroc_detected": 0.9995822890559732,
+    "score_18d": {
+     "correct": 163,
+     "ceiling": 184,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 1,
+      "called_body": 0,
+      "called_world": 1,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 14,
+      "called_body": 0,
+      "called_world": 7,
+      "no_call": 7,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 22,
+      "called_body": 0,
+      "called_world": 12,
+      "no_call": 10,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 21,
+      "called_body": 2,
+      "called_world": 19,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 27,
+      "called_body": 27,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 27,
+      "called_body": 27,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 4,
+      "called_body": 0,
+      "called_world": 2,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   },
+   "A_with_step": {
+    "name": "0.75x (exploratory) arm A with step (check)",
+    "accuracy": 0.9708333333333333,
+    "correct": 233,
+    "total": 240,
+    "ci95": [
+     0.9458333333333333,
+     0.9916666666666667
+    ],
+    "body_called_body": {
+     "k": 114,
+     "n": 120,
+     "rate": 0.95,
+     "ci95": [
+      0.8951958053541377,
+      0.9768859506955258
+     ]
+    },
+    "world_called_body": {
+     "k": 1,
+     "n": 120,
+     "rate": 0.008333333333333333,
+     "ci95": [
+      0.001472517830674952,
+      0.045697415374322405
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 1,
+    "body_loss": {
+     "missed": 6,
+     "called_world": 0,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": 14.27,
+     "gradual_body": 44.230000000000004
+    },
+    "classifier_on_detected": {
+     "k": 155,
+     "n": 156
+    },
+    "auroc_detected": 1.0,
+    "score_18d": {
+     "correct": 164,
+     "ceiling": 184,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 1,
+      "called_body": 0,
+      "called_world": 1,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 14,
+      "called_body": 0,
+      "called_world": 7,
+      "no_call": 7,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 22,
+      "called_body": 0,
+      "called_world": 12,
+      "no_call": 10,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 21,
+      "called_body": 1,
+      "called_world": 20,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 27,
+      "called_body": 27,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 27,
+      "called_body": 27,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 4,
+      "called_body": 0,
+      "called_world": 2,
+      "no_call": 2,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   }
+  },
+  "1.5x": {
+   "A": {
+    "name": "1.5x (exploratory) arm A",
+    "accuracy": 0.6333333333333333,
+    "correct": 152,
+    "total": 240,
+    "ci95": [
+     0.575,
+     0.6916666666666667
+    ],
+    "body_called_body": {
+     "k": 32,
+     "n": 120,
+     "rate": 0.26666666666666666,
+     "ci95": [
+      0.1956834035411147,
+      0.35212605628498583
+     ]
+    },
+    "world_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 4,
+    "body_loss": {
+     "missed": 84,
+     "called_world": 4,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": null,
+     "gradual_body": null
+    },
+    "classifier_on_detected": {
+     "k": 45,
+     "n": 49
+    },
+    "auroc_detected": 0.9957264957264957,
+    "score_18d": {
+     "correct": 69,
+     "ceiling": 91,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 4,
+      "called_body": 0,
+      "called_world": 4,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 14,
+      "called_body": 13,
+      "called_world": 1,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 9,
+      "called_body": 9,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 9,
+      "called_body": 0,
+      "called_world": 2,
+      "no_call": 7,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 14,
+      "called_body": 0,
+      "called_world": 4,
+      "no_call": 10,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 6,
+      "called_body": 0,
+      "called_world": 6,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 6,
+      "called_body": 3,
+      "called_world": 3,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 7,
+      "called_body": 7,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 2,
+      "called_body": 0,
+      "called_world": 1,
+      "no_call": 1,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   },
+   "B": {
+    "name": "1.5x (exploratory) arm B",
+    "accuracy": 0.6208333333333333,
+    "correct": 149,
+    "total": 240,
+    "ci95": [
+     0.5583333333333333,
+     0.6833333333333333
+    ],
+    "body_called_body": {
+     "k": 30,
+     "n": 120,
+     "rate": 0.25,
+     "ci95": [
+      0.1810971138452223,
+      0.33441302168274245
+     ]
+    },
+    "world_called_body": {
+     "k": 1,
+     "n": 120,
+     "rate": 0.008333333333333333,
+     "ci95": [
+      0.001472517830674952,
+      0.045697415374322405
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 4,
+    "body_loss": {
+     "missed": 84,
+     "called_world": 6,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": null,
+     "gradual_body": null
+    },
+    "classifier_on_detected": {
+     "k": 42,
+     "n": 49
+    },
+    "auroc_detected": 0.9401709401709402,
+    "score_18d": {
+     "correct": 66,
+     "ceiling": 91,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 4,
+      "called_body": 0,
+      "called_world": 4,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 14,
+      "called_body": 13,
+      "called_world": 1,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 9,
+      "called_body": 9,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 9,
+      "called_body": 0,
+      "called_world": 2,
+      "no_call": 7,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 14,
+      "called_body": 0,
+      "called_world": 4,
+      "no_call": 10,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 6,
+      "called_body": 1,
+      "called_world": 5,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 6,
+      "called_body": 1,
+      "called_world": 5,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 7,
+      "called_body": 7,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 2,
+      "called_body": 0,
+      "called_world": 1,
+      "no_call": 1,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   },
+   "C": {
+    "name": "1.5x (exploratory) arm C",
+    "accuracy": 0.6375,
+    "correct": 153,
+    "total": 240,
+    "ci95": [
+     0.5791666666666667,
+     0.7
+    ],
+    "body_called_body": {
+     "k": 33,
+     "n": 120,
+     "rate": 0.275,
+     "ci95": [
+      0.2030277984147616,
+      0.3609313235604068
+     ]
+    },
+    "world_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 4,
+    "body_loss": {
+     "missed": 84,
+     "called_world": 3,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": null,
+     "gradual_body": null
+    },
+    "classifier_on_detected": {
+     "k": 46,
+     "n": 49
+    },
+    "auroc_detected": 0.9914529914529915,
+    "score_18d": {
+     "correct": 70,
+     "ceiling": 91,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 4,
+      "called_body": 0,
+      "called_world": 4,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 14,
+      "called_body": 14,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 9,
+      "called_body": 9,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 9,
+      "called_body": 0,
+      "called_world": 2,
+      "no_call": 7,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 14,
+      "called_body": 0,
+      "called_world": 4,
+      "no_call": 10,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 6,
+      "called_body": 0,
+      "called_world": 6,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 6,
+      "called_body": 3,
+      "called_world": 3,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 7,
+      "called_body": 7,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 2,
+      "called_body": 0,
+      "called_world": 1,
+      "no_call": 1,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   },
+   "A_with_step": {
+    "name": "1.5x (exploratory) arm A with step (check)",
+    "accuracy": 0.6333333333333333,
+    "correct": 152,
+    "total": 240,
+    "ci95": [
+     0.575,
+     0.6916666666666667
+    ],
+    "body_called_body": {
+     "k": 32,
+     "n": 120,
+     "rate": 0.26666666666666666,
+     "ci95": [
+      0.1956834035411147,
+      0.35212605628498583
+     ]
+    },
+    "world_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_called_body": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "ci95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered": 4,
+    "body_loss": {
+     "missed": 84,
+     "called_world": 4,
+     "no_call": 0
+    },
+    "median_decision_s": {
+     "sudden_body": null,
+     "gradual_body": null
+    },
+    "classifier_on_detected": {
+     "k": 45,
+     "n": 49
+    },
+    "auroc_detected": 0.9957264957264957,
+    "score_18d": {
+     "correct": 69,
+     "ceiling": 91,
+     "total": 240
+    },
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 4,
+      "called_body": 0,
+      "called_world": 4,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 14,
+      "called_body": 13,
+      "called_world": 1,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 9,
+      "called_body": 9,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 9,
+      "called_body": 0,
+      "called_world": 2,
+      "no_call": 7,
+      "before_onset": 0,
+      "falls": 11
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 14,
+      "called_body": 0,
+      "called_world": 4,
+      "no_call": 10,
+      "before_onset": 0,
+      "falls": 17
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 6,
+      "called_body": 0,
+      "called_world": 6,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 6,
+      "called_body": 3,
+      "called_world": 3,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 7,
+      "called_body": 7,
+      "called_world": 0,
+      "no_call": 0,
+      "before_onset": 0,
+      "falls": 0
+     },
+     "fric_global_g": {
+      "n": 30,
+      "detected": 2,
+      "called_body": 0,
+      "called_world": 1,
+      "no_call": 1,
+      "before_onset": 0,
+      "falls": 17
+     }
+    }
+   }
+  }
+ },
+ "hypotheses": {
+  "H1": {
+   "value": 0.725,
+   "passed": false
+  },
+  "H2": {
+   "value": 0.0,
+   "passed": true
+  },
+  "H3": {
+   "value": 0.0,
+   "passed": true
+  },
+  "H4": {
+   "value": 0.8625,
+   "passed": true
+  },
+  "all_four": false
+ }
+}
