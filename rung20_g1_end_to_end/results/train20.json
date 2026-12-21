@@ -1,0 +1,524 @@
+{
+ "checks": {
+  "inverse": {
+   "offset": 0.001060441485606134,
+   "sd_ratio": 0.9962640404701233,
+   "r2": 0.9897770285606384
+  },
+  "forward": {
+   "offset": 0.0006426674663089216,
+   "sd_ratio": 0.9967072010040283,
+   "r2": 0.981536865234375
+  },
+  "fast_inverse_max_diff": 0.0,
+  "fast_forward_max_diff": 0.0
+ },
+ "reproduction": {
+  "0x": {
+   "body": 1.0,
+   "body_r19": 1.0,
+   "rate60": 0.0,
+   "rate60_r19": 0.0
+  },
+  "0.25x": {
+   "body": 1.0,
+   "body_r19": 1.0,
+   "rate60": 0.0,
+   "rate60_r19": 0.0
+  },
+  "0.5x": {
+   "body": 0.9916666666666667,
+   "body_r19": 0.9916666666666667,
+   "rate60": 0.0,
+   "rate60_r19": 0.0
+  },
+  "0.75x": {
+   "body": 0.975,
+   "body_r19": 0.975,
+   "rate60": 0.010448993239501374,
+   "rate60_r19": 0.010448993239501374
+  },
+  "1x": {
+   "body": 0.7833333333333333,
+   "body_r19": 0.7666666666666667,
+   "rate60": 0.010448993239501374,
+   "rate60_r19": 0.020897986479002748
+  },
+  "1.5x": {
+   "body": 0.26666666666666666,
+   "body_r19": 0.26666666666666666,
+   "rate60": 0.041795972958005495,
+   "rate60_r19": 0.041795972958005495
+  }
+ },
+ "n_fit": 708,
+ "n_fit_body": 450,
+ "feats": {
+  "A": [
+   "slip",
+   "share",
+   "asym",
+   "acc_persist",
+   "acc_consist",
+   "step"
+  ],
+  "B": [
+   "share",
+   "asym",
+   "acc_persist",
+   "acc_consist"
+  ],
+  "C": [
+   "slip",
+   "share",
+   "asym",
+   "acc_persist",
+   "acc_consist"
+  ]
+ },
+ "arms": {
+  "A": {
+   "mean": [
+    1.070416930716479,
+    0.5300658812921366,
+    0.16923516450847625,
+    -1.0180993322044694,
+    0.17998123901656315,
+    -0.011277850544306712
+   ],
+   "scale": [
+    1.1338735172051249,
+    0.040915999133871755,
+    0.22119832711739912,
+    0.8059850771847868,
+    0.1941678036498048,
+    0.179538001862009
+   ],
+   "coef": [
+    -1.942644506200765,
+    1.5057820012137033,
+    4.390089178255563,
+    1.7354107250689075,
+    -2.9385624857486023,
+    0.025499153092538824
+   ],
+   "intercept": -0.7753230132858059
+  },
+  "B": {
+   "mean": [
+    0.5591083992642579,
+    0.26022930378656367,
+    -1.0204979046734686,
+    0.21802080046184483
+   ],
+   "scale": [
+    0.07244229717991597,
+    0.2292515331683569,
+    0.8204106035203933,
+    0.17632110958240385
+   ],
+   "coef": [
+    2.248492554015621,
+    4.8349283251719335,
+    2.764721061777776,
+    -2.468252561557256
+   ],
+   "intercept": 2.8691813183391695
+  },
+  "C": {
+   "mean": [
+    0.629448406276192,
+    0.5591083992642579,
+    0.26022930378656367,
+    -1.0204979046734686,
+    0.21802080046184483
+   ],
+   "scale": [
+    1.0249123179316109,
+    0.07244229717991597,
+    0.2292515331683569,
+    0.8204106035203933,
+    0.17632110958240385
+   ],
+   "coef": [
+    -1.6038125552473723,
+    1.9197880525439057,
+    4.471282807525461,
+    2.376563650062719,
+    -2.2467366667005684
+   ],
+   "intercept": 2.147832834192102
+  }
+ },
+ "training_1x": {
+  "A": {
+   "name": "TRAINING seeds, 1x, arm A",
+   "accuracy": 0.8791666666666667,
+   "correct": 211,
+   "total": 240,
+   "ci95": [
+    0.8375,
+    0.9166666666666666
+   ],
+   "body_called_body": {
+    "k": 93,
+    "n": 120,
+    "rate": 0.775,
+    "ci95": [
+     0.6924293655773726,
+     0.8405094853418662
+    ]
+   },
+   "world_called_body": {
+    "k": 2,
+    "n": 120,
+    "rate": 0.016666666666666666,
+    "ci95": [
+     0.004582468541151394,
+     0.058737126812913806
+    ]
+   },
+   "normal_called_body": null,
+   "normal_triggered": 0,
+   "body_loss": {
+    "missed": 26,
+    "called_world": 1,
+    "no_call": 0
+   },
+   "median_decision_s": {
+    "sudden_body": 14.58,
+    "gradual_body": 47.58
+   },
+   "classifier_on_detected": {
+    "k": 136,
+    "n": 139
+   },
+   "auroc_detected": 0.9988179669030733,
+   "score_18d": {
+    "correct": 144,
+    "ceiling": 166,
+    "total": 240
+   },
+   "per_condition": {
+    "weak": {
+     "n": 30,
+     "detected": 28,
+     "called_body": 28,
+     "called_world": 0,
+     "no_call": 0,
+     "before_onset": 0,
+     "falls": 0
+    },
+    "damp": {
+     "n": 30,
+     "detected": 26,
+     "called_body": 26,
+     "called_world": 0,
+     "no_call": 0,
+     "before_onset": 0,
+     "falls": 0
+    },
+    "fric_local": {
+     "n": 30,
+     "detected": 16,
+     "called_body": 0,
+     "called_world": 7,
+     "no_call": 9,
+     "before_onset": 0,
+     "falls": 11
+    },
+    "fric_global": {
+     "n": 30,
+     "detected": 22,
+     "called_body": 0,
+     "called_world": 13,
+     "no_call": 9,
+     "before_onset": 0,
+     "falls": 19
+    },
+    "force_local": {
+     "n": 30,
+     "detected": 22,
+     "called_body": 2,
+     "called_world": 20,
+     "no_call": 0,
+     "before_onset": 0,
+     "falls": 0
+    },
+    "weak_g": {
+     "n": 30,
+     "detected": 19,
+     "called_body": 18,
+     "called_world": 1,
+     "no_call": 0,
+     "before_onset": 0,
+     "falls": 0
+    },
+    "damp_g": {
+     "n": 30,
+     "detected": 21,
+     "called_body": 21,
+     "called_world": 0,
+     "no_call": 0,
+     "before_onset": 0,
+     "falls": 0
+    },
+    "fric_global_g": {
+     "n": 30,
+     "detected": 4,
+     "called_body": 0,
+     "called_world": 3,
+     "no_call": 1,
+     "before_onset": 0,
+     "falls": 24
+    }
+   }
+  },
+  "B": {
+   "name": "TRAINING seeds, 1x, arm B",
+   "accuracy": 0.875,
+   "correct": 210,
+   "total": 240,
+   "ci95": [
+    0.8333333333333334,
+    0.9166666666666666
+   ],
+   "body_called_body": {
+    "k": 93,
+    "n": 120,
+    "rate": 0.775,
+    "ci95": [
+     0.6924293655773726,
+     0.8405094853418662
+    ]
+   },
+   "world_called_body": {
+    "k": 3,
+    "n": 120,
+    "rate": 0.025,
+    "ci95": [
+     0.00853802009878548,
+     0.07093123740434756
+    ]
+   },
+   "normal_called_body": null,
+   "normal_triggered": 0,
+   "body_loss": {
+    "missed": 26,
+    "called_world": 1,
+    "no_call": 0
+   },
+   "median_decision_s": {
+    "sudden_body": 14.58,
+    "gradual_body": 47.58
+   },
+   "classifier_on_detected": {
+    "k": 135,
+    "n": 139
+   },
+   "auroc_detected": 0.9964539007092199,
+   "score_18d": {
+    "correct": 143,
+    "ceiling": 166,
+    "total": 240
+   },
+   "per_condition": {
+    "weak": {
+     "n": 30,
+     "detected": 28,
+     "called_body": 28,
+     "called_world": 0,
+     "no_call": 0,
+     "before_onset": 0,
+     "falls": 0
+    },
+    "damp": {
+     "n": 30,
+     "detected": 26,
+     "called_body": 26,
+     "called_world": 0,
+     "no_call": 0,
+     "before_onset": 0,
+     "falls": 0
+    },
+    "fric_local": {
+     "n": 30,
+     "detected": 16,
+     "called_body": 0,
+     "called_world": 7,
+     "no_call": 9,
+     "before_onset": 0,
+     "falls": 11
+    },
+    "fric_global": {
+     "n": 30,
+     "detected": 22,
+     "called_body": 0,
+     "called_world": 13,
+     "no_call": 9,
+     "before_onset": 0,
+     "falls": 19
+    },
+    "force_local": {
+     "n": 30,
+     "detected": 22,
+     "called_body": 3,
+     "called_world": 19,
+     "no_call": 0,
+     "before_onset": 0,
+     "falls": 0
+    },
+    "weak_g": {
+     "n": 30,
+     "detected": 19,
+     "called_body": 19,
+     "called_world": 0,
+     "no_call": 0,
+     "before_onset": 0,
+     "falls": 0
+    },
+    "damp_g": {
+     "n": 30,
+     "detected": 21,
+     "called_body": 20,
+     "called_world": 1,
+     "no_call": 0,
+     "before_onset": 0,
+     "falls": 0
+    },
+    "fric_global_g": {
+     "n": 30,
+     "detected": 4,
+     "called_body": 0,
+     "called_world": 3,
+     "no_call": 1,
+     "before_onset": 0,
+     "falls": 24
+    }
+   }
+  },
+  "C": {
+   "name": "TRAINING seeds, 1x, arm C",
+   "accuracy": 0.8791666666666667,
+   "correct": 211,
+   "total": 240,
+   "ci95": [
+    0.8375,
+    0.9166666666666666
+   ],
+   "body_called_body": {
+    "k": 93,
+    "n": 120,
+    "rate": 0.775,
+    "ci95": [
+     0.6924293655773726,
+     0.8405094853418662
+    ]
+   },
+   "world_called_body": {
+    "k": 2,
+    "n": 120,
+    "rate": 0.016666666666666666,
+    "ci95": [
+     0.004582468541151394,
+     0.058737126812913806
+    ]
+   },
+   "normal_called_body": null,
+   "normal_triggered": 0,
+   "body_loss": {
+    "missed": 26,
+    "called_world": 1,
+    "no_call": 0
+   },
+   "median_decision_s": {
+    "sudden_body": 14.58,
+    "gradual_body": 47.58
+   },
+   "classifier_on_detected": {
+    "k": 136,
+    "n": 139
+   },
+   "auroc_detected": 0.9985815602836879,
+   "score_18d": {
+    "correct": 144,
+    "ceiling": 166,
+    "total": 240
+   },
+   "per_condition": {
+    "weak": {
+     "n": 30,
+     "detected": 28,
+     "called_body": 28,
+     "called_world": 0,
+     "no_call": 0,
+     "before_onset": 0,
+     "falls": 0
+    },
+    "damp": {
+     "n": 30,
+     "detected": 26,
+     "called_body": 26,
+     "called_world": 0,
+     "no_call": 0,
+     "before_onset": 0,
+     "falls": 0
+    },
+    "fric_local": {
+     "n": 30,
+     "detected": 16,
+     "called_body": 0,
+     "called_world": 7,
+     "no_call": 9,
+     "before_onset": 0,
+     "falls": 11
+    },
+    "fric_global": {
+     "n": 30,
+     "detected": 22,
+     "called_body": 0,
+     "called_world": 13,
+     "no_call": 9,
+     "before_onset": 0,
+     "falls": 19
+    },
+    "force_local": {
+     "n": 30,
+     "detected": 22,
+     "called_body": 2,
+     "called_world": 20,
+     "no_call": 0,
+     "before_onset": 0,
+     "falls": 0
+    },
+    "weak_g": {
+     "n": 30,
+     "detected": 19,
+     "called_body": 19,
+     "called_world": 0,
+     "no_call": 0,
+     "before_onset": 0,
+     "falls": 0
+    },
+    "damp_g": {
+     "n": 30,
+     "detected": 21,
+     "called_body": 20,
+     "called_world": 1,
+     "no_call": 0,
+     "before_onset": 0,
+     "falls": 0
+    },
+    "fric_global_g": {
+     "n": 30,
+     "detected": 4,
+     "called_body": 0,
+     "called_world": 3,
+     "no_call": 1,
+     "before_onset": 0,
+     "falls": 24
+    }
+   }
+  }
+ }
+}
