@@ -1,0 +1,2382 @@
+{
+ "primary": "C",
+ "results": {
+  "grounded": {
+   "C": {
+    "name": "grounded C (PRIMARY)",
+    "repair_on_body": {
+     "k": 160,
+     "n": 180,
+     "rate": 0.8888888888888888,
+     "boot95": [
+      0.8388888888888889,
+      0.9333333333333333
+     ],
+     "wilson95": [
+      0.8346121176358894,
+      0.9269130213968431
+     ]
+    },
+    "false_repair_world": {
+     "k": 6,
+     "n": 120,
+     "rate": 0.05,
+     "boot95": [
+      0.016666666666666666,
+      0.09166666666666666
+     ],
+     "wilson95": [
+      0.023114049304474235,
+      0.10480419464586234
+     ]
+    },
+    "false_repair_normal": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "boot95": [
+      0.0,
+      0.0
+     ],
+     "wilson95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "accuracy": {
+     "k": 274,
+     "n": 300,
+     "rate": 0.9133333333333333,
+     "boot95": [
+      0.88,
+      0.9433333333333334
+     ],
+     "wilson95": [
+      0.8760432544899761,
+      0.940171510045229
+     ]
+    },
+    "accuracy_no_decision_wrong": {
+     "k": 261,
+     "n": 300,
+     "rate": 0.87,
+     "boot95": [
+      0.83,
+      0.9066666666666666
+     ],
+     "wilson95": [
+      0.8272186992368379,
+      0.9034251625648376
+     ]
+    },
+    "accuracy_no_decision_excluded": {
+     "k": 261,
+     "n": 287,
+     "rate": 0.9094076655052264,
+     "boot95": [
+      0.8745644599303136,
+      0.9407665505226481
+     ],
+     "wilson95": [
+      0.8705719140133062,
+      0.9374280419764834
+     ]
+    },
+    "no_decision": {
+     "body": 0,
+     "world": 13,
+     "normal": 0
+    },
+    "normal_triggered": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "boot95": [
+      0.0,
+      0.0
+     ],
+     "wilson95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered_first70s": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "boot95": [
+      0.0,
+      0.0
+     ],
+     "wilson95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "noticed": {
+     "sudden": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "boot95": [
+       1.0,
+       1.0
+      ],
+      "wilson95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "median_delay_s": 3.4299999999999997,
+      "repair": {
+       "k": 60,
+       "n": 60,
+       "rate": 1.0,
+       "boot95": [
+        1.0,
+        1.0
+       ],
+       "wilson95": [
+        0.9398260695220669,
+        0.9999999999999999
+       ]
+      }
+     },
+     "slow40": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "boot95": [
+       1.0,
+       1.0
+      ],
+      "wilson95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "median_delay_s": 22.08,
+      "repair": {
+       "k": 60,
+       "n": 60,
+       "rate": 1.0,
+       "boot95": [
+        1.0,
+        1.0
+       ],
+       "wilson95": [
+        0.9398260695220669,
+        0.9999999999999999
+       ]
+      }
+     },
+     "slow120": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "boot95": [
+       1.0,
+       1.0
+      ],
+      "wilson95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "median_delay_s": 43.22,
+      "repair": {
+       "k": 40,
+       "n": 60,
+       "rate": 0.6666666666666666,
+       "boot95": [
+        0.55,
+        0.7833333333333333
+       ],
+       "wilson95": [
+        0.540566298666634,
+        0.7727090578407216
+       ]
+      }
+     },
+     "slow": {
+      "k": 120,
+      "n": 120,
+      "rate": 1.0,
+      "boot95": [
+       1.0,
+       1.0
+      ],
+      "wilson95": [
+       0.9689797289440706,
+       1.0
+      ],
+      "median_delay_s": 28.72,
+      "repair": {
+       "k": 100,
+       "n": 120,
+       "rate": 0.8333333333333334,
+       "boot95": [
+        0.7666666666666667,
+        0.9
+       ],
+       "wilson95": [
+        0.756545606089762,
+        0.8894408798729518
+       ]
+      }
+     },
+     "rung20_mix": {
+      "k": 120,
+      "n": 120,
+      "rate": 1.0,
+      "boot95": [
+       1.0,
+       1.0
+      ],
+      "wilson95": [
+       0.9689797289440706,
+       1.0
+      ],
+      "median_delay_s": 11.120000000000001,
+      "repair": {
+       "k": 120,
+       "n": 120,
+       "rate": 1.0,
+       "boot95": [
+        1.0,
+        1.0
+       ],
+       "wilson95": [
+        0.9689797289440706,
+        1.0
+       ]
+      }
+     }
+    },
+    "body_loss": {
+     "missed": 0,
+     "called_world": 20,
+     "fell_in_window": 0
+    },
+    "classifier_on_noticed": {
+     "k": 253,
+     "n": 279,
+     "rate": 0.9068100358422939,
+     "boot95": [
+      0.8709677419354839,
+      0.9390681003584229
+     ],
+     "wilson95": [
+      0.8669583290045713,
+      0.9356110243013074
+     ]
+    },
+    "auroc_noticed": 0.9686307519640853,
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 0,
+      "called_body": 0,
+      "called_world": 0,
+      "median_delay_s": null,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "median_delay_s": 3.99,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "median_delay_s": 3.37,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "median_delay_s": 25.41,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "median_delay_s": 17.840000000000003,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "weak_s": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 10,
+      "called_world": 20,
+      "median_delay_s": 54.540000000000006,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "damp_s": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "median_delay_s": 33.85,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 24,
+      "median_delay_s": 9.99,
+      "fell_in_window": 6,
+      "fell_before_trigger": 0,
+      "falls": 7,
+      "before_onset": 0
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 23,
+      "median_delay_s": 9.190000000000001,
+      "fell_in_window": 7,
+      "fell_before_trigger": 0,
+      "falls": 16,
+      "before_onset": 0
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 22,
+      "called_body": 6,
+      "called_world": 16,
+      "median_delay_s": 4.13,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "fric_global_s": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 30,
+      "median_delay_s": 111.31,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 10,
+      "before_onset": 0
+     }
+    }
+   },
+   "A": {
+    "name": "grounded A (exploratory)",
+    "repair_on_body": {
+     "k": 138,
+     "n": 180,
+     "rate": 0.7666666666666667,
+     "boot95": [
+      0.7,
+      0.8277777777777777
+     ],
+     "wilson95": [
+      0.6997008662253994,
+      0.822487800539903
+     ]
+    },
+    "false_repair_world": {
+     "k": 10,
+     "n": 120,
+     "rate": 0.08333333333333333,
+     "boot95": [
+      0.03333333333333333,
+      0.13333333333333333
+     ],
+     "wilson95": [
+      0.045893154816730314,
+      0.14662373772987763
+     ]
+    },
+    "false_repair_normal": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "boot95": [
+      0.0,
+      0.0
+     ],
+     "wilson95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "accuracy": {
+     "k": 248,
+     "n": 300,
+     "rate": 0.8266666666666667,
+     "boot95": [
+      0.7833333333333333,
+      0.87
+     ],
+     "wilson95": [
+      0.7797729263389721,
+      0.865300032729174
+     ]
+    },
+    "accuracy_no_decision_wrong": {
+     "k": 240,
+     "n": 300,
+     "rate": 0.8,
+     "boot95": [
+      0.7533333333333333,
+      0.8433333333333334
+     ],
+     "wilson95": [
+      0.7510701139033206,
+      0.8413438280980382
+     ]
+    },
+    "accuracy_no_decision_excluded": {
+     "k": 240,
+     "n": 292,
+     "rate": 0.821917808219178,
+     "boot95": [
+      0.7773972602739726,
+      0.8664383561643836
+     ],
+     "wilson95": [
+      0.7739412243380233,
+      0.8615339759042686
+     ]
+    },
+    "no_decision": {
+     "body": 0,
+     "world": 8,
+     "normal": 0
+    },
+    "normal_triggered": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "boot95": [
+      0.0,
+      0.0
+     ],
+     "wilson95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered_first70s": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "boot95": [
+      0.0,
+      0.0
+     ],
+     "wilson95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "noticed": {
+     "sudden": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "boot95": [
+       1.0,
+       1.0
+      ],
+      "wilson95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "median_delay_s": 1.16,
+      "repair": {
+       "k": 60,
+       "n": 60,
+       "rate": 1.0,
+       "boot95": [
+        1.0,
+        1.0
+       ],
+       "wilson95": [
+        0.9398260695220669,
+        0.9999999999999999
+       ]
+      }
+     },
+     "slow40": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "boot95": [
+       1.0,
+       1.0
+      ],
+      "wilson95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "median_delay_s": 15.100000000000001,
+      "repair": {
+       "k": 45,
+       "n": 60,
+       "rate": 0.75,
+       "boot95": [
+        0.6333333333333333,
+        0.85
+       ],
+       "wilson95": [
+        0.6276768905451521,
+        0.8422361442158816
+       ]
+      }
+     },
+     "slow120": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "boot95": [
+       1.0,
+       1.0
+      ],
+      "wilson95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "median_delay_s": 32.26,
+      "repair": {
+       "k": 33,
+       "n": 60,
+       "rate": 0.55,
+       "boot95": [
+        0.4166666666666667,
+        0.6666666666666666
+       ],
+       "wilson95": [
+        0.42491714548981496,
+        0.6690654614623918
+       ]
+      }
+     },
+     "slow": {
+      "k": 120,
+      "n": 120,
+      "rate": 1.0,
+      "boot95": [
+       1.0,
+       1.0
+      ],
+      "wilson95": [
+       0.9689797289440706,
+       1.0
+      ],
+      "median_delay_s": 20.87,
+      "repair": {
+       "k": 78,
+       "n": 120,
+       "rate": 0.65,
+       "boot95": [
+        0.5583333333333333,
+        0.7333333333333333
+       ],
+       "wilson95": [
+        0.5612115776488139,
+        0.7294823410344072
+       ]
+      }
+     },
+     "rung20_mix": {
+      "k": 120,
+      "n": 120,
+      "rate": 1.0,
+      "boot95": [
+       1.0,
+       1.0
+      ],
+      "wilson95": [
+       0.9689797289440706,
+       1.0
+      ],
+      "median_delay_s": 5.920000000000001,
+      "repair": {
+       "k": 105,
+       "n": 120,
+       "rate": 0.875,
+       "boot95": [
+        0.8083333333333333,
+        0.9333333333333333
+       ],
+       "wilson95": [
+        0.8039690855177497,
+        0.9227657111903032
+       ]
+      }
+     }
+    },
+    "body_loss": {
+     "missed": 0,
+     "called_world": 42,
+     "fell_in_window": 0
+    },
+    "classifier_on_noticed": {
+     "k": 240,
+     "n": 292,
+     "rate": 0.821917808219178,
+     "boot95": [
+      0.7773972602739726,
+      0.8664383561643836
+     ],
+     "wilson95": [
+      0.7739412243380233,
+      0.8615339759042686
+     ]
+    },
+    "auroc_noticed": 0.9105654761904762,
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 0,
+      "called_body": 0,
+      "called_world": 0,
+      "median_delay_s": null,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "median_delay_s": 1.29,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "median_delay_s": 1.07,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 15,
+      "called_world": 15,
+      "median_delay_s": 18.22,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "median_delay_s": 11.74,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "weak_s": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 4,
+      "called_world": 26,
+      "median_delay_s": 44.040000000000006,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "damp_s": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 29,
+      "called_world": 1,
+      "median_delay_s": 24.25,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 27,
+      "median_delay_s": 2.44,
+      "fell_in_window": 3,
+      "fell_before_trigger": 0,
+      "falls": 7,
+      "before_onset": 0
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 25,
+      "median_delay_s": 2.8200000000000003,
+      "fell_in_window": 5,
+      "fell_before_trigger": 0,
+      "falls": 16,
+      "before_onset": 0
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 10,
+      "called_world": 20,
+      "median_delay_s": 1.1300000000000001,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "fric_global_s": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 30,
+      "median_delay_s": 104.91,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 10,
+      "before_onset": 0
+     }
+    }
+   },
+   "B": {
+    "name": "grounded B (exploratory)",
+    "repair_on_body": {
+     "k": 130,
+     "n": 180,
+     "rate": 0.7222222222222222,
+     "boot95": [
+      0.6555555555555556,
+      0.7888888888888889
+     ],
+     "wilson95": [
+      0.652665499946382,
+      0.7824917223580367
+     ]
+    },
+    "false_repair_world": {
+     "k": 11,
+     "n": 120,
+     "rate": 0.09166666666666666,
+     "boot95": [
+      0.041666666666666664,
+      0.14166666666666666
+     ],
+     "wilson95": [
+      0.0519566467894248,
+      0.15670990790625097
+     ]
+    },
+    "false_repair_normal": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "boot95": [
+      0.0,
+      0.0
+     ],
+     "wilson95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "accuracy": {
+     "k": 239,
+     "n": 300,
+     "rate": 0.7966666666666666,
+     "boot95": [
+      0.75,
+      0.84
+     ],
+     "wilson95": [
+      0.747504723102555,
+      0.8383268417654551
+     ]
+    },
+    "accuracy_no_decision_wrong": {
+     "k": 228,
+     "n": 300,
+     "rate": 0.76,
+     "boot95": [
+      0.71,
+      0.8066666666666666
+     ],
+     "wilson95": [
+      0.7085778152541881,
+      0.8048476011469895
+     ]
+    },
+    "accuracy_no_decision_excluded": {
+     "k": 228,
+     "n": 289,
+     "rate": 0.7889273356401384,
+     "boot95": [
+      0.740484429065744,
+      0.8339100346020761
+     ],
+     "wilson95": [
+      0.7382452141565015,
+      0.8320289545408421
+     ]
+    },
+    "no_decision": {
+     "body": 0,
+     "world": 11,
+     "normal": 0
+    },
+    "normal_triggered": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "boot95": [
+      0.0,
+      0.0
+     ],
+     "wilson95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "normal_triggered_first70s": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "boot95": [
+      0.0,
+      0.0
+     ],
+     "wilson95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "noticed": {
+     "sudden": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "boot95": [
+       1.0,
+       1.0
+      ],
+      "wilson95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "median_delay_s": 1.1,
+      "repair": {
+       "k": 60,
+       "n": 60,
+       "rate": 1.0,
+       "boot95": [
+        1.0,
+        1.0
+       ],
+       "wilson95": [
+        0.9398260695220669,
+        0.9999999999999999
+       ]
+      }
+     },
+     "slow40": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "boot95": [
+       1.0,
+       1.0
+      ],
+      "wilson95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "median_delay_s": 12.2,
+      "repair": {
+       "k": 43,
+       "n": 60,
+       "rate": 0.7166666666666667,
+       "boot95": [
+        0.6,
+        0.8333333333333334
+       ],
+       "wilson95": [
+        0.5923247495026482,
+        0.8149332139569141
+       ]
+      }
+     },
+     "slow120": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "boot95": [
+       1.0,
+       1.0
+      ],
+      "wilson95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "median_delay_s": 29.65,
+      "repair": {
+       "k": 27,
+       "n": 60,
+       "rate": 0.45,
+       "boot95": [
+        0.31666666666666665,
+        0.5666666666666667
+       ],
+       "wilson95": [
+        0.33093453853760824,
+        0.575082854510185
+       ]
+      }
+     },
+     "slow": {
+      "k": 120,
+      "n": 120,
+      "rate": 1.0,
+      "boot95": [
+       1.0,
+       1.0
+      ],
+      "wilson95": [
+       0.9689797289440706,
+       1.0
+      ],
+      "median_delay_s": 18.59,
+      "repair": {
+       "k": 70,
+       "n": 120,
+       "rate": 0.5833333333333334,
+       "boot95": [
+        0.49166666666666664,
+        0.675
+       ],
+       "wilson95": [
+        0.49387868684398173,
+        0.6676179346466968
+       ]
+      }
+     },
+     "rung20_mix": {
+      "k": 120,
+      "n": 120,
+      "rate": 1.0,
+      "boot95": [
+       1.0,
+       1.0
+      ],
+      "wilson95": [
+       0.9689797289440706,
+       1.0
+      ],
+      "median_delay_s": 5.5600000000000005,
+      "repair": {
+       "k": 103,
+       "n": 120,
+       "rate": 0.8583333333333333,
+       "boot95": [
+        0.7916666666666666,
+        0.9166666666666666
+       ],
+       "wilson95": [
+        0.7848035127258367,
+        0.9096319596840804
+       ]
+      }
+     }
+    },
+    "body_loss": {
+     "missed": 0,
+     "called_world": 50,
+     "fell_in_window": 0
+    },
+    "classifier_on_noticed": {
+     "k": 227,
+     "n": 288,
+     "rate": 0.7881944444444444,
+     "boot95": [
+      0.7395833333333334,
+      0.8333333333333334
+     ],
+     "wilson95": [
+      0.7373697396183255,
+      0.8314319665126716
+     ]
+    },
+    "auroc_noticed": 0.8780864197530864,
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 0,
+      "called_body": 0,
+      "called_world": 0,
+      "median_delay_s": null,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "median_delay_s": 1.25,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "median_delay_s": 1.03,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 13,
+      "called_world": 17,
+      "median_delay_s": 16.46,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "median_delay_s": 10.0,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "weak_s": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 2,
+      "called_world": 28,
+      "median_delay_s": 37.5,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "damp_s": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 25,
+      "called_world": 5,
+      "median_delay_s": 21.72,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 29,
+      "called_body": 0,
+      "called_world": 25,
+      "median_delay_s": 3.05,
+      "fell_in_window": 4,
+      "fell_before_trigger": 0,
+      "falls": 7,
+      "before_onset": 0
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 25,
+      "median_delay_s": 3.95,
+      "fell_in_window": 5,
+      "fell_before_trigger": 0,
+      "falls": 16,
+      "before_onset": 0
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 11,
+      "called_world": 19,
+      "median_delay_s": 0.95,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "fric_global_s": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 0,
+      "called_world": 28,
+      "median_delay_s": 115.61,
+      "fell_in_window": 2,
+      "fell_before_trigger": 0,
+      "falls": 10,
+      "before_onset": 0
+     }
+    }
+   }
+  },
+  "stress": {
+   "C": {
+    "name": "stress C (PRIMARY)",
+    "repair_on_body": {
+     "k": 160,
+     "n": 180,
+     "rate": 0.8888888888888888,
+     "boot95": [
+      0.8388888888888889,
+      0.9333333333333333
+     ],
+     "wilson95": [
+      0.8346121176358894,
+      0.9269130213968431
+     ]
+    },
+    "false_repair_world": {
+     "k": 1,
+     "n": 120,
+     "rate": 0.008333333333333333,
+     "boot95": [
+      0.0,
+      0.025
+     ],
+     "wilson95": [
+      0.001472517830674952,
+      0.045697415374322405
+     ]
+    },
+    "false_repair_normal": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "boot95": [
+      0.0,
+      0.0
+     ],
+     "wilson95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "accuracy": {
+     "k": 279,
+     "n": 300,
+     "rate": 0.93,
+     "boot95": [
+      0.9,
+      0.9566666666666667
+     ],
+     "wilson95": [
+      0.8953632441625534,
+      0.953763406039394
+     ]
+    },
+    "accuracy_no_decision_wrong": {
+     "k": 252,
+     "n": 300,
+     "rate": 0.84,
+     "boot95": [
+      0.7966666666666666,
+      0.88
+     ],
+     "wilson95": [
+      0.7942554091313135,
+      0.8771470584702262
+     ]
+    },
+    "accuracy_no_decision_excluded": {
+     "k": 252,
+     "n": 273,
+     "rate": 0.9230769230769231,
+     "boot95": [
+      0.8901098901098901,
+      0.9523809523809523
+     ],
+     "wilson95": [
+      0.885272054404075,
+      0.9491401148652835
+     ]
+    },
+    "no_decision": {
+     "body": 0,
+     "world": 27,
+     "normal": 0
+    },
+    "normal_triggered": {
+     "k": 15,
+     "n": 120,
+     "rate": 0.125,
+     "boot95": [
+      0.06666666666666667,
+      0.18333333333333332
+     ],
+     "wilson95": [
+      0.07723428880969682,
+      0.19603091448225032
+     ]
+    },
+    "normal_triggered_first70s": {
+     "k": 10,
+     "n": 120,
+     "rate": 0.08333333333333333,
+     "boot95": [
+      0.03333333333333333,
+      0.13333333333333333
+     ],
+     "wilson95": [
+      0.045893154816730314,
+      0.14662373772987763
+     ]
+    },
+    "noticed": {
+     "sudden": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "boot95": [
+       1.0,
+       1.0
+      ],
+      "wilson95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "median_delay_s": 7.55,
+      "repair": {
+       "k": 60,
+       "n": 60,
+       "rate": 1.0,
+       "boot95": [
+        1.0,
+        1.0
+       ],
+       "wilson95": [
+        0.9398260695220669,
+        0.9999999999999999
+       ]
+      }
+     },
+     "slow40": {
+      "k": 57,
+      "n": 60,
+      "rate": 0.95,
+      "boot95": [
+       0.8833333333333333,
+       1.0
+      ],
+      "wilson95": [
+       0.8629926537490016,
+       0.9828508088208587
+      ],
+      "median_delay_s": 36.19,
+      "repair": {
+       "k": 56,
+       "n": 60,
+       "rate": 0.9333333333333333,
+       "boot95": [
+        0.8666666666666667,
+        0.9833333333333333
+       ],
+       "wilson95": [
+        0.8407442010623228,
+        0.973771725856802
+       ]
+      }
+     },
+     "slow120": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "boot95": [
+       1.0,
+       1.0
+      ],
+      "wilson95": [
+       0.9398260695220669,
+       0.9999999999999999
+      ],
+      "median_delay_s": 78.42,
+      "repair": {
+       "k": 44,
+       "n": 60,
+       "rate": 0.7333333333333333,
+       "boot95": [
+        0.6166666666666667,
+        0.85
+       ],
+       "wilson95": [
+        0.6099104639810865,
+        0.8286750351292115
+       ]
+      }
+     },
+     "slow": {
+      "k": 117,
+      "n": 120,
+      "rate": 0.975,
+      "boot95": [
+       0.9416666666666667,
+       1.0
+      ],
+      "wilson95": [
+       0.9290687625956524,
+       0.9914619799012145
+      ],
+      "median_delay_s": 45.39,
+      "repair": {
+       "k": 100,
+       "n": 120,
+       "rate": 0.8333333333333334,
+       "boot95": [
+        0.7666666666666667,
+        0.9
+       ],
+       "wilson95": [
+        0.756545606089762,
+        0.8894408798729518
+       ]
+      }
+     },
+     "rung20_mix": {
+      "k": 117,
+      "n": 120,
+      "rate": 0.975,
+      "boot95": [
+       0.9416666666666667,
+       1.0
+      ],
+      "wilson95": [
+       0.9290687625956524,
+       0.9914619799012145
+      ],
+      "median_delay_s": 22.0,
+      "repair": {
+       "k": 116,
+       "n": 120,
+       "rate": 0.9666666666666667,
+       "boot95": [
+        0.9333333333333333,
+        0.9916666666666667
+       ],
+       "wilson95": [
+        0.9174184205147198,
+        0.9869626598330794
+       ]
+      }
+     }
+    },
+    "body_loss": {
+     "missed": 3,
+     "called_world": 17,
+     "fell_in_window": 0
+    },
+    "classifier_on_noticed": {
+     "k": 197,
+     "n": 215,
+     "rate": 0.9162790697674419,
+     "boot95": [
+      0.8790697674418605,
+      0.9534883720930233
+     ],
+     "wilson95": [
+      0.8715548154547816,
+      0.9463883909556998
+     ]
+    },
+    "auroc_noticed": 0.9669937555753791,
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 15,
+      "called_body": 0,
+      "called_world": 15,
+      "median_delay_s": null,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "median_delay_s": 7.0,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "median_delay_s": 7.79,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 29,
+      "called_world": 1,
+      "median_delay_s": 37.18,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 27,
+      "called_body": 27,
+      "called_world": 0,
+      "median_delay_s": 35.900000000000006,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "weak_s": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 16,
+      "called_world": 14,
+      "median_delay_s": 90.71000000000001,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "damp_s": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 28,
+      "called_world": 2,
+      "median_delay_s": 73.52000000000001,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 12,
+      "called_body": 0,
+      "called_world": 7,
+      "median_delay_s": null,
+      "fell_in_window": 5,
+      "fell_before_trigger": 1,
+      "falls": 7,
+      "before_onset": 0
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 21,
+      "called_body": 0,
+      "called_world": 9,
+      "median_delay_s": 31.970000000000002,
+      "fell_in_window": 12,
+      "fell_before_trigger": 1,
+      "falls": 16,
+      "before_onset": 0
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 12,
+      "called_body": 1,
+      "called_world": 11,
+      "median_delay_s": null,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "fric_global_s": {
+      "n": 30,
+      "detected": 18,
+      "called_body": 0,
+      "called_world": 10,
+      "median_delay_s": 138.08,
+      "fell_in_window": 8,
+      "fell_before_trigger": 0,
+      "falls": 10,
+      "before_onset": 0
+     }
+    }
+   },
+   "A": {
+    "name": "stress A (exploratory)",
+    "repair_on_body": {
+     "k": 155,
+     "n": 180,
+     "rate": 0.8611111111111112,
+     "boot95": [
+      0.8055555555555556,
+      0.9111111111111111
+     ],
+     "wilson95": [
+      0.8030072981112379,
+      0.9041231881334424
+     ]
+    },
+    "false_repair_world": {
+     "k": 1,
+     "n": 120,
+     "rate": 0.008333333333333333,
+     "boot95": [
+      0.0,
+      0.025
+     ],
+     "wilson95": [
+      0.001472517830674952,
+      0.045697415374322405
+     ]
+    },
+    "false_repair_normal": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "boot95": [
+      0.0,
+      0.0
+     ],
+     "wilson95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "accuracy": {
+     "k": 274,
+     "n": 300,
+     "rate": 0.9133333333333333,
+     "boot95": [
+      0.88,
+      0.9433333333333334
+     ],
+     "wilson95": [
+      0.8760432544899761,
+      0.940171510045229
+     ]
+    },
+    "accuracy_no_decision_wrong": {
+     "k": 246,
+     "n": 300,
+     "rate": 0.82,
+     "boot95": [
+      0.7766666666666666,
+      0.8633333333333333
+     ],
+     "wilson95": [
+      0.7725658602716683,
+      0.8593423445297808
+     ]
+    },
+    "accuracy_no_decision_excluded": {
+     "k": 246,
+     "n": 272,
+     "rate": 0.9044117647058824,
+     "boot95": [
+      0.8676470588235294,
+      0.9375
+     ],
+     "wilson95": [
+      0.8636268967356867,
+      0.9339322821553869
+     ]
+    },
+    "no_decision": {
+     "body": 0,
+     "world": 28,
+     "normal": 0
+    },
+    "normal_triggered": {
+     "k": 9,
+     "n": 120,
+     "rate": 0.075,
+     "boot95": [
+      0.03333333333333333,
+      0.125
+     ],
+     "wilson95": [
+      0.039956662006448734,
+      0.13641056839109136
+     ]
+    },
+    "normal_triggered_first70s": {
+     "k": 6,
+     "n": 120,
+     "rate": 0.05,
+     "boot95": [
+      0.016666666666666666,
+      0.09166666666666666
+     ],
+     "wilson95": [
+      0.023114049304474235,
+      0.10480419464586234
+     ]
+    },
+    "noticed": {
+     "sudden": {
+      "k": 55,
+      "n": 60,
+      "rate": 0.9166666666666666,
+      "boot95": [
+       0.8333333333333334,
+       0.9833333333333333
+      ],
+      "wilson95": [
+       0.8193083153188752,
+       0.9638800759495141
+      ],
+      "median_delay_s": 5.390000000000001,
+      "repair": {
+       "k": 55,
+       "n": 60,
+       "rate": 0.9166666666666666,
+       "boot95": [
+        0.8333333333333334,
+        0.9833333333333333
+       ],
+       "wilson95": [
+        0.8193083153188752,
+        0.9638800759495141
+       ]
+      }
+     },
+     "slow40": {
+      "k": 57,
+      "n": 60,
+      "rate": 0.95,
+      "boot95": [
+       0.8833333333333333,
+       1.0
+      ],
+      "wilson95": [
+       0.8629926537490016,
+       0.9828508088208587
+      ],
+      "median_delay_s": 38.45,
+      "repair": {
+       "k": 56,
+       "n": 60,
+       "rate": 0.9333333333333333,
+       "boot95": [
+        0.8666666666666667,
+        0.9833333333333333
+       ],
+       "wilson95": [
+        0.8407442010623228,
+        0.973771725856802
+       ]
+      }
+     },
+     "slow120": {
+      "k": 55,
+      "n": 60,
+      "rate": 0.9166666666666666,
+      "boot95": [
+       0.8333333333333334,
+       0.9833333333333333
+      ],
+      "wilson95": [
+       0.8193083153188752,
+       0.9638800759495141
+      ],
+      "median_delay_s": 98.55000000000001,
+      "repair": {
+       "k": 44,
+       "n": 60,
+       "rate": 0.7333333333333333,
+       "boot95": [
+        0.6166666666666667,
+        0.85
+       ],
+       "wilson95": [
+        0.6099104639810865,
+        0.8286750351292115
+       ]
+      }
+     },
+     "slow": {
+      "k": 112,
+      "n": 120,
+      "rate": 0.9333333333333333,
+      "boot95": [
+       0.8833333333333333,
+       0.975
+      ],
+      "wilson95": [
+       0.8739473292228184,
+       0.9658351025287095
+      ],
+      "median_delay_s": 60.760000000000005,
+      "repair": {
+       "k": 100,
+       "n": 120,
+       "rate": 0.8333333333333334,
+       "boot95": [
+        0.7666666666666667,
+        0.9
+       ],
+       "wilson95": [
+        0.756545606089762,
+        0.8894408798729518
+       ]
+      }
+     },
+     "rung20_mix": {
+      "k": 112,
+      "n": 120,
+      "rate": 0.9333333333333333,
+      "boot95": [
+       0.8833333333333333,
+       0.975
+      ],
+      "wilson95": [
+       0.8739473292228184,
+       0.9658351025287095
+      ],
+      "median_delay_s": 29.55,
+      "repair": {
+       "k": 111,
+       "n": 120,
+       "rate": 0.925,
+       "boot95": [
+        0.875,
+        0.9666666666666667
+       ],
+       "wilson95": [
+        0.8635894316089088,
+        0.9600433379935513
+       ]
+      }
+     }
+    },
+    "body_loss": {
+     "missed": 13,
+     "called_world": 12,
+     "fell_in_window": 0
+    },
+    "classifier_on_noticed": {
+     "k": 204,
+     "n": 217,
+     "rate": 0.9400921658986175,
+     "boot95": [
+      0.9078341013824884,
+      0.967741935483871
+     ],
+     "wilson95": [
+      0.9002141432599632,
+      0.964659141483491
+     ]
+    },
+    "auroc_noticed": 0.9907784431137725,
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 9,
+      "called_body": 0,
+      "called_world": 9,
+      "median_delay_s": null,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 1
+     },
+     "weak": {
+      "n": 30,
+      "detected": 26,
+      "called_body": 26,
+      "called_world": 0,
+      "median_delay_s": 4.290000000000001,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 29,
+      "called_body": 29,
+      "called_world": 0,
+      "median_delay_s": 5.8100000000000005,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 29,
+      "called_world": 1,
+      "median_delay_s": 38.03,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 27,
+      "called_body": 27,
+      "called_world": 0,
+      "median_delay_s": 42.68,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "weak_s": {
+      "n": 30,
+      "detected": 26,
+      "called_body": 15,
+      "called_world": 11,
+      "median_delay_s": 105.34,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "damp_s": {
+      "n": 30,
+      "detected": 29,
+      "called_body": 29,
+      "called_world": 0,
+      "median_delay_s": 89.01,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 15,
+      "called_body": 0,
+      "called_world": 9,
+      "median_delay_s": null,
+      "fell_in_window": 6,
+      "fell_before_trigger": 0,
+      "falls": 7,
+      "before_onset": 0
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 21,
+      "called_body": 1,
+      "called_world": 6,
+      "median_delay_s": 37.14,
+      "fell_in_window": 14,
+      "fell_before_trigger": 0,
+      "falls": 16,
+      "before_onset": 0
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 25,
+      "called_body": 0,
+      "called_world": 25,
+      "median_delay_s": 2.4699999999999998,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "fric_global_s": {
+      "n": 30,
+      "detected": 17,
+      "called_body": 0,
+      "called_world": 9,
+      "median_delay_s": 138.01,
+      "fell_in_window": 8,
+      "fell_before_trigger": 0,
+      "falls": 10,
+      "before_onset": 0
+     }
+    }
+   },
+   "B": {
+    "name": "stress B (exploratory)",
+    "repair_on_body": {
+     "k": 152,
+     "n": 180,
+     "rate": 0.8444444444444444,
+     "boot95": [
+      0.7888888888888889,
+      0.8944444444444445
+     ],
+     "wilson95": [
+      0.784363054834744,
+      0.8901306397371049
+     ]
+    },
+    "false_repair_world": {
+     "k": 2,
+     "n": 120,
+     "rate": 0.016666666666666666,
+     "boot95": [
+      0.0,
+      0.041666666666666664
+     ],
+     "wilson95": [
+      0.004582468541151394,
+      0.058737126812913806
+     ]
+    },
+    "false_repair_normal": {
+     "k": 0,
+     "n": 120,
+     "rate": 0.0,
+     "boot95": [
+      0.0,
+      0.0
+     ],
+     "wilson95": [
+      -3.469446951953614e-18,
+      0.031020271055929513
+     ]
+    },
+    "accuracy": {
+     "k": 270,
+     "n": 300,
+     "rate": 0.9,
+     "boot95": [
+      0.8633333333333333,
+      0.9333333333333333
+     ],
+     "wilson95": [
+      0.8608327216490343,
+      0.9290525343527771
+     ]
+    },
+    "accuracy_no_decision_wrong": {
+     "k": 242,
+     "n": 300,
+     "rate": 0.8066666666666666,
+     "boot95": [
+      0.76,
+      0.85
+     ],
+     "wilson95": [
+      0.7582152889916499,
+      0.8473634072764055
+     ]
+    },
+    "accuracy_no_decision_excluded": {
+     "k": 242,
+     "n": 272,
+     "rate": 0.8897058823529411,
+     "boot95": [
+      0.8529411764705882,
+      0.9264705882352942
+     ],
+     "wilson95": [
+      0.8469142645807063,
+      0.9216427623506919
+     ]
+    },
+    "no_decision": {
+     "body": 0,
+     "world": 28,
+     "normal": 0
+    },
+    "normal_triggered": {
+     "k": 11,
+     "n": 120,
+     "rate": 0.09166666666666666,
+     "boot95": [
+      0.041666666666666664,
+      0.15
+     ],
+     "wilson95": [
+      0.0519566467894248,
+      0.15670990790625097
+     ]
+    },
+    "normal_triggered_first70s": {
+     "k": 11,
+     "n": 120,
+     "rate": 0.09166666666666666,
+     "boot95": [
+      0.041666666666666664,
+      0.15
+     ],
+     "wilson95": [
+      0.0519566467894248,
+      0.15670990790625097
+     ]
+    },
+    "noticed": {
+     "sudden": {
+      "k": 58,
+      "n": 60,
+      "rate": 0.9666666666666667,
+      "boot95": [
+       0.9166666666666666,
+       1.0
+      ],
+      "wilson95": [
+       0.8863601247107462,
+       0.9908108735098498
+      ],
+      "median_delay_s": 2.98,
+      "repair": {
+       "k": 58,
+       "n": 60,
+       "rate": 0.9666666666666667,
+       "boot95": [
+        0.9166666666666666,
+        1.0
+       ],
+       "wilson95": [
+        0.8863601247107462,
+        0.9908108735098498
+       ]
+      }
+     },
+     "slow40": {
+      "k": 57,
+      "n": 60,
+      "rate": 0.95,
+      "boot95": [
+       0.8833333333333333,
+       1.0
+      ],
+      "wilson95": [
+       0.8629926537490016,
+       0.9828508088208587
+      ],
+      "median_delay_s": 30.97,
+      "repair": {
+       "k": 55,
+       "n": 60,
+       "rate": 0.9166666666666666,
+       "boot95": [
+        0.8333333333333334,
+        0.9833333333333333
+       ],
+       "wilson95": [
+        0.8193083153188752,
+        0.9638800759495141
+       ]
+      }
+     },
+     "slow120": {
+      "k": 54,
+      "n": 60,
+      "rate": 0.9,
+      "boot95": [
+       0.8166666666666667,
+       0.9666666666666667
+      ],
+      "wilson95": [
+       0.7985030550748896,
+       0.9533578005427642
+      ],
+      "median_delay_s": 75.03,
+      "repair": {
+       "k": 39,
+       "n": 60,
+       "rate": 0.65,
+       "boot95": [
+        0.5333333333333333,
+        0.7666666666666667
+       ],
+       "wilson95": [
+        0.5236238380947751,
+        0.7583239827618451
+       ]
+      }
+     },
+     "slow": {
+      "k": 111,
+      "n": 120,
+      "rate": 0.925,
+      "boot95": [
+       0.875,
+       0.9666666666666667
+      ],
+      "wilson95": [
+       0.8635894316089088,
+       0.9600433379935513
+      ],
+      "median_delay_s": 52.290000000000006,
+      "repair": {
+       "k": 94,
+       "n": 120,
+       "rate": 0.7833333333333333,
+       "boot95": [
+        0.7083333333333334,
+        0.8583333333333333
+       ],
+       "wilson95": [
+        0.7014547414958805,
+        0.8476337715724263
+       ]
+      }
+     },
+     "rung20_mix": {
+      "k": 115,
+      "n": 120,
+      "rate": 0.9583333333333334,
+      "boot95": [
+       0.9166666666666666,
+       0.9916666666666667
+      ],
+      "wilson95": [
+       0.9061578707045692,
+       0.9820735474941622
+      ],
+      "median_delay_s": 19.62,
+      "repair": {
+       "k": 113,
+       "n": 120,
+       "rate": 0.9416666666666667,
+       "boot95": [
+        0.8916666666666667,
+        0.9833333333333333
+       ],
+       "wilson95": [
+        0.8844727405319686,
+        0.9714593533686271
+       ]
+      }
+     }
+    },
+    "body_loss": {
+     "missed": 11,
+     "called_world": 17,
+     "fell_in_window": 0
+    },
+    "classifier_on_noticed": {
+     "k": 193,
+     "n": 212,
+     "rate": 0.910377358490566,
+     "boot95": [
+      0.8726415094339622,
+      0.9481132075471698
+     ],
+     "wilson95": [
+      0.8642724108327388,
+      0.9418743189913544
+     ]
+    },
+    "auroc_noticed": 0.9834869960093574,
+    "per_condition": {
+     "healthy": {
+      "n": 120,
+      "detected": 11,
+      "called_body": 0,
+      "called_world": 11,
+      "median_delay_s": null,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "weak": {
+      "n": 30,
+      "detected": 28,
+      "called_body": 28,
+      "called_world": 0,
+      "median_delay_s": 3.85,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "damp": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "median_delay_s": 2.71,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "weak_g": {
+      "n": 30,
+      "detected": 27,
+      "called_body": 25,
+      "called_world": 2,
+      "median_delay_s": 37.6,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "damp_g": {
+      "n": 30,
+      "detected": 30,
+      "called_body": 30,
+      "called_world": 0,
+      "median_delay_s": 27.09,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "weak_s": {
+      "n": 30,
+      "detected": 25,
+      "called_body": 15,
+      "called_world": 10,
+      "median_delay_s": 94.53999999999999,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "damp_s": {
+      "n": 30,
+      "detected": 29,
+      "called_body": 24,
+      "called_world": 5,
+      "median_delay_s": 65.39,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "fric_local": {
+      "n": 30,
+      "detected": 10,
+      "called_body": 0,
+      "called_world": 5,
+      "median_delay_s": null,
+      "fell_in_window": 5,
+      "fell_before_trigger": 1,
+      "falls": 7,
+      "before_onset": 0
+     },
+     "fric_global": {
+      "n": 30,
+      "detected": 20,
+      "called_body": 0,
+      "called_world": 7,
+      "median_delay_s": 39.68,
+      "fell_in_window": 13,
+      "fell_before_trigger": 0,
+      "falls": 16,
+      "before_onset": 0
+     },
+     "force_local": {
+      "n": 30,
+      "detected": 23,
+      "called_body": 2,
+      "called_world": 21,
+      "median_delay_s": 2.13,
+      "fell_in_window": 0,
+      "fell_before_trigger": 0,
+      "falls": 0,
+      "before_onset": 0
+     },
+     "fric_global_s": {
+      "n": 30,
+      "detected": 17,
+      "called_body": 0,
+      "called_world": 8,
+      "median_delay_s": 140.11,
+      "fell_in_window": 9,
+      "fell_before_trigger": 0,
+      "falls": 10,
+      "before_onset": 0
+     }
+    }
+   }
+  }
+ },
+ "hypotheses": {
+  "G1": {
+   "value": 0.8888888888888888,
+   "passed": true
+  },
+  "G2": {
+   "value": 0.05,
+   "passed": true
+  },
+  "G3": {
+   "value": 0.0,
+   "passed": true
+  },
+  "G4": {
+   "value": 0.9133333333333333,
+   "passed": true
+  },
+  "S1": {
+   "value": 0.8888888888888888,
+   "passed": true
+  },
+  "S2": {
+   "world": 0.008333333333333333,
+   "normal": 0.0,
+   "passed": true
+  }
+ }
+}
