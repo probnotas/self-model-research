@@ -1,0 +1,43 @@
+G1 loaded: nq 36 nu 29 ctrl_dt 0.02
+=== test (smoke) Sat Dec 26 20:32:24 UTC 2026
+  seed check: test 2600000 to 2615999, clear of 33 earlier bases (highest 2420000)
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+    short batch 1/1
+    long batch 1/1
+  test rollouts: {'short': 24, 'long': 8}, falls 1, 511 s
+  one-foot strip: 2 walks, both feet entered the corridor in 2; only foot 'leg' is slippery
+  grounded: detector fires on 0.000 of normal test walks
+  grounded K3 (PRIMARY): body 12/12, world 1/8, normal 0/2, weak 120 s 2/2, new world 1/6, mild body 4/4, accuracy 19/20 (falls wrong 18/20)
+  grounded single: body 10/12, world 1/8, normal 0/2, weak 120 s 0/2, new world 0/6, mild body 3/4, accuracy 17/20 (falls wrong 16/20)
+  grounded K1: body 12/12, world 1/8, normal 0/2, weak 120 s 2/2, new world 1/6, mild body 4/4, accuracy 19/20 (falls wrong 18/20)
+  grounded K2: body 12/12, world 1/8, normal 0/2, weak 120 s 2/2, new world 1/6, mild body 4/4, accuracy 19/20 (falls wrong 18/20)
+  grounded K4: body 12/12, world 1/8, normal 0/2, weak 120 s 2/2, new world 1/6, mild body 4/4, accuracy 19/20 (falls wrong 18/20)
+  grounded K6: body 12/12, world 0/8, normal 0/2, weak 120 s 2/2, new world 1/6, mild body 4/4, accuracy 20/20 (falls wrong 19/20)
+      healthy det 0/2 repair 0 fell 0 t None; weak det 2/2 repair 2 fell 0 t 25.21; damp det 2/2 repair 2 fell 0 t 23.78; weak_g det 2/2 repair 2 fell 0 t 43.599999999999994; damp_g det 2/2 repair 2 fell 0 t 36.36; weak_s det 2/2 repair 2 fell 0 t 92.64; damp_s det 2/2 repair 2 fell 0 t 49.66; fric_local det 2/2 repair 0 fell 0 t None; fric_global det 2/2 repair 0 fell 1 t None; force_local det 2/2 repair 1 fell 0 t None; fric_global_s det 2/2 repair 0 fell 0 t None; fric_one det 2/2 repair 0 fell 0 t None; push_hi det 2/2 repair 1 fell 0 t None; floor_half det 2/2 repair 0 fell 0 t None; weak_mild det 2/2 repair 2 fell 0 t 30.880000000000003; damp_mild det 2/2 repair 2 fell 0 t 26.79
+  [533 s]
+  stress: detector fires on 0.000 of normal test walks
+  stress K3 (PRIMARY): body 12/12, world 0/8, normal 0/2, weak 120 s 2/2, new world 0/6, mild body 1/4, accuracy 20/20 (falls wrong 19/20)
+  stress single: body 10/12, world 0/8, normal 0/2, weak 120 s 0/2, new world 0/6, mild body 2/4, accuracy 18/20 (falls wrong 17/20)
+  stress K1: body 12/12, world 0/8, normal 0/2, weak 120 s 2/2, new world 1/6, mild body 2/4, accuracy 20/20 (falls wrong 19/20)
+  stress K2: body 12/12, world 0/8, normal 0/2, weak 120 s 2/2, new world 1/6, mild body 2/4, accuracy 20/20 (falls wrong 19/20)
+  stress K4: body 12/12, world 0/8, normal 0/2, weak 120 s 2/2, new world 0/6, mild body 0/4, accuracy 20/20 (falls wrong 19/20)
+  stress K6: body 12/12, world 0/8, normal 0/2, weak 120 s 2/2, new world 0/6, mild body 0/4, accuracy 20/20 (falls wrong 19/20)
+      healthy det 0/2 repair 0 fell 0 t None; weak det 2/2 repair 2 fell 0 t 28.82; damp det 2/2 repair 2 fell 0 t 26.57; weak_g det 2/2 repair 2 fell 0 t 55.379999999999995; damp_g det 2/2 repair 2 fell 0 t 51.16; weak_s det 2/2 repair 2 fell 0 t 120.49000000000001; damp_s det 2/2 repair 2 fell 0 t 96.05000000000001; fric_local det 1/2 repair 0 fell 0 t None; fric_global det 2/2 repair 0 fell 1 t None; force_local det 0/2 repair 0 fell 0 t None; fric_global_s det 1/2 repair 0 fell 0 t None; fric_one det 2/2 repair 0 fell 0 t None; push_hi det 2/2 repair 0 fell 0 t None; floor_half det 1/2 repair 0 fell 0 t None; weak_mild det 1/2 repair 0 fell 0 t None; damp_mild det 1/2 repair 1 fell 0 t None
+  [534 s]
+  hypotheses {'G1': True, 'G2': False, 'G3': True, 'G4': True, 'N1': False, 'S1': True, 'S2': True, 'S3': True}
+RUNG22 TEST done
+=== repro (full) Sat Dec 26 21:00:14 UTC 2026
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+Traceback (most recent call last):
+  File "/workspace/smr/rung22_g1_recheck/g22.py", line 267, in <module>
+    dict(repro=step_repro, test=step_test)[sys.argv[1]]()
+  File "/workspace/smr/rung22_g1_recheck/g22.py", line 211, in step_repro
+    new += list(zip(sp, rows_of(recs[k], sp, p, mods)))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/smr/rung22_g1_recheck/g22.py", line 122, in rows_of
+    out.append(dict(seed=sp["seed"], cond=sp["cond"], i=sp["i"], leg=sp["leg"], tc=sp["tc"], fang=sp["fang"], trigger=t,
+                                                                                                  ~~^^^^^^^^
+KeyError: 'fang'
+REPRO FAILED

@@ -1,0 +1,7 @@
+=== run22_repro.sh Sat Dec 26 21:01:21 UTC 2026
+=== repro (full) Sat Dec 26 21:01:21 UTC 2026
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+  reproduction grounded: {'n': 420, 'trigger_mismatch': 0, 'call_mismatch': 0, 'missing_mismatch': 0, 'max_logit_diff': 0.00029329164647329264, 'three_in_a_row': {'healthy': 0, 'weak': 30, 'damp': 30, 'weak_g': 30, 'damp_g': 30, 'weak_s': 30, 'damp_s': 30, 'fric_local': 0, 'fric_global': 0, 'force_local': 1, 'fric_global_s': 0}}  [38 s]
+  reproduction stress: {'n': 420, 'trigger_mismatch': 0, 'call_mismatch': 0, 'missing_mismatch': 0, 'max_logit_diff': 0.00022113901757947474, 'three_in_a_row': {'healthy': 0, 'weak': 30, 'damp': 30, 'weak_g': 30, 'damp_g': 27, 'weak_s': 29, 'damp_s': 30, 'fric_local': 0, 'fric_global': 0, 'force_local': 0, 'fric_global_s': 0}}  [52 s]
+RUNG22 REPRO done
