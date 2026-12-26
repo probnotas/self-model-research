@@ -1,0 +1,40 @@
+=== run22_repro.sh Sat Dec 26 21:01:21 UTC 2026
+=== repro (full) Sat Dec 26 21:01:21 UTC 2026
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+  reproduction grounded: {'n': 420, 'trigger_mismatch': 0, 'call_mismatch': 0, 'missing_mismatch': 0, 'max_logit_diff': 0.00029329164647329264, 'three_in_a_row': {'healthy': 0, 'weak': 30, 'damp': 30, 'weak_g': 30, 'damp_g': 30, 'weak_s': 30, 'damp_s': 30, 'fric_local': 0, 'fric_global': 0, 'force_local': 1, 'fric_global_s': 0}}  [38 s]
+  reproduction stress: {'n': 420, 'trigger_mismatch': 0, 'call_mismatch': 0, 'missing_mismatch': 0, 'max_logit_diff': 0.00022113901757947474, 'three_in_a_row': {'healthy': 0, 'weak': 30, 'damp': 30, 'weak_g': 30, 'damp_g': 27, 'weak_s': 29, 'damp_s': 30, 'fric_local': 0, 'fric_global': 0, 'force_local': 0, 'fric_global_s': 0}}  [52 s]
+RUNG22 REPRO done
+=== run22_test.sh Sat Dec 26 21:02:38 UTC 2026
+=== test (full) Sat Dec 26 21:02:38 UTC 2026
+  seed check: test 2500000 to 2515999, clear of 33 earlier bases (highest 2420000)
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+    short batch 1/4
+    short batch 2/4
+    short batch 3/4
+    short batch 4/4
+    long batch 1/2
+    long batch 2/2
+  test rollouts: {'short': 390, 'long': 210}, falls 63, 705 s
+  one-foot strip: 30 walks, both feet entered the corridor in 30; only foot 'leg' is slippery
+  grounded: detector fires on 0.008 of normal test walks
+  grounded K3 (PRIMARY): body 180/180, world 6/150, normal 0/120, weak 120 s 30/30, new world 0/90, mild body 59/60, accuracy 324/330 (falls wrong 276/330)
+  grounded single: body 155/180, world 13/150, normal 0/120, weak 120 s 5/30, new world 6/90, mild body 57/60, accuracy 292/330 (falls wrong 244/330)
+  grounded K1: body 180/180, world 15/150, normal 0/120, weak 120 s 30/30, new world 7/90, mild body 60/60, accuracy 315/330 (falls wrong 267/330)
+  grounded K2: body 180/180, world 8/150, normal 0/120, weak 120 s 30/30, new world 3/90, mild body 60/60, accuracy 322/330 (falls wrong 274/330)
+  grounded K4: body 180/180, world 6/150, normal 0/120, weak 120 s 30/30, new world 0/90, mild body 58/60, accuracy 324/330 (falls wrong 276/330)
+  grounded K6: body 180/180, world 4/150, normal 0/120, weak 120 s 30/30, new world 0/90, mild body 57/60, accuracy 326/330 (falls wrong 278/330)
+      healthy det 1/120 repair 0 fell 0 t None; weak det 30/30 repair 30 fell 0 t 23.45; damp det 30/30 repair 30 fell 0 t 23.33; weak_g det 30/30 repair 30 fell 0 t 46.34; damp_g det 30/30 repair 30 fell 0 t 37.78; weak_s det 30/30 repair 30 fell 0 t 88.28999999999999; damp_s det 30/30 repair 30 fell 0 t 53.86; fric_local det 29/30 repair 0 fell 15 t None; fric_global det 30/30 repair 0 fell 22 t None; force_local det 39/60 repair 6 fell 0 t None; fric_global_s det 30/30 repair 0 fell 11 t None; fric_one det 29/30 repair 0 fell 9 t None; push_hi det 27/30 repair 0 fell 6 t None; floor_half det 8/30 repair 0 fell 0 t None; weak_mild det 30/30 repair 29 fell 0 t 26.869999999999997; damp_mild det 30/30 repair 30 fell 0 t 27.22
+  [737 s]
+  stress: detector fires on 0.125 of normal test walks
+  stress K3 (PRIMARY): body 177/180, world 0/150, normal 0/120, weak 120 s 28/30, new world 0/90, mild body 18/60, accuracy 327/330 (falls wrong 279/330)
+  stress single: body 161/180, world 0/150, normal 0/120, weak 120 s 19/30, new world 5/90, mild body 21/60, accuracy 311/330 (falls wrong 263/330)
+  stress K1: body 179/180, world 3/150, normal 0/120, weak 120 s 29/30, new world 5/90, mild body 24/60, accuracy 326/330 (falls wrong 279/330)
+  stress K2: body 179/180, world 0/150, normal 0/120, weak 120 s 29/30, new world 0/90, mild body 21/60, accuracy 329/330 (falls wrong 281/330)
+  stress K4: body 177/180, world 0/150, normal 0/120, weak 120 s 28/30, new world 0/90, mild body 17/60, accuracy 327/330 (falls wrong 279/330)
+  stress K6: body 169/180, world 0/150, normal 0/120, weak 120 s 28/30, new world 0/90, mild body 13/60, accuracy 319/330 (falls wrong 271/330)
+      healthy det 15/120 repair 0 fell 0 t None; weak det 30/30 repair 30 fell 0 t 26.91; damp det 30/30 repair 30 fell 0 t 28.130000000000003; weak_g det 30/30 repair 30 fell 0 t 56.66; damp_g det 30/30 repair 29 fell 0 t 53.33; weak_s det 29/30 repair 28 fell 0 t 124.57; damp_s det 30/30 repair 30 fell 0 t 95.13; fric_local det 20/30 repair 0 fell 15 t None; fric_global det 23/30 repair 0 fell 22 t None; force_local det 19/60 repair 0 fell 0 t None; fric_global_s det 19/30 repair 0 fell 11 t None; fric_one det 19/30 repair 0 fell 9 t None; push_hi det 17/30 repair 0 fell 6 t None; floor_half det 6/30 repair 0 fell 0 t None; weak_mild det 18/30 repair 10 fell 0 t None; damp_mild det 15/30 repair 8 fell 0 t None
+  [755 s]
+  hypotheses {'G1': True, 'G2': True, 'G3': True, 'G4': True, 'N1': True, 'S1': True, 'S2': True, 'S3': True}
+RUNG22 TEST done
