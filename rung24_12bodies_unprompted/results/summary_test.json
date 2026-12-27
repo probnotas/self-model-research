@@ -1,0 +1,3488 @@
+{
+ "bodies": {
+  "g1": {
+   "grounded": {
+    "accuracy": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "accuracy_stage1_rule": 1.0,
+    "body": [
+     120,
+     120
+    ],
+    "world_right": [
+     101,
+     101
+    ],
+    "false": [
+     0,
+     161
+    ],
+    "rate": 0.0,
+    "false_ci": [
+     0.0,
+     0.023304796847397745
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      120.0,
+      120
+     ],
+     "world": [
+      87.0,
+      101
+     ],
+     "normal": [
+      0,
+      60
+     ]
+    },
+    "naive": 0.5693069306930694,
+    "few_world": false,
+    "stage1_classifier": 1.0,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 14.369999999999997
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 13.89
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 38.949999999999996
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 23.39
+     },
+     "patch": {
+      "n": 30,
+      "counted": 24,
+      "repair": 0,
+      "early": 0,
+      "falls": 8,
+      "median_s": null
+     },
+     "floor": {
+      "n": 30,
+      "counted": 20,
+      "repair": 0,
+      "early": 0,
+      "falls": 28,
+      "median_s": null
+     },
+     "push": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "onefoot": {
+      "n": 30,
+      "counted": 27,
+      "repair": 0,
+      "early": 0,
+      "falls": 5,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 20,
+      "early": 0,
+      "falls": 0,
+      "median_s": 16.1
+     }
+    }
+   },
+   "stress": {
+    "accuracy": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "accuracy_stage1_rule": 1.0,
+    "body": [
+     120,
+     120
+    ],
+    "world_right": [
+     101,
+     101
+    ],
+    "false": [
+     0,
+     161
+    ],
+    "rate": 0.0,
+    "false_ci": [
+     0.0,
+     0.023304796847397745
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      120.0,
+      120
+     ],
+     "world": [
+      87.0,
+      101
+     ],
+     "normal": [
+      0,
+      60
+     ]
+    },
+    "naive": 0.5693069306930694,
+    "few_world": false,
+    "stage1_classifier": 1.0,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 14.61
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 14.749999999999996
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 42.66
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 25.62
+     },
+     "patch": {
+      "n": 30,
+      "counted": 24,
+      "repair": 0,
+      "early": 0,
+      "falls": 8,
+      "median_s": null
+     },
+     "floor": {
+      "n": 30,
+      "counted": 20,
+      "repair": 0,
+      "early": 0,
+      "falls": 28,
+      "median_s": null
+     },
+     "push": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "onefoot": {
+      "n": 30,
+      "counted": 27,
+      "repair": 0,
+      "early": 0,
+      "falls": 5,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 20,
+      "early": 0,
+      "falls": 0,
+      "median_s": 16.1
+     }
+    }
+   }
+  },
+  "g1_carry": {
+   "grounded": {
+    "accuracy": 0.9291666666666667,
+    "ci": [
+     0.8958333333333333,
+     0.9583333333333333
+    ],
+    "accuracy_stage1_rule": 0.9291666666666667,
+    "body": [
+     103,
+     120
+    ],
+    "world_right": [
+     38,
+     38
+    ],
+    "false": [
+     0,
+     98
+    ],
+    "rate": 0.0,
+    "false_ci": [
+     0.0,
+     0.037721324095458045
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      104.0,
+      120
+     ],
+     "world": [
+      31.0,
+      38
+     ],
+     "normal": [
+      0,
+      60
+     ]
+    },
+    "naive": 0.525438596491228,
+    "few_world": false,
+    "stage1_classifier": 0.9291666666666667,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 13,
+      "early": 0,
+      "falls": 25,
+      "median_s": null
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 15.030000000000001
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 21,
+      "median_s": 41.58
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 1,
+      "median_s": 36.379999999999995
+     },
+     "patch": {
+      "n": 30,
+      "counted": 1,
+      "repair": 0,
+      "early": 0,
+      "falls": 29,
+      "median_s": null
+     },
+     "floor": {
+      "n": 30,
+      "counted": 0,
+      "repair": 0,
+      "early": 0,
+      "falls": 30,
+      "median_s": null
+     },
+     "push": {
+      "n": 30,
+      "counted": 28,
+      "repair": 0,
+      "early": 0,
+      "falls": 3,
+      "median_s": null
+     },
+     "onefoot": {
+      "n": 30,
+      "counted": 9,
+      "repair": 0,
+      "early": 0,
+      "falls": 22,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 20,
+      "early": 0,
+      "falls": 0,
+      "median_s": 14.340000000000002
+     }
+    }
+   },
+   "stress": {
+    "accuracy": 0.9291666666666667,
+    "ci": [
+     0.8958333333333333,
+     0.9583333333333333
+    ],
+    "accuracy_stage1_rule": 0.9291666666666667,
+    "body": [
+     103,
+     120
+    ],
+    "world_right": [
+     38,
+     38
+    ],
+    "false": [
+     0,
+     98
+    ],
+    "rate": 0.0,
+    "false_ci": [
+     0.0,
+     0.037721324095458045
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      104.0,
+      120
+     ],
+     "world": [
+      32.0,
+      38
+     ],
+     "normal": [
+      1,
+      60
+     ]
+    },
+    "naive": 0.512280701754386,
+    "few_world": false,
+    "stage1_classifier": 0.9291666666666667,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 13,
+      "early": 0,
+      "falls": 25,
+      "median_s": null
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 15.030000000000001
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 21,
+      "median_s": 41.58
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 1,
+      "median_s": 40.08
+     },
+     "patch": {
+      "n": 30,
+      "counted": 1,
+      "repair": 0,
+      "early": 0,
+      "falls": 29,
+      "median_s": null
+     },
+     "floor": {
+      "n": 30,
+      "counted": 0,
+      "repair": 0,
+      "early": 0,
+      "falls": 30,
+      "median_s": null
+     },
+     "push": {
+      "n": 30,
+      "counted": 28,
+      "repair": 0,
+      "early": 0,
+      "falls": 3,
+      "median_s": null
+     },
+     "onefoot": {
+      "n": 30,
+      "counted": 9,
+      "repair": 0,
+      "early": 0,
+      "falls": 22,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 20,
+      "early": 0,
+      "falls": 0,
+      "median_s": 14.14
+     }
+    }
+   }
+  },
+  "h1": {
+   "grounded": {
+    "accuracy": 0.9663865546218487,
+    "ci": [
+     0.9411764705882353,
+     0.9873949579831933
+    ],
+    "accuracy_stage1_rule": 0.9663865546218487,
+    "body": [
+     111,
+     119
+    ],
+    "world_right": [
+     71,
+     71
+    ],
+    "false": [
+     0,
+     131
+    ],
+    "rate": 0.0,
+    "false_ci": [
+     0.0,
+     0.02848972423940386
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      111.0,
+      119
+     ],
+     "world": [
+      68.0,
+      71
+     ],
+     "normal": [
+      3,
+      60
+     ]
+    },
+    "naive": 0.487513315185229,
+    "few_world": false,
+    "stage1_classifier": 0.9663865546218487,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 14.709999999999997
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 22,
+      "early": 0,
+      "falls": 11,
+      "median_s": 16.5
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 46.519999999999996
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 29,
+      "repair": 29,
+      "early": 0,
+      "falls": 15,
+      "median_s": 38.92
+     },
+     "patch": {
+      "n": 30,
+      "counted": 19,
+      "repair": 0,
+      "early": 0,
+      "falls": 12,
+      "median_s": null
+     },
+     "floor": {
+      "n": 30,
+      "counted": 10,
+      "repair": 0,
+      "early": 0,
+      "falls": 30,
+      "median_s": null
+     },
+     "push": {
+      "n": 30,
+      "counted": 12,
+      "repair": 0,
+      "early": 0,
+      "falls": 18,
+      "median_s": null
+     },
+     "onefoot": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 1,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 20,
+      "early": 0,
+      "falls": 0,
+      "median_s": 16.21
+     }
+    }
+   },
+   "stress": {
+    "accuracy": 0.959344301100722,
+    "ci": [
+     0.9312936442182507,
+     0.9831932773109244
+    ],
+    "accuracy_stage1_rule": 0.9622198879551821,
+    "body": [
+     111,
+     119
+    ],
+    "world_right": [
+     70,
+     71
+    ],
+    "false": [
+     1,
+     131
+    ],
+    "rate": 0.007633587786259542,
+    "false_ci": [
+     0.0013487543306202332,
+     0.04197318785932708
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      111.0,
+      119
+     ],
+     "world": [
+      67.0,
+      71
+     ],
+     "normal": [
+      5,
+      60
+     ]
+    },
+    "naive": 0.4945555687063558,
+    "few_world": false,
+    "stage1_classifier": 0.9663865546218487,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 15.209999999999997
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 22,
+      "early": 0,
+      "falls": 11,
+      "median_s": 17.150000000000002
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 52.38
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 29,
+      "repair": 29,
+      "early": 0,
+      "falls": 15,
+      "median_s": 48.46
+     },
+     "patch": {
+      "n": 30,
+      "counted": 19,
+      "repair": 0,
+      "early": 0,
+      "falls": 12,
+      "median_s": null
+     },
+     "floor": {
+      "n": 30,
+      "counted": 10,
+      "repair": 0,
+      "early": 0,
+      "falls": 30,
+      "median_s": null
+     },
+     "push": {
+      "n": 30,
+      "counted": 12,
+      "repair": 1,
+      "early": 0,
+      "falls": 18,
+      "median_s": null
+     },
+     "onefoot": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 1,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 20,
+      "early": 0,
+      "falls": 0,
+      "median_s": 17.050000000000004
+     }
+    }
+   }
+  },
+  "go1": {
+   "grounded": {
+    "accuracy": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "accuracy_stage1_rule": 1.0,
+    "body": [
+     120,
+     120
+    ],
+    "world_right": [
+     119,
+     119
+    ],
+    "false": [
+     0,
+     179
+    ],
+    "rate": 0.0,
+    "false_ci": [
+     0.0,
+     0.02101053589555112
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      120.0,
+      120
+     ],
+     "world": [
+      117.0,
+      119
+     ],
+     "normal": [
+      3,
+      60
+     ]
+    },
+    "naive": 0.5084033613445378,
+    "few_world": false,
+    "stage1_classifier": 1.0,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 14.159999999999998
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 15.329999999999998
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 48.72
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 47.61
+     },
+     "patch": {
+      "n": 30,
+      "counted": 29,
+      "repair": 0,
+      "early": 0,
+      "falls": 3,
+      "median_s": null
+     },
+     "floor": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "push": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "onefoot": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 20,
+      "early": 0,
+      "falls": 0,
+      "median_s": 15.54
+     }
+    }
+   },
+   "stress": {
+    "accuracy": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "accuracy_stage1_rule": 1.0,
+    "body": [
+     120,
+     120
+    ],
+    "world_right": [
+     119,
+     119
+    ],
+    "false": [
+     0,
+     179
+    ],
+    "rate": 0.0,
+    "false_ci": [
+     0.0,
+     0.02101053589555112
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      118.0,
+      120
+     ],
+     "world": [
+      119.0,
+      119
+     ],
+     "normal": [
+      3,
+      60
+     ]
+    },
+    "naive": 0.49166666666666664,
+    "few_world": false,
+    "stage1_classifier": 1.0,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 15.139999999999997
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 15.179999999999996
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 52.49
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 46.92999999999999
+     },
+     "patch": {
+      "n": 30,
+      "counted": 29,
+      "repair": 0,
+      "early": 0,
+      "falls": 3,
+      "median_s": null
+     },
+     "floor": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "push": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "onefoot": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 20,
+      "early": 0,
+      "falls": 0,
+      "median_s": 17.279999999999998
+     }
+    }
+   }
+  },
+  "anymal": {
+   "grounded": {
+    "accuracy": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "accuracy_stage1_rule": 1.0,
+    "body": [
+     120,
+     120
+    ],
+    "world_right": [
+     120,
+     120
+    ],
+    "false": [
+     0,
+     180
+    ],
+    "rate": 0.0,
+    "false_ci": [
+     0.0,
+     0.02089624981505818
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      119.0,
+      120
+     ],
+     "world": [
+      115.0,
+      120
+     ],
+     "normal": [
+      1,
+      60
+     ]
+    },
+    "naive": 0.5166666666666667,
+    "few_world": false,
+    "stage1_classifier": 0.9958333333333333,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 14.599999999999998
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 14.679999999999998
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 42.01
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 33.28
+     },
+     "patch": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "floor": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "push": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "onefoot": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 20,
+      "early": 0,
+      "falls": 0,
+      "median_s": 15.920000000000002
+     }
+    }
+   },
+   "stress": {
+    "accuracy": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "accuracy_stage1_rule": 1.0,
+    "body": [
+     120,
+     120
+    ],
+    "world_right": [
+     120,
+     120
+    ],
+    "false": [
+     0,
+     180
+    ],
+    "rate": 0.0,
+    "false_ci": [
+     0.0,
+     0.02089624981505818
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      119.0,
+      120
+     ],
+     "world": [
+      115.0,
+      120
+     ],
+     "normal": [
+      1,
+      60
+     ]
+    },
+    "naive": 0.5166666666666667,
+    "few_world": false,
+    "stage1_classifier": 0.9958333333333333,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 15.399999999999999
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 15.25
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 54.16
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 37.64
+     },
+     "patch": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "floor": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "push": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "onefoot": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 20,
+      "early": 0,
+      "falls": 0,
+      "median_s": 16.44
+     }
+    }
+   }
+  },
+  "ant": {
+   "grounded": {
+    "accuracy": 0.9954954954954955,
+    "ci": [
+     0.9864864864864865,
+     1.0
+    ],
+    "accuracy_stage1_rule": 0.9955357142857143,
+    "body": [
+     112,
+     112
+    ],
+    "world_right": [
+     110,
+     111
+    ],
+    "false": [
+     1,
+     165
+    ],
+    "rate": 0.006060606060606061,
+    "false_ci": [
+     0.001070620565756266,
+     0.03352748795726175
+    ],
+    "long_false": 0,
+    "long_hours": 2.667361111111111,
+    "noticed": {
+     "body": [
+      110.0,
+      112
+     ],
+     "world": [
+      67.0,
+      111
+     ],
+     "normal": [
+      0,
+      54
+     ]
+    },
+    "naive": 0.6892696267696268,
+    "few_world": false,
+    "stage1_classifier": 1.0,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 54,
+      "repair": 0,
+      "early": 0,
+      "falls": 6,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 15.774999999999999
+     },
+     "damp": {
+      "n": 30,
+      "counted": 27,
+      "repair": 27,
+      "early": 0,
+      "falls": 3,
+      "median_s": 14.399999999999991
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 28,
+      "repair": 28,
+      "early": 0,
+      "falls": 2,
+      "median_s": 64.375
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 27,
+      "repair": 27,
+      "early": 0,
+      "falls": 3,
+      "median_s": 38.65
+     },
+     "patch": {
+      "n": 30,
+      "counted": 27,
+      "repair": 1,
+      "early": 0,
+      "falls": 6,
+      "median_s": null
+     },
+     "floor": {
+      "n": 30,
+      "counted": 29,
+      "repair": 0,
+      "early": 0,
+      "falls": 2,
+      "median_s": null
+     },
+     "push": {
+      "n": 30,
+      "counted": 28,
+      "repair": 0,
+      "early": 0,
+      "falls": 2,
+      "median_s": null
+     },
+     "onefoot": {
+      "n": 30,
+      "counted": 27,
+      "repair": 0,
+      "early": 0,
+      "falls": 3,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 16,
+      "repair": 0,
+      "early": 0,
+      "falls": 2,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 18,
+      "repair": 18,
+      "early": 0,
+      "falls": 2,
+      "median_s": 16.574999999999996
+     }
+    }
+   },
+   "stress": {
+    "accuracy": 0.9954954954954955,
+    "ci": [
+     0.9864864864864865,
+     1.0
+    ],
+    "accuracy_stage1_rule": 0.9955357142857143,
+    "body": [
+     112,
+     112
+    ],
+    "world_right": [
+     110,
+     111
+    ],
+    "false": [
+     1,
+     165
+    ],
+    "rate": 0.006060606060606061,
+    "false_ci": [
+     0.001070620565756266,
+     0.03352748795726175
+    ],
+    "long_false": 0,
+    "long_hours": 2.667361111111111,
+    "noticed": {
+     "body": [
+      111.0,
+      112
+     ],
+     "world": [
+      67.0,
+      111
+     ],
+     "normal": [
+      0,
+      54
+     ]
+    },
+    "naive": 0.6937339124839125,
+    "few_world": false,
+    "stage1_classifier": 1.0,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 54,
+      "repair": 0,
+      "early": 0,
+      "falls": 6,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 16.049999999999997
+     },
+     "damp": {
+      "n": 30,
+      "counted": 27,
+      "repair": 27,
+      "early": 0,
+      "falls": 3,
+      "median_s": 15.799999999999997
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 28,
+      "repair": 28,
+      "early": 0,
+      "falls": 2,
+      "median_s": 74.54999999999998
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 27,
+      "repair": 27,
+      "early": 0,
+      "falls": 3,
+      "median_s": 44.599999999999994
+     },
+     "patch": {
+      "n": 30,
+      "counted": 27,
+      "repair": 1,
+      "early": 0,
+      "falls": 6,
+      "median_s": null
+     },
+     "floor": {
+      "n": 30,
+      "counted": 29,
+      "repair": 0,
+      "early": 0,
+      "falls": 2,
+      "median_s": null
+     },
+     "push": {
+      "n": 30,
+      "counted": 28,
+      "repair": 0,
+      "early": 0,
+      "falls": 2,
+      "median_s": null
+     },
+     "onefoot": {
+      "n": 30,
+      "counted": 27,
+      "repair": 0,
+      "early": 0,
+      "falls": 3,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 16,
+      "repair": 0,
+      "early": 0,
+      "falls": 2,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 18,
+      "repair": 18,
+      "early": 0,
+      "falls": 2,
+      "median_s": 18.4
+     }
+    }
+   }
+  },
+  "panda": {
+   "grounded": {
+    "accuracy": 0.9972222222222222,
+    "ci": [
+     0.9916666666666667,
+     1.0
+    ],
+    "accuracy_stage1_rule": 0.9972222222222222,
+    "body": [
+     179,
+     180
+    ],
+    "world_right": [
+     60,
+     60
+    ],
+    "false": [
+     0,
+     120
+    ],
+    "rate": 0.0,
+    "false_ci": [
+     -3.469446951953614e-18,
+     0.031020271055929513
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      176.0,
+      180
+     ],
+     "world": [
+      51.0,
+      60
+     ],
+     "normal": [
+      3,
+      60
+     ]
+    },
+    "naive": 0.5638888888888889,
+    "few_world": false,
+    "stage1_classifier": 0.8027777777777778,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 15.629999999999999
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 16.080000000000002
+     },
+     "stick": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 16.439999999999998
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 51.56999999999999
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 29,
+      "early": 0,
+      "falls": 0,
+      "median_s": 37.14
+     },
+     "stick_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 34.43
+     },
+     "force": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "obstacle": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "load": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 20,
+      "early": 0,
+      "falls": 0,
+      "median_s": 16.22
+     },
+     "obst2": {
+      "n": 20,
+      "counted": 20,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     }
+    }
+   },
+   "stress": {
+    "accuracy": 0.9555555555555555,
+    "ci": [
+     0.925,
+     0.9805555555555556
+    ],
+    "accuracy_stage1_rule": 0.9555555555555555,
+    "body": [
+     170,
+     180
+    ],
+    "world_right": [
+     58,
+     60
+    ],
+    "false": [
+     3,
+     120
+    ],
+    "rate": 0.025,
+    "false_ci": [
+     0.00853802009878548,
+     0.07093123740434756
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      150.0,
+      180
+     ],
+     "world": [
+      27.0,
+      60
+     ],
+     "normal": [
+      4,
+      60
+     ]
+    },
+    "naive": 0.6916666666666667,
+    "few_world": false,
+    "stage1_classifier": 0.7833333333333333,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 1,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 28,
+      "early": 0,
+      "falls": 0,
+      "median_s": 16.589999999999996
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 28,
+      "early": 0,
+      "falls": 0,
+      "median_s": 17.159999999999997
+     },
+     "stick": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 17.93
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 28,
+      "early": 0,
+      "falls": 0,
+      "median_s": 76.59
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 27,
+      "early": 0,
+      "falls": 0,
+      "median_s": 61.14
+     },
+     "stick_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 29,
+      "early": 0,
+      "falls": 0,
+      "median_s": 61.36
+     },
+     "force": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "obstacle": {
+      "n": 30,
+      "counted": 30,
+      "repair": 2,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "load": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 16,
+      "early": 0,
+      "falls": 0,
+      "median_s": 20.39
+     },
+     "obst2": {
+      "n": 20,
+      "counted": 20,
+      "repair": 2,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     }
+    }
+   }
+  },
+  "wx250s": {
+   "grounded": {
+    "accuracy": 0.9805555555555556,
+    "ci": [
+     0.9666666666666667,
+     0.9944444444444445
+    ],
+    "accuracy_stage1_rule": 0.9805555555555556,
+    "body": [
+     173,
+     180
+    ],
+    "world_right": [
+     60,
+     60
+    ],
+    "false": [
+     2,
+     120
+    ],
+    "rate": 0.016666666666666666,
+    "false_ci": [
+     0.004582468541151394,
+     0.058737126812913806
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      168.0,
+      180
+     ],
+     "world": [
+      49.0,
+      60
+     ],
+     "normal": [
+      7,
+      60
+     ]
+    },
+    "naive": 0.5583333333333333,
+    "few_world": false,
+    "stage1_classifier": 0.9722222222222222,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 2,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 27,
+      "early": 0,
+      "falls": 0,
+      "median_s": 18.939999999999998
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 29,
+      "early": 1,
+      "falls": 0,
+      "median_s": 17.619999999999997
+     },
+     "stick": {
+      "n": 30,
+      "counted": 30,
+      "repair": 28,
+      "early": 0,
+      "falls": 0,
+      "median_s": 16.800000000000004
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 29,
+      "early": 0,
+      "falls": 0,
+      "median_s": 63.28
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 33.22
+     },
+     "stick_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 40.29
+     },
+     "force": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "obstacle": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "load": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 1,
+      "falls": 0,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 17,
+      "early": 0,
+      "falls": 0,
+      "median_s": 20.54
+     },
+     "obst2": {
+      "n": 20,
+      "counted": 20,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     }
+    }
+   },
+   "stress": {
+    "accuracy": 0.8861111111111111,
+    "ci": [
+     0.85,
+     0.9194444444444444
+    ],
+    "accuracy_stage1_rule": 0.8861111111111111,
+    "body": [
+     142,
+     180
+    ],
+    "world_right": [
+     59,
+     60
+    ],
+    "false": [
+     4,
+     120
+    ],
+    "rate": 0.03333333333333333,
+    "false_ci": [
+     0.013037340166920576,
+     0.0825815794852803
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      125.0,
+      180
+     ],
+     "world": [
+      30.0,
+      60
+     ],
+     "normal": [
+      4,
+      60
+     ]
+    },
+    "naive": 0.5972222222222222,
+    "few_world": false,
+    "stage1_classifier": 0.8333333333333334,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 3,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 23,
+      "early": 0,
+      "falls": 0,
+      "median_s": 21.19
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 25,
+      "early": 1,
+      "falls": 0,
+      "median_s": 18.23
+     },
+     "stick": {
+      "n": 30,
+      "counted": 30,
+      "repair": 25,
+      "early": 0,
+      "falls": 0,
+      "median_s": 21.25
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 21,
+      "early": 2,
+      "falls": 0,
+      "median_s": 94.66999999999999
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 27,
+      "early": 0,
+      "falls": 0,
+      "median_s": 47.92
+     },
+     "stick_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 21,
+      "early": 0,
+      "falls": 0,
+      "median_s": 89.53999999999999
+     },
+     "force": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "obstacle": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 1,
+      "falls": 0,
+      "median_s": null
+     },
+     "load": {
+      "n": 30,
+      "counted": 30,
+      "repair": 1,
+      "early": 1,
+      "falls": 0,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 11,
+      "early": 0,
+      "falls": 0,
+      "median_s": 31.119999999999997
+     },
+     "obst2": {
+      "n": 20,
+      "counted": 20,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     }
+    }
+   }
+  },
+  "so100": {
+   "grounded": {
+    "accuracy": 0.9833333333333334,
+    "ci": [
+     0.9583333333333333,
+     1.0
+    ],
+    "accuracy_stage1_rule": 0.9833333333333334,
+    "body": [
+     180,
+     180
+    ],
+    "world_right": [
+     58,
+     60
+    ],
+    "false": [
+     2,
+     120
+    ],
+    "rate": 0.016666666666666666,
+    "false_ci": [
+     0.004582468541151394,
+     0.058737126812913806
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      180.0,
+      180
+     ],
+     "world": [
+      47.0,
+      60
+     ],
+     "normal": [
+      2,
+      60
+     ]
+    },
+    "naive": 0.6083333333333334,
+    "few_world": false,
+    "stage1_classifier": 0.9194444444444445,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 18.159999999999997
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 17.22
+     },
+     "stick": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 16.7
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 51.95
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 40.480000000000004
+     },
+     "stick_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 34.54
+     },
+     "force": {
+      "n": 30,
+      "counted": 30,
+      "repair": 1,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "obstacle": {
+      "n": 30,
+      "counted": 30,
+      "repair": 1,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "load": {
+      "n": 30,
+      "counted": 30,
+      "repair": 2,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 20,
+      "early": 0,
+      "falls": 0,
+      "median_s": 18.229999999999997
+     },
+     "obst2": {
+      "n": 20,
+      "counted": 20,
+      "repair": 2,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     }
+    }
+   },
+   "stress": {
+    "accuracy": 0.9555555555555555,
+    "ci": [
+     0.9194444444444445,
+     0.9861111111111112
+    ],
+    "accuracy_stage1_rule": 0.9555555555555555,
+    "body": [
+     176,
+     180
+    ],
+    "world_right": [
+     56,
+     60
+    ],
+    "false": [
+     4,
+     120
+    ],
+    "rate": 0.03333333333333333,
+    "false_ci": [
+     0.013037340166920576,
+     0.0825815794852803
+    ],
+    "long_false": 1,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      155.0,
+      180
+     ],
+     "world": [
+      23.0,
+      60
+     ],
+     "normal": [
+      2,
+      60
+     ]
+    },
+    "naive": 0.7388888888888889,
+    "few_world": false,
+    "stage1_classifier": 0.9027777777777778,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 18.5
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 17.88
+     },
+     "stick": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 16.830000000000002
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 29,
+      "early": 1,
+      "falls": 0,
+      "median_s": 82.8
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 27,
+      "early": 0,
+      "falls": 0,
+      "median_s": 67.94
+     },
+     "stick_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 52.9
+     },
+     "force": {
+      "n": 30,
+      "counted": 30,
+      "repair": 2,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "obstacle": {
+      "n": 30,
+      "counted": 30,
+      "repair": 2,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "load": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 2,
+      "falls": 0,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 1,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 15,
+      "early": 0,
+      "falls": 0,
+      "median_s": 21.21
+     },
+     "obst2": {
+      "n": 20,
+      "counted": 20,
+      "repair": 1,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     }
+    }
+   }
+  },
+  "iiwa14": {
+   "grounded": {
+    "accuracy": 0.9444444444444444,
+    "ci": [
+     0.9222222222222223,
+     0.9666666666666667
+    ],
+    "accuracy_stage1_rule": 0.9444444444444444,
+    "body": [
+     160,
+     180
+    ],
+    "world_right": [
+     60,
+     60
+    ],
+    "false": [
+     0,
+     120
+    ],
+    "rate": 0.0,
+    "false_ci": [
+     -3.469446951953614e-18,
+     0.031020271055929513
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      139.0,
+      180
+     ],
+     "world": [
+      34.0,
+      60
+     ],
+     "normal": [
+      5,
+      60
+     ]
+    },
+    "naive": 0.6027777777777779,
+    "few_world": false,
+    "stage1_classifier": 0.9555555555555555,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 16.61
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 29,
+      "early": 0,
+      "falls": 0,
+      "median_s": 16.02
+     },
+     "stick": {
+      "n": 30,
+      "counted": 30,
+      "repair": 28,
+      "early": 0,
+      "falls": 0,
+      "median_s": 16.01
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 64.6
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 24,
+      "early": 0,
+      "falls": 0,
+      "median_s": 44.559999999999995
+     },
+     "stick_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 19,
+      "early": 0,
+      "falls": 0,
+      "median_s": 66.16
+     },
+     "force": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "obstacle": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "load": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 19,
+      "early": 0,
+      "falls": 0,
+      "median_s": 17.659999999999997
+     },
+     "obst2": {
+      "n": 20,
+      "counted": 20,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     }
+    }
+   },
+   "stress": {
+    "accuracy": 0.8555555555555556,
+    "ci": [
+     0.8138888888888889,
+     0.8916666666666666
+    ],
+    "accuracy_stage1_rule": 0.8555555555555556,
+    "body": [
+     134,
+     180
+    ],
+    "world_right": [
+     58,
+     60
+    ],
+    "false": [
+     4,
+     120
+    ],
+    "rate": 0.03333333333333333,
+    "false_ci": [
+     0.013037340166920576,
+     0.0825815794852803
+    ],
+    "long_false": 1,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      103.0,
+      180
+     ],
+     "world": [
+      30.0,
+      60
+     ],
+     "normal": [
+      3,
+      60
+     ]
+    },
+    "naive": 0.5361111111111111,
+    "few_world": false,
+    "stage1_classifier": 0.7638888888888888,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 2,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 28,
+      "early": 0,
+      "falls": 0,
+      "median_s": 17.63
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 25,
+      "early": 1,
+      "falls": 0,
+      "median_s": 17.58
+     },
+     "stick": {
+      "n": 30,
+      "counted": 30,
+      "repair": 21,
+      "early": 1,
+      "falls": 0,
+      "median_s": 25.38
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 24,
+      "early": 0,
+      "falls": 0,
+      "median_s": 83.17
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 25,
+      "early": 0,
+      "falls": 0,
+      "median_s": 76.03
+     },
+     "stick_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 11,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "force": {
+      "n": 30,
+      "counted": 30,
+      "repair": 1,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "obstacle": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 1,
+      "falls": 0,
+      "median_s": null
+     },
+     "load": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 1,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 14,
+      "early": 0,
+      "falls": 0,
+      "median_s": 25.31
+     },
+     "obst2": {
+      "n": 20,
+      "counted": 20,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     }
+    }
+   }
+  },
+  "sawyer": {
+   "grounded": {
+    "accuracy": 0.9861111111111112,
+    "ci": [
+     0.9666666666666666,
+     1.0
+    ],
+    "accuracy_stage1_rule": 0.9861111111111112,
+    "body": [
+     178,
+     180
+    ],
+    "world_right": [
+     59,
+     60
+    ],
+    "false": [
+     1,
+     120
+    ],
+    "rate": 0.008333333333333333,
+    "false_ci": [
+     0.001472517830674952,
+     0.045697415374322405
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      176.0,
+      180
+     ],
+     "world": [
+      44.0,
+      60
+     ],
+     "normal": [
+      1,
+      60
+     ]
+    },
+    "naive": 0.6222222222222222,
+    "few_world": false,
+    "stage1_classifier": 0.9888888888888889,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 29,
+      "early": 0,
+      "falls": 0,
+      "median_s": 16.58
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 15.959999999999997
+     },
+     "stick": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 15.229999999999997
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 48.22
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 29,
+      "early": 0,
+      "falls": 0,
+      "median_s": 51.22
+     },
+     "stick_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 34.209999999999994
+     },
+     "force": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "obstacle": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 1,
+      "falls": 0,
+      "median_s": null
+     },
+     "load": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 20,
+      "early": 0,
+      "falls": 0,
+      "median_s": 17.66
+     },
+     "obst2": {
+      "n": 20,
+      "counted": 20,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     }
+    }
+   },
+   "stress": {
+    "accuracy": 0.9361111111111111,
+    "ci": [
+     0.8944444444444445,
+     0.9694444444444444
+    ],
+    "accuracy_stage1_rule": 0.9361111111111111,
+    "body": [
+     172,
+     180
+    ],
+    "world_right": [
+     55,
+     60
+    ],
+    "false": [
+     7,
+     120
+    ],
+    "rate": 0.058333333333333334,
+    "false_ci": [
+     0.02854064663137293,
+     0.1155272594680315
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      151.0,
+      180
+     ],
+     "world": [
+      32.0,
+      60
+     ],
+     "normal": [
+      0,
+      60
+     ]
+    },
+    "naive": 0.6527777777777778,
+    "few_world": false,
+    "stage1_classifier": 0.9361111111111111,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 2,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 17.57
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 27,
+      "early": 0,
+      "falls": 0,
+      "median_s": 17.72
+     },
+     "stick": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 16.479999999999997
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 77.64
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 25,
+      "early": 0,
+      "falls": 0,
+      "median_s": 66.38
+     },
+     "stick_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 52.019999999999996
+     },
+     "force": {
+      "n": 30,
+      "counted": 30,
+      "repair": 1,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "obstacle": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 4,
+      "falls": 0,
+      "median_s": null
+     },
+     "load": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 18,
+      "early": 0,
+      "falls": 0,
+      "median_s": 19.88
+     },
+     "obst2": {
+      "n": 20,
+      "counted": 20,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     }
+    }
+   }
+  },
+  "ur5e": {
+   "grounded": {
+    "accuracy": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "accuracy_stage1_rule": 1.0,
+    "body": [
+     180,
+     180
+    ],
+    "world_right": [
+     60,
+     60
+    ],
+    "false": [
+     0,
+     120
+    ],
+    "rate": 0.0,
+    "false_ci": [
+     -3.469446951953614e-18,
+     0.031020271055929513
+    ],
+    "long_false": 0,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      176.0,
+      180
+     ],
+     "world": [
+      55.0,
+      60
+     ],
+     "normal": [
+      1,
+      60
+     ]
+    },
+    "naive": 0.5305555555555556,
+    "few_world": false,
+    "stage1_classifier": 0.9972222222222222,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 18.06
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 16.83
+     },
+     "stick": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 15.929999999999996
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 45.55
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 33.059999999999995
+     },
+     "stick_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 35.83
+     },
+     "force": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "obstacle": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "load": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 19,
+      "early": 0,
+      "falls": 0,
+      "median_s": 18.729999999999997
+     },
+     "obst2": {
+      "n": 20,
+      "counted": 20,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     }
+    }
+   },
+   "stress": {
+    "accuracy": 0.95,
+    "ci": [
+     0.9222222222222223,
+     0.975
+    ],
+    "accuracy_stage1_rule": 0.95,
+    "body": [
+     165,
+     180
+    ],
+    "world_right": [
+     59,
+     60
+    ],
+    "false": [
+     5,
+     120
+    ],
+    "rate": 0.041666666666666664,
+    "false_ci": [
+     0.017926452505837805,
+     0.0938421292954309
+    ],
+    "long_false": 2,
+    "long_hours": 3.0,
+    "noticed": {
+     "body": [
+      154.0,
+      180
+     ],
+     "world": [
+      46.0,
+      60
+     ],
+     "normal": [
+      7,
+      60
+     ]
+    },
+    "naive": 0.5444444444444444,
+    "few_world": false,
+    "stage1_classifier": 0.8500000000000001,
+    "per": {
+     "healthy": {
+      "n": 60,
+      "counted": 60,
+      "repair": 4,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak": {
+      "n": 30,
+      "counted": 30,
+      "repair": 25,
+      "early": 2,
+      "falls": 0,
+      "median_s": 18.22
+     },
+     "damp": {
+      "n": 30,
+      "counted": 30,
+      "repair": 28,
+      "early": 1,
+      "falls": 0,
+      "median_s": 18.57
+     },
+     "stick": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 17.659999999999997
+     },
+     "weak_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 24,
+      "early": 2,
+      "falls": 0,
+      "median_s": 54.230000000000004
+     },
+     "damp_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 28,
+      "early": 2,
+      "falls": 0,
+      "median_s": 46.290000000000006
+     },
+     "stick_s": {
+      "n": 30,
+      "counted": 30,
+      "repair": 30,
+      "early": 0,
+      "falls": 0,
+      "median_s": 54.11
+     },
+     "force": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "obstacle": {
+      "n": 30,
+      "counted": 30,
+      "repair": 0,
+      "early": 1,
+      "falls": 0,
+      "median_s": null
+     },
+     "load": {
+      "n": 30,
+      "counted": 30,
+      "repair": 3,
+      "early": 1,
+      "falls": 0,
+      "median_s": null
+     },
+     "long": {
+      "n": 18,
+      "counted": 18,
+      "repair": 2,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     },
+     "weak8": {
+      "n": 20,
+      "counted": 20,
+      "repair": 16,
+      "early": 2,
+      "falls": 0,
+      "median_s": 19.08
+     },
+     "obst2": {
+      "n": 20,
+      "counted": 20,
+      "repair": 0,
+      "early": 0,
+      "falls": 0,
+      "median_s": null
+     }
+    }
+   }
+  }
+ },
+ "verdict": {
+  "H1": {
+   "bodies": 12,
+   "lowest": 0.9291666666666667,
+   "passed": true
+  },
+  "H2": {
+   "bodies": 12,
+   "passed": true
+  },
+  "H3": {
+   "bodies": 12,
+   "lowest": 0.8555555555555556,
+   "passed": true
+  },
+  "H4": {
+   "false": 0,
+   "hours": 35.66736111111111,
+   "limit": 2,
+   "stress_false": 4,
+   "passed": true
+  },
+  "H5": {
+   "per_arm": {
+    "panda": [
+     0,
+     30
+    ],
+    "wx250s": [
+     0,
+     30
+    ],
+    "so100": [
+     1,
+     30
+    ],
+    "sawyer": [
+     1,
+     30
+    ],
+    "ur5e": [
+     0,
+     30
+    ]
+   },
+   "total": [
+    2,
+    150
+   ],
+   "passed": true
+  }
+ }
+}

@@ -1,0 +1,57 @@
+H1 {"bodies": 12, "lowest": 0.9291666666666667, "passed": true}
+H2 {"bodies": 12, "passed": true}
+H3 {"bodies": 12, "lowest": 0.8555555555555556, "passed": true}
+H4 {"false": 0, "hours": 35.66736111111111, "limit": 2, "stress_false": 4, "passed": true}
+H5 {"per_arm": {"panda": [0, 30], "wx250s": [0, 30], "so100": [1, 30], "sawyer": [1, 30], "ur5e": [0, 30]}, "total": [2, 150], "passed": true}
+
+grounded
+| g1 | 100.0 (100.0 to 100.0) | S1 rule 100.0 | body [120, 120] | world [101, 101] | false [0, 161] | long 0 in 3.00 h | noticed w [87.0, 101] n [0, 60] | naive 56.9 | S1 clf 100.0
+    healthy 0/60, weak 30/30 14s, damp 30/30 14s, weak_s 30/30 39s, damp_s 30/30 23s, patch 0/24 fell8, floor 0/20 fell28, push 0/30, onefoot 0/27 fell5, long 0/18, weak8 20/20 16s
+| g1_carry | 92.9 (89.6 to 95.8) | S1 rule 92.9 | body [103, 120] | world [38, 38] | false [0, 98] | long 0 in 3.00 h | noticed w [31.0, 38] n [0, 60] | naive 52.5 | S1 clf 92.9
+    healthy 0/60, weak 13/30 fell25, damp 30/30 15s, weak_s 30/30 fell21 42s, damp_s 30/30 fell1 36s, patch 0/1 fell29, floor 0/0 fell30, push 0/28 fell3, onefoot 0/9 fell22, long 0/18, weak8 20/20 14s
+| h1 | 96.6 (94.1 to 98.7) | S1 rule 96.6 | body [111, 119] | world [71, 71] | false [0, 131] | long 0 in 3.00 h | noticed w [68.0, 71] n [3, 60] | naive 48.8 | S1 clf 96.6
+    healthy 0/60, weak 30/30 15s, damp 22/30 fell11 16s, weak_s 30/30 47s, damp_s 29/29 fell15 39s, patch 0/19 fell12, floor 0/10 fell30, push 0/12 fell18, onefoot 0/30 fell1, long 0/18, weak8 20/20 16s
+| go1 | 100.0 (100.0 to 100.0) | S1 rule 100.0 | body [120, 120] | world [119, 119] | false [0, 179] | long 0 in 3.00 h | noticed w [117.0, 119] n [3, 60] | naive 50.8 | S1 clf 100.0
+    healthy 0/60, weak 30/30 14s, damp 30/30 15s, weak_s 30/30 49s, damp_s 30/30 48s, patch 0/29 fell3, floor 0/30, push 0/30, onefoot 0/30, long 0/18, weak8 20/20 16s
+| anymal | 100.0 (100.0 to 100.0) | S1 rule 100.0 | body [120, 120] | world [120, 120] | false [0, 180] | long 0 in 3.00 h | noticed w [115.0, 120] n [1, 60] | naive 51.7 | S1 clf 99.6
+    healthy 0/60, weak 30/30 15s, damp 30/30 15s, weak_s 30/30 42s, damp_s 30/30 33s, patch 0/30, floor 0/30, push 0/30, onefoot 0/30, long 0/18, weak8 20/20 16s
+| ant | 99.5 (98.6 to 100.0) | S1 rule 99.6 | body [112, 112] | world [110, 111] | false [1, 165] | long 0 in 2.67 h | noticed w [67.0, 111] n [0, 54] | naive 68.9 | S1 clf 100.0
+    healthy 0/54 fell6, weak 30/30 16s, damp 27/27 fell3 14s, weak_s 28/28 fell2 64s, damp_s 27/27 fell3 39s, patch 1/27 fell6, floor 0/29 fell2, push 0/28 fell2, onefoot 0/27 fell3, long 0/16 fell2, weak8 18/18 fell2 17s
+| panda | 99.7 (99.2 to 100.0) | S1 rule 99.7 | body [179, 180] | world [60, 60] | false [0, 120] | long 0 in 3.00 h | noticed w [51.0, 60] n [3, 60] | naive 56.4 | S1 clf 80.3
+    healthy 0/60, weak 30/30 16s, damp 30/30 16s, stick 30/30 16s, weak_s 30/30 52s, damp_s 29/30 37s, stick_s 30/30 34s, force 0/30, obstacle 0/30, load 0/30, long 0/18, weak8 20/20 16s, obst2 0/20
+| wx250s | 98.1 (96.7 to 99.4) | S1 rule 98.1 | body [173, 180] | world [60, 60] | false [2, 120] | long 0 in 3.00 h | noticed w [49.0, 60] n [7, 60] | naive 55.8 | S1 clf 97.2
+    healthy 2/60, weak 27/30 19s, damp 29/30+1early 18s, stick 28/30 17s, weak_s 29/30 63s, damp_s 30/30 33s, stick_s 30/30 40s, force 0/30, obstacle 0/30, load 0/30+1early, long 0/18, weak8 17/20 21s, obst2 0/20
+| so100 | 98.3 (95.8 to 100.0) | S1 rule 98.3 | body [180, 180] | world [58, 60] | false [2, 120] | long 0 in 3.00 h | noticed w [47.0, 60] n [2, 60] | naive 60.8 | S1 clf 91.9
+    healthy 0/60, weak 30/30 18s, damp 30/30 17s, stick 30/30 17s, weak_s 30/30 52s, damp_s 30/30 40s, stick_s 30/30 35s, force 1/30, obstacle 1/30, load 2/30, long 0/18, weak8 20/20 18s, obst2 2/20
+| iiwa14 | 94.4 (92.2 to 96.7) | S1 rule 94.4 | body [160, 180] | world [60, 60] | false [0, 120] | long 0 in 3.00 h | noticed w [34.0, 60] n [5, 60] | naive 60.3 | S1 clf 95.6
+    healthy 0/60, weak 30/30 17s, damp 29/30 16s, stick 28/30 16s, weak_s 30/30 65s, damp_s 24/30 45s, stick_s 19/30 66s, force 0/30, obstacle 0/30, load 0/30, long 0/18, weak8 19/20 18s, obst2 0/20
+| sawyer | 98.6 (96.7 to 100.0) | S1 rule 98.6 | body [178, 180] | world [59, 60] | false [1, 120] | long 0 in 3.00 h | noticed w [44.0, 60] n [1, 60] | naive 62.2 | S1 clf 98.9
+    healthy 0/60, weak 29/30 17s, damp 30/30 16s, stick 30/30 15s, weak_s 30/30 48s, damp_s 29/30 51s, stick_s 30/30 34s, force 0/30, obstacle 0/30+1early, load 0/30, long 0/18, weak8 20/20 18s, obst2 0/20
+| ur5e | 100.0 (100.0 to 100.0) | S1 rule 100.0 | body [180, 180] | world [60, 60] | false [0, 120] | long 0 in 3.00 h | noticed w [55.0, 60] n [1, 60] | naive 53.1 | S1 clf 99.7
+    healthy 0/60, weak 30/30 18s, damp 30/30 17s, stick 30/30 16s, weak_s 30/30 46s, damp_s 30/30 33s, stick_s 30/30 36s, force 0/30, obstacle 0/30, load 0/30, long 0/18, weak8 19/20 19s, obst2 0/20
+
+stress
+| g1 | 100.0 (100.0 to 100.0) | S1 rule 100.0 | body [120, 120] | world [101, 101] | false [0, 161] | long 0 in 3.00 h | noticed w [87.0, 101] n [0, 60] | naive 56.9 | S1 clf 100.0
+    healthy 0/60, weak 30/30 15s, damp 30/30 15s, weak_s 30/30 43s, damp_s 30/30 26s, patch 0/24 fell8, floor 0/20 fell28, push 0/30, onefoot 0/27 fell5, long 0/18, weak8 20/20 16s
+| g1_carry | 92.9 (89.6 to 95.8) | S1 rule 92.9 | body [103, 120] | world [38, 38] | false [0, 98] | long 0 in 3.00 h | noticed w [32.0, 38] n [1, 60] | naive 51.2 | S1 clf 92.9
+    healthy 0/60, weak 13/30 fell25, damp 30/30 15s, weak_s 30/30 fell21 42s, damp_s 30/30 fell1 40s, patch 0/1 fell29, floor 0/0 fell30, push 0/28 fell3, onefoot 0/9 fell22, long 0/18, weak8 20/20 14s
+| h1 | 95.9 (93.1 to 98.3) | S1 rule 96.2 | body [111, 119] | world [70, 71] | false [1, 131] | long 0 in 3.00 h | noticed w [67.0, 71] n [5, 60] | naive 49.5 | S1 clf 96.6
+    healthy 0/60, weak 30/30 15s, damp 22/30 fell11 17s, weak_s 30/30 52s, damp_s 29/29 fell15 48s, patch 0/19 fell12, floor 0/10 fell30, push 1/12 fell18, onefoot 0/30 fell1, long 0/18, weak8 20/20 17s
+| go1 | 100.0 (100.0 to 100.0) | S1 rule 100.0 | body [120, 120] | world [119, 119] | false [0, 179] | long 0 in 3.00 h | noticed w [119.0, 119] n [3, 60] | naive 49.2 | S1 clf 100.0
+    healthy 0/60, weak 30/30 15s, damp 30/30 15s, weak_s 30/30 52s, damp_s 30/30 47s, patch 0/29 fell3, floor 0/30, push 0/30, onefoot 0/30, long 0/18, weak8 20/20 17s
+| anymal | 100.0 (100.0 to 100.0) | S1 rule 100.0 | body [120, 120] | world [120, 120] | false [0, 180] | long 0 in 3.00 h | noticed w [115.0, 120] n [1, 60] | naive 51.7 | S1 clf 99.6
+    healthy 0/60, weak 30/30 15s, damp 30/30 15s, weak_s 30/30 54s, damp_s 30/30 38s, patch 0/30, floor 0/30, push 0/30, onefoot 0/30, long 0/18, weak8 20/20 16s
+| ant | 99.5 (98.6 to 100.0) | S1 rule 99.6 | body [112, 112] | world [110, 111] | false [1, 165] | long 0 in 2.67 h | noticed w [67.0, 111] n [0, 54] | naive 69.4 | S1 clf 100.0
+    healthy 0/54 fell6, weak 30/30 16s, damp 27/27 fell3 16s, weak_s 28/28 fell2 75s, damp_s 27/27 fell3 45s, patch 1/27 fell6, floor 0/29 fell2, push 0/28 fell2, onefoot 0/27 fell3, long 0/16 fell2, weak8 18/18 fell2 18s
+| panda | 95.6 (92.5 to 98.1) | S1 rule 95.6 | body [170, 180] | world [58, 60] | false [3, 120] | long 0 in 3.00 h | noticed w [27.0, 60] n [4, 60] | naive 69.2 | S1 clf 78.3
+    healthy 1/60, weak 28/30 17s, damp 28/30 17s, stick 30/30 18s, weak_s 28/30 77s, damp_s 27/30 61s, stick_s 29/30 61s, force 0/30, obstacle 2/30, load 0/30, long 0/18, weak8 16/20 20s, obst2 2/20
+| wx250s | 88.6 (85.0 to 91.9) | S1 rule 88.6 | body [142, 180] | world [59, 60] | false [4, 120] | long 0 in 3.00 h | noticed w [30.0, 60] n [4, 60] | naive 59.7 | S1 clf 83.3
+    healthy 3/60, weak 23/30 21s, damp 25/30+1early 18s, stick 25/30 21s, weak_s 21/30+2early 95s, damp_s 27/30 48s, stick_s 21/30 90s, force 0/30, obstacle 0/30+1early, load 1/30+1early, long 0/18, weak8 11/20 31s, obst2 0/20
+| so100 | 95.6 (91.9 to 98.6) | S1 rule 95.6 | body [176, 180] | world [56, 60] | false [4, 120] | long 1 in 3.00 h | noticed w [23.0, 60] n [2, 60] | naive 73.9 | S1 clf 90.3
+    healthy 0/60, weak 30/30 18s, damp 30/30 18s, stick 30/30 17s, weak_s 29/30+1early 83s, damp_s 27/30 68s, stick_s 30/30 53s, force 2/30, obstacle 2/30, load 0/30+2early, long 1/18, weak8 15/20 21s, obst2 1/20
+| iiwa14 | 85.6 (81.4 to 89.2) | S1 rule 85.6 | body [134, 180] | world [58, 60] | false [4, 120] | long 1 in 3.00 h | noticed w [30.0, 60] n [3, 60] | naive 53.6 | S1 clf 76.4
+    healthy 2/60, weak 28/30 18s, damp 25/30+1early 18s, stick 21/30+1early 25s, weak_s 24/30 83s, damp_s 25/30 76s, stick_s 11/30, force 1/30, obstacle 0/30+1early, load 0/30, long 1/18, weak8 14/20 25s, obst2 0/20
+| sawyer | 93.6 (89.4 to 96.9) | S1 rule 93.6 | body [172, 180] | world [55, 60] | false [7, 120] | long 0 in 3.00 h | noticed w [32.0, 60] n [0, 60] | naive 65.3 | S1 clf 93.6
+    healthy 2/60, weak 30/30 18s, damp 27/30 18s, stick 30/30 16s, weak_s 30/30 78s, damp_s 25/30 66s, stick_s 30/30 52s, force 1/30, obstacle 0/30+4early, load 0/30, long 0/18, weak8 18/20 20s, obst2 0/20
+| ur5e | 95.0 (92.2 to 97.5) | S1 rule 95.0 | body [165, 180] | world [59, 60] | false [5, 120] | long 2 in 3.00 h | noticed w [46.0, 60] n [7, 60] | naive 54.4 | S1 clf 85.0
+    healthy 4/60, weak 25/30+2early 18s, damp 28/30+1early 19s, stick 30/30 18s, weak_s 24/30+2early 54s, damp_s 28/30+2early 46s, stick_s 30/30 54s, force 0/30, obstacle 0/30+1early, load 3/30+1early, long 2/18, weak8 16/20+2early 19s, obst2 0/20

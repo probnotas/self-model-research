@@ -1,0 +1,16 @@
+g1 recount ok; misses {} of them robot fell 0 | world left out: pre-onset 0 short 19 of 120 | noticed&body 0 | obstacle noticed 0
+g1_carry recount ok; misses {'weak': 17} of them robot fell 17 | world left out: pre-onset 0 short 82 of 120 | noticed&body 0 | obstacle noticed 0
+h1 recount ok; misses {'damp': 8} of them robot fell 8 | world left out: pre-onset 0 short 49 of 120 | noticed&body 0.0 | obstacle noticed 0
+go1 recount ok; misses {} of them robot fell 0 | world left out: pre-onset 0 short 1 of 120 | noticed&body 0.0 | obstacle noticed 0
+anymal recount ok; misses {} of them robot fell 0 | world left out: pre-onset 0 short 0 of 120 | noticed&body 0 | obstacle noticed 0
+ant recount ok; misses {} of them robot fell 0 | world left out: pre-onset 8 short 1 of 120 | noticed&body 1.0 | obstacle noticed 0
+panda recount ok; misses {'damp_s': 1} of them robot fell 0 | world left out: pre-onset 0 short 0 of 60 | noticed&body 0.0 | obstacle noticed 25
+wx250s recount ok; misses {'weak': 3, 'damp': 1, 'stick': 2, 'weak_s': 1} of them robot fell 0 | world left out: pre-onset 0 short 0 of 60 | noticed&body 0.0 | obstacle noticed 20
+so100 recount ok; misses {} of them robot fell 0 | world left out: pre-onset 0 short 0 of 60 | noticed&body 2 | obstacle noticed 17
+iiwa14 recount ok; misses {'damp': 1, 'stick': 2, 'damp_s': 6, 'stick_s': 11} of them robot fell 0 | world left out: pre-onset 0 short 0 of 60 | noticed&body 0.0 | obstacle noticed 7
+sawyer recount ok; misses {'weak': 1, 'damp_s': 1} of them robot fell 0 | world left out: pre-onset 0 short 0 of 60 | noticed&body 0.0 | obstacle noticed 15
+ur5e recount ok; misses {} of them robot fell 0 | world left out: pre-onset 0 short 0 of 60 | noticed&body 0 | obstacle noticed 25
+grounded leg mean acc 98.2 sums body,world,false,prefall,short,w,bodypre [686 711 559 560   1 914   8 152 720   9]
+grounded arm mean acc 98.2 sums body,world,false,prefall,short,w,bodypre [1050 1080  357  360    5  720    0    0  360    0]
+stress leg mean acc 98.1 sums body,world,false,prefall,short,w,bodypre [686 711 558 560   2 914   8 152 720   9]
+stress arm mean acc 92.3 sums body,world,false,prefall,short,w,bodypre [ 959 1080  345  360   27  720    0    0  360    0]
