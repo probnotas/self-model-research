@@ -1,0 +1,21 @@
+  [anymal   22 s] normal episodes 40
+  [anymal   39 s] velocity estimator, loss 0.0126
+  [anymal   53 s] self-model, loss 0.1335
+  [anymal   60 s] normal windows 40
+  [anymal   83 s] sizes: weak 4.84 {'grid_damp': [(0.25, 1.8974129442455192, 12), (0.5, 3.184733362492312, 12), (1.0, 4.197169883347833, 12), (2.0, 4.841829516285429, 12), (4.0, 5.190247131092284, 12), (7.0, 5.8977854108230545, 12)], 'damp': 2.0}
+  [anymal  129 s] fit episodes 200
+  [anymal  148 s] fingerprints
+  [anymal  149 s] classifier {'cut': 3.0, 'grounded': {'body': 0.7375, 'not_body': 0.025}, 'stress': {'body': 0.4875, 'not_body': 0.0}}
+  anymal grounded: accuracy 0.875, body [31, 40], world [1, 40], normal [0, 20]; healthy 0/20, weak 9/10, damp 7/10, weak_s 10/10, damp_s 5/10, patch 0/10, floor 0/10, push 0/10, onefoot 1/10
+  anymal stress: accuracy 0.775, body [22, 40], world [0, 40], normal [0, 20]; healthy 0/20, weak 9/10, damp 4/10, weak_s 7/10, damp_s 2/10, patch 0/10, floor 0/10, push 0/10, onefoot 0/10
+  [anymal 47 s]
+  [so100   12 s] normal episodes 60
+  [so100   22 s] self-model, loss 0.1977
+  [so100   25 s] normal windows 60
+  [so100   41 s] sizes: weak 5.4 {'grid_damp': [(0.25, 4.424607978373378, 12), (0.5, 5.507858811012538, 12), (1.0, 5.875486659682313, 12), (2.0, 5.359519046473688, 12), (4.0, 5.220575707473563, 12), (7.0, 5.925366854678392, 12)], 'damp': 0.5, 'grid_stick': [(0.1, 2.1789487056739247, 12), (0.2, 3.248938188370036, 12), (0.4, 4.038585315111845, 12), (0.8, 4.556092640946251, 12), (1.2, 4.556884047750371, 12)], 'stick': 1.2}
+  [so100   55 s] fit episodes 200
+  [so100   75 s] fingerprints
+  [so100   75 s] classifier {'cut': 0.25, 'grounded': {'body': 1.0, 'not_body': 0.025}, 'stress': {'body': 0.9833333333333333, 'not_body': 0.0125}}
+  so100 grounded: accuracy 0.917, body [59, 60], world [3, 20], normal [0, 20]; healthy 0/20, weak 10/10, damp 10/10, stick 10/10, weak_s 10/10, damp_s 9/10, stick_s 10/10, force 0/10, obstacle 3/10, load 0/10
+/usr/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

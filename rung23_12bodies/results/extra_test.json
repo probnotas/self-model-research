@@ -1,0 +1,698 @@
+{
+ "g1": {
+  "grounded": {
+   "naive_accuracy": 0.6875,
+   "naive_world_called_body": 0.625,
+   "naive_body": 1.0,
+   "visible": {
+    "patch": 25,
+    "floor": 24,
+    "push": 30,
+    "onefoot": 25
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "patch": 9,
+    "floor": 11,
+    "push": 0,
+    "onefoot": 5
+   }
+  },
+  "stress": {
+   "naive_accuracy": 0.6875,
+   "naive_world_called_body": 0.625,
+   "naive_body": 1.0,
+   "visible": {
+    "patch": 25,
+    "floor": 24,
+    "push": 30,
+    "onefoot": 25
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "patch": 9,
+    "floor": 11,
+    "push": 0,
+    "onefoot": 5
+   }
+  },
+  "vel": {
+   "grounded": {
+    "normal": [
+     0.015,
+     0.014,
+     0.01
+    ],
+    "changed": [
+     0.048,
+     0.03,
+     0.023
+    ]
+   },
+   "stress": {
+    "normal": [
+     0.018,
+     0.017,
+     0.012
+    ],
+    "changed": [
+     0.051,
+     0.031,
+     0.024
+    ]
+   }
+  }
+ },
+ "g1_carry": {
+  "grounded": {
+   "naive_accuracy": 0.8291666666666667,
+   "naive_world_called_body": 0.19166666666666668,
+   "naive_body": 0.85,
+   "visible": {
+    "patch": 3,
+    "floor": 1,
+    "push": 30,
+    "onefoot": 7
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 18,
+    "damp": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "patch": 27,
+    "floor": 30,
+    "push": 0,
+    "onefoot": 24
+   }
+  },
+  "stress": {
+   "naive_accuracy": 0.8250000000000001,
+   "naive_world_called_body": 0.2,
+   "naive_body": 0.85,
+   "visible": {
+    "patch": 3,
+    "floor": 1,
+    "push": 30,
+    "onefoot": 7
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 18,
+    "damp": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "patch": 27,
+    "floor": 30,
+    "push": 0,
+    "onefoot": 24
+   }
+  },
+  "vel": {
+   "grounded": {
+    "normal": [
+     0.015,
+     0.013,
+     0.01
+    ],
+    "changed": [
+     0.085,
+     0.057,
+     0.052
+    ]
+   },
+   "stress": {
+    "normal": [
+     0.02,
+     0.017,
+     0.014
+    ],
+    "changed": [
+     0.088,
+     0.059,
+     0.053
+    ]
+   }
+  }
+ },
+ "h1": {
+  "grounded": {
+   "naive_accuracy": 0.7375,
+   "naive_world_called_body": 0.4,
+   "naive_body": 0.875,
+   "visible": {
+    "patch": 15,
+    "floor": 24,
+    "push": 18,
+    "onefoot": 30
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 15,
+    "weak_s": 0,
+    "damp_s": 0,
+    "patch": 17,
+    "floor": 19,
+    "push": 12,
+    "onefoot": 0
+   }
+  },
+  "stress": {
+   "naive_accuracy": 0.7458333333333333,
+   "naive_world_called_body": 0.38333333333333336,
+   "naive_body": 0.875,
+   "visible": {
+    "patch": 15,
+    "floor": 24,
+    "push": 18,
+    "onefoot": 30
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 15,
+    "weak_s": 0,
+    "damp_s": 0,
+    "patch": 17,
+    "floor": 19,
+    "push": 12,
+    "onefoot": 0
+   }
+  },
+  "vel": {
+   "grounded": {
+    "normal": [
+     0.017,
+     0.017,
+     0.013
+    ],
+    "changed": [
+     0.114,
+     0.086,
+     0.063
+    ]
+   },
+   "stress": {
+    "normal": [
+     0.024,
+     0.025,
+     0.018
+    ],
+    "changed": [
+     0.117,
+     0.089,
+     0.064
+    ]
+   }
+  }
+ },
+ "go1": {
+  "grounded": {
+   "naive_accuracy": 0.5583333333333333,
+   "naive_world_called_body": 0.8833333333333333,
+   "naive_body": 1.0,
+   "visible": {
+    "patch": 30,
+    "floor": 30,
+    "push": 30,
+    "onefoot": 30
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "patch": 0,
+    "floor": 0,
+    "push": 0,
+    "onefoot": 0
+   }
+  },
+  "stress": {
+   "naive_accuracy": 0.5583333333333333,
+   "naive_world_called_body": 0.8833333333333333,
+   "naive_body": 1.0,
+   "visible": {
+    "patch": 30,
+    "floor": 30,
+    "push": 30,
+    "onefoot": 30
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "patch": 0,
+    "floor": 0,
+    "push": 0,
+    "onefoot": 0
+   }
+  },
+  "vel": {
+   "grounded": {
+    "normal": [
+     0.011,
+     0.009,
+     0.014
+    ],
+    "changed": [
+     0.021,
+     0.015,
+     0.022
+    ]
+   },
+   "stress": {
+    "normal": [
+     0.013,
+     0.011,
+     0.017
+    ],
+    "changed": [
+     0.022,
+     0.017,
+     0.024
+    ]
+   }
+  }
+ },
+ "anymal": {
+  "grounded": {
+   "naive_accuracy": 0.5833333333333333,
+   "naive_world_called_body": 0.8333333333333334,
+   "naive_body": 1.0,
+   "visible": {
+    "patch": 30,
+    "floor": 30,
+    "push": 30,
+    "onefoot": 30
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "patch": 0,
+    "floor": 0,
+    "push": 0,
+    "onefoot": 0
+   }
+  },
+  "stress": {
+   "naive_accuracy": 0.5833333333333333,
+   "naive_world_called_body": 0.8333333333333334,
+   "naive_body": 1.0,
+   "visible": {
+    "patch": 30,
+    "floor": 30,
+    "push": 30,
+    "onefoot": 30
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "patch": 0,
+    "floor": 0,
+    "push": 0,
+    "onefoot": 0
+   }
+  },
+  "vel": {
+   "grounded": {
+    "normal": [
+     0.007,
+     0.007,
+     0.008
+    ],
+    "changed": [
+     0.01,
+     0.012,
+     0.01
+    ]
+   },
+   "stress": {
+    "normal": [
+     0.009,
+     0.01,
+     0.011
+    ],
+    "changed": [
+     0.011,
+     0.014,
+     0.012
+    ]
+   }
+  }
+ },
+ "ant": {
+  "grounded": {
+   "naive_accuracy": 0.6291666666666667,
+   "naive_world_called_body": 0.05,
+   "naive_body": 0.30833333333333335,
+   "visible": {
+    "patch": 27,
+    "floor": 29,
+    "push": 2,
+    "onefoot": 4
+   },
+   "under3": {
+    "healthy": 5,
+    "weak": 0,
+    "damp": 0,
+    "weak_s": 0,
+    "damp_s": 1,
+    "patch": 4,
+    "floor": 1,
+    "push": 3,
+    "onefoot": 2
+   }
+  },
+  "stress": {
+   "naive_accuracy": 0.6291666666666667,
+   "naive_world_called_body": 0.05,
+   "naive_body": 0.30833333333333335,
+   "visible": {
+    "patch": 27,
+    "floor": 29,
+    "push": 0,
+    "onefoot": 3
+   },
+   "under3": {
+    "healthy": 5,
+    "weak": 0,
+    "damp": 0,
+    "weak_s": 0,
+    "damp_s": 1,
+    "patch": 4,
+    "floor": 1,
+    "push": 3,
+    "onefoot": 2
+   }
+  },
+  "vel": {
+   "grounded": {
+    "normal": [
+     0.081,
+     0.081,
+     0.07
+    ],
+    "changed": [
+     0.136,
+     0.133,
+     0.108
+    ]
+   },
+   "stress": {
+    "normal": [
+     0.09,
+     0.088,
+     0.084
+    ],
+    "changed": [
+     0.143,
+     0.138,
+     0.117
+    ]
+   }
+  }
+ },
+ "panda": {
+  "grounded": {
+   "naive_accuracy": 0.7666666666666666,
+   "naive_world_called_body": 0.4666666666666667,
+   "naive_body": 1.0,
+   "visible": {
+    "force": 4,
+    "obstacle": 0
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 0,
+    "stick": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "stick_s": 0,
+    "force": 0,
+    "obstacle": 0,
+    "load": 0
+   }
+  },
+  "stress": {
+   "naive_accuracy": 0.9277777777777777,
+   "naive_world_called_body": 0.05,
+   "naive_body": 0.9055555555555556,
+   "visible": {
+    "force": 1,
+    "obstacle": 0
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 0,
+    "stick": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "stick_s": 0,
+    "force": 0,
+    "obstacle": 0,
+    "load": 0
+   }
+  }
+ },
+ "wx250s": {
+  "grounded": {
+   "naive_accuracy": 0.7,
+   "naive_world_called_body": 0.5,
+   "naive_body": 0.9,
+   "visible": {
+    "force": 29,
+    "obstacle": 2
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 0,
+    "stick": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "stick_s": 0,
+    "force": 0,
+    "obstacle": 0,
+    "load": 0
+   }
+  },
+  "stress": {
+   "naive_accuracy": 0.6555555555555554,
+   "naive_world_called_body": 0.4666666666666667,
+   "naive_body": 0.7777777777777778,
+   "visible": {
+    "force": 29,
+    "obstacle": 2
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 0,
+    "stick": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "stick_s": 0,
+    "force": 0,
+    "obstacle": 0,
+    "load": 0
+   }
+  }
+ },
+ "so100": {
+  "grounded": {
+   "naive_accuracy": 0.5333333333333333,
+   "naive_world_called_body": 0.9333333333333333,
+   "naive_body": 1.0,
+   "visible": {
+    "force": 30,
+    "obstacle": 27
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 0,
+    "stick": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "stick_s": 0,
+    "force": 0,
+    "obstacle": 0,
+    "load": 0
+   }
+  },
+  "stress": {
+   "naive_accuracy": 0.7722222222222223,
+   "naive_world_called_body": 0.3333333333333333,
+   "naive_body": 0.8777777777777778,
+   "visible": {
+    "force": 20,
+    "obstacle": 1
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 0,
+    "stick": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "stick_s": 0,
+    "force": 0,
+    "obstacle": 0,
+    "load": 0
+   }
+  }
+ },
+ "iiwa14": {
+  "grounded": {
+   "naive_accuracy": 0.6055555555555556,
+   "naive_world_called_body": 0.5,
+   "naive_body": 0.7111111111111111,
+   "visible": {
+    "force": 30,
+    "obstacle": 2
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 0,
+    "stick": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "stick_s": 0,
+    "force": 0,
+    "obstacle": 0,
+    "load": 0
+   }
+  },
+  "stress": {
+   "naive_accuracy": 0.5,
+   "naive_world_called_body": 0.5,
+   "naive_body": 0.5,
+   "visible": {
+    "force": 30,
+    "obstacle": 1
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 0,
+    "stick": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "stick_s": 0,
+    "force": 0,
+    "obstacle": 0,
+    "load": 0
+   }
+  }
+ },
+ "sawyer": {
+  "grounded": {
+   "naive_accuracy": 0.7361111111111112,
+   "naive_world_called_body": 0.5166666666666667,
+   "naive_body": 0.9888888888888889,
+   "visible": {
+    "force": 30,
+    "obstacle": 19
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 0,
+    "stick": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "stick_s": 0,
+    "force": 0,
+    "obstacle": 0,
+    "load": 0
+   }
+  },
+  "stress": {
+   "naive_accuracy": 0.7277777777777779,
+   "naive_world_called_body": 0.5,
+   "naive_body": 0.9555555555555556,
+   "visible": {
+    "force": 30,
+    "obstacle": 3
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 0,
+    "stick": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "stick_s": 0,
+    "force": 0,
+    "obstacle": 0,
+    "load": 0
+   }
+  }
+ },
+ "ur5e": {
+  "grounded": {
+   "naive_accuracy": 0.7444444444444445,
+   "naive_world_called_body": 0.5,
+   "naive_body": 0.9888888888888889,
+   "visible": {
+    "force": 30,
+    "obstacle": 2
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 0,
+    "stick": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "stick_s": 0,
+    "force": 0,
+    "obstacle": 0,
+    "load": 0
+   }
+  },
+  "stress": {
+   "naive_accuracy": 0.6722222222222222,
+   "naive_world_called_body": 0.48333333333333334,
+   "naive_body": 0.8277777777777777,
+   "visible": {
+    "force": 30,
+    "obstacle": 2
+   },
+   "under3": {
+    "healthy": 0,
+    "weak": 0,
+    "damp": 0,
+    "stick": 0,
+    "weak_s": 0,
+    "damp_s": 0,
+    "stick_s": 0,
+    "force": 0,
+    "obstacle": 0,
+    "load": 0
+   }
+  }
+ }
+}

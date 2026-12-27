@@ -1,0 +1,10 @@
+  [g1   41 s] normal episodes 40
+  [g1   73 s] velocity estimator, loss 0.0144
+  [g1   97 s] self-model, loss 0.1586
+  [g1  109 s] normal windows 40
+  [g1  223 s] fit episodes 200
+  [g1  265 s] fingerprints
+  [g1  265 s] classifier {'cut': 0.0, 'grounded': {'body': 1.0, 'not_body': 0.0}, 'stress': {'body': 1.0, 'not_body': 0.0}}
+  g1 grounded: accuracy 0.975, body [40, 40], world [2, 40], normal [0, 20]; healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/10 fell 5, floor 0/10 fell 10, push 2/10, onefoot 0/10 fell 3
+  g1 stress: accuracy 0.975, body [40, 40], world [2, 40], normal [0, 20]; healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/10 fell 5, floor 0/10 fell 10, push 2/10, onefoot 0/10 fell 3
+  [g1 93 s]

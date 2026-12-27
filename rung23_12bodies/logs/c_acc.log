@@ -1,0 +1,3 @@
+{'body': 'anymal', 'walks': 128, 'seconds': 60, 'falls': 0, 'rate': 0.0, 'passed': True, 'mean_velocity': [0.7332914471626282, -0.016402361914515495, 0.009294182062149048]}
+{'body': 'g1_carry', 'walks': 128, 'seconds': 60, 'falls': 0, 'rate': 0.0, 'passed': True, 'mean_velocity': [0.8616337180137634, -0.01856132782995701, 0.09420157968997955]}
+{'body': 'g1', 'episodes': 9, 'identical_without_truth': True, 'forbidden_reads_refused': '7/7'}

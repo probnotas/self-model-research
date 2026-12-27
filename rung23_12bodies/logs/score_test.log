@@ -1,0 +1,40 @@
+| Body | Grounded accuracy (95% CI) | False repairs | Stress accuracy (95% CI) | False repairs |
+|---|---|---|---|---|
+| g1 | 100.0% (100.0% to 100.0%) | 0/180 = 0.0% | 100.0% (100.0% to 100.0%) | 0/180 = 0.0% |
+| g1_carry | 92.5% (89.2% to 95.4%) | 0/180 = 0.0% | 92.5% (89.2% to 95.4%) | 0/180 = 0.0% |
+| h1 | 93.8% (90.8% to 96.7%) | 0/180 = 0.0% | 93.8% (90.8% to 96.7%) | 0/180 = 0.0% |
+| go1 | 100.0% (100.0% to 100.0%) | 0/180 = 0.0% | 100.0% (100.0% to 100.0%) | 0/180 = 0.0% |
+| anymal | 99.6% (98.8% to 100.0%) | 1/180 = 0.6% | 99.6% (98.8% to 100.0%) | 1/180 = 0.6% |
+| ant | 99.6% (98.8% to 100.0%) | 0/180 = 0.0% | 99.2% (97.9% to 100.0%) | 0/180 = 0.0% |
+| panda | 99.2% (97.5% to 100.0%) | 1/120 = 0.8% | 95.8% (92.8% to 98.3%) | 2/120 = 1.7% |
+| wx250s | 96.4% (93.9% to 98.6%) | 2/120 = 1.7% | 88.6% (85.6% to 91.7%) | 2/120 = 1.7% |
+| so100 | 93.9% (89.4% to 97.5%) | 7/120 = 5.8% | 93.6% (89.4% to 97.2%) | 5/120 = 4.2% |
+| iiwa14 | 96.9% (95.0% to 98.6%) | 0/120 = 0.0% | 86.1% (82.5% to 89.4%) | 1/120 = 0.8% |
+| sawyer | 98.6% (97.2% to 99.7%) | 0/120 = 0.0% | 97.8% (96.1% to 99.2%) | 0/120 = 0.0% |
+| ur5e | 99.4% (98.6% to 100.0%) | 0/120 = 0.0% | 93.9% (91.4% to 96.1%) | 0/120 = 0.0% |
+{"H1": {"at_90": 12, "below_80": 0, "need": 10, "of": 12, "passed": true}, "H2": {"at_or_under_5": 11, "need": 10, "of": 12, "passed": true}, "H3": {"at_80": 12, "need": 9, "of": 12, "passed": true}} {"grounded": {"mean_accuracy": 0.9756944444444445, "mean_false": 0.000925925925925926}, "stress": {"mean_accuracy": 0.975, "mean_false": 0.000925925925925926}} {"grounded": {"mean_accuracy": 0.9740740740740742, "mean_false": 0.01388888888888889}, "stress": {"mean_accuracy": 0.9263888888888889, "mean_false": 0.013888888888888888}}
+g1       grounded  plain 100.0% body [120, 120] world [0, 120] normal [0, 60] load None visible [104, 120] of those called body 0 decided 100.0% [120, 95] median 20.0 auroc 1.000
+g1       stress    plain 100.0% body [120, 120] world [0, 120] normal [0, 60] load None visible [104, 120] of those called body 0 decided 100.0% [120, 95] median 20.0 auroc 1.000
+g1_carry grounded  plain 92.5% body [102, 120] world [0, 120] normal [0, 60] load None visible [41, 120] of those called body 0 decided 100.0% [102, 39] median 35.0 auroc 1.000
+g1_carry stress    plain 92.5% body [102, 120] world [0, 120] normal [0, 60] load None visible [41, 120] of those called body 0 decided 100.0% [102, 39] median 37.5 auroc 1.000
+h1       grounded  plain 93.8% body [105, 120] world [0, 120] normal [0, 60] load None visible [87, 120] of those called body 0 decided 100.0% [105, 72] median 30.0 auroc 1.000
+h1       stress    plain 93.8% body [105, 120] world [0, 120] normal [0, 60] load None visible [87, 120] of those called body 0 decided 100.0% [105, 72] median 40.0 auroc 1.000
+go1      grounded  plain 100.0% body [120, 120] world [0, 120] normal [0, 60] load None visible [120, 120] of those called body 0 decided 100.0% [120, 120] median 27.5 auroc 1.000
+go1      stress    plain 100.0% body [120, 120] world [0, 120] normal [0, 60] load None visible [120, 120] of those called body 0 decided 100.0% [120, 120] median 27.5 auroc 1.000
+anymal   grounded  plain 99.6% body [120, 120] world [1, 120] normal [0, 60] load None visible [120, 120] of those called body 1 decided 99.6% [120, 120] median 22.5 auroc 1.000
+anymal   stress    plain 99.6% body [120, 120] world [1, 120] normal [0, 60] load None visible [120, 120] of those called body 1 decided 99.6% [120, 120] median 22.5 auroc 1.000
+ant      grounded  plain 99.6% body [119, 120] world [0, 120] normal [0, 60] load None visible [62, 120] of those called body 0 decided 100.0% [119, 110] median 20.0 auroc 1.000
+ant      stress    plain 99.2% body [118, 120] world [0, 120] normal [0, 60] load None visible [59, 120] of those called body 0 decided 99.6% [119, 110] median 22.5 auroc 1.000
+panda    grounded  plain 99.6% body [180, 180] world [1, 60] normal [0, 60] load [0, 30] visible [4, 60] of those called body 0 decided 99.2% [180, 60] median 25.0 auroc 1.000
+panda    stress    plain 95.4% body [171, 180] world [2, 60] normal [0, 60] load [0, 30] visible [1, 60] of those called body 1 decided 95.8% [180, 60] median 40.0 auroc 0.989
+wx250s   grounded  plain 95.4% body [170, 180] world [1, 60] normal [1, 60] load [0, 30] visible [31, 60] of those called body 0 decided 96.4% [180, 60] median 25.0 auroc 0.997
+wx250s   stress    plain 82.9% body [139, 180] world [0, 60] normal [2, 60] load [0, 30] visible [31, 60] of those called body 0 decided 88.6% [180, 60] median 30.0 auroc 0.972
+so100    grounded  plain 96.7% body [179, 180] world [7, 60] normal [0, 60] load [0, 30] visible [57, 60] of those called body 7 decided 93.9% [180, 60] median 30.0 auroc 0.998
+so100    stress    plain 94.6% body [172, 180] world [5, 60] normal [0, 60] load [1, 30] visible [21, 60] of those called body 1 decided 93.6% [180, 60] median 37.5 auroc 0.984
+iiwa14   grounded  plain 95.4% body [169, 180] world [0, 60] normal [0, 60] load [0, 30] visible [32, 60] of those called body 0 decided 96.9% [180, 60] median 30.0 auroc 0.994
+iiwa14   stress    plain 80.0% body [133, 180] world [1, 60] normal [0, 60] load [0, 30] visible [31, 60] of those called body 1 decided 86.1% [180, 60] median 40.0 auroc 0.921
+sawyer   grounded  plain 97.9% body [175, 180] world [0, 60] normal [0, 60] load [0, 30] visible [49, 60] of those called body 0 decided 98.6% [180, 60] median 20.0 auroc 0.997
+sawyer   stress    plain 96.7% body [172, 180] world [0, 60] normal [0, 60] load [0, 30] visible [33, 60] of those called body 0 decided 97.8% [180, 60] median 22.5 auroc 0.986
+ur5e     grounded  plain 99.2% body [178, 180] world [0, 60] normal [0, 60] load [0, 30] visible [32, 60] of those called body 0 decided 99.4% [180, 60] median 25.0 auroc 1.000
+ur5e     stress    plain 90.8% body [158, 180] world [0, 60] normal [0, 60] load [0, 30] visible [32, 60] of those called body 0 decided 93.9% [180, 60] median 35.0 auroc 0.971
+shared {"legged": {"g1": {"grounded": [1.0, 0.0], "stress": [1.0, 0.0]}, "g1_carry": {"grounded": [0.925, 0.0], "stress": [0.9208333333333334, 0.005555555555555556]}, "h1": {"grounded": [0.9125, 0.03333333333333333], "stress": [0.9375, 0.0]}, "go1": {"grounded": [0.9958333333333333, 0.005555555555555556], "stress": [1.0, 0.0]}, "anymal": {"grounded": [0.9833333333333333, 0.022222222222222223], "stress": [0.9916666666666667, 0.011111111111111112]}, "ant": {"grounded": [0.9875, 0.011111111111111112], "stress": [0.9916666666666667, 0.0]}}, "arm": {"panda": {"grounded": [0.9888888888888889, 0.0], "stress": [0.9611111111111111, 0.0]}, "wx250s": {"grounded": [0.9611111111111111, 0.025], "stress": [0.9138888888888889, 0.075]}, "so100": {"grounded": [0.9388888888888889, 0.05], "stress": [0.8916666666666667, 0.041666666666666664]}, "iiwa14": {"grounded": [0.9416666666666667, 0.0], "stress": [0.8388888888888889, 0.008333333333333333]}, "sawyer": {"grounded": [0.9861111111111112, 0.0], "stress": [0.9722222222222222, 0.0]}, "ur5e": {"grounded": [0.9972222222222222, 0.0], "stress": [0.9416666666666667, 0.016666666666666666]}}}

@@ -1,0 +1,13 @@
+Env 'H1JoystickGaitTracking' does not have a domain randomizer in the locomotion registry.
+  h1 step           0 reward      0.07 length    9.9 t   146s
+  h1 step    11468800 reward      5.91 length   68.0 t   445s
+  h1 step    22937600 reward     19.09 length  199.3 t   508s
+  h1 step    34406400 reward     34.65 length  326.5 t   570s
+  h1 step    45875200 reward     46.25 length  405.6 t   633s
+  h1 step    57344000 reward     71.85 length  581.3 t   695s
+  h1 step    68812800 reward     65.62 length  519.8 t   758s
+  h1 step    80281600 reward     72.43 length  564.4 t   820s
+  h1 step    91750400 reward     56.72 length  433.2 t   883s
+  h1 step   103219200 reward     61.80 length  459.5 t   945s
+TRAINED h1
+ALLDONE

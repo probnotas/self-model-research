@@ -1,0 +1,61 @@
+  [iiwa14   12 s] normal episodes 60
+  [iiwa14   25 s] self-model, loss 0.1414
+  [iiwa14   29 s] normal windows 60
+  [iiwa14   47 s] sizes: weak 4.8 {'grid_damp': [(0.25, 3.871589644877515, 12), (0.5, 4.990477225010091, 12), (1.0, 5.70901890435411, 12), (2.0, 5.7809368590817884, 12), (4.0, 5.345387121062551, 12), (7.0, 5.804301418605676, 12)], 'damp': 0.5, 'grid_stick': [(0.1, 1.282230205298272, 12), (0.2, 2.463493531564696, 12), (0.4, 3.3846570672068044, 12), (0.8, 3.967716915492581, 12), (1.2, 3.9614368326734724, 12)], 'stick': 0.8}
+  [iiwa14   60 s] fit episodes 200
+  [iiwa14   82 s] fingerprints
+  [iiwa14   82 s] classifier {'cut': 0.75, 'grounded': {'body': 0.9083333333333333, 'not_body': 0.0125}, 'stress': {'body': 0.7416666666666667, 'not_body': 0.0125}}
+  iiwa14 grounded: accuracy 0.950, body [54, 60], world [0, 20], normal [0, 20]; healthy 0/20, weak 10/10, damp 10/10, stick 7/10, weak_s 10/10, damp_s 9/10, stick_s 8/10, force 0/10, obstacle 0/10, load 0/10
+  iiwa14 stress: accuracy 0.825, body [45, 60], world [2, 20], normal [0, 20]; healthy 0/20, weak 8/10, damp 9/10, stick 4/10, weak_s 7/10, damp_s 9/10, stick_s 8/10, force 2/10, obstacle 0/10, load 0/10
+  [iiwa14 29 s]
+  [sawyer   16 s] normal episodes 60
+  [sawyer   27 s] self-model, loss 0.1401
+  [sawyer   31 s] normal windows 60
+  [sawyer   49 s] sizes: weak 5.2 {'grid_damp': [(0.25, 3.740370818707869, 12), (0.5, 5.066029042056563, 12), (1.0, 5.570989217692823, 12), (2.0, 4.9539456555954455, 12), (4.0, 5.613098641856595, 12), (7.0, 6.013654496551506, 12)], 'damp': 0.5, 'grid_stick': [(0.1, 1.8299242668248294, 12), (0.2, 2.820886378913733, 12), (0.4, 3.902773418271042, 12), (0.8, 4.593495830817027, 12), (1.2, 4.73543699108432, 12)], 'stick': 1.2}
+  [sawyer   66 s] fit episodes 200
+  [sawyer   88 s] fingerprints
+  [sawyer   88 s] classifier {'cut': 0.0, 'grounded': {'body': 0.9916666666666667, 'not_body': 0.0}, 'stress': {'body': 0.9666666666666667, 'not_body': 0.0}}
+  sawyer grounded: accuracy 1.000, body [60, 60], world [0, 20], normal [0, 20]; healthy 0/20, weak 10/10, damp 10/10, stick 10/10, weak_s 10/10, damp_s 10/10, stick_s 10/10, force 0/10, obstacle 0/10, load 0/10
+  sawyer stress: accuracy 0.983, body [58, 60], world [0, 20], normal [0, 20]; healthy 0/20, weak 10/10, damp 8/10, stick 10/10, weak_s 10/10, damp_s 10/10, stick_s 10/10, force 0/10, obstacle 0/10, load 0/10
+  [sawyer 33 s]
+  [h1   21 s] normal episodes 40
+  [h1   39 s] velocity estimator, loss 0.0072
+  [h1   59 s] self-model, loss 0.1303
+  [h1   67 s] normal windows 40
+WARNING: Nan, Inf or huge value in QACC at DOF 3. The simulation is unstable. Time = 4.9560.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 3. The simulation is unstable. Time = 5.0320.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 3. The simulation is unstable. Time = 4.5200.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 0. The simulation is unstable. Time = 4.1520.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 1. The simulation is unstable. Time = 4.5040.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 17. The simulation is unstable. Time = 4.6440.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 24. The simulation is unstable. Time = 4.2160.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 0. The simulation is unstable. Time = 5.0120.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 0. The simulation is unstable. Time = 4.4960.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 0. The simulation is unstable. Time = 5.3160.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 4. The simulation is unstable. Time = 5.6920.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 23. The simulation is unstable. Time = 5.7120.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 0. The simulation is unstable. Time = 5.3120.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 0. The simulation is unstable. Time = 4.4760.
+
+WARNING: Nan, Inf or huge value in QACC at DOF 0. The simulation is unstable. Time = 4.1320.
+
+  [h1   80 s] sizes: weak 4.45 {'grid_damp': [(0.25, 2.9939160515885685, 12), (0.5, 3.914614009954714, 9), (1.0, None, 0), (2.0, None, 0), (4.0, None, 0), (7.0, None, 0)], 'damp': 0.5}
+  [h1  124 s] fit episodes 200
+  [h1  148 s] fingerprints
+  [h1  148 s] classifier {'cut': 0.0, 'grounded': {'body': 0.875, 'not_body': 0.0}, 'stress': {'body': 0.875, 'not_body': 0.0}}
+  h1 grounded: accuracy 0.950, body [36, 40], world [0, 40], normal [0, 20]; healthy 0/20, weak 10/10, damp 6/10 fell 4, weak_s 10/10, damp_s 10/10 fell 8, patch 0/10 fell 6, floor 0/10 fell 10, push 0/10 fell 5, onefoot 0/10
+  h1 stress: accuracy 0.950, body [36, 40], world [0, 40], normal [0, 20]; healthy 0/20, weak 10/10, damp 6/10 fell 4, weak_s 10/10, damp_s 10/10 fell 8, patch 0/10 fell 6, floor 0/10 fell 10, push 0/10 fell 5, onefoot 0/10
+  [h1 43 s]

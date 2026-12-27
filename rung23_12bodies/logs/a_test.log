@@ -1,0 +1,20 @@
+/workspace/smr/rung23_12bodies/run23.py:154: RuntimeWarning: Mean of empty slice
+  v.setdefault(s["cond"], []).append((d[s["tc"]:] ** 2).mean(0))
+/usr/local/lib/python3.12/dist-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+  h1 grounded: accuracy 0.938, body [105, 120], world [0, 120], normal [0, 60]; healthy 0/60, weak 30/30, damp 15/30 fell 15, weak_s 30/30, damp_s 30/30 fell 12, patch 0/30 fell 19, floor 0/30 fell 30, push 0/30 fell 12, onefoot 0/30
+  h1 stress: accuracy 0.938, body [105, 120], world [0, 120], normal [0, 60]; healthy 0/60, weak 30/30, damp 15/30 fell 15, weak_s 30/30, damp_s 30/30 fell 12, patch 0/30 fell 19, floor 0/30 fell 30, push 0/30 fell 12, onefoot 0/30
+  [h1 126 s]
+  panda grounded: accuracy 0.992, body [180, 180], world [1, 60], normal [0, 60]; healthy 0/60, weak 30/30, damp 30/30, stick 30/30, weak_s 30/30, damp_s 30/30, stick_s 30/30, force 0/30, obstacle 1/30, load 0/30
+  panda stress: accuracy 0.958, body [171, 180], world [2, 60], normal [0, 60]; healthy 0/60, weak 28/30, damp 28/30, stick 29/30, weak_s 28/30, damp_s 29/30, stick_s 29/30, force 1/30, obstacle 1/30, load 0/30
+  [panda 78 s]
+  iiwa14 grounded: accuracy 0.969, body [169, 180], world [0, 60], normal [0, 60]; healthy 0/60, weak 29/30, damp 30/30, stick 27/30, weak_s 30/30, damp_s 29/30, stick_s 24/30, force 0/30, obstacle 0/30, load 0/30
+  iiwa14 stress: accuracy 0.861, body [133, 180], world [1, 60], normal [0, 60]; healthy 0/60, weak 26/30, damp 26/30, stick 19/30, weak_s 26/30, damp_s 22/30, stick_s 14/30, force 1/30, obstacle 0/30, load 0/30
+  [iiwa14 65 s]
+  sawyer grounded: accuracy 0.986, body [175, 180], world [0, 60], normal [0, 60]; healthy 0/60, weak 30/30, damp 29/30, stick 28/30, weak_s 30/30, damp_s 28/30, stick_s 30/30, force 0/30, obstacle 0/30, load 0/30
+  sawyer stress: accuracy 0.978, body [172, 180], world [0, 60], normal [0, 60]; healthy 0/60, weak 30/30, damp 28/30, stick 30/30, weak_s 30/30, damp_s 24/30, stick_s 30/30, force 0/30, obstacle 0/30, load 0/30
+  [sawyer 74 s]
+  g1_carry grounded: accuracy 0.925, body [102, 120], world [0, 120], normal [0, 60]; healthy 0/60, weak 12/30 fell 27, damp 30/30, weak_s 30/30 fell 23, damp_s 30/30 fell 1, patch 0/30 fell 27, floor 0/30 fell 30, push 0/30 fell 2, onefoot 0/30 fell 24
+  g1_carry stress: accuracy 0.925, body [102, 120], world [0, 120], normal [0, 60]; healthy 0/60, weak 12/30 fell 27, damp 30/30, weak_s 30/30 fell 23, damp_s 30/30 fell 1, patch 0/30 fell 27, floor 0/30 fell 30, push 0/30 fell 2, onefoot 0/30 fell 24
+  [g1_carry 205 s]
+TESTDONE

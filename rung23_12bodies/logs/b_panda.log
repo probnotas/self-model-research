@@ -1,0 +1,29 @@
+  [panda   17 s] normal episodes 24
+  [panda   26 s] self-model, loss 0.1419
+  [panda   28 s] normal windows 24
+  [panda   40 s] sizes: weak 5.25 {'grid_damp': [(0.25, 4.005363227540429, 5), (0.5, 5.569950111985575, 5), (1.0, 5.96294458769477, 5), (2.0, 6.779739082464247, 5), (4.0, 7.175478692566539, 5), (7.0, 7.119116165900752, 5)], 'damp': 0.5, 'grid_stick': [(0.1, 1.8594771895177782, 5), (0.2, 2.678348707436961, 5), (0.4, 3.680100279481869, 5), (0.8, 4.7400852570852, 5), (1.2, 5.251241407786449, 5)], 'stick': 1.2}
+  [panda   47 s] fit episodes 60
+  [panda   56 s] fingerprints
+  [panda   56 s] classifier {'cut': 0.0, 'grounded': {'body': 1.0, 'not_body': 0.0}, 'stress': {'body': 0.9444444444444444, 'not_body': 0.0}}
+  panda grounded: accuracy 1.000, body [24, 24], world [0, 8], normal [0, 6]; healthy 0/6, weak 4/4, damp 4/4, stick 4/4, weak_s 4/4, damp_s 4/4, stick_s 4/4, force 0/4, obstacle 0/4, load 0/4
+  panda stress: accuracy 1.000, body [24, 24], world [0, 8], normal [1, 6]; healthy 1/6, weak 4/4, damp 4/4, stick 4/4, weak_s 4/4, damp_s 4/4, stick_s 4/4, force 0/4, obstacle 0/4, load 0/4
+  [panda 22 s]
+  [ur5e   12 s] normal episodes 24
+  [ur5e   23 s] self-model, loss 0.3239
+  [ur5e   26 s] normal windows 24
+  [ur5e   35 s] sizes: weak 5.61 {'grid_damp': [(0.25, 4.825343271359112, 5), (0.5, 5.567030801672394, 5), (1.0, 5.313093802055288, 5), (2.0, 5.050366218054909, 5), (4.0, 5.00300984072784, 5), (7.0, 4.9726040064035, 5)], 'damp': 0.5, 'grid_stick': [(0.1, 2.8184481614213834, 5), (0.2, 3.9175559400548554, 5), (0.4, 4.953832428380972, 5), (0.8, 5.0885649750583495, 5), (1.2, 5.352648767020275, 5)], 'stick': 1.2}
+  [ur5e   39 s] fit episodes 60
+  [ur5e   47 s] fingerprints
+  [ur5e   47 s] classifier {'cut': 5.0, 'grounded': {'body': 0.6944444444444444, 'not_body': 0.0}, 'stress': {'body': 0.4722222222222222, 'not_body': 0.0}}
+  ur5e grounded: accuracy 0.812, body [15, 24], world [0, 8], normal [0, 6]; healthy 0/6, weak 1/4, damp 3/4, stick 1/4, weak_s 3/4, damp_s 4/4, stick_s 3/4, force 0/4, obstacle 0/4, load 0/4
+  ur5e stress: accuracy 0.792, body [14, 24], world [0, 8], normal [0, 6]; healthy 0/6, weak 1/4, damp 3/4, stick 1/4, weak_s 3/4, damp_s 4/4, stick_s 2/4, force 0/4, obstacle 0/4, load 0/4
+  [ur5e 19 s]
+  [so100   10 s] normal episodes 24
+  [so100   20 s] self-model, loss 0.1947
+  [so100   23 s] normal windows 24
+  [so100   33 s] sizes: weak 5.5 {'grid_damp': [(0.25, 4.57138268300459, 5), (0.5, 5.648248939574862, 5), (1.0, 5.817445238191674, 5), (2.0, 4.856236593597726, 5), (4.0, 5.173968923025862, 5), (7.0, 5.223450871991538, 5)], 'damp': 0.5, 'grid_stick': [(0.1, 2.5752984619646164, 5), (0.2, 3.3286687076653774, 5), (0.4, 4.139762990281154, 5), (0.8, 4.733090486700292, 5), (1.2, 4.884561386896026, 5)], 'stick': 1.2}
+  [so100   39 s] fit episodes 60
+  [so100   47 s] fingerprints
+  [so100   47 s] classifier {'cut': 1.75, 'grounded': {'body': 0.9722222222222222, 'not_body': 0.0}, 'stress': {'body': 0.9444444444444444, 'not_body': 0.0}}
+/usr/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

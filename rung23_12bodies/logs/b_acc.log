@@ -1,0 +1,3 @@
+/workspace/smr/rung23_12bodies/run23.py:39: RuntimeWarning: Mean of empty slice
+  f = sum(int(g["fell"]) >= 0 for _, g in r); v = np.array([np.nanmean(g["vel"][100:], 0) for _, g in r])
+{'body': 'ant', 'walks': 128, 'seconds': 60, 'falls': 98, 'rate': 0.765625, 'passed': False, 'mean_velocity': [2.3384032249450684, -1.679108738899231, 0.2323266714811325]}

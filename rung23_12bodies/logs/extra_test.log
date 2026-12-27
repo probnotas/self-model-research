@@ -1,0 +1,54 @@
+g1       grounded  naive 0.688 world->body 0.62 body 1.00 visible {'patch': 25, 'floor': 24, 'push': 30, 'onefoot': 25} under3 {'patch': 9, 'floor': 11, 'onefoot': 5}
+g1       stress    naive 0.688 world->body 0.62 body 1.00 visible {'patch': 25, 'floor': 24, 'push': 30, 'onefoot': 25} under3 {'patch': 9, 'floor': 11, 'onefoot': 5}
+   vel rmse {'grounded': {'normal': [0.015, 0.014, 0.01], 'changed': [0.048, 0.03, 0.023]}, 'stress': {'normal': [0.018, 0.017, 0.012], 'changed': [0.051, 0.031, 0.024]}}
+g1_carry grounded  naive 0.829 world->body 0.19 body 0.85 visible {'patch': 3, 'floor': 1, 'push': 30, 'onefoot': 7} under3 {'weak': 18, 'patch': 27, 'floor': 30, 'onefoot': 24}
+g1_carry stress    naive 0.825 world->body 0.20 body 0.85 visible {'patch': 3, 'floor': 1, 'push': 30, 'onefoot': 7} under3 {'weak': 18, 'patch': 27, 'floor': 30, 'onefoot': 24}
+   vel rmse {'grounded': {'normal': [0.015, 0.013, 0.01], 'changed': [0.085, 0.057, 0.052]}, 'stress': {'normal': [0.02, 0.017, 0.014], 'changed': [0.088, 0.059, 0.053]}}
+h1       grounded  naive 0.738 world->body 0.40 body 0.88 visible {'patch': 15, 'floor': 24, 'push': 18, 'onefoot': 30} under3 {'damp': 15, 'patch': 17, 'floor': 19, 'push': 12}
+h1       stress    naive 0.746 world->body 0.38 body 0.88 visible {'patch': 15, 'floor': 24, 'push': 18, 'onefoot': 30} under3 {'damp': 15, 'patch': 17, 'floor': 19, 'push': 12}
+   vel rmse {'grounded': {'normal': [0.017, 0.017, 0.013], 'changed': [0.114, 0.086, 0.063]}, 'stress': {'normal': [0.024, 0.025, 0.018], 'changed': [0.117, 0.089, 0.064]}}
+go1      grounded  naive 0.558 world->body 0.88 body 1.00 visible {'patch': 30, 'floor': 30, 'push': 30, 'onefoot': 30} under3 {}
+go1      stress    naive 0.558 world->body 0.88 body 1.00 visible {'patch': 30, 'floor': 30, 'push': 30, 'onefoot': 30} under3 {}
+   vel rmse {'grounded': {'normal': [0.011, 0.009, 0.014], 'changed': [0.021, 0.015, 0.022]}, 'stress': {'normal': [0.013, 0.011, 0.017], 'changed': [0.022, 0.017, 0.024]}}
+anymal   grounded  naive 0.583 world->body 0.83 body 1.00 visible {'patch': 30, 'floor': 30, 'push': 30, 'onefoot': 30} under3 {}
+anymal   stress    naive 0.583 world->body 0.83 body 1.00 visible {'patch': 30, 'floor': 30, 'push': 30, 'onefoot': 30} under3 {}
+   vel rmse {'grounded': {'normal': [0.007, 0.007, 0.008], 'changed': [0.01, 0.012, 0.01]}, 'stress': {'normal': [0.009, 0.01, 0.011], 'changed': [0.011, 0.014, 0.012]}}
+ant      grounded  naive 0.629 world->body 0.05 body 0.31 visible {'patch': 27, 'floor': 29, 'push': 2, 'onefoot': 4} under3 {'healthy': 5, 'damp_s': 1, 'patch': 4, 'floor': 1, 'push': 3, 'onefoot': 2}
+ant      stress    naive 0.629 world->body 0.05 body 0.31 visible {'patch': 27, 'floor': 29, 'push': 0, 'onefoot': 3} under3 {'healthy': 5, 'damp_s': 1, 'patch': 4, 'floor': 1, 'push': 3, 'onefoot': 2}
+   vel rmse {'grounded': {'normal': [0.081, 0.081, 0.07], 'changed': [0.136, 0.133, 0.108]}, 'stress': {'normal': [0.09, 0.088, 0.084], 'changed': [0.143, 0.138, 0.117]}}
+panda    grounded  naive 0.767 world->body 0.47 body 1.00 visible {'force': 4, 'obstacle': 0} under3 {}
+panda    stress    naive 0.928 world->body 0.05 body 0.91 visible {'force': 1, 'obstacle': 0} under3 {}
+wx250s   grounded  naive 0.700 world->body 0.50 body 0.90 visible {'force': 29, 'obstacle': 2} under3 {}
+wx250s   stress    naive 0.656 world->body 0.47 body 0.78 visible {'force': 29, 'obstacle': 2} under3 {}
+so100    grounded  naive 0.533 world->body 0.93 body 1.00 visible {'force': 30, 'obstacle': 27} under3 {}
+so100    stress    naive 0.772 world->body 0.33 body 0.88 visible {'force': 20, 'obstacle': 1} under3 {}
+iiwa14   grounded  naive 0.606 world->body 0.50 body 0.71 visible {'force': 30, 'obstacle': 2} under3 {}
+iiwa14   stress    naive 0.500 world->body 0.50 body 0.50 visible {'force': 30, 'obstacle': 1} under3 {}
+sawyer   grounded  naive 0.736 world->body 0.52 body 0.99 visible {'force': 30, 'obstacle': 19} under3 {}
+sawyer   stress    naive 0.728 world->body 0.50 body 0.96 visible {'force': 30, 'obstacle': 3} under3 {}
+ur5e     grounded  naive 0.744 world->body 0.50 body 0.99 visible {'force': 30, 'obstacle': 2} under3 {}
+ur5e     stress    naive 0.672 world->body 0.48 body 0.83 visible {'force': 30, 'obstacle': 2} under3 {}
+g1 grounded {'healthy': (0, None), 'weak': (30, 20.0), 'damp': (30, 20.0), 'weak_s': (30, 40.0), 'damp_s': (30, 25.0), 'patch': (0, None), 'floor': (0, None), 'push': (0, None), 'onefoot': (0, None)}
+g1_carry grounded {'healthy': (0, None), 'weak': (12, None), 'damp': (30, 20.0), 'weak_s': (30, 40.0), 'damp_s': (30, 40.0), 'patch': (0, None), 'floor': (0, None), 'push': (0, None), 'onefoot': (0, None)}
+h1 grounded {'healthy': (0, None), 'weak': (30, 20.0), 'damp': (15, None), 'weak_s': (30, 45.0), 'damp_s': (30, 35.0), 'patch': (0, None), 'floor': (0, None), 'push': (0, None), 'onefoot': (0, None)}
+go1 grounded {'healthy': (0, None), 'weak': (30, 20.0), 'damp': (30, 20.0), 'weak_s': (30, 45.0), 'damp_s': (30, 45.0), 'patch': (0, None), 'floor': (0, None), 'push': (0, None), 'onefoot': (0, None)}
+anymal grounded {'healthy': (0, None), 'weak': (30, 20.0), 'damp': (30, 20.0), 'weak_s': (30, 50.0), 'damp_s': (30, 35.0), 'patch': (0, None), 'floor': (0, None), 'push': (0, None), 'onefoot': (1, None)}
+ant grounded {'healthy': (0, None), 'weak': (30, 20.0), 'damp': (30, 20.0), 'weak_s': (30, 55.0), 'damp_s': (29, 37.5), 'patch': (0, None), 'floor': (0, None), 'push': (0, None), 'onefoot': (0, None)}
+panda grounded {'healthy': (0, None), 'weak': (30, 20.0), 'damp': (30, 20.0), 'stick': (30, 20.0), 'weak_s': (30, 45.0), 'damp_s': (30, 32.5), 'stick_s': (30, 35.0), 'force': (0, None), 'obstacle': (1, None), 'load': (0, None)}
+wx250s grounded {'healthy': (1, None), 'weak': (30, 20.0), 'damp': (28, 20.0), 'stick': (27, 20.0), 'weak_s': (27, 77.5), 'damp_s': (30, 35.0), 'stick_s': (28, 45.0), 'force': (0, None), 'obstacle': (1, None), 'load': (0, None)}
+so100 grounded {'healthy': (0, None), 'weak': (30, 20.0), 'damp': (30, 20.0), 'stick': (30, 20.0), 'weak_s': (30, 55.0), 'damp_s': (29, 45.0), 'stick_s': (30, 52.5), 'force': (0, None), 'obstacle': (7, None), 'load': (0, None)}
+iiwa14 grounded {'healthy': (0, None), 'weak': (29, 20.0), 'damp': (30, 20.0), 'stick': (27, 20.0), 'weak_s': (30, 55.0), 'damp_s': (29, 52.5), 'stick_s': (24, 80.0), 'force': (0, None), 'obstacle': (0, None), 'load': (0, None)}
+sawyer grounded {'healthy': (0, None), 'weak': (30, 20.0), 'damp': (29, 20.0), 'stick': (28, 20.0), 'weak_s': (30, 50.0), 'damp_s': (28, 50.0), 'stick_s': (30, 35.0), 'force': (0, None), 'obstacle': (0, None), 'load': (0, None)}
+ur5e grounded {'healthy': (0, None), 'weak': (29, 20.0), 'damp': (30, 20.0), 'stick': (30, 20.0), 'weak_s': (29, 50.0), 'damp_s': (30, 40.0), 'stick_s': (30, 45.0), 'force': (0, None), 'obstacle': (0, None), 'load': (0, None)}
+g1 stress {'healthy': (0, None), 'weak': (30, 20.0), 'damp': (30, 20.0), 'weak_s': (30, 45.0), 'damp_s': (30, 25.0), 'patch': (0, None), 'floor': (0, None), 'push': (0, None), 'onefoot': (0, None)}
+g1_carry stress {'healthy': (0, None), 'weak': (12, None), 'damp': (30, 20.0), 'weak_s': (30, 45.0), 'damp_s': (30, 40.0), 'patch': (0, None), 'floor': (0, None), 'push': (0, None), 'onefoot': (0, None)}
+h1 stress {'healthy': (0, None), 'weak': (30, 20.0), 'damp': (15, None), 'weak_s': (30, 55.0), 'damp_s': (30, 45.0), 'patch': (0, None), 'floor': (0, None), 'push': (0, None), 'onefoot': (0, None)}
+go1 stress {'healthy': (0, None), 'weak': (30, 20.0), 'damp': (30, 20.0), 'weak_s': (30, 50.0), 'damp_s': (30, 45.0), 'patch': (0, None), 'floor': (0, None), 'push': (0, None), 'onefoot': (0, None)}
+anymal stress {'healthy': (0, None), 'weak': (30, 20.0), 'damp': (30, 20.0), 'weak_s': (30, 60.0), 'damp_s': (30, 40.0), 'patch': (0, None), 'floor': (0, None), 'push': (0, None), 'onefoot': (1, None)}
+ant stress {'healthy': (0, None), 'weak': (30, 20.0), 'damp': (30, 20.0), 'weak_s': (30, 72.5), 'damp_s': (28, 47.5), 'patch': (0, None), 'floor': (0, None), 'push': (0, None), 'onefoot': (0, None)}
+panda stress {'healthy': (0, None), 'weak': (28, 20.0), 'damp': (28, 20.0), 'stick': (29, 20.0), 'weak_s': (28, 75.0), 'damp_s': (29, 55.0), 'stick_s': (29, 57.5), 'force': (1, None), 'obstacle': (1, None), 'load': (0, None)}
+wx250s stress {'healthy': (2, None), 'weak': (23, 20.0), 'damp': (26, 20.0), 'stick': (23, 20.0), 'weak_s': (17, 122.5), 'damp_s': (29, 45.0), 'stick_s': (21, 90.0), 'force': (0, None), 'obstacle': (0, None), 'load': (0, None)}
+so100 stress {'healthy': (0, None), 'weak': (29, 20.0), 'damp': (26, 20.0), 'stick': (30, 20.0), 'weak_s': (29, 80.0), 'damp_s': (28, 67.5), 'stick_s': (30, 70.0), 'force': (0, None), 'obstacle': (5, None), 'load': (1, None)}
+iiwa14 stress {'healthy': (0, None), 'weak': (26, 20.0), 'damp': (26, 20.0), 'stick': (19, 40.0), 'weak_s': (26, 80.0), 'damp_s': (22, 87.5), 'stick_s': (14, None), 'force': (1, None), 'obstacle': (0, None), 'load': (0, None)}
+sawyer stress {'healthy': (0, None), 'weak': (30, 20.0), 'damp': (28, 20.0), 'stick': (30, 20.0), 'weak_s': (30, 75.0), 'damp_s': (24, 65.0), 'stick_s': (30, 52.5), 'force': (0, None), 'obstacle': (0, None), 'load': (0, None)}
+ur5e stress {'healthy': (0, None), 'weak': (27, 20.0), 'damp': (27, 20.0), 'stick': (25, 20.0), 'weak_s': (24, 67.5), 'damp_s': (26, 60.0), 'stick_s': (29, 62.5), 'force': (0, None), 'obstacle': (0, None), 'load': (0, None)}

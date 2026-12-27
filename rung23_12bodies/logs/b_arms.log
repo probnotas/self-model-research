@@ -1,0 +1,21 @@
+{'body': 'panda', 'episodes': 10, 'identical_without_truth': True, 'forbidden_reads_refused': '7/7'}
+  [wx250s   16 s] normal episodes 60
+  [wx250s   28 s] self-model, loss 0.1644
+  [wx250s   34 s] normal windows 60
+  [wx250s   56 s] sizes: weak 5.24 {'grid_damp': [(0.25, 2.747237117924077, 12), (0.5, 3.9715259625501664, 12), (1.0, 4.954936967597009, 12), (2.0, 5.291816436450185, 12), (4.0, 5.071334121193063, 12), (7.0, 4.7173437640587235, 12)], 'damp': 1.0, 'grid_stick': [(0.1, 2.256814234382384, 12), (0.2, 3.0852718786262034, 12), (0.4, 3.690088814541915, 12), (0.8, 4.32269618731916, 12), (1.2, 4.421829738213134, 12)], 'stick': 1.2}
+  [wx250s   73 s] fit episodes 200
+  [wx250s   94 s] fingerprints
+  [wx250s   94 s] classifier {'cut': 1.5, 'grounded': {'body': 0.925, 'not_body': 0.0125}, 'stress': {'body': 0.7333333333333333, 'not_body': 0.025}}
+  wx250s grounded: accuracy 0.992, body [59, 60], world [0, 20], normal [0, 20]; healthy 0/20, weak 10/10, damp 10/10, stick 10/10, weak_s 9/10, damp_s 10/10, stick_s 10/10, force 0/10, obstacle 0/10, load 0/10
+  wx250s stress: accuracy 0.883, body [46, 60], world [0, 20], normal [1, 20]; healthy 1/20, weak 8/10, damp 9/10, stick 8/10, weak_s 6/10, damp_s 7/10, stick_s 8/10, force 0/10, obstacle 0/10, load 0/10
+  [wx250s 29 s]
+  [ur5e   14 s] normal episodes 60
+  [ur5e   26 s] self-model, loss 0.3226
+  [ur5e   31 s] normal windows 60
+  [ur5e   53 s] sizes: weak 5.53 {'grid_damp': [(0.25, 4.816374144303982, 12), (0.5, 5.321147020757348, 12), (1.0, 5.064153537532624, 12), (2.0, 5.2264605304958724, 12), (4.0, 5.088228899456111, 12), (7.0, 5.358162649959571, 12)], 'damp': 0.5, 'grid_stick': [(0.1, 2.257255565725137, 12), (0.2, 3.5387973078102166, 12), (0.4, 4.6045896867629565, 12), (0.8, 4.947327679281017, 12), (1.2, 4.843511989209199, 12)], 'stick': 0.8}
+  [ur5e   73 s] fit episodes 200
+  [ur5e  107 s] fingerprints
+  [ur5e  107 s] classifier {'cut': 1.5, 'grounded': {'body': 0.9833333333333333, 'not_body': 0.0125}, 'stress': {'body': 0.8666666666666667, 'not_body': 0.025}}
+  ur5e grounded: accuracy 0.992, body [59, 60], world [0, 20], normal [0, 20]; healthy 0/20, weak 10/10, damp 10/10, stick 9/10, weak_s 10/10, damp_s 10/10, stick_s 10/10, force 0/10, obstacle 0/10, load 0/10
+  ur5e stress: accuracy 0.942, body [53, 60], world [0, 20], normal [0, 20]; healthy 0/20, weak 9/10, damp 8/10, stick 9/10, weak_s 9/10, damp_s 9/10, stick_s 9/10, force 0/10, obstacle 0/10, load 0/10
+  [ur5e 49 s]

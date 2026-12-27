@@ -1,0 +1,203 @@
+{
+ "body": "panda",
+ "split": "test",
+ "n": 330,
+ "grounded": {
+  "per": {
+   "healthy": {
+    "n": 60,
+    "repair": 0,
+    "falls": 0,
+    "under3": 0,
+    "median_s": null,
+    "median_max_size": 1.5933362744922452
+   },
+   "weak": {
+    "n": 30,
+    "repair": 30,
+    "falls": 0,
+    "under3": 0,
+    "median_s": 20.0,
+    "median_max_size": 5.675040750329629
+   },
+   "damp": {
+    "n": 30,
+    "repair": 30,
+    "falls": 0,
+    "under3": 0,
+    "median_s": 20.0,
+    "median_max_size": 5.631188751703322
+   },
+   "stick": {
+    "n": 30,
+    "repair": 30,
+    "falls": 0,
+    "under3": 0,
+    "median_s": 20.0,
+    "median_max_size": 5.411328250888761
+   },
+   "weak_s": {
+    "n": 30,
+    "repair": 30,
+    "falls": 0,
+    "under3": 0,
+    "median_s": 45.0,
+    "median_max_size": 5.586850767639237
+   },
+   "damp_s": {
+    "n": 30,
+    "repair": 30,
+    "falls": 0,
+    "under3": 0,
+    "median_s": 32.5,
+    "median_max_size": 5.665405347096587
+   },
+   "stick_s": {
+    "n": 30,
+    "repair": 30,
+    "falls": 0,
+    "under3": 0,
+    "median_s": 35.0,
+    "median_max_size": 5.481342463293941
+   },
+   "force": {
+    "n": 30,
+    "repair": 0,
+    "falls": 0,
+    "under3": 0,
+    "median_s": null,
+    "median_max_size": 3.522131181763543
+   },
+   "obstacle": {
+    "n": 30,
+    "repair": 1,
+    "falls": 0,
+    "under3": 0,
+    "median_s": null,
+    "median_max_size": 2.1090628293553637
+   },
+   "load": {
+    "n": 30,
+    "repair": 0,
+    "falls": 0,
+    "under3": 0,
+    "median_s": null,
+    "median_max_size": 2.072312441497284
+   }
+  },
+  "body": [
+   180,
+   180
+  ],
+  "world": [
+   1,
+   60
+  ],
+  "normal": [
+   0,
+   60
+  ],
+  "accuracy": 0.9916666666666667,
+  "accuracy_plain": 0.9958333333333333,
+  "false_repairs": 0.008333333333333333
+ },
+ "stress": {
+  "per": {
+   "healthy": {
+    "n": 60,
+    "repair": 0,
+    "falls": 0,
+    "under3": 0,
+    "median_s": null,
+    "median_max_size": 2.746913383024723
+   },
+   "weak": {
+    "n": 30,
+    "repair": 28,
+    "falls": 0,
+    "under3": 0,
+    "median_s": 20.0,
+    "median_max_size": 4.2427047173397785
+   },
+   "damp": {
+    "n": 30,
+    "repair": 28,
+    "falls": 0,
+    "under3": 0,
+    "median_s": 20.0,
+    "median_max_size": 4.70077103899542
+   },
+   "stick": {
+    "n": 30,
+    "repair": 29,
+    "falls": 0,
+    "under3": 0,
+    "median_s": 20.0,
+    "median_max_size": 4.057487603435378
+   },
+   "weak_s": {
+    "n": 30,
+    "repair": 28,
+    "falls": 0,
+    "under3": 0,
+    "median_s": 75.0,
+    "median_max_size": 4.259181233502261
+   },
+   "damp_s": {
+    "n": 30,
+    "repair": 29,
+    "falls": 0,
+    "under3": 0,
+    "median_s": 55.0,
+    "median_max_size": 4.944210913839024
+   },
+   "stick_s": {
+    "n": 30,
+    "repair": 29,
+    "falls": 0,
+    "under3": 0,
+    "median_s": 57.5,
+    "median_max_size": 4.084361850989734
+   },
+   "force": {
+    "n": 30,
+    "repair": 1,
+    "falls": 0,
+    "under3": 0,
+    "median_s": null,
+    "median_max_size": 3.0054840141528487
+   },
+   "obstacle": {
+    "n": 30,
+    "repair": 1,
+    "falls": 0,
+    "under3": 0,
+    "median_s": null,
+    "median_max_size": 2.695975804750158
+   },
+   "load": {
+    "n": 30,
+    "repair": 0,
+    "falls": 0,
+    "under3": 0,
+    "median_s": null,
+    "median_max_size": 2.7400500120304065
+   }
+  },
+  "body": [
+   171,
+   180
+  ],
+  "world": [
+   2,
+   60
+  ],
+  "normal": [
+   0,
+   60
+  ],
+  "accuracy": 0.9583333333333333,
+  "accuracy_plain": 0.9541666666666667,
+  "false_repairs": 0.016666666666666666
+ }
+}

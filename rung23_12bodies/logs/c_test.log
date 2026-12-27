@@ -1,0 +1,10 @@
+  g1 grounded: accuracy 1.000, body [120, 120], world [0, 120], normal [0, 60]; healthy 0/60, weak 30/30, damp 30/30, weak_s 30/30, damp_s 30/30, patch 0/30 fell 11, floor 0/30 fell 26, push 0/30, onefoot 0/30 fell 5
+  g1 stress: accuracy 1.000, body [120, 120], world [0, 120], normal [0, 60]; healthy 0/60, weak 30/30, damp 30/30, weak_s 30/30, damp_s 30/30, patch 0/30 fell 11, floor 0/30 fell 26, push 0/30, onefoot 0/30 fell 5
+  [g1 245 s]
+  anymal grounded: accuracy 0.996, body [120, 120], world [1, 120], normal [0, 60]; healthy 0/60, weak 30/30, damp 30/30, weak_s 30/30, damp_s 30/30, patch 0/30, floor 0/30, push 0/30, onefoot 1/30
+  anymal stress: accuracy 0.996, body [120, 120], world [1, 120], normal [0, 60]; healthy 0/60, weak 30/30, damp 30/30, weak_s 30/30, damp_s 30/30, patch 0/30, floor 0/30, push 0/30, onefoot 1/30
+  [anymal 152 s]
+  so100 grounded: accuracy 0.939, body [179, 180], world [7, 60], normal [0, 60]; healthy 0/60, weak 30/30, damp 30/30, stick 30/30, weak_s 30/30, damp_s 29/30, stick_s 30/30, force 0/30, obstacle 7/30, load 0/30
+  so100 stress: accuracy 0.936, body [172, 180], world [5, 60], normal [0, 60]; healthy 0/60, weak 29/30, damp 26/30, stick 30/30, weak_s 29/30, damp_s 28/30, stick_s 30/30, force 0/30, obstacle 5/30, load 1/30
+  [so100 76 s]
+TESTDONE

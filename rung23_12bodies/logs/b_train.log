@@ -1,0 +1,27 @@
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+  ant step           0 reward    -17.25 length   49.4 t    92s
+  ant step     5570560 reward     97.82 length  117.0 t   171s
+  ant step    11141120 reward    423.69 length  257.7 t   207s
+  ant step    16711680 reward   1056.13 length  444.2 t   220s
+  ant step    22282240 reward   1990.39 length  665.8 t   233s
+  ant step    27852800 reward   2487.84 length  730.9 t   246s
+  ant step    33423360 reward   2632.00 length  713.7 t   259s
+  ant step    38993920 reward   3282.23 length  827.1 t   272s
+  ant step    44564480 reward   3494.45 length  846.3 t   285s
+  ant step    50135040 reward   3716.02 length  861.7 t   298s
+TRAINED ant
+  go1 step           0 reward      0.00 length   34.6 t   238s
+  go1 step    22937600 reward     18.57 length  973.6 t   548s
+  go1 step    45875200 reward     20.91 length  979.1 t   635s
+  go1 step    68812800 reward     26.42 length  989.4 t   722s
+  go1 step    91750400 reward     27.18 length  996.2 t   809s
+  go1 step   114688000 reward     27.50 length 1000.0 t   895s
+  go1 step   137625600 reward     28.23 length 1000.0 t   980s
+  go1 step   160563200 reward     28.15 length 1000.0 t  1064s
+  go1 step   183500800 reward     28.18 length  995.3 t  1147s
+  go1 step   206438400 reward     28.52 length 1000.0 t  1233s
+TRAINED go1
+ALLDONE

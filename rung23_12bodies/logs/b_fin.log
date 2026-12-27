@@ -1,0 +1,12 @@
+  [go1   22 s] normal episodes 40
+  [go1   41 s] velocity estimator, loss 0.0407
+  [go1   56 s] self-model, loss 0.2662
+  [go1   75 s] inverse models [0.128, 0.098, 0.103, 0.109]
+  [go1  101 s] normal episodes used 40
+  [go1  139 s] sizes: weak 3.83 {'grid_damp': [(0.25, 1.913119200043714, 12), (0.5, 2.7574253731263316, 12), (1.0, 3.5791745855566113, 12), (2.0, 4.262506642921773, 12), (4.0, 4.876161555062682, 12), (7.0, 5.248674620575958, 12)], 'damp': 1.0}
+  [go1  194 s] fit episodes 200
+  [go1  265 s] fingerprints
+  [go1  265 s] classifier {'cut': 0.0, 'grounded': {'body': 1.0, 'not_body': 0.0}, 'stress': {'body': 1.0, 'not_body': 0.0}}
+  go1 grounded: accuracy 1.000, body [40, 40], world [0, 40], normal [0, 20]; healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/10, floor 0/10, push 0/10, onefoot 0/10
+  go1 stress: accuracy 1.000, body [40, 40], world [0, 40], normal [0, 20]; healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/10, floor 0/10, push 0/10, onefoot 0/10
+  [go1 58 s]

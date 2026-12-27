@@ -1,0 +1,15 @@
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/brax/io/mjcf.py:480: UserWarning: Brax System, piplines and environments are not actively being maintained. Please see MJX for a well maintained JAX-based physics engine: https://github.com/google-deepmind/mujoco/tree/main/mjx. For a host of environments that use MJX, see: https://github.com/google-deepmind/mujoco_playground.
+  warnings.warn(
+  ant step           0 reward    -16.75 length   36.5 t   101s
+  ant step    11141120 reward    962.38 length  367.2 t   191s
+  ant step    22282240 reward   3500.79 length  890.3 t   239s
+  ant step    33423360 reward   3720.97 length  891.6 t   262s
+  ant step    44564480 reward   3977.57 length  938.2 t   286s
+  ant step    55705600 reward   3972.09 length  930.3 t   310s
+  ant step    66846720 reward   3814.47 length  891.8 t   334s
+  ant step    77987840 reward   3986.79 length  930.6 t   358s
+  ant step    89128960 reward   4064.32 length  945.7 t   382s
+  ant step   100270080 reward   4068.32 length  945.9 t   406s
+TRAINED ant

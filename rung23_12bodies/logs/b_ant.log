@@ -1,0 +1,19 @@
+/workspace/smr/rung23_12bodies/run23.py:39: RuntimeWarning: Mean of empty slice
+  f = sum(int(g["fell"]) >= 0 for _, g in r); v = np.array([np.nanmean(g["vel"][100:], 0) for _, g in r])
+{'body': 'ant', 'walks': 128, 'seconds': 60, 'falls': 5, 'rate': 0.0390625, 'passed': True, 'mean_velocity': [1.8666114807128906, -0.37889623641967773, -0.17940907180309296]}
+  [ant    6 s] normal episodes 40
+  [ant   17 s] velocity estimator, loss 0.0483
+  [ant   27 s] self-model, loss 0.1354
+  [ant   40 s] inverse models [0.092, 0.114, 0.193, 0.081]
+  [ant   44 s] normal episodes used 36
+  [ant   53 s] sizes: weak 2.07 {'grid_damp': [(0.25, 0.11109012882549738, 10), (0.5, 0.23800030093660487, 10), (1.0, 0.3975919730742561, 10), (2.0, 1.0845696319857943, 10), (4.0, 1.3533896613709335, 10), (7.0, 2.0540396442797952, 10)], 'damp': 7.0}
+  [ant   64 s] fit episodes 200
+  [ant   76 s] fingerprints
+  [ant   77 s] classifier {'cut': 0.0, 'grounded': {'body': 0.9625, 'not_body': 0.016666666666666666}, 'stress': {'body': 0.9625, 'not_body': 0.0}}
+/workspace/smr/rung23_12bodies/run23.py:154: RuntimeWarning: Mean of empty slice
+  v.setdefault(s["cond"], []).append((d[s["tc"]:] ** 2).mean(0))
+/usr/local/lib/python3.12/dist-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+  ant grounded: accuracy 0.988, body [39, 40], world [0, 40], normal [0, 20]; healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 9/10 fell 1, patch 0/10 fell 1, floor 0/10, push 0/10 fell 1, onefoot 0/10
+  ant stress: accuracy 0.988, body [39, 40], world [0, 40], normal [0, 20]; healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 9/10 fell 1, patch 0/10 fell 1, floor 0/10, push 0/10 fell 1, onefoot 0/10
+  [ant 19 s]

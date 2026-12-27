@@ -1,0 +1,17 @@
+  go1 grounded: accuracy 1.000, body [120, 120], world [0, 120], normal [0, 60]; healthy 0/60, weak 30/30, damp 30/30, weak_s 30/30, damp_s 30/30, patch 0/30, floor 0/30, push 0/30, onefoot 0/30
+  go1 stress: accuracy 1.000, body [120, 120], world [0, 120], normal [0, 60]; healthy 0/60, weak 30/30, damp 30/30, weak_s 30/30, damp_s 30/30, patch 0/30, floor 0/30, push 0/30, onefoot 0/30
+  [go1 139 s]
+/workspace/smr/rung23_12bodies/run23.py:154: RuntimeWarning: Mean of empty slice
+  v.setdefault(s["cond"], []).append((d[s["tc"]:] ** 2).mean(0))
+/usr/local/lib/python3.12/dist-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+  ant grounded: accuracy 0.996, body [119, 120], world [0, 120], normal [0, 60]; healthy 0/60 fell 5, weak 30/30, damp 30/30, weak_s 30/30, damp_s 29/30 fell 1, patch 0/30 fell 8, floor 0/30 fell 4, push 0/30 fell 3, onefoot 0/30 fell 2
+  ant stress: accuracy 0.992, body [118, 120], world [0, 120], normal [0, 60]; healthy 0/60 fell 5, weak 30/30, damp 30/30, weak_s 30/30, damp_s 28/30 fell 1, patch 0/30 fell 8, floor 0/30 fell 4, push 0/30 fell 3, onefoot 0/30 fell 2
+  [ant 45 s]
+  wx250s grounded: accuracy 0.964, body [170, 180], world [1, 60], normal [1, 60]; healthy 1/60, weak 30/30, damp 28/30, stick 27/30, weak_s 27/30, damp_s 30/30, stick_s 28/30, force 0/30, obstacle 1/30, load 0/30
+  wx250s stress: accuracy 0.886, body [139, 180], world [0, 60], normal [2, 60]; healthy 2/60, weak 23/30, damp 26/30, stick 23/30, weak_s 17/30, damp_s 29/30, stick_s 21/30, force 0/30, obstacle 0/30, load 0/30
+  [wx250s 68 s]
+  ur5e grounded: accuracy 0.994, body [178, 180], world [0, 60], normal [0, 60]; healthy 0/60, weak 29/30, damp 30/30, stick 30/30, weak_s 29/30, damp_s 30/30, stick_s 30/30, force 0/30, obstacle 0/30, load 0/30
+  ur5e stress: accuracy 0.939, body [158, 180], world [0, 60], normal [0, 60]; healthy 0/60, weak 27/30, damp 27/30, stick 25/30, weak_s 24/30, damp_s 26/30, stick_s 29/30, force 0/30, obstacle 0/30, load 0/30
+  [ur5e 63 s]
+TESTDONE

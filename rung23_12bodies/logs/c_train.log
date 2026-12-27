@@ -1,0 +1,12 @@
+  anymal step           0 reward      0.43 length  830.2 t   181s
+  anymal step    22937600 reward     17.68 length  994.0 t   525s
+  anymal step    45875200 reward     22.67 length 1000.0 t   631s
+  anymal step    68812800 reward     23.45 length 1000.0 t   734s
+  anymal step    91750400 reward     23.52 length 1000.0 t   844s
+  anymal step   114688000 reward     23.47 length 1000.0 t   952s
+  anymal step   137625600 reward     24.42 length 1000.0 t  1060s
+  anymal step   160563200 reward     24.34 length 1000.0 t  1167s
+  anymal step   183500800 reward     24.46 length  996.7 t  1272s
+  anymal step   206438400 reward     25.46 length 1000.0 t  1370s
+TRAINED anymal
+ALLDONE

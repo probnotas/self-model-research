@@ -1,0 +1,4 @@
+  so100 grounded: accuracy 0.917, body [59, 60], world [3, 20], normal [0, 20]; healthy 0/20, weak 10/10, damp 10/10, stick 10/10, weak_s 10/10, damp_s 9/10, stick_s 10/10, force 0/10, obstacle 3/10, load 0/10
+  so100 stress: accuracy 0.883, body [58, 60], world [4, 20], normal [1, 20]; healthy 1/20, weak 10/10, damp 9/10, stick 10/10, weak_s 10/10, damp_s 9/10, stick_s 10/10, force 0/10, obstacle 4/10, load 1/10
+  [so100 26 s]
+{'body': 'anymal', 'episodes': 9, 'identical_without_truth': True, 'forbidden_reads_refused': '7/7'}
