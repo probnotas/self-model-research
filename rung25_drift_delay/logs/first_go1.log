@@ -1,0 +1,14 @@
+  [go1] normal ranges from 1542 windows, 395 s
+  go1 cv cut 0.0 grounded: acc 100.0% (Stage 1 rule 100.0%) body [80, 80] world right [80, 80] false [0, 120] | healthy 0/40, weak 20/20, damp 20/20, weak_s 20/20, damp_s 20/20, patch 0/20, floor 0/20, push 0/20, onefoot 0/20
+  go1 cv cut 0.0 moderate: acc 100.0% (Stage 1 rule 100.0%) body [80, 80] world right [80, 80] false [0, 120] | healthy 0/40, weak 20/20, damp 20/20, weak_s 20/20, damp_s 20/20, patch 0/20, floor 0/20, push 0/20, onefoot 0/20
+  go1 cv cut 0.0 harsh: acc 100.0% (Stage 1 rule 100.0%) body [80, 80] world right [80, 80] false [1, 120] | healthy 1/40, weak 20/20, damp 20/20, weak_s 20/20, damp_s 20/20, patch 0/20, floor 0/20, push 0/20, onefoot 0/20
+  [go1 fit 1370 s]
+  go1 dev grounded: acc 100.0% (Stage 1 rule 100.0%) body [40, 40] world right [40, 40] false [0, 60] | healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/10, floor 0/10, push 0/10, onefoot 0/10
+  go1 dev moderate: acc 100.0% (Stage 1 rule 100.0%) body [40, 40] world right [40, 40] false [0, 60] | healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/10, floor 0/10, push 0/10, onefoot 0/10
+  go1 dev harsh: acc 100.0% (Stage 1 rule 100.0%) body [40, 40] world right [40, 40] false [0, 60] | healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/10, floor 0/10, push 0/10, onefoot 0/10
+  go1   (Stage 2 method) moderate: acc 27.5% (Stage 1 rule 27.5%) body [12, 40] world right [10, 40] false [47, 60] | healthy 17/20, weak 4/10 early 6, damp 2/10 early 8, weak_s 2/10 early 8, damp_s 4/10 early 6, patch 0/10 early 7, floor 0/10 early 6, push 0/10 early 9, onefoot 1/10 early 7
+  go1   (Stage 2 method) harsh: acc 27.5% (Stage 1 rule 27.5%) body [10, 40] world right [12, 40] false [44, 60] | healthy 16/20, weak 3/10 early 7, damp 0/10 early 10, weak_s 3/10 early 7, damp_s 4/10 early 6, patch 0/10 early 5, floor 0/10 early 6, push 0/10 early 8, onefoot 2/10 early 7
+   faulty at start: {'grounded': [5, 5, 5], 'moderate': [5, 5, 5], 'harsh': [5, 5, 5]}
+   start-up: {'grounded': {'offset_before_mrad': np.float64(0.0), 'offset_left_mrad': np.float64(1.2), 'delay_error_ms': np.float64(0.0), 'delay_error_p95_ms': np.float64(0.0), 'imu_error_ms': np.float64(0.0)}, 'moderate': {'offset_before_mrad': np.float64(5.7), 'offset_left_mrad': np.float64(1.8), 'delay_error_ms': np.float64(1.0), 'delay_error_p95_ms': np.float64(3.0), 'imu_error_ms': np.float64(2.8)}, 'harsh': {'offset_before_mrad': np.float64(11.6), 'offset_left_mrad': np.float64(1.9), 'delay_error_ms': np.float64(1.7), 'delay_error_p95_ms': np.float64(4.3), 'imu_error_ms': np.float64(2.8)}} [go1 488 s]
+{'body': 'go1', 'runs': 9, 'identical': True, 'forbidden_reads_refused': '28/28', 'method_inputs': ['b', 'M', 'fp', 'readings', 'seed']}
+LANEDONE

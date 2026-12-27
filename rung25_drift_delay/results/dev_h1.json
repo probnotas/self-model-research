@@ -1,0 +1,867 @@
+{
+ "body": "h1",
+ "cut": 0.0,
+ "grounded": {
+  "per": {
+   "healthy": {
+    "n": 20,
+    "counted": 20,
+    "repair": 0,
+    "early": 0,
+    "falls": 0,
+    "median_s": null
+   },
+   "weak": {
+    "n": 10,
+    "counted": 10,
+    "repair": 10,
+    "early": 0,
+    "falls": 0,
+    "median_s": 15.010000000000002
+   },
+   "damp": {
+    "n": 10,
+    "counted": 10,
+    "repair": 5,
+    "early": 0,
+    "falls": 5,
+    "median_s": null
+   },
+   "weak_s": {
+    "n": 10,
+    "counted": 10,
+    "repair": 10,
+    "early": 0,
+    "falls": 0,
+    "median_s": 51.989999999999995
+   },
+   "damp_s": {
+    "n": 10,
+    "counted": 10,
+    "repair": 10,
+    "early": 0,
+    "falls": 5,
+    "median_s": 47.03
+   },
+   "patch": {
+    "n": 10,
+    "counted": 7,
+    "repair": 0,
+    "early": 0,
+    "falls": 4,
+    "median_s": null
+   },
+   "floor": {
+    "n": 10,
+    "counted": 3,
+    "repair": 0,
+    "early": 0,
+    "falls": 10,
+    "median_s": null
+   },
+   "push": {
+    "n": 10,
+    "counted": 6,
+    "repair": 0,
+    "early": 0,
+    "falls": 4,
+    "median_s": null
+   },
+   "onefoot": {
+    "n": 10,
+    "counted": 10,
+    "repair": 0,
+    "early": 0,
+    "falls": 0,
+    "median_s": null
+   }
+  },
+  "accuracy": 0.9375,
+  "accuracy_stage1_rule": 0.9375,
+  "body": [
+   35,
+   40
+  ],
+  "world_right": [
+   26,
+   26
+  ],
+  "false": [
+   0,
+   46
+  ],
+  "rate": 0.0,
+  "body_ok": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "world_ok": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "long_false": 0,
+  "long_hours": 0.0
+ },
+ "moderate": {
+  "per": {
+   "healthy": {
+    "n": 20,
+    "counted": 20,
+    "repair": 0,
+    "early": 0,
+    "falls": 0,
+    "median_s": null
+   },
+   "weak": {
+    "n": 10,
+    "counted": 10,
+    "repair": 10,
+    "early": 0,
+    "falls": 0,
+    "median_s": 13.869999999999997
+   },
+   "damp": {
+    "n": 10,
+    "counted": 10,
+    "repair": 5,
+    "early": 0,
+    "falls": 5,
+    "median_s": null
+   },
+   "weak_s": {
+    "n": 10,
+    "counted": 10,
+    "repair": 10,
+    "early": 0,
+    "falls": 0,
+    "median_s": 52.209999999999994
+   },
+   "damp_s": {
+    "n": 10,
+    "counted": 10,
+    "repair": 10,
+    "early": 0,
+    "falls": 5,
+    "median_s": 42.81999999999999
+   },
+   "patch": {
+    "n": 10,
+    "counted": 7,
+    "repair": 0,
+    "early": 0,
+    "falls": 4,
+    "median_s": null
+   },
+   "floor": {
+    "n": 10,
+    "counted": 3,
+    "repair": 0,
+    "early": 0,
+    "falls": 10,
+    "median_s": null
+   },
+   "push": {
+    "n": 10,
+    "counted": 6,
+    "repair": 0,
+    "early": 0,
+    "falls": 4,
+    "median_s": null
+   },
+   "onefoot": {
+    "n": 10,
+    "counted": 10,
+    "repair": 0,
+    "early": 0,
+    "falls": 0,
+    "median_s": null
+   }
+  },
+  "accuracy": 0.9375,
+  "accuracy_stage1_rule": 0.9375,
+  "body": [
+   35,
+   40
+  ],
+  "world_right": [
+   26,
+   26
+  ],
+  "false": [
+   0,
+   46
+  ],
+  "rate": 0.0,
+  "body_ok": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "world_ok": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "long_false": 0,
+  "long_hours": 0.0
+ },
+ "harsh": {
+  "per": {
+   "healthy": {
+    "n": 20,
+    "counted": 20,
+    "repair": 0,
+    "early": 0,
+    "falls": 0,
+    "median_s": null
+   },
+   "weak": {
+    "n": 10,
+    "counted": 10,
+    "repair": 10,
+    "early": 0,
+    "falls": 0,
+    "median_s": 14.400000000000002
+   },
+   "damp": {
+    "n": 10,
+    "counted": 10,
+    "repair": 5,
+    "early": 0,
+    "falls": 5,
+    "median_s": null
+   },
+   "weak_s": {
+    "n": 10,
+    "counted": 10,
+    "repair": 10,
+    "early": 0,
+    "falls": 0,
+    "median_s": 52.75
+   },
+   "damp_s": {
+    "n": 10,
+    "counted": 10,
+    "repair": 10,
+    "early": 0,
+    "falls": 5,
+    "median_s": 49.01
+   },
+   "patch": {
+    "n": 10,
+    "counted": 7,
+    "repair": 0,
+    "early": 0,
+    "falls": 4,
+    "median_s": null
+   },
+   "floor": {
+    "n": 10,
+    "counted": 3,
+    "repair": 0,
+    "early": 0,
+    "falls": 10,
+    "median_s": null
+   },
+   "push": {
+    "n": 10,
+    "counted": 6,
+    "repair": 0,
+    "early": 0,
+    "falls": 4,
+    "median_s": null
+   },
+   "onefoot": {
+    "n": 10,
+    "counted": 10,
+    "repair": 0,
+    "early": 0,
+    "falls": 0,
+    "median_s": null
+   }
+  },
+  "accuracy": 0.9375,
+  "accuracy_stage1_rule": 0.9375,
+  "body": [
+   35,
+   40
+  ],
+  "world_right": [
+   26,
+   26
+  ],
+  "false": [
+   0,
+   46
+  ],
+  "rate": 0.0,
+  "body_ok": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "world_ok": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "long_false": 0,
+  "long_hours": 0.0
+ },
+ "stage2_method": {
+  "body": "h1",
+  "cut": 0.0,
+  "moderate": {
+   "per": {
+    "healthy": {
+     "n": 20,
+     "counted": 20,
+     "repair": 0,
+     "early": 0,
+     "falls": 0,
+     "median_s": null
+    },
+    "weak": {
+     "n": 10,
+     "counted": 10,
+     "repair": 9,
+     "early": 1,
+     "falls": 0,
+     "median_s": 18.869999999999997
+    },
+    "damp": {
+     "n": 10,
+     "counted": 10,
+     "repair": 5,
+     "early": 0,
+     "falls": 5,
+     "median_s": null
+    },
+    "weak_s": {
+     "n": 10,
+     "counted": 10,
+     "repair": 10,
+     "early": 0,
+     "falls": 0,
+     "median_s": 70.18
+    },
+    "damp_s": {
+     "n": 10,
+     "counted": 10,
+     "repair": 9,
+     "early": 1,
+     "falls": 5,
+     "median_s": 57.92
+    },
+    "patch": {
+     "n": 10,
+     "counted": 7,
+     "repair": 0,
+     "early": 0,
+     "falls": 4,
+     "median_s": null
+    },
+    "floor": {
+     "n": 10,
+     "counted": 3,
+     "repair": 0,
+     "early": 0,
+     "falls": 10,
+     "median_s": null
+    },
+    "push": {
+     "n": 10,
+     "counted": 6,
+     "repair": 0,
+     "early": 0,
+     "falls": 4,
+     "median_s": null
+    },
+    "onefoot": {
+     "n": 10,
+     "counted": 10,
+     "repair": 2,
+     "early": 0,
+     "falls": 0,
+     "median_s": null
+    }
+   },
+   "accuracy": 0.8740384615384615,
+   "accuracy_stage1_rule": 0.8875,
+   "body": [
+    33,
+    40
+   ],
+   "world_right": [
+    24,
+    26
+   ],
+   "false": [
+    2,
+    46
+   ],
+   "rate": 0.043478260869565216,
+   "body_ok": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "world_ok": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "long_false": 0,
+   "long_hours": 0.0
+  },
+  "harsh": {
+   "per": {
+    "healthy": {
+     "n": 20,
+     "counted": 20,
+     "repair": 5,
+     "early": 0,
+     "falls": 0,
+     "median_s": null
+    },
+    "weak": {
+     "n": 10,
+     "counted": 10,
+     "repair": 10,
+     "early": 0,
+     "falls": 0,
+     "median_s": 19.53
+    },
+    "damp": {
+     "n": 10,
+     "counted": 10,
+     "repair": 5,
+     "early": 1,
+     "falls": 5,
+     "median_s": null
+    },
+    "weak_s": {
+     "n": 10,
+     "counted": 10,
+     "repair": 5,
+     "early": 4,
+     "falls": 0,
+     "median_s": null
+    },
+    "damp_s": {
+     "n": 10,
+     "counted": 10,
+     "repair": 9,
+     "early": 1,
+     "falls": 5,
+     "median_s": 72.73
+    },
+    "patch": {
+     "n": 10,
+     "counted": 8,
+     "repair": 0,
+     "early": 1,
+     "falls": 4,
+     "median_s": null
+    },
+    "floor": {
+     "n": 10,
+     "counted": 5,
+     "repair": 2,
+     "early": 2,
+     "falls": 10,
+     "median_s": null
+    },
+    "push": {
+     "n": 10,
+     "counted": 7,
+     "repair": 0,
+     "early": 4,
+     "falls": 4,
+     "median_s": null
+    },
+    "onefoot": {
+     "n": 10,
+     "counted": 10,
+     "repair": 4,
+     "early": 1,
+     "falls": 0,
+     "median_s": null
+    }
+   },
+   "accuracy": 0.6291666666666667,
+   "accuracy_stage1_rule": 0.6875,
+   "body": [
+    29,
+    40
+   ],
+   "world_right": [
+    16,
+    30
+   ],
+   "false": [
+    19,
+    50
+   ],
+   "rate": 0.38,
+   "body_ok": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "world_ok": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "long_false": 0,
+   "long_hours": 0.0
+  }
+ },
+ "faulty_at_start": {
+  "grounded": [
+   5,
+   5,
+   5
+  ],
+  "moderate": [
+   5,
+   5,
+   5
+  ],
+  "harsh": [
+   5,
+   5,
+   5
+  ]
+ },
+ "startup": {
+  "grounded": {
+   "offset_before_mrad": 0.0,
+   "offset_left_mrad": 0.501968860394036,
+   "delay_error_ms": 0.0,
+   "delay_error_p95_ms": 0.0,
+   "imu_error_ms": 3.6277441007763462
+  },
+  "moderate": {
+   "offset_before_mrad": 5.752108116730798,
+   "offset_left_mrad": 0.5279683744143409,
+   "delay_error_ms": 0.5253223196875078,
+   "delay_error_p95_ms": 1.3947184810407534,
+   "imu_error_ms": 1.830622156337401
+  },
+  "harsh": {
+   "offset_before_mrad": 11.3597901021502,
+   "offset_left_mrad": 0.580746019434135,
+   "delay_error_ms": 0.9416021569653159,
+   "delay_error_p95_ms": 3.3169381220110328,
+   "imu_error_ms": 1.8860221750839887
+  }
+ }
+}

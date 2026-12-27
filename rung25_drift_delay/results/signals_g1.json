@@ -1,0 +1,13 @@
+{
+ "body": "g1",
+ "runs": 9,
+ "identical": true,
+ "forbidden_reads_refused": "28/28",
+ "method_inputs": [
+  "b",
+  "M",
+  "fp",
+  "readings",
+  "seed"
+ ]
+}

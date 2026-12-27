@@ -1,0 +1,12 @@
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+go1     none      as is     body caught [3, 3] false on world/normal [0, 3] before onset 0 | re-zeroed body caught [3, 3] false on world/normal [0, 3] before onset 0
+go1     enc0.01   as is     body caught [3, 3] false on world/normal [0, 3] before onset 0 | re-zeroed body caught [3, 3] false on world/normal [0, 3] before onset 0
+go1     enc0.02   as is     body caught [2, 3] false on world/normal [0, 3] before onset 0 | re-zeroed body caught [3, 3] false on world/normal [0, 3] before onset 0
+go1     drift     as is     body caught [3, 3] false on world/normal [0, 3] before onset 0 | re-zeroed body caught [3, 3] false on world/normal [0, 3] before onset 0
+go1     delay5    as is     body caught [2, 3] false on world/normal [2, 3] before onset 2 | re-zeroed body caught [2, 3] false on world/normal [2, 3] before onset 2
+go1     delay10   as is     body caught [0, 3] false on world/normal [3, 3] before onset 6 | re-zeroed body caught [0, 3] false on world/normal [3, 3] before onset 6
+go1     delay20   as is     body caught [3, 3] false on world/normal [0, 3] before onset 0 | re-zeroed body caught [3, 3] false on world/normal [1, 3] before onset 0
+go1     imu1      as is     body caught [3, 3] false on world/normal [0, 3] before onset 0 | re-zeroed body caught [3, 3] false on world/normal [0, 3] before onset 0
+go1     imu2      as is     body caught [3, 3] false on world/normal [0, 3] before onset 0 | re-zeroed body caught [3, 3] false on world/normal [0, 3] before onset 0
+go1 157 s

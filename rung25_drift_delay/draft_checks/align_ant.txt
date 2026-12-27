@@ -1,0 +1,8 @@
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+ant     none      as is     body caught [4, 4] false on world/normal [0, 4] before onset 0 | delay measured + re-zeroed body caught [4, 4] false on world/normal [0, 4] before onset 0 | measured ms [0, 5, 0, 0, 0, 5, 5, 5]
+ant     delay5    as is     body caught [4, 4] false on world/normal [0, 4] before onset 0 | delay measured + re-zeroed body caught [4, 4] false on world/normal [0, 4] before onset 0 | measured ms [5, 5, 5, 5, 5, 5, 10, 5]
+ant     delay10   as is     body caught [3, 4] false on world/normal [4, 4] before onset 2 | delay measured + re-zeroed body caught [4, 4] false on world/normal [0, 4] before onset 0 | measured ms [10, 10, 10, 10, 10, 10, 10, 10]
+ant     delay20   as is     body caught [1, 4] false on world/normal [4, 4] before onset 4 | delay measured + re-zeroed body caught [4, 4] false on world/normal [0, 4] before onset 0 | measured ms [20, 20, 20, 20, 20, 20, 20, 20]
+ant     all       as is     body caught [4, 4] false on world/normal [3, 4] before onset 2 | delay measured + re-zeroed body caught [4, 4] false on world/normal [0, 4] before onset 0 | measured ms [10, 10, 10, 10, 10, 10, 10, 10]
+ant 90 s

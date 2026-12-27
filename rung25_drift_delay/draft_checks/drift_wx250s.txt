@@ -1,0 +1,10 @@
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+wx250s  none      as is     body caught [6, 6] false on world/normal [0, 6] before onset 0 | re-zeroed body caught [6, 6] false on world/normal [0, 6] before onset 0
+wx250s  enc0.01   as is     body caught [0, 6] false on world/normal [1, 6] before onset 1 | re-zeroed body caught [6, 6] false on world/normal [0, 6] before onset 0
+wx250s  enc0.02   as is     body caught [0, 6] false on world/normal [5, 6] before onset 8 | re-zeroed body caught [4, 6] false on world/normal [2, 6] before onset 2
+wx250s  drift     as is     body caught [5, 6] false on world/normal [0, 6] before onset 0 | re-zeroed body caught [5, 6] false on world/normal [0, 6] before onset 0
+wx250s  delay5    as is     body caught [6, 6] false on world/normal [0, 6] before onset 0 | re-zeroed body caught [6, 6] false on world/normal [0, 6] before onset 0
+wx250s  delay10   as is     body caught [5, 6] false on world/normal [3, 6] before onset 3 | re-zeroed body caught [6, 6] false on world/normal [3, 6] before onset 2
+wx250s  delay20   as is     body caught [3, 6] false on world/normal [4, 6] before onset 7 | re-zeroed body caught [1, 6] false on world/normal [5, 6] before onset 10
+wx250s 131 s

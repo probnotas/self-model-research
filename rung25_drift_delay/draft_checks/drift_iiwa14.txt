@@ -1,0 +1,10 @@
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+iiwa14  none      as is     body caught [6, 6] false on world/normal [0, 6] before onset 0 | re-zeroed body caught [6, 6] false on world/normal [0, 6] before onset 0
+iiwa14  enc0.01   as is     body caught [0, 6] false on world/normal [1, 6] before onset 0 | re-zeroed body caught [4, 6] false on world/normal [1, 6] before onset 2
+iiwa14  enc0.02   as is     body caught [0, 6] false on world/normal [0, 6] before onset 0 | re-zeroed body caught [2, 6] false on world/normal [1, 6] before onset 2
+iiwa14  drift     as is     body caught [3, 6] false on world/normal [0, 6] before onset 0 | re-zeroed body caught [4, 6] false on world/normal [0, 6] before onset 0
+iiwa14  delay5    as is     body caught [5, 6] false on world/normal [0, 6] before onset 1 | re-zeroed body caught [5, 6] false on world/normal [1, 6] before onset 2
+iiwa14  delay10   as is     body caught [3, 6] false on world/normal [3, 6] before onset 4 | re-zeroed body caught [3, 6] false on world/normal [1, 6] before onset 3
+iiwa14  delay20   as is     body caught [2, 6] false on world/normal [6, 6] before onset 9 | re-zeroed body caught [2, 6] false on world/normal [6, 6] before onset 9
+iiwa14 124 s

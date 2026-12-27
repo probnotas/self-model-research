@@ -1,0 +1,14 @@
+  [panda] normal ranges from 1524 windows, 156 s
+  panda cv cut 0.0 grounded: acc 99.2% (Stage 1 rule 99.2%) body [118, 120] world right [40, 40] false [0, 80] | healthy 0/40, weak 20/20, damp 20/20, stick 20/20, weak_s 18/20, damp_s 20/20, stick_s 20/20, force 0/20, obstacle 0/20
+  panda cv cut 0.0 moderate: acc 99.6% (Stage 1 rule 99.6%) body [119, 120] world right [40, 40] false [0, 80] | healthy 0/40, weak 20/20, damp 20/20, stick 20/20, weak_s 19/20, damp_s 20/20, stick_s 20/20, force 0/20, obstacle 0/20
+  panda cv cut 0.0 harsh: acc 94.6% (Stage 1 rule 94.6%) body [116, 120] world right [37, 40] false [4, 80] | healthy 1/40, weak 20/20, damp 20/20, stick 20/20, weak_s 18/20, damp_s 19/20, stick_s 19/20, force 3/20, obstacle 0/20
+  [panda fit 766 s]
+  panda dev grounded: acc 99.2% (Stage 1 rule 99.2%) body [59, 60] world right [20, 20] false [0, 40] | healthy 0/20, weak 10/10, damp 10/10, stick 10/10, weak_s 10/10, damp_s 9/10, stick_s 10/10, force 0/10, obstacle 0/10, load 0/10
+  panda dev moderate: acc 99.2% (Stage 1 rule 99.2%) body [59, 60] world right [20, 20] false [0, 40] | healthy 0/20, weak 10/10, damp 10/10, stick 10/10, weak_s 10/10, damp_s 9/10, stick_s 10/10, force 0/10, obstacle 0/10, load 0/10
+  panda dev harsh: acc 99.2% (Stage 1 rule 99.2%) body [59, 60] world right [20, 20] false [0, 40] | healthy 0/20, weak 10/10, damp 10/10, stick 10/10, weak_s 10/10, damp_s 9/10, stick_s 10/10, force 0/10, obstacle 0/10, load 0/10
+  panda   (Stage 2 method) moderate: acc 53.3% (Stage 1 rule 53.3%) body [19, 60] world right [15, 20] false [13, 40] | healthy 8/20, weak 4/10 early 3, damp 4/10 early 1, stick 3/10 early 3, weak_s 4/10 early 4, damp_s 1/10 early 6, stick_s 3/10 early 6, force 2/10 early 1, obstacle 1/10 early 1, load 0/10 early 2
+  panda   (Stage 2 method) harsh: acc 10.0% (Stage 1 rule 10.0%) body [6, 60] world right [2, 20] false [37, 40] | healthy 19/20, weak 1/10 early 6, damp 1/10 early 5, stick 0/10 early 9, weak_s 1/10 early 7, damp_s 3/10 early 6, stick_s 0/10 early 8, force 2/10 early 8, obstacle 0/10 early 8, load 0/10 early 9
+   faulty at start: {'grounded': [5, 5, 5], 'moderate': [5, 5, 5], 'harsh': [5, 5, 5]}
+   start-up: {'grounded': {'offset_before_mrad': np.float64(0.0), 'offset_left_mrad': np.float64(0.3), 'delay_error_ms': np.float64(1.7), 'delay_error_p95_ms': np.float64(5.8), 'imu_error_ms': None}, 'moderate': {'offset_before_mrad': np.float64(5.7), 'offset_left_mrad': np.float64(0.3), 'delay_error_ms': np.float64(1.9), 'delay_error_p95_ms': np.float64(5.9), 'imu_error_ms': None}, 'harsh': {'offset_before_mrad': np.float64(11.4), 'offset_left_mrad': np.float64(0.3), 'delay_error_ms': np.float64(2.0), 'delay_error_p95_ms': np.float64(5.9), 'imu_error_ms': None}} [panda 368 s]
+{'body': 'panda', 'runs': 9, 'identical': True, 'forbidden_reads_refused': '28/28', 'method_inputs': ['b', 'M', 'fp', 'readings', 'seed']}
+LANEDONE
