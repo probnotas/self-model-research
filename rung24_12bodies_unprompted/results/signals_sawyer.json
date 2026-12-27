@@ -1,0 +1,13 @@
+{
+ "body": "sawyer",
+ "runs": 6,
+ "identical_without_truth_or_onset": true,
+ "forbidden_reads_refused": "10/10",
+ "method_inputs": [
+  "b",
+  "M",
+  "obs",
+  "seed",
+  "profile"
+ ]
+}

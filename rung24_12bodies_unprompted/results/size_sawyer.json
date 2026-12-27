@@ -1,0 +1,32 @@
+{
+ "body": "sawyer",
+ "grid": [
+  {
+   "mult": 1,
+   "unstable": 0,
+   "visible": 5,
+   "touch": 0.039975155238062145
+  },
+  {
+   "mult": 4,
+   "unstable": 0,
+   "visible": 9,
+   "touch": 0.04509316748008132
+  },
+  {
+   "mult": 16,
+   "unstable": 0,
+   "visible": 9,
+   "touch": 0.05269565200433135
+  },
+  {
+   "mult": 64,
+   "unstable": 0,
+   "visible": 9,
+   "touch": 0.054236024525016545
+  }
+ ],
+ "mult": 4,
+ "obstacle": 313.92,
+ "noticeable": true
+}

@@ -1,0 +1,24 @@
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+panda   stiffness x1   contact 4.9% of time, in 100% of cycles; visible 2/8; called body 1/8
+panda   stiffness x4   contact 6.1% of time, in 100% of cycles; visible 8/8; called body 6/8
+panda   stiffness x16  contact 7.9% of time, in 100% of cycles; visible 8/8; called body 8/8
+wx250s  stiffness x1   contact 8.3% of time, in 100% of cycles; visible 8/8; called body 0/8
+wx250s  stiffness x4   contact 8.5% of time, in 100% of cycles; visible 8/8; called body 0/8
+wx250s  stiffness x16  contact 8.7% of time, in 100% of cycles; visible 8/8; called body 0/8
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+so100   stiffness x1   contact 24.1% of time, in 100% of cycles; visible 6/8; called body 2/8
+so100   stiffness x4   contact 25.6% of time, in 100% of cycles; visible 8/8; called body 1/8
+so100   stiffness x16  contact 37.3% of time, in 100% of cycles; visible 8/8; called body 2/8
+iiwa14  stiffness x1   contact 5.0% of time, in 100% of cycles; visible 0/8; called body 0/8
+iiwa14  stiffness x4   contact 5.2% of time, in 100% of cycles; visible 1/8; called body 0/8
+iiwa14  stiffness x16  contact 5.3% of time, in 100% of cycles; visible 3/8; called body 0/8
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+sawyer  stiffness x1   contact 4.3% of time, in 100% of cycles; visible 2/8; called body 0/8
+sawyer  stiffness x4   contact 4.9% of time, in 100% of cycles; visible 7/8; called body 0/8
+sawyer  stiffness x16  contact 5.6% of time, in 100% of cycles; visible 8/8; called body 0/8
+ur5e    stiffness x1   contact 4.5% of time, in 97% of cycles; visible 1/8; called body 0/8
+ur5e    stiffness x4   contact 4.9% of time, in 97% of cycles; visible 2/8; called body 0/8
+ur5e    stiffness x16  contact 5.3% of time, in 97% of cycles; visible 6/8; called body 1/8

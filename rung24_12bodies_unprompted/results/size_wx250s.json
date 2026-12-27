@@ -1,0 +1,32 @@
+{
+ "body": "wx250s",
+ "grid": [
+  {
+   "mult": 1,
+   "unstable": 0,
+   "visible": 5,
+   "touch": 0.0792298149317503
+  },
+  {
+   "mult": 4,
+   "unstable": 0,
+   "visible": 6,
+   "touch": 0.08218633569777012
+  },
+  {
+   "mult": 16,
+   "unstable": 0,
+   "visible": 10,
+   "touch": 0.08464596383273601
+  },
+  {
+   "mult": 64,
+   "unstable": 0,
+   "visible": 10,
+   "touch": 0.08432298265397549
+  }
+ ],
+ "mult": 16,
+ "obstacle": 78.48,
+ "noticeable": true
+}

@@ -1,0 +1,9 @@
+wrong: ant {'c': 'damp', 'p': 'grounded', 'i': 300, 't': None, 'pre': 0, 'npre': 0, 'fell': 35}
+wrong: ant {'c': 'damp', 'p': 'stress', 'i': 300, 't': None, 'pre': 0, 'npre': 0, 'fell': 35}
+wrong: ant {'c': 'patch', 'p': 'grounded', 'i': 300, 't': 48.2, 'pre': 0, 'npre': 3.0, 'fell': -1}
+wrong: panda {'c': 'damp_s', 'p': 'grounded', 'i': 300, 't': None, 'pre': 0, 'npre': 5.0, 'fell': -1}
+wrong: panda {'c': 'damp_s', 'p': 'stress', 'i': 300, 't': None, 'pre': 0, 'npre': 5.0, 'fell': -1}
+wrong: so100 {'c': 'damp', 'p': 'stress', 'i': 300, 't': None, 'pre': 0, 'npre': 5.0, 'fell': -1}
+wrong: so100 {'c': 'obstacle', 'p': 'stress', 'i': 301, 't': 30.3, 'pre': 0, 'npre': 7.0, 'fell': -1}
+grounded {'normal': [0, 9], 'checks before onset called body': [1, 454.0], 'body': [46, 48], 'world': [1, 24], 'load': [0, 6]}
+stress {'normal': [0, 9], 'checks before onset called body': [3, 454.0], 'body': [45, 48], 'world': [1, 24], 'load': [0, 6]}

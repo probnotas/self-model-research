@@ -176,6 +176,11 @@ AUROC (a ranking score, not percent correct) was 0.994 or higher on every body g
 All features passed through one gateway that refuses anything outside encoders, commands, gyro, accelerometer and orientation. With all simulator truth replaced by NaN, features were
 bit-identical on G1, Franka and ANYmal (`results/signals_*.json`). ANYmal used the final legged features. The other nine bodies run the same code but were not checked separately.
 
+## Added later (2026-12-27): firm contact on Franka
+Found while preparing Stage 2, on practice seeds. No number above changes. The test obstacle was too soft to notice on Franka (0 of 30). With one 4 times firmer this same method called it
+a **body fault in 6 of 8 episodes**, and at 16 times firmer in 8 of 8. On the other five arms it was 0 to 2 of 8. **Franka's 99.2% therefore does not cover firm contact.** Rung 24 tests firm obstacles directly.
+Also, "visible" compared 15 checks on arm events with 31 on normal runs. With equal numbers, 223 of 360 arm events were visible, not 205.
+
 ## Limits
 - Simulation only, one simulator, and faults that are clean and simple. Damping and friction were sized to match a 30% weaker joint, so they are not independent of the method.
 - Sensor noise is independent from step to step. Real sensors also have bias, drift, delay and temperature effects.

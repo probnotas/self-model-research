@@ -1,0 +1,32 @@
+{
+ "body": "ur5e",
+ "grid": [
+  {
+   "mult": 1,
+   "unstable": 0,
+   "visible": 0,
+   "touch": 0.05652173906564713
+  },
+  {
+   "mult": 4,
+   "unstable": 0,
+   "visible": 6,
+   "touch": 0.06149068363010883
+  },
+  {
+   "mult": 16,
+   "unstable": 0,
+   "visible": 10,
+   "touch": 0.06655900590121747
+  },
+  {
+   "mult": 64,
+   "unstable": 0,
+   "visible": 10,
+   "touch": 0.06991304308176041
+  }
+ ],
+ "mult": 16,
+ "obstacle": 1569.6000000000001,
+ "noticeable": true
+}

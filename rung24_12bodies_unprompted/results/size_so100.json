@@ -1,0 +1,32 @@
+{
+ "body": "so100",
+ "grid": [
+  {
+   "mult": 1,
+   "unstable": 0,
+   "visible": 8,
+   "touch": 0.2878509297966957
+  },
+  {
+   "mult": 4,
+   "unstable": 0,
+   "visible": 10,
+   "touch": 0.3063602462410927
+  },
+  {
+   "mult": 16,
+   "unstable": 0,
+   "visible": 10,
+   "touch": 0.43997515439987184
+  },
+  {
+   "mult": 64,
+   "unstable": 0,
+   "visible": 10,
+   "touch": 0.5115527927875518
+  }
+ ],
+ "mult": 1,
+ "obstacle": 3.9240000000000004,
+ "noticeable": true
+}

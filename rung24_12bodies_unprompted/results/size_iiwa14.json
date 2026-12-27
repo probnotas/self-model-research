@@ -1,0 +1,32 @@
+{
+ "body": "iiwa14",
+ "grid": [
+  {
+   "mult": 1,
+   "unstable": 0,
+   "visible": 1,
+   "touch": 0.046086956188082694
+  },
+  {
+   "mult": 4,
+   "unstable": 0,
+   "visible": 4,
+   "touch": 0.04864596277475357
+  },
+  {
+   "mult": 16,
+   "unstable": 0,
+   "visible": 4,
+   "touch": 0.05006211176514626
+  },
+  {
+   "mult": 64,
+   "unstable": 0,
+   "visible": 5,
+   "touch": 0.05100621096789837
+  }
+ ],
+ "mult": 64,
+ "obstacle": 17579.52,
+ "noticeable": false
+}

@@ -1,0 +1,32 @@
+{
+ "body": "panda",
+ "grid": [
+  {
+   "mult": 1,
+   "unstable": 0,
+   "visible": 2,
+   "touch": 0.0479006215929985
+  },
+  {
+   "mult": 4,
+   "unstable": 0,
+   "visible": 10,
+   "touch": 0.06121739111840725
+  },
+  {
+   "mult": 16,
+   "unstable": 0,
+   "visible": 10,
+   "touch": 0.07565217353403568
+  },
+  {
+   "mult": 64,
+   "unstable": 0,
+   "visible": 10,
+   "touch": 0.08183850944042206
+  }
+ ],
+ "mult": 4,
+ "obstacle": 235.44,
+ "noticeable": true
+}

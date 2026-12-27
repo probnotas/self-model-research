@@ -1,0 +1,55 @@
+  [ant] 194 training episodes in 134 s
+  ant cv stage1 cut 0.0 grounded: acc 99.3% (Stage 1 rule 99.3%) body [75, 76] world right [78, 78] false [0, 117] | healthy 0/39, weak 19/19, damp 19/19, weak_s 18/19 early 1, damp_s 19/19, patch 0/18 fell 6, floor 0/20 fell 1, push 0/20, onefoot 0/20 fell 1
+  ant cv stage1 cut 0.0 stress: acc 99.3% (Stage 1 rule 99.3%) body [75, 76] world right [78, 78] false [0, 117] | healthy 0/39, weak 19/19, damp 19/19, weak_s 18/19, damp_s 19/19, patch 0/18 fell 6, floor 0/20 fell 1, push 0/20, onefoot 0/20 fell 1
+  ant dev grounded: acc 98.7% (Stage 1 rule 98.7%) body [35, 35] world right [37, 38] false [2, 58] | healthy 1/20, weak 8/8 fell 2, damp 10/10, weak_s 8/8 fell 2, damp_s 9/9 fell 1, patch 1/9 fell 1, floor 0/9 fell 2, push 0/10, onefoot 0/10
+  ant dev stress: acc 98.7% (Stage 1 rule 98.7%) body [35, 35] world right [37, 38] false [1, 58] | healthy 0/20, weak 8/8 fell 2, damp 10/10, weak_s 8/8 fell 2, damp_s 9/9 fell 1, patch 1/9 fell 1, floor 0/9 fell 2, push 0/10, onefoot 0/10
+  ant   (Stage 1 classifier) grounded: acc 100.0% (Stage 1 rule 100.0%) body [35, 35] world right [38, 38] false [0, 58] | healthy 0/20, weak 8/8 fell 2, damp 10/10, weak_s 8/8 fell 2, damp_s 9/9 fell 1, patch 0/9 fell 1, floor 0/9 fell 2, push 0/10, onefoot 0/10
+  ant   (Stage 1 classifier) stress: acc 100.0% (Stage 1 rule 100.0%) body [35, 35] world right [38, 38] false [0, 58] | healthy 0/20, weak 8/8 fell 2, damp 10/10, weak_s 8/8 fell 2, damp_s 9/9 fell 1, patch 0/9 fell 1, floor 0/9 fell 2, push 0/10, onefoot 0/10
+  [ant 56 s]
+{'body': 'ant', 'runs': 6, 'identical_without_truth_or_onset': True, 'forbidden_reads_refused': '10/10', 'method_inputs': ['b', 'M', 'obs', 'seed', 'profile']}
+  [go1] 200 training episodes in 430 s
+  go1 cv stage1 cut 0.0 grounded: acc 100.0% (Stage 1 rule 100.0%) body [80, 80] world right [80, 80] false [0, 120] | healthy 0/40, weak 20/20, damp 20/20, weak_s 20/20, damp_s 20/20, patch 0/20, floor 0/20, push 0/20, onefoot 0/20
+  go1 cv stage1 cut 0.0 stress: acc 100.0% (Stage 1 rule 100.0%) body [80, 80] world right [80, 80] false [0, 120] | healthy 0/40, weak 20/20, damp 20/20, weak_s 20/20, damp_s 20/20, patch 0/20, floor 0/20, push 0/20, onefoot 0/20
+  go1 dev grounded: acc 100.0% (Stage 1 rule 100.0%) body [40, 40] world right [40, 40] false [0, 60] | healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/10, floor 0/10, push 0/10, onefoot 0/10
+  go1 dev stress: acc 100.0% (Stage 1 rule 100.0%) body [40, 40] world right [40, 40] false [0, 60] | healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/10, floor 0/10, push 0/10, onefoot 0/10
+  go1   (Stage 1 classifier) grounded: acc 100.0% (Stage 1 rule 100.0%) body [40, 40] world right [40, 40] false [0, 60] | healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/10, floor 0/10, push 0/10, onefoot 0/10
+  go1   (Stage 1 classifier) stress: acc 100.0% (Stage 1 rule 100.0%) body [40, 40] world right [40, 40] false [0, 60] | healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/10, floor 0/10, push 0/10, onefoot 0/10
+  [go1 235 s]
+{'body': 'go1', 'runs': 6, 'identical_without_truth_or_onset': True, 'forbidden_reads_refused': '10/10', 'method_inputs': ['b', 'M', 'obs', 'seed', 'profile']}
+  [anymal] 200 training episodes in 395 s
+  anymal cv stage1 cut 0.0 grounded: acc 99.4% (Stage 1 rule 99.4%) body [80, 80] world right [79, 80] false [1, 120] | healthy 0/40, weak 20/20, damp 20/20, weak_s 20/20, damp_s 20/20, patch 0/20, floor 0/20, push 0/20, onefoot 1/20
+  anymal cv stage1 cut 0.0 stress: acc 100.0% (Stage 1 rule 100.0%) body [80, 80] world right [80, 80] false [0, 120] | healthy 0/40, weak 20/20, damp 20/20, weak_s 20/20, damp_s 20/20, patch 0/20, floor 0/20, push 0/20, onefoot 0/20
+  anymal dev grounded: acc 100.0% (Stage 1 rule 100.0%) body [40, 40] world right [40, 40] false [0, 60] | healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/10, floor 0/10, push 0/10, onefoot 0/10
+  anymal dev stress: acc 100.0% (Stage 1 rule 100.0%) body [40, 40] world right [40, 40] false [0, 60] | healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/10, floor 0/10, push 0/10, onefoot 0/10
+  anymal   (Stage 1 classifier) grounded: acc 100.0% (Stage 1 rule 100.0%) body [40, 40] world right [40, 40] false [0, 60] | healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/10, floor 0/10, push 0/10, onefoot 0/10
+  anymal   (Stage 1 classifier) stress: acc 100.0% (Stage 1 rule 100.0%) body [40, 40] world right [40, 40] false [0, 60] | healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/10, floor 0/10, push 0/10, onefoot 0/10
+  [anymal 217 s]
+{'body': 'anymal', 'runs': 6, 'identical_without_truth_or_onset': True, 'forbidden_reads_refused': '10/10', 'method_inputs': ['b', 'M', 'obs', 'seed', 'profile']}
+  [h1] 200 training episodes in 331 s
+  h1 cv stage1 cut 0.0 grounded: acc 95.6% (Stage 1 rule 95.6%) body [73, 80] world right [44, 44] false [0, 84] | healthy 0/40, weak 20/20, damp 13/20 fell 9, weak_s 20/20, damp_s 20/20 fell 9, patch 0/9 fell 12, floor 0/6 fell 20, push 0/9 fell 11, onefoot 0/20
+  h1 cv stage1 cut 0.0 stress: acc 94.4% (Stage 1 rule 94.4%) body [71, 80] world right [44, 44] false [0, 84] | healthy 0/40, weak 20/20, damp 11/20 fell 9, weak_s 20/20, damp_s 20/20 fell 9, patch 0/9 fell 12, floor 0/6 fell 20, push 0/9 fell 11, onefoot 0/20
+  h1 dev grounded: acc 93.8% (Stage 1 rule 93.8%) body [35, 40] world right [25, 25] false [0, 45] | healthy 0/20, weak 10/10, damp 5/10 fell 6, weak_s 10/10, damp_s 10/10 fell 2, patch 0/6 fell 4, floor 0/4 fell 10, push 0/5 fell 5, onefoot 0/10
+  h1 dev stress: acc 92.5% (Stage 1 rule 92.5%) body [34, 40] world right [25, 25] false [0, 45] | healthy 0/20, weak 10/10, damp 4/10 fell 6, weak_s 10/10, damp_s 10/10 fell 2, patch 0/6 fell 4, floor 0/4 fell 10, push 0/5 fell 5, onefoot 0/10
+  h1   (Stage 1 classifier) grounded: acc 93.8% (Stage 1 rule 93.8%) body [35, 40] world right [25, 25] false [0, 45] | healthy 0/20, weak 10/10, damp 5/10 fell 6, weak_s 10/10, damp_s 10/10 fell 2, patch 0/6 fell 4, floor 0/4 fell 10, push 0/5 fell 5, onefoot 0/10
+  h1   (Stage 1 classifier) stress: acc 92.5% (Stage 1 rule 92.5%) body [34, 40] world right [25, 25] false [0, 45] | healthy 0/20, weak 10/10, damp 4/10 fell 6, weak_s 10/10, damp_s 10/10 fell 2, patch 0/6 fell 4, floor 0/4 fell 10, push 0/5 fell 5, onefoot 0/10
+  [h1 103 s]
+{'body': 'h1', 'runs': 6, 'identical_without_truth_or_onset': True, 'forbidden_reads_refused': '10/10', 'method_inputs': ['b', 'M', 'obs', 'seed', 'profile']}
+  [g1] 200 training episodes in 551 s
+  g1 cv stage1 cut 0.0 grounded: acc 100.0% (Stage 1 rule 100.0%) body [80, 80] world right [60, 60] false [0, 100] | healthy 0/40, weak 20/20, damp 20/20, weak_s 20/20, damp_s 20/20, patch 0/15 fell 6, floor 0/9 fell 18, push 0/20, onefoot 0/16 fell 5
+  g1 cv stage1 cut 0.0 stress: acc 100.0% (Stage 1 rule 100.0%) body [80, 80] world right [60, 60] false [0, 100] | healthy 0/40, weak 20/20, damp 20/20, weak_s 20/20, damp_s 20/20, patch 0/15 fell 6, floor 0/9 fell 18, push 0/20, onefoot 0/16 fell 5
+  g1 dev grounded: acc 100.0% (Stage 1 rule 100.0%) body [40, 40] world right [31, 31] false [0, 51] | healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/6 fell 5, floor 0/8 fell 5, push 0/10, onefoot 0/7 fell 3
+  g1 dev stress: acc 100.0% (Stage 1 rule 100.0%) body [40, 40] world right [31, 31] false [0, 51] | healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/6 fell 5, floor 0/8 fell 5, push 0/10, onefoot 0/7 fell 3
+  g1   (Stage 1 classifier) grounded: acc 100.0% (Stage 1 rule 100.0%) body [40, 40] world right [31, 31] false [0, 51] | healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/6 fell 5, floor 0/8 fell 5, push 0/10, onefoot 0/7 fell 3
+  g1   (Stage 1 classifier) stress: acc 100.0% (Stage 1 rule 100.0%) body [40, 40] world right [31, 31] false [0, 51] | healthy 0/20, weak 10/10, damp 10/10, weak_s 10/10, damp_s 10/10, patch 0/6 fell 5, floor 0/8 fell 5, push 0/10, onefoot 0/7 fell 3
+  [g1 278 s]
+{'body': 'g1', 'runs': 6, 'identical_without_truth_or_onset': True, 'forbidden_reads_refused': '10/10', 'method_inputs': ['b', 'M', 'obs', 'seed', 'profile']}
+  [g1_carry] 200 training episodes in 465 s
+  g1_carry cv stage1 cut 0.0 grounded: acc 86.9% (Stage 1 rule 88.1%) body [62, 80] world right [26, 27] false [1, 67] | healthy 0/40, weak 2/20 fell 19, damp 20/20, weak_s 20/20 fell 16, damp_s 20/20, patch 0/5 fell 16, floor 0/0 fell 20, push 1/19 fell 1, onefoot 0/3 fell 19
+  g1_carry cv stage1 cut 0.0 stress: acc 86.9% (Stage 1 rule 88.1%) body [62, 80] world right [26, 27] false [1, 67] | healthy 0/40, weak 2/20 fell 19, damp 20/20, weak_s 20/20 fell 16, damp_s 20/20, patch 0/5 fell 16, floor 0/0 fell 20, push 1/19 fell 1, onefoot 0/3 fell 19
+  g1_carry dev grounded: acc 87.1% (Stage 1 rule 90.0%) body [33, 40] world right [11, 12] false [1, 32] | healthy 0/20, weak 3/10 fell 10, damp 10/10, weak_s 10/10 fell 7, damp_s 10/10, patch 0/1 fell 9, floor 0/0 fell 10, push 0/9 fell 2, onefoot 1/2 fell 8
+  g1_carry dev stress: acc 91.2% (Stage 1 rule 91.2%) body [33, 40] world right [12, 12] false [0, 32] | healthy 0/20, weak 3/10 fell 10, damp 10/10, weak_s 10/10 fell 7, damp_s 10/10, patch 0/1 fell 9, floor 0/0 fell 10, push 0/9 fell 2, onefoot 0/2 fell 8
+  g1_carry   (Stage 1 classifier) grounded: acc 87.1% (Stage 1 rule 90.0%) body [33, 40] world right [11, 12] false [1, 32] | healthy 0/20, weak 3/10 fell 10, damp 10/10, weak_s 10/10 fell 7, damp_s 10/10, patch 0/1 fell 9, floor 0/0 fell 10, push 0/9 fell 2, onefoot 1/2 fell 8
+  g1_carry   (Stage 1 classifier) stress: acc 91.2% (Stage 1 rule 91.2%) body [33, 40] world right [12, 12] false [0, 32] | healthy 0/20, weak 3/10 fell 10, damp 10/10, weak_s 10/10 fell 7, damp_s 10/10, patch 0/1 fell 9, floor 0/0 fell 10, push 0/9 fell 2, onefoot 0/2 fell 8
+  [g1_carry 211 s]
+{'body': 'g1_carry', 'runs': 6, 'identical_without_truth_or_onset': True, 'forbidden_reads_refused': '10/10', 'method_inputs': ['b', 'M', 'obs', 'seed', 'profile']}
+LANEDONE
