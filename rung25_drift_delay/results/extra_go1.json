@@ -1,0 +1,155 @@
+{
+ "none": {
+  "accuracy": 1.0,
+  "body": [
+   20,
+   20
+  ],
+  "world_right": [
+   20,
+   20
+  ],
+  "false": [
+   0,
+   30
+  ],
+  "long_false": 0,
+  "long_hours": 1.0
+ },
+ "offset": {
+  "accuracy": 1.0,
+  "body": [
+   20,
+   20
+  ],
+  "world_right": [
+   20,
+   20
+  ],
+  "false": [
+   0,
+   30
+  ],
+  "long_false": 0,
+  "long_hours": 1.0
+ },
+ "drift": {
+  "accuracy": 1.0,
+  "body": [
+   20,
+   20
+  ],
+  "world_right": [
+   20,
+   20
+  ],
+  "false": [
+   0,
+   30
+  ],
+  "long_false": 0,
+  "long_hours": 1.0
+ },
+ "imu_offsets": {
+  "accuracy": 1.0,
+  "body": [
+   20,
+   20
+  ],
+  "world_right": [
+   20,
+   20
+  ],
+  "false": [
+   0,
+   30
+  ],
+  "long_false": 0,
+  "long_hours": 1.0
+ },
+ "delay": {
+  "accuracy": 1.0,
+  "body": [
+   20,
+   20
+  ],
+  "world_right": [
+   20,
+   20
+  ],
+  "false": [
+   0,
+   30
+  ],
+  "long_false": 0,
+  "long_hours": 1.0
+ },
+ "imu_delay": {
+  "accuracy": 1.0,
+  "body": [
+   20,
+   20
+  ],
+  "world_right": [
+   20,
+   20
+  ],
+  "false": [
+   0,
+   30
+  ],
+  "long_false": 0,
+  "long_hours": 1.0
+ },
+ "jitter": {
+  "accuracy": 1.0,
+  "body": [
+   20,
+   20
+  ],
+  "world_right": [
+   20,
+   20
+  ],
+  "false": [
+   0,
+   30
+  ],
+  "long_false": 0,
+  "long_hours": 1.0
+ },
+ "all": {
+  "accuracy": 1.0,
+  "body": [
+   20,
+   20
+  ],
+  "world_right": [
+   20,
+   20
+  ],
+  "false": [
+   0,
+   30
+  ],
+  "long_false": 1,
+  "long_hours": 1.0
+ },
+ "all_servo": {
+  "accuracy": 1.0,
+  "body": [
+   20,
+   20
+  ],
+  "world_right": [
+   20,
+   20
+  ],
+  "false": [
+   0,
+   30
+  ],
+  "long_false": 1,
+  "long_hours": 1.0
+ }
+}

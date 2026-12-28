@@ -1,0 +1,234 @@
+# Rung 25 (Stage 3): sensor offset, drift and delay, on 12 simulated robot bodies. Results
+
+> **For investors.** In simulation, 12 different robots kept checking themselves while their sensors read slightly wrong, wandered and arrived late, as real sensors do. In its first 20 seconds each robot
+> measured its own sensor errors and corrected for them. At the moderate error level, accuracy was 92.1% to 100% on every robot, with 6 wrong repair requests in 1,631 cases. Without that
+> start-up check, the previous method fell below 90% on 10 of the 12. **One limit:** when an arm's joint sensors kept drifting fast, the arms often asked for a repair they did not need within ten
+> minutes. **A second limit is more serious:** these tests assume each robot's motor controller still knows the true joint angle. In a small extra check where the controller believed the wrong angle too, all six arms and
+> the G1 with arms in use failed. The error sizes are assumptions, not measurements of these robots. Nothing here has run on hardware.
+
+**Simulation only.** Pre-registered in `PREREG.md`, commit 2074bd3, pushed before any test episode. The method was never given the onset time or the true sensor errors.
+
+## Verdict: all five pass
+| Hypothesis | Result | Needed | |
+|---|---|---|---|
+| **H1** moderate accuracy at least 90%, none under 80% | 12 of 12 bodies; lowest 92.1% | 10 of 12 | **PASS** |
+| **H2** moderate false repairs at most 5% | 12 of 12 bodies; highest 2.5% | 10 of 12 | **PASS** |
+| **H3** harsh accuracy at least 80% | 12 of 12 bodies; lowest 88.6% | 9 of 12 | **PASS** |
+| **H4** long normal operation, moderate | 1 false repair in 35.8 hours | at most 2 | **PASS** |
+| **H5** no added errors, accuracy at least 90%, none under 80% | 12 of 12 bodies; lowest 92.1% | 10 of 12 | **PASS** |
+
+**These bars do not cover the main weakness: long runs at the harsh level.** There the arms raised 73 false repairs in 108 ten-minute runs (next section but one).
+**They also assume the servo is not fooled by the joint offset.** When it is, at the harsh level, the arms fail (see "Which error does the damage").
+H4's limit is 2 and not 3 because one Ant run ended in a fall.
+
+| Body | No added errors | Moderate accuracy (95% CI) | Moderate false repairs | Harsh accuracy (95% CI) | Harsh false repairs | World events counted |
+|---|---|---|---|---|---|---|
+| Unitree G1 | 100.0% | **100.0%** (100.0 to 100.0) | 0/153 | **100.0%** (100.0 to 100.0) | 0/153 | 93 of 120 |
+| G1, arms in use | 92.1% | **92.1%** (88.8 to 95.4) | 0/96 | **92.1%** (88.8 to 95.4) | 0/96 | 36 of 120 |
+| Unitree H1 | 95.4% | **95.4%** (92.5 to 97.9) | 0/131 | **95.8%** (93.3 to 98.3) | 0/131 | 71 of 120 |
+| Unitree Go1 | 100.0% | **100.0%** (100.0 to 100.0) | 0/180 | **100.0%** (100.0 to 100.0) | 0/180 | 120 of 120 |
+| ANYmal C | 100.0% | **100.0%** (100.0 to 100.0) | 0/180 | **100.0%** (100.0 to 100.0) | 0/180 | 120 of 120 |
+| Brax Ant | 100.0% | **100.0%** (100.0 to 100.0) | 0/171 | **100.0%** (100.0 to 100.0) | 0/171 | 111 of 120 |
+| Franka Panda | 98.9% | **98.1%** (95.6 to 100.0) | 3/120 | **98.1%** (95.6 to 100.0) | 5/120 | 60 of 60 |
+| WidowX 250 | 93.1% | **93.1%** (90.6 to 95.6) | 0/120 | **88.6%** (85.6 to 91.7) | 8/120 | 60 of 60 |
+| SO-ARM100 | 99.4% | **99.7%** (99.2 to 100.0) | 0/120 | **99.2%** (98.1 to 100.0) | 0/120 | 60 of 60 |
+| Kuka iiwa 14 | 93.9% | **94.2%** (91.7 to 96.4) | 0/120 | **91.4%** (88.6 to 93.9) | 6/120 | 60 of 60 |
+| Rethink Sawyer | 100.0% | **99.7%** (99.2 to 100.0) | 0/120 | **98.1%** (95.8 to 99.7) | 10/120 | 60 of 60 |
+| UR5e | 98.6% | **98.6%** (96.7 to 100.0) | 3/120 | **96.9%** (94.2 to 99.2) | 4/120 | 60 of 60 |
+
+Accuracy is the average of (body faults that got a repair request in time) and (world events that did not). All levels read the same episodes, so they are not independent.
+A 100 to 100 interval only means there were no errors to resample: with 0 errors in 120 the true rate could still be about 3%.
+
+## What the start-up check is worth
+The frozen Stage 2 method, on the same episodes and readings:
+
+| Body | Moderate, Stage 2 method | **Moderate, Stage 3** | Stage 2 method's false repairs | Harsh, Stage 2 method | **Harsh, Stage 3** | Stage 2 method's false repairs |
+|---|---|---|---|---|---|---|
+| Unitree G1 | 98.1% | 100.0% | 4/154 | 93.7% | 100.0% | 14/155 |
+| G1, arms in use | 92.1% | 92.1% | 0/96 | 90.8% | 92.1% | 0/96 |
+| Unitree H1 | 89.9% | 95.4% | 10/133 | 67.2% | 95.8% | 47/137 |
+| Unitree Go1 | 32.9% | 100.0% | 130/180 | 25.8% | 100.0% | 142/180 |
+| ANYmal C | 77.9% | 100.0% | 39/180 | 66.3% | 100.0% | 47/180 |
+| Brax Ant | 76.4% | 100.0% | 44/171 | 66.1% | 100.0% | 72/173 |
+| Franka Panda | 44.7% | 98.1% | 46/120 | 26.4% | 98.1% | 76/120 |
+| WidowX 250 | 50.8% | 93.1% | 30/120 | 34.2% | 88.6% | 71/120 |
+| SO-ARM100 | 11.9% | 99.7% | 110/120 | 1.4% | 99.2% | 118/120 |
+| Kuka iiwa 14 | 59.2% | 94.2% | 5/120 | 49.7% | 91.4% | 15/120 |
+| Rethink Sawyer | 52.5% | 99.7% | 19/120 | 36.9% | 98.1% | 37/120 |
+| UR5e | 20.0% | 98.6% | 90/120 | 8.9% | 96.9% | 106/120 |
+
+False repairs over all bodies: 527 of 1,634 against 6 of 1,631 at moderate, 745 of 1,641 against 33 of 1,631 at harsh. So Stage 2's result does not carry over to sensors with these errors without the check.
+Part of the gain may come from refitting the classifier and normal ranges on episodes with these errors; the test does not separate the two. On G1 with arms in use, the check made no difference at moderate.
+
+## The weakness: fast joint drift on arms
+False repairs in 18 normal runs of 10 minutes per arm (legged bodies: none at any level in the test):
+
+| Arm | No added errors | Moderate | Harsh |
+|---|---|---|---|
+| Franka Panda | 0 | 0 | 15 |
+| WidowX 250 | 0 | 0 | 13 |
+| SO-ARM100 | 0 | 0 | 12 |
+| Kuka iiwa 14 | 0 | 0 | 10 |
+| Rethink Sawyer | 1 | 1 | 9 |
+| UR5e | 0 | 0 | 14 |
+
+At harsh, each joint drifts by up to 0.01 rad over the 10 minutes. The check measures errors once and never again, so a growing drift eventually looks like a fault.
+The first of these requests came at 165 s, and half had come by 380 s. The drift size is our own choice, with no published source, and drift here never stops.
+At the moderate level (0.002 rad over 10 minutes) this did not appear. **Hours of drift were not tested, at any level.**
+
+## Which error does the damage (training seeds, after the test, no bar)
+One harsh error at a time, five runs per change type, ten normal and six long runs on each body. Each cell: body faults caught, false repairs on world and normal runs, false repairs in long runs.
+
+| Error | Legged | Arms |
+|---|---|---|
+| None | 117/120, 0/153, 0/36 | 170/180, 1/120, 0/36 |
+| Joint offset | 117/120, 0/153, 0/36 | 170/180, 1/120, 0/36 |
+| Joint drift | 117/120, 0/153, 0/36 | 164/180, 8/120, 20/36 |
+| IMU offsets | 117/120, 0/153, 0/36 | not used |
+| Delay | 117/120, 0/153, 0/36 | 168/180, 1/120, 0/36 |
+| Extra IMU delay | 117/120, 0/153, 0/36 | not used |
+| Jitter | 117/120, 0/153, 0/36 | 170/180, 1/120, 0/36 |
+| All together | 117/120, 0/153, 1/36 | 165/180, 7/120, 21/36 |
+| All together, servo also believes the offset | 106/120, 17/158, 4/36 | 25/180, 120/120, 36/36 |
+
+**Drift alone explains the arms' long-run false repairs:** 20 of 36 with drift only, 21 of 36 with every error together, and none with no added errors, offset, delay or jitter. The one legged false repair in a long run was on Go1, with every error together.
+
+**The last row is a serious limit.** Everywhere else in this rung, only the reading was wrong and the robot's servo knew the true joint angle. On many real robots the servo uses the same sensor, so it would believe the same wrong angle. In that version, at the harsh level:
+- **All six arms failed.** They asked for a repair in all 120 world and normal runs and all 36 long runs, and accuracy was 5% to 10%.
+- **G1 with arms in use also failed:** accuracy 32.5%, with 17 false repairs in 22 runs.
+- **The other five legged bodies were unchanged,** with accuracy 95% to 100%.
+
+The method was not trained on this version, and its start-up check corrects the reading but not the command. That may be the cause, but this was not tested. The moderate level was not run with this servo version. The pre-registration promised this check on Franka and Go1 only; it was run on all 12 bodies.
+
+## A fault already there at start-up (no bar)
+20 runs per body with a weak joint or leg from the first step. Caught means a request within 120 s.
+
+| Body | No added errors | Moderate | Harsh |
+|---|---|---|---|
+| Unitree G1 | 20/20 | 20/20 | 20/20 |
+| G1, arms in use | 3/3 | 3/3 | 3/3 |
+| Unitree H1 | 19/19 | 19/19 | 18/19 |
+| Unitree Go1 | 20/20 | 20/20 | 20/20 |
+| ANYmal C | 20/20 | 20/20 | 20/20 |
+| Brax Ant | 20/20 | 20/20 | 20/20 |
+| Franka Panda | 20/20 | 20/20 | 20/20 |
+| WidowX 250 | 8/20 | 7/20 | 6/20 |
+| SO-ARM100 | 20/20 | 20/20 | 20/20 |
+| Kuka iiwa 14 | 19/20 | 19/20 | 17/20 |
+| Rethink Sawyer | 20/20 | 20/20 | 20/20 |
+| UR5e | 19/20 | 19/20 | 20/20 |
+
+At moderate, 207 of 222 counted runs were caught. I had forecast the opposite in the draft. The self-model comes from a healthy robot, so most weak joints still look wrong after the start-up correction. **WidowX is the exception** (7 of 20).
+On G1 with arms in use, 17 of 20 runs ended too early to count. Milder faults present at start-up were not tested.
+
+## How well the robots measured their own sensors
+Middle value over runs. Offsets are the typical size per joint in thousandths of a radian, before and after the check. The truth was used only for this table.
+
+| Body | Joint offset, moderate | Joint offset, harsh | Delay error, harsh, ms (95% of runs within) |
+|---|---|---|---|
+| Unitree G1 | 5.7 to 1.0 | 11.5 to 1.0 | 1.5 (3.8) |
+| G1, arms in use | 5.8 to 1.0 | 11.6 to 1.0 | 1.3 (2.7) |
+| Unitree H1 | 5.8 to 0.5 | 11.5 to 0.6 | 1.1 (3.1) |
+| Unitree Go1 | 5.7 to 2.0 | 11.5 to 2.0 | 1.6 (4.3) |
+| ANYmal C | 5.8 to 1.8 | 11.4 to 1.9 | 0.4 (1.0) |
+| Brax Ant | 5.7 to 4.3 | 11.7 to 5.4 | 0.7 (2.2) |
+| Franka Panda | 5.7 to 0.3 | 11.3 to 0.3 | 1.8 (5.5) |
+| WidowX 250 | 5.7 to 0.4 | 11.3 to 0.4 | 1.8 (5.9) |
+| SO-ARM100 | 5.9 to 0.4 | 11.5 to 0.4 | 1.1 (3.5) |
+| Kuka iiwa 14 | 5.8 to 0.4 | 11.5 to 0.5 | 1.7 (5.0) |
+| Rethink Sawyer | 5.6 to 0.4 | 11.5 to 0.4 | 1.9 (6.0) |
+| UR5e | 5.8 to 0.4 | 11.4 to 0.4 | 1.9 (6.6) |
+
+## By change type (repair requests / counted runs)
+For body faults high is good. For everything else low is good. "(+1)" means a request before the change, which is wrong for every type.
+
+**Legged, grounded**
+
+| Body | Weak | Damped | Slow weak | Slow damped | Patch | Floor | Push | One foot | Normal | Long normal |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Unitree G1 | 30/30 | 30/30 | 30/30 | 30/30 | 0/22 | 0/17 | 0/30 | 0/24 | 0/60 | 0/18 |
+| G1, arms in use | 11/30 | 30/30 | 30/30 | 30/30 | 0/3 | 0/0 | 0/27 | 0/6 | 0/60 | 0/18 |
+| Unitree H1 | 30/30 | 19/30 | 30/30 | 30/30 | 0/16 | 0/6 | 0/19 | 0/30 | 0/60 | 0/18 |
+| Unitree Go1 | 30/30 | 30/30 | 30/30 | 30/30 | 0/30 | 0/30 | 0/30 | 0/30 | 0/60 | 0/18 |
+| ANYmal C | 30/30 | 30/30 | 30/30 | 30/30 | 0/30 | 0/30 | 0/30 | 0/30 | 0/60 | 0/18 |
+| Brax Ant | 28/28 | 29/29 | 30/30 | 27/27 | 0/28 | 0/29 | 0/28 | 0/26 | 0/60 | 0/17 |
+
+**Legged, moderate**
+
+| Body | Weak | Damped | Slow weak | Slow damped | Patch | Floor | Push | One foot | Normal | Long normal |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Unitree G1 | 30/30 | 30/30 | 30/30 | 30/30 | 0/22 | 0/17 | 0/30 | 0/24 | 0/60 | 0/18 |
+| G1, arms in use | 11/30 | 30/30 | 30/30 | 30/30 | 0/3 | 0/0 | 0/27 | 0/6 | 0/60 | 0/18 |
+| Unitree H1 | 30/30 | 19/30 | 30/30 | 30/30 | 0/16 | 0/6 | 0/19 | 0/30 | 0/60 | 0/18 |
+| Unitree Go1 | 30/30 | 30/30 | 30/30 | 30/30 | 0/30 | 0/30 | 0/30 | 0/30 | 0/60 | 0/18 |
+| ANYmal C | 30/30 | 30/30 | 30/30 | 30/30 | 0/30 | 0/30 | 0/30 | 0/30 | 0/60 | 0/18 |
+| Brax Ant | 28/28 | 29/29 | 30/30 | 27/27 | 0/28 | 0/29 | 0/28 | 0/26 | 0/60 | 0/17 |
+
+**Legged, harsh**
+
+| Body | Weak | Damped | Slow weak | Slow damped | Patch | Floor | Push | One foot | Normal | Long normal |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Unitree G1 | 30/30 | 30/30 | 30/30 | 30/30 | 0/22 | 0/17 | 0/30 | 0/24 | 0/60 | 0/18 |
+| G1, arms in use | 11/30 | 30/30 | 30/30 | 30/30 | 0/3 | 0/0 | 0/27 | 0/6 | 0/60 | 0/18 |
+| Unitree H1 | 30/30 | 20/30 | 30/30 | 30/30 | 0/16 | 0/6 | 0/19 | 0/30 | 0/60 | 0/18 |
+| Unitree Go1 | 30/30 | 30/30 | 30/30 | 30/30 | 0/30 | 0/30 | 0/30 | 0/30 | 0/60 | 0/18 |
+| ANYmal C | 30/30 | 30/30 | 30/30 | 30/30 | 0/30 | 0/30 | 0/30 | 0/30 | 0/60 | 0/18 |
+| Brax Ant | 28/28 | 29/29 | 30/30 | 27/27 | 0/28 | 0/29 | 0/28 | 0/26 | 0/60 | 0/17 |
+
+**Arms, grounded**
+
+| Body | Weak | Damped | Friction | Slow weak | Slow damped | Slow friction | Push | Firm obstacle | Load* | Normal | Long normal |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Franka Panda | 30/30 | 30/30 | 30/30 | 30/30 | 29/30 | 30/30 | 0/30 | 1/30 | 0/30 | 1/60 | 0/18 |
+| WidowX 250 | 22/30 | 27/30 | 27/30 | 20/30 | 30/30 | 29/30 | 0/30 | 0/30 | 0/30 | 0/60 | 0/18 |
+| SO-ARM100 | 29/30 | 30/30 | 30/30 | 29/30 | 30/30 | 30/30 | 0/30 | 0/30 | 0/30 | 0/60 | 0/18 |
+| Kuka iiwa 14 | 30/30 | 29/30 | 21/30 | 29/30 | 28/30 | 21/30 | 0/30 | 0/30 | 0/30 | 0/60 | 0/18 |
+| Rethink Sawyer | 30/30 | 30/30 | 30/30 | 30/30 | 30/30 | 30/30 | 0/30 | 0/30 | 2/30 (+2) | 0/60 | 1/18 |
+| UR5e | 30/30 | 29/30 | 29/30 (+1) | 30/30 | 30/30 | 30/30 | 0/30 (+1) | 0/30 | 0/30 | 2/60 | 0/18 |
+
+**Arms, moderate**
+
+| Body | Weak | Damped | Friction | Slow weak | Slow damped | Slow friction | Push | Firm obstacle | Load* | Normal | Long normal |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Franka Panda | 30/30 | 30/30 | 30/30 | 30/30 | 29/30 | 30/30 | 1/30 | 1/30 | 0/30 | 1/60 | 0/18 |
+| WidowX 250 | 23/30 | 27/30 | 27/30 | 19/30 | 30/30 | 29/30 | 0/30 | 0/30 | 0/30 | 0/60 | 0/18 |
+| SO-ARM100 | 30/30 | 30/30 | 30/30 | 29/30 | 30/30 | 30/30 | 0/30 | 0/30 | 0/30 | 0/60 | 0/18 |
+| Kuka iiwa 14 | 30/30 | 29/30 | 21/30 | 29/30 | 28/30 | 22/30 | 0/30 | 0/30 | 0/30 | 0/60 | 0/18 |
+| Rethink Sawyer | 30/30 | 30/30 | 30/30 | 30/30 | 29/30 (+1) | 30/30 | 0/30 | 0/30 | 2/30 (+1) | 0/60 | 1/18 |
+| UR5e | 30/30 | 29/30 | 29/30 (+1) | 30/30 | 30/30 | 30/30 | 0/30 (+1) | 0/30 | 0/30 | 2/60 | 0/18 |
+
+**Arms, harsh**
+
+| Body | Weak | Damped | Friction | Slow weak | Slow damped | Slow friction | Push | Firm obstacle | Load* | Normal | Long normal |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Franka Panda | 29/30 | 30/30 | 30/30 | 30/30 | 30/30 | 30/30 | 1/30 | 1/30 | 0/30 | 3/60 | 15/18 |
+| WidowX 250 | 20/30 | 26/30 | 26/30 | 12/30 | 28/30 | 27/30 | 0/30 | 0/30 | 0/30 | 8/60 | 13/18 |
+| SO-ARM100 | 30/30 | 30/30 | 30/30 | 28/30 | 29/30 | 30/30 | 0/30 | 0/30 | 0/30 | 0/60 | 12/18 |
+| Kuka iiwa 14 | 30/30 | 29/30 | 19/30 | 28/30 | 26/30 | 17/30 | 0/30 | 0/30 | 1/30 | 6/60 | 10/18 |
+| Rethink Sawyer | 30/30 | 28/30 | 30/30 | 30/30 | 28/30 (+1) | 30/30 | 1/30 | 0/30 | 2/30 (+1) | 9/60 | 9/18 |
+| UR5e | 30/30 | 29/30 | 29/30 (+1) | 28/30 | 29/30 | 30/30 | 1/30 (+1) | 0/30 | 0/30 | 2/60 | 14/18 |
+
+*Load is a heavier object in the gripper. It has no right answer here and does not count in the accuracy.
+
+- **G1 with arms in use** still has thin evidence: only 36 of 120 world events counted, because it usually fell, and it caught 11 of 30 sudden weak legs. None of this depends on sensor errors.
+- **H1** missed 11 of 30 sudden damped legs at moderate.
+- **Weakest arms:** slow weakness on WidowX (19 of 30 at moderate, 12 of 30 at harsh) and friction on Kuka iiwa (21 of 30 sudden, 22 of 30 slow at moderate).
+
+## Checks
+- Checksums of all 62 frozen files matched before and after the test. The test ran once per body and nothing was retuned.
+- A recount written separately from the scoring code (`recount.py`) gave the same counts on all 12 bodies and all three levels.
+- The signal checks passed on all 12 bodies before the test: readings only, no onset, label or true error.
+- Results, classifiers and normal ranges are backed up, with checksums in `results/backup_md5.txt`.
+- Ran on the user's Mac. Cost: $0.
+
+## Limits
+- Simulation only. Error sizes come from training ranges in papers, one chip flyer and, for drift, our own choice.
+- **The robot has to be healthy, or clearly faulty, at start-up.** The check has no factory record to compare with.
+- Delay stays constant within a run, apart from jitter, and all joints share it. No dropped readings.
+- **The robots' controllers and servos read clean signals.** A real one may believe the same wrong sensor. With the servo fooled by the harsh joint offset, all six arms and G1 with arms in use failed.
+- Drift is a straight line and long runs are 10 minutes.
+- Each body has its own models. Body or world only, not which joint.
+
+## Next
+**Fix two things in simulation before a real robot arm:** the case where the servo believes the wrong joint reading, and slow drift during long runs. The second must not teach the robot to ignore a slowly growing fault;
+re-measuring at rest or against a stored factory record are two options. Both need their own pre-registration. After that, a real arm would replace this stage's assumed offset, drift and delay with measured ones.

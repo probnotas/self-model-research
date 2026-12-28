@@ -1,0 +1,8 @@
+**Drift alone explains the arms' long-run false repairs:** 20 of 36 with drift only, 21 of 36 with every error together, and none with no added errors, offset, delay or jitter. The one legged false repair in a long run was on Go1, with every error together.
+
+**The last row is a serious limit.** Everywhere else in this rung, only the reading was wrong and the robot's servo knew the true joint angle. On many real robots the servo uses the same sensor, so it would believe the same wrong angle. In that version, at the harsh level:
+- **All six arms failed.** They asked for a repair in all 120 world and normal runs and all 36 long runs, and accuracy was 5% to 10%.
+- **G1 with arms in use also failed:** accuracy 32.5%, with 17 false repairs in 22 runs.
+- **The other five legged bodies were unchanged,** with accuracy 95% to 100%.
+
+The method was not trained on this version, and its start-up check corrects the reading but not the command. That may be the cause, but this was not tested. The moderate level was not run with this servo version. The pre-registration promised this check on Franka and Go1 only; it was run on all 12 bodies.
