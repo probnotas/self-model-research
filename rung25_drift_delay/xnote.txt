@@ -1,8 +1,25 @@
 **Drift alone explains the arms' long-run false repairs:** 20 of 36 with drift only, 21 of 36 with every error together, and none with no added errors, offset, delay or jitter. The one legged false repair in a long run was on Go1, with every error together.
 
-**The last row is a serious limit.** Everywhere else in this rung, only the reading was wrong and the robot's servo knew the true joint angle. On many real robots the servo uses the same sensor, so it would believe the same wrong angle. In that version, at the harsh level:
-- **All six arms failed.** They asked for a repair in all 120 world and normal runs and all 36 long runs, and accuracy was 5% to 10%.
-- **G1 with arms in use also failed:** accuracy 32.5%, with 17 false repairs in 22 runs.
-- **The other five legged bodies were unchanged,** with accuracy 95% to 100%.
+**The last row is a serious limit for arms.** Everywhere else in this rung, only the reading was wrong and the robot's servo knew the true joint angle. On many real robots the servo uses the same sensor, so it would believe the same wrong angle.
 
-The method was not trained on this version, and its start-up check corrects the reading but not the command. That may be the cause, but this was not tested. The moderate level was not run with this servo version. The pre-registration promised this check on Franka and Go1 only; it was run on all 12 bodies.
+In the first run, seven bodies failed: all six arms and G1 with arms in use. The other five were unchanged, at 95% to 100%.
+Those seven are exactly the bodies with a joint that never moves in normal operation. For such a joint the self-model's input scaling divided by almost zero, so a tiny wrong angle became a huge input. That is a bug. It was
+fixed (`servo_check.py`) and the same episodes were run again on those seven bodies. The fix changed no count in the ordinary version, where the servo is not fooled.
+
+| Body | As first run | False repairs | With the scaling bug fixed | False repairs |
+|---|---|---|---|---|
+| G1, arms in use | 32.5% | 17/22 | 97.5% | 0/17 |
+| Franka Panda | 10.0% | 20/20 | 21.7% | 18/20 |
+| WidowX 250 | 8.3% | 20/20 | 8.3% | 19/20 |
+| SO-ARM100 | 5.0% | 20/20 | 11.7% | 17/20 |
+| Kuka iiwa 14 | 6.7% | 20/20 | 23.3% | 18/20 |
+| Rethink Sawyer | 5.0% | 20/20 | 20.0% | 18/20 |
+| UR5e | 6.7% | 20/20 | 6.7% | 20/20 |
+
+- **G1 with arms in use recovered fully.** Its failure was only the bug.
+- **All six arms still fail,** at 6.7% to 23.3% accuracy. The bug was not the main reason.
+- **The remaining cause is not established.** One candidate: the start-up check corrects the reading but not the command. That was not tested.
+- Small samples, training seeds, harsh level only. The moderate level was not run with this servo version.
+- The pre-registration promised this check on Franka and Go1 only; it was run on all 12 bodies.
+
+*Corrected 2026-12-28: the first version of this file did not know about the scaling bug and listed G1 with arms in use as failing.*

@@ -1,0 +1,12 @@
+g1 {'joints': 29, 'joints_never_moved': 0, 'inputs_near_zero': 0, 'smallest_command_spread': 0.03337153897199551}
+g1_carry {'joints': 29, 'joints_never_moved': 10, 'inputs_near_zero': 70, 'smallest_command_spread': 1e-06}
+h1 {'joints': 19, 'joints_never_moved': 0, 'inputs_near_zero': 0, 'smallest_command_spread': 0.02322451063288853}
+go1 {'joints': 12, 'joints_never_moved': 0, 'inputs_near_zero': 0, 'smallest_command_spread': 0.04797124401176328}
+anymal {'joints': 12, 'joints_never_moved': 0, 'inputs_near_zero': 0, 'smallest_command_spread': 0.1330234079025654}
+ant {'joints': 8, 'joints_never_moved': 0, 'inputs_near_zero': 0, 'smallest_command_spread': 0.08407173987189985}
+panda {'joints': 7, 'joints_never_moved': 1, 'inputs_near_zero': 7, 'smallest_command_spread': 1e-06}
+wx250s {'joints': 6, 'joints_never_moved': 1, 'inputs_near_zero': 7, 'smallest_command_spread': 1e-06}
+so100 {'joints': 5, 'joints_never_moved': 1, 'inputs_near_zero': 7, 'smallest_command_spread': 1e-06}
+iiwa14 {'joints': 7, 'joints_never_moved': 1, 'inputs_near_zero': 7, 'smallest_command_spread': 1e-06}
+sawyer {'joints': 7, 'joints_never_moved': 1, 'inputs_near_zero': 7, 'smallest_command_spread': 1e-06}
+ur5e {'joints': 6, 'joints_never_moved': 2, 'inputs_near_zero': 14, 'smallest_command_spread': 1e-06}

@@ -3,8 +3,8 @@
 > **For investors.** In simulation, 12 different robots kept checking themselves while their sensors read slightly wrong, wandered and arrived late, as real sensors do. In its first 20 seconds each robot
 > measured its own sensor errors and corrected for them. At the moderate error level, accuracy was 92.1% to 100% on every robot, with 6 wrong repair requests in 1,631 cases. Without that
 > start-up check, the previous method fell below 90% on 10 of the 12. **One limit:** when an arm's joint sensors kept drifting fast, the arms often asked for a repair they did not need within ten
-> minutes. **A second limit is more serious:** these tests assume each robot's motor controller still knows the true joint angle. In a small extra check where the controller believed the wrong angle too, all six arms and
-> the G1 with arms in use failed. The error sizes are assumptions, not measurements of these robots. Nothing here has run on hardware.
+> minutes. **A second limit is more serious:** these tests assume each robot's motor controller still knows the true joint angle. In a small extra check where the controller believed the wrong angle too, all six arms
+> failed. The error sizes are assumptions, not measurements of these robots. Nothing here has run on hardware.
 
 **Simulation only.** Pre-registered in `PREREG.md`, commit 2074bd3, pushed before any test episode. The method was never given the onset time or the true sensor errors.
 
@@ -89,16 +89,33 @@ One harsh error at a time, five runs per change type, ten normal and six long ru
 | Extra IMU delay | 117/120, 0/153, 0/36 | not used |
 | Jitter | 117/120, 0/153, 0/36 | 170/180, 1/120, 0/36 |
 | All together | 117/120, 0/153, 1/36 | 165/180, 7/120, 21/36 |
-| All together, servo also believes the offset | 106/120, 17/158, 4/36 | 25/180, 120/120, 36/36 |
+| All together, servo also believes the offset (first run, with the scaling bug) | 106/120, 17/158, 4/36 | 25/180, 120/120, 36/36 |
 
 **Drift alone explains the arms' long-run false repairs:** 20 of 36 with drift only, 21 of 36 with every error together, and none with no added errors, offset, delay or jitter. The one legged false repair in a long run was on Go1, with every error together.
 
-**The last row is a serious limit.** Everywhere else in this rung, only the reading was wrong and the robot's servo knew the true joint angle. On many real robots the servo uses the same sensor, so it would believe the same wrong angle. In that version, at the harsh level:
-- **All six arms failed.** They asked for a repair in all 120 world and normal runs and all 36 long runs, and accuracy was 5% to 10%.
-- **G1 with arms in use also failed:** accuracy 32.5%, with 17 false repairs in 22 runs.
-- **The other five legged bodies were unchanged,** with accuracy 95% to 100%.
+**The last row is a serious limit for arms.** Everywhere else in this rung, only the reading was wrong and the robot's servo knew the true joint angle. On many real robots the servo uses the same sensor, so it would believe the same wrong angle.
 
-The method was not trained on this version, and its start-up check corrects the reading but not the command. That may be the cause, but this was not tested. The moderate level was not run with this servo version. The pre-registration promised this check on Franka and Go1 only; it was run on all 12 bodies.
+In the first run, seven bodies failed: all six arms and G1 with arms in use. The other five were unchanged, at 95% to 100%.
+Those seven are exactly the bodies with a joint that never moves in normal operation. For such a joint the self-model's input scaling divided by almost zero, so a tiny wrong angle became a huge input. That is a bug. It was
+fixed (`servo_check.py`) and the same episodes were run again on those seven bodies. The fix changed no count in the ordinary version, where the servo is not fooled.
+
+| Body | As first run | False repairs | With the scaling bug fixed | False repairs |
+|---|---|---|---|---|
+| G1, arms in use | 32.5% | 17/22 | 97.5% | 0/17 |
+| Franka Panda | 10.0% | 20/20 | 21.7% | 18/20 |
+| WidowX 250 | 8.3% | 20/20 | 8.3% | 19/20 |
+| SO-ARM100 | 5.0% | 20/20 | 11.7% | 17/20 |
+| Kuka iiwa 14 | 6.7% | 20/20 | 23.3% | 18/20 |
+| Rethink Sawyer | 5.0% | 20/20 | 20.0% | 18/20 |
+| UR5e | 6.7% | 20/20 | 6.7% | 20/20 |
+
+- **G1 with arms in use recovered fully.** Its failure was only the bug.
+- **All six arms still fail,** at 6.7% to 23.3% accuracy. The bug was not the main reason.
+- **The remaining cause is not established.** One candidate: the start-up check corrects the reading but not the command. That was not tested.
+- Small samples, training seeds, harsh level only. The moderate level was not run with this servo version.
+- The pre-registration promised this check on Franka and Go1 only; it was run on all 12 bodies.
+
+*Corrected 2026-12-28: the first version of this file did not know about the scaling bug and listed G1 with arms in use as failing.*
 
 ## A fault already there at start-up (no bar)
 20 runs per body with a weak joint or leg from the first step. Caught means a request within 120 s.
@@ -225,7 +242,7 @@ For body faults high is good. For everything else low is good. "(+1)" means a re
 - Simulation only. Error sizes come from training ranges in papers, one chip flyer and, for drift, our own choice.
 - **The robot has to be healthy, or clearly faulty, at start-up.** The check has no factory record to compare with.
 - Delay stays constant within a run, apart from jitter, and all joints share it. No dropped readings.
-- **The robots' controllers and servos read clean signals.** A real one may believe the same wrong sensor. With the servo fooled by the harsh joint offset, all six arms and G1 with arms in use failed.
+- **The robots' controllers and servos read clean signals.** A real one may believe the same wrong sensor. With the servo fooled by the harsh joint offset, all six arms failed.
 - Drift is a straight line and long runs are 10 minutes.
 - Each body has its own models. Body or world only, not which joint.
 

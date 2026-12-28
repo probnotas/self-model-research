@@ -16,7 +16,7 @@ def tab(bs,cs,hd,q):
 lc=["weak","damp","weak_s","damp_s","patch","floor","push","onefoot","healthy","long"]; lh=["Weak","Damped","Slow weak","Slow damped","Patch","Floor","Push","One foot","Normal","Long normal"]
 cc=["weak","damp","stick","weak_s","damp_s","stick_s","force","obstacle","load","healthy","long"]; ch=["Weak","Damped","Friction","Slow weak","Slow damped","Slow friction","Push","Firm obstacle","Load*","Normal","Long normal"]
 tabs="".join(f"\n**{t}, {q}**\n"+tab(b,c,h,q) for t,b,c,h in (("Legged",L,lc,lh),("Arms",A,cc,ch)) for q in LV)
-vn=dict(none="None",offset="Joint offset",drift="Joint drift",imu_offsets="IMU offsets",delay="Delay",imu_delay="Extra IMU delay",jitter="Jitter",all="All together",all_servo="All together, servo also believes the offset")
+vn=dict(none="None",offset="Joint offset",drift="Joint drift",imu_offsets="IMU offsets",delay="Delay",imu_delay="Extra IMU delay",jitter="Jitter",all="All together",all_servo="All together, servo also believes the offset (first run, with the scaling bug)")
 def ex(v,bs,k,i=None):
     bs=[b for b in bs if b in X and v in X[b]]
     return None if not bs else sum(X[b][v][k] if i is None else X[b][v][k][i] for b in bs)
@@ -29,8 +29,8 @@ t=f"""# Rung 25 (Stage 3): sensor offset, drift and delay, on 12 simulated robot
 > **For investors.** In simulation, 12 different robots kept checking themselves while their sensors read slightly wrong, wandered and arrived late, as real sensors do. In its first 20 seconds each robot
 > measured its own sensor errors and corrected for them. At the moderate error level, accuracy was {p(V['H1']['lowest'])} to 100% on every robot, with {fm[0]} wrong repair requests in {fm[1]:,} cases. Without that
 > start-up check, the previous method fell below 90% on {12-n90('moderate')} of the 12. **One limit:** when an arm's joint sensors kept drifting fast, the arms often asked for a repair they did not need within ten
-> minutes. **A second limit is more serious:** these tests assume each robot's motor controller still knows the true joint angle. In a small extra check where the controller believed the wrong angle too, all six arms and
-> the G1 with arms in use failed. The error sizes are assumptions, not measurements of these robots. Nothing here has run on hardware.
+> minutes. **A second limit is more serious:** these tests assume each robot's motor controller still knows the true joint angle. In a small extra check where the controller believed the wrong angle too, all six arms
+> failed. The error sizes are assumptions, not measurements of these robots. Nothing here has run on hardware.
 
 **Simulation only.** Pre-registered in `PREREG.md`, commit 2074bd3, pushed before any test episode. The method was never given the onset time or the true sensor errors.
 
@@ -115,7 +115,7 @@ For body faults high is good. For everything else low is good. "(+1)" means a re
 - Simulation only. Error sizes come from training ranges in papers, one chip flyer and, for drift, our own choice.
 - **The robot has to be healthy, or clearly faulty, at start-up.** The check has no factory record to compare with.
 - Delay stays constant within a run, apart from jitter, and all joints share it. No dropped readings.
-- **The robots' controllers and servos read clean signals.** A real one may believe the same wrong sensor. With the servo fooled by the harsh joint offset, all six arms and G1 with arms in use failed.
+- **The robots' controllers and servos read clean signals.** A real one may believe the same wrong sensor. With the servo fooled by the harsh joint offset, all six arms failed.
 - Drift is a straight line and long runs are 10 minutes.
 - Each body has its own models. Body or world only, not which joint.
 

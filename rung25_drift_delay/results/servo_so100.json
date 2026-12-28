@@ -1,0 +1,36 @@
+{
+ "all": {
+  "accuracy": 1.0,
+  "body": [
+   30,
+   30
+  ],
+  "world_right": [
+   10,
+   10
+  ],
+  "false": [
+   0,
+   20
+  ],
+  "long_false": 4,
+  "long_hours": 1.0
+ },
+ "all_servo": {
+  "accuracy": 0.11666666666666667,
+  "body": [
+   7,
+   30
+  ],
+  "world_right": [
+   0,
+   10
+  ],
+  "false": [
+   17,
+   20
+  ],
+  "long_false": 6,
+  "long_hours": 1.0
+ }
+}
