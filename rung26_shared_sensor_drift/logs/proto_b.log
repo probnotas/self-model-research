@@ -1,0 +1,33 @@
+so100 separate/old {'body': [17, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 1, 'creep': [None, 239, 307]}
+so100 separate/scale {'body': [17, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 1, 'creep': [None, 239, 307]}
+so100 separate/fixed {'body': [18, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 1, 'creep': [None, 234, 262]}
+so100 separate/track {'body': [18, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [184, 179, 152]}
+so100 shared/old {'body': [17, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [69, 4, 152]}
+so100 shared/scale {'body': [18, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [134, 169, 222]}
+so100 shared/fixed {'body': [18, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [134, 179, 152]}
+so100 shared/track {'body': [18, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [134, 154, 152]}
+[so100 358 s]
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+iiwa14 separate/old {'body': [16, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [108, None, None]}
+iiwa14 separate/scale {'body': [16, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [108, None, None]}
+iiwa14 separate/fixed {'body': [16, 18], 'false': [1, 12], 'world': [6, 6], 'long_false': 0, 'creep': [108, None, None]}
+iiwa14 separate/track {'body': [16, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [103, 208, 155]}
+iiwa14 shared/old {'body': [15, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [103, 213, 220]}
+iiwa14 shared/scale {'body': [15, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [103, 213, 220]}
+iiwa14 shared/fixed {'body': [15, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [103, 208, 155]}
+iiwa14 shared/track {'body': [15, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [103, 213, 155]}
+[iiwa14 307 s]
+sawyer separate/old {'body': [18, 18], 'false': [1, 12], 'world': [6, 6], 'long_false': 2, 'creep': [443, 380, 552]}
+sawyer separate/scale {'body': [18, 18], 'false': [1, 12], 'world': [6, 6], 'long_false': 2, 'creep': [443, 380, 552]}
+sawyer separate/fixed {'body': [18, 18], 'false': [1, 12], 'world': [6, 6], 'long_false': 1, 'creep': [None, 380, 462]}
+sawyer separate/track {'body': [18, 18], 'false': [1, 12], 'world': [6, 6], 'long_false': 0, 'creep': [153, 150, 162]}
+sawyer shared/old {'body': [18, 18], 'false': [3, 12], 'world': [5, 6], 'long_false': 1, 'creep': [148, 305, -3]}
+sawyer shared/scale {'body': [18, 18], 'false': [1, 12], 'world': [6, 6], 'long_false': 0, 'creep': [113, 200, 117]}
+sawyer shared/fixed {'body': [18, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [153, 150, 137]}
+sawyer shared/track {'body': [18, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [143, 150, 117]}
+[sawyer 342 s]

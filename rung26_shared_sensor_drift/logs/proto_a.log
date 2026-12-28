@@ -1,0 +1,37 @@
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+panda separate/old {'body': [17, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 4, 'creep': [261, 195, 401]}
+panda separate/scale {'body': [17, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 4, 'creep': [261, 195, 401]}
+panda separate/fixed {'body': [17, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 4, 'creep': [201, 195, 401]}
+panda separate/track {'body': [18, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [131, 180, 91]}
+panda shared/old {'body': [17, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [166, 210, 151]}
+panda shared/scale {'body': [17, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [171, 210, 151]}
+panda shared/fixed {'body': [17, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [131, 155, 126]}
+panda shared/track {'body': [18, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [131, 155, 126]}
+[panda 414 s]
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+wx250s separate/old {'body': [12, 18], 'false': [1, 12], 'world': [6, 6], 'long_false': 2, 'creep': [None, None, None]}
+wx250s separate/scale {'body': [12, 18], 'false': [1, 12], 'world': [6, 6], 'long_false': 2, 'creep': [None, None, None]}
+wx250s separate/fixed {'body': [13, 18], 'false': [1, 12], 'world': [6, 6], 'long_false': 2, 'creep': [None, None, None]}
+wx250s separate/track {'body': [15, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [410, None, 337]}
+wx250s shared/old {'body': [15, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [355, 632, 452]}
+wx250s shared/scale {'body': [15, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [355, 632, 452]}
+wx250s shared/fixed {'body': [16, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [410, 537, 337]}
+wx250s shared/track {'body': [16, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [410, None, 337]}
+[wx250s 363 s]
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+ur5e separate/old {'body': [18, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 2, 'creep': [156, 179, None]}
+ur5e separate/scale {'body': [18, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 2, 'creep': [156, 179, None]}
+ur5e separate/fixed {'body': [18, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 2, 'creep': [156, 179, None]}
+ur5e separate/track {'body': [18, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [96, 114, 171]}
+ur5e shared/old {'body': [18, 18], 'false': [1, 12], 'world': [6, 6], 'long_false': 0, 'creep': [56, 109, 201]}
+ur5e shared/scale {'body': [18, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [86, 114, 201]}
+ur5e shared/fixed {'body': [18, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [86, 114, 171]}
+ur5e shared/track {'body': [18, 18], 'false': [0, 12], 'world': [6, 6], 'long_false': 0, 'creep': [86, 114, 171]}
+[ur5e 263 s]

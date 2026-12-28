@@ -1,0 +1,50 @@
+{
+ "trick": {
+  "accuracy": 0.05,
+  "body": [
+   3,
+   30
+  ],
+  "world_right": [
+   0,
+   10
+  ],
+  "false": [
+   20,
+   20
+  ],
+  "long_false": 6
+ },
+ "trick_moving": {
+  "accuracy": 1.0,
+  "body": [
+   30,
+   30
+  ],
+  "world_right": [
+   10,
+   10
+  ],
+  "false": [
+   1,
+   20
+  ],
+  "long_false": 4
+ },
+ "true": {
+  "accuracy": 0.9333333333333333,
+  "body": [
+   29,
+   30
+  ],
+  "world_right": [
+   9,
+   10
+  ],
+  "false": [
+   2,
+   20
+  ],
+  "long_false": 1
+ }
+}

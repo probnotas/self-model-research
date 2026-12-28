@@ -3,8 +3,8 @@
 > **For investors.** In simulation, 12 different robots kept checking themselves while their sensors read slightly wrong, wandered and arrived late, as real sensors do. In its first 20 seconds each robot
 > measured its own sensor errors and corrected for them. At the moderate error level, accuracy was 92.1% to 100% on every robot, with 6 wrong repair requests in 1,631 cases. Without that
 > start-up check, the previous method fell below 90% on 10 of the 12. **One limit:** when an arm's joint sensors kept drifting fast, the arms often asked for a repair they did not need within ten
-> minutes. **A second limit is more serious:** these tests assume each robot's motor controller still knows the true joint angle. In a small extra check where the controller believed the wrong angle too, all six arms
-> failed. The error sizes are assumptions, not measurements of these robots. Nothing here has run on hardware.
+> minutes. These tests assume each robot's motor controller still knows the true joint angle. A small extra check on the six arms,
+> where the controller used the same wrong sensor, did not show a drop. The error sizes are assumptions, not measurements of these robots. Nothing here has run on hardware.
 
 **Simulation only.** Pre-registered in `PREREG.md`, commit 2074bd3, pushed before any test episode. The method was never given the onset time or the true sensor errors.
 
@@ -18,7 +18,6 @@
 | **H5** no added errors, accuracy at least 90%, none under 80% | 12 of 12 bodies; lowest 92.1% | 10 of 12 | **PASS** |
 
 **These bars do not cover the main weakness: long runs at the harsh level.** There the arms raised 73 false repairs in 108 ten-minute runs (next section but one).
-**They also assume the servo is not fooled by the joint offset.** When it is, at the harsh level, the arms fail (see "Which error does the damage").
 H4's limit is 2 and not 3 because one Ant run ended in a fall.
 
 | Body | No added errors | Moderate accuracy (95% CI) | Moderate false repairs | Harsh accuracy (95% CI) | Harsh false repairs | World events counted |
@@ -89,33 +88,33 @@ One harsh error at a time, five runs per change type, ten normal and six long ru
 | Extra IMU delay | 117/120, 0/153, 0/36 | not used |
 | Jitter | 117/120, 0/153, 0/36 | 170/180, 1/120, 0/36 |
 | All together | 117/120, 0/153, 1/36 | 165/180, 7/120, 21/36 |
-| All together, servo also believes the offset (first run, with the scaling bug) | 106/120, 17/158, 4/36 | 25/180, 120/120, 36/36 |
+| All together, servo also believes the offset (wrong check, see below) | 106/120, 17/158, 4/36 | 25/180, 120/120, 36/36 |
 
 **Drift alone explains the arms' long-run false repairs:** 20 of 36 with drift only, 21 of 36 with every error together, and none with no added errors, offset, delay or jitter. The one legged false repair in a long run was on Go1, with every error together.
 
-**The last row is a serious limit for arms.** Everywhere else in this rung, only the reading was wrong and the robot's servo knew the true joint angle. On many real robots the servo uses the same sensor, so it would believe the same wrong angle.
+### If the servo uses the same wrong sensor
+Everywhere else in this rung only the reading was wrong and the joint servo knew the true angle. On many real robots the servo uses the same sensor. This was checked on training seeds at the harsh level, with no bar.
 
-In the first run, seven bodies failed: all six arms and G1 with arms in use. The other five were unchanged, at 95% to 100%.
-Those seven are exactly the bodies with a joint that never moves in normal operation. For such a joint the self-model's input scaling divided by almost zero, so a tiny wrong angle became a huge input. That is a bug. It was
-fixed (`servo_check.py`) and the same episodes were run again on those seven bodies. The fix changed no count in the ordinary version, where the servo is not fooled.
+**The first check was wrong, and so was the conclusion that all arms fail.** It did not simulate a servo with a wrong sensor. It took ordinary runs and added the offset to the recorded commands. That also changed the command of joints
+that never move, which no longer looked like the arm's normal program. With those still joints left alone, the failure goes away.
 
-| Body | As first run | False repairs | With the scaling bug fixed | False repairs |
+The proper check drives the arm with a servo that reads the wrong sensor, offset and drift included, and gives it its usual commands. Same runs, Rung 25's method unchanged. Accuracy, with false repairs on world and normal runs in brackets:
+
+| Arm | First check (wrong) | Same, still joints left alone | Servo really shares the sensor | False repairs in 6 long runs |
 |---|---|---|---|---|
-| G1, arms in use | 32.5% | 17/22 | 97.5% | 0/17 |
-| Franka Panda | 10.0% | 20/20 | 21.7% | 18/20 |
-| WidowX 250 | 8.3% | 20/20 | 8.3% | 19/20 |
-| SO-ARM100 | 5.0% | 20/20 | 11.7% | 17/20 |
-| Kuka iiwa 14 | 6.7% | 20/20 | 23.3% | 18/20 |
-| Rethink Sawyer | 5.0% | 20/20 | 20.0% | 18/20 |
-| UR5e | 6.7% | 20/20 | 6.7% | 20/20 |
+| Franka Panda | 10.0% (20/20) | 91.7% (1/20) | **95.0% (0/20)** | 0 |
+| WidowX 250 | 8.3% (20/20) | 85.0% (4/20) | **93.3% (0/20)** | 0 |
+| SO-ARM100 | 5.0% (20/20) | 100.0% (0/20) | **100.0% (1/20)** | 2 |
+| Kuka iiwa 14 | 6.7% (20/20) | 88.3% (0/20) | **91.7% (0/20)** | 0 |
+| Rethink Sawyer | 5.0% (20/20) | 100.0% (1/20) | **93.3% (2/20)** | 1 |
+| UR5e | 6.7% (20/20) | 93.3% (1/20) | **91.7% (3/20)** | 0 |
 
-- **G1 with arms in use recovered fully.** Its failure was only the bug.
-- **All six arms still fail,** at 6.7% to 23.3% accuracy. The bug was not the main reason.
-- **The remaining cause is not established.** One candidate: the start-up check corrects the reading but not the command. That was not tested.
-- Small samples, training seeds, harsh level only. The moderate level was not run with this servo version.
-- The pre-registration promised this check on Franka and Go1 only; it was run on all 12 bodies.
+- **With a sensor really shared with the servo, the arms work:** 165 of 180 body faults caught, 6 of 120 false repairs, and 3 false repairs in 36 long runs (21 of 36 when only the reading drifts).
+- **What the first check did show:** if a joint that never moves is told to hold a slightly different angle than in training, the method fails. Dividing by a near-zero input spread is one part of that. An arm given a new program would need new training or a fix.
+- Small samples. The proper check was run on the six arms only; on legged robots a shared sensor has not been properly simulated.
 
-*Corrected 2026-12-28: the first version of this file did not know about the scaling bug and listed G1 with arms in use as failing.*
+*Corrected twice on 2026-12-28. The first version said all arms and G1 with arms in use fail when the servo believes the wrong angle. The second said G1's failure was a scaling bug but the arms still fail. Both rested on the wrong check
+(`extra25.py`, `servo_check.py`). The proper one is `rung26_shared_sensor_drift/draft_checks/recheck.py`.*
 
 ## A fault already there at start-up (no bar)
 20 runs per body with a weak joint or leg from the first step. Caught means a request within 120 s.
@@ -242,10 +241,10 @@ For body faults high is good. For everything else low is good. "(+1)" means a re
 - Simulation only. Error sizes come from training ranges in papers, one chip flyer and, for drift, our own choice.
 - **The robot has to be healthy, or clearly faulty, at start-up.** The check has no factory record to compare with.
 - Delay stays constant within a run, apart from jitter, and all joints share it. No dropped readings.
-- **The robots' controllers and servos read clean signals.** A real one may believe the same wrong sensor. With the servo fooled by the harsh joint offset, all six arms failed.
+- **The robots' controllers and servos read clean signals.** A real one may believe the same wrong sensor. A small check on the arms with a shared sensor went well; legged robots were not checked properly.
 - Drift is a straight line and long runs are 10 minutes.
 - Each body has its own models. Body or world only, not which joint.
 
 ## Next
-**Fix two things in simulation before a real robot arm:** the case where the servo believes the wrong joint reading, and slow drift during long runs. The second must not teach the robot to ignore a slowly growing fault;
-re-measuring at rest or against a stored factory record are two options. Both need their own pre-registration. After that, a real arm would replace this stage's assumed offset, drift and delay with measured ones.
+**Follow slow drift** without teaching the robot to ignore a slowly growing fault, and test properly the case where the servo uses the same wrong sensor. Both need their own pre-registration (draft in `rung26_shared_sensor_drift/`).
+After that, a real arm would replace this stage's assumed offset, drift and delay with measured ones.

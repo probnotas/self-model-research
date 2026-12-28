@@ -1,0 +1,7 @@
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+so100 {'trick': [0.05, [3, 30], [0, 10], [20, 20], 6], 'trick_moving': [1.0, [30, 30], [10, 10], [0, 20], 4], 'true': [1.0, [30, 30], [10, 10], [1, 20], 2]} 171 s
+iiwa14 {'trick': [0.06666666666666667, [4, 30], [0, 10], [20, 20], 6], 'trick_moving': [0.8833333333333333, [23, 30], [10, 10], [0, 20], 3], 'true': [0.9166666666666667, [25, 30], [10, 10], [0, 20], 0]} 922 s
+sawyer {'trick': [0.05, [3, 30], [0, 10], [20, 20], 6], 'trick_moving': [1.0, [30, 30], [10, 10], [1, 20], 4], 'true': [0.9333333333333333, [29, 30], [9, 10], [2, 20], 1]} 288 s
