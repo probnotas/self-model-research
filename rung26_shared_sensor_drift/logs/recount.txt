@@ -1,0 +1,10 @@
+recount matches the scorer on 139 body/method/level sets
+arms, separate, harsh: long false of 108 {'track': 1, 'fixed': 53, 'old': 62} | 10 min faults caught of 120 {'track': 114, 'fixed': 68, 'old': 71}
+track sep_harsh long30 {'g1': [], 'g1_carry': [], 'h1': [], 'go1': [], 'anymal': [], 'ant': [], 'panda': [855], 'wx250s': [690, 945, 1365, 655], 'so100': [1755, 1375], 'iiwa14': [1745, 1455, 1475], 'sawyer': [435], 'ur5e': [1195, 1125, 695]}
+track sep_harsh fast {'g1': [], 'g1_carry': [], 'h1': [], 'go1': [], 'anymal': [], 'ant': [], 'panda': [585], 'wx250s': [540], 'so100': [370, 345], 'iiwa14': [290, 245, 205, 165, 475], 'sawyer': [250, 150], 'ur5e': [590, 600, 540]}
+fixed sep_harsh long30 {'g1': [1270], 'g1_carry': [1590, 1715], 'h1': [], 'go1': [815, 1155, 1075, 1165, 1150, 1325], 'anymal': [], 'ant': [], 'panda': [1425, 500, 195, 520, 300, 1480], 'wx250s': [310, 220, 350, 950, 315], 'so100': [520, 800, 280, 860, 490, 360], 'iiwa14': [180, 170, 1065, 220], 'sawyer': [250], 'ur5e': [1755, 400, 590, 380, 405, 340]}
+fixed sep_harsh fast {'g1': [], 'g1_carry': [560], 'h1': [], 'go1': [550, 395, 475], 'anymal': [], 'ant': [], 'panda': [555, 570, 395, 465, 540, 525, 310, 475, 215], 'wx250s': [205, 260, 235, 195, 155], 'so100': [160, 310, 135, 235, 105, 500, 495, 300], 'iiwa14': [205, 200, 115], 'sawyer': [180, 220, 240, 195, 115], 'ur5e': [255, 305, 180, 460, 580, 485, 185, 315]}
+track sh_harsh long30 {'g1': [], 'g1_carry': [], 'h1': [365, 1600, 170], 'go1': [965, 955], 'anymal': [1495, 1500, 1515, 1740], 'panda': [], 'wx250s': [], 'so100': [], 'iiwa14': [], 'sawyer': [270], 'ur5e': []}
+track sh_harsh fast {'g1': [], 'g1_carry': [], 'h1': [315, 575, 440, 115], 'go1': [], 'anymal': [590, 365], 'panda': [], 'wx250s': [], 'so100': [], 'iiwa14': [], 'sawyer': [], 'ur5e': []}
+fixed sh_harsh long30 {'g1': [1665], 'g1_carry': [], 'h1': [530, 235], 'go1': [605, 835, 1485], 'anymal': [], 'panda': [], 'wx250s': [], 'so100': [], 'iiwa14': [], 'sawyer': [], 'ur5e': []}
+fixed sh_harsh fast {'g1': [], 'g1_carry': [], 'h1': [555, 115], 'go1': [570], 'anymal': [365], 'panda': [], 'wx250s': [], 'so100': [], 'iiwa14': [], 'sawyer': [], 'ur5e': []}
