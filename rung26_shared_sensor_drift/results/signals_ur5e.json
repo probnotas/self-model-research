@@ -1,0 +1,13 @@
+{
+ "body": "ur5e",
+ "runs": 10,
+ "identical": true,
+ "forbidden_reads_refused": "16/16",
+ "method_inputs": [
+  "b",
+  "M",
+  "fps",
+  "q",
+  "seed"
+ ]
+}

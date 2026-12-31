@@ -1,0 +1,176 @@
+verdict
+   H1 {"false": 0, "runs": 48, "limit": 4.444444444444445, "passed": true}
+   H2 {"bodies": 12, "of": 12, "lowest": 0.9375, "passed": true}
+   H3 {"caught": 59, "runs": 60, "passed": true}
+   H4 {"bodies": 10, "of": 11, "lowest": 0.8407608695652173, "passed": true}
+   H5 {"separate": 12, "highest_separate": 0.025, "shared": 11, "highest_shared": 0.023255813953488372, "passed": true}
+without_following
+   H1 {"false": 19, "runs": 48, "limit": 4.444444444444445, "passed": false}
+   H2 {"bodies": 12, "of": 12, "lowest": 0.9166666666666667, "passed": true}
+   H3 {"caught": 40, "runs": 60, "passed": false}
+   H4 {"bodies": 10, "of": 11, "lowest": 0.8407608695652173, "passed": true}
+   H5 {"separate": 10, "highest_separate": 0.1, "shared": 11, "highest_shared": 0.023255813953488372, "passed": true}
+STOP RULE: bodies under 90% separate harsh: 0 (stop if more than 3) | arms' slow faults missed: 1 of 60 (stop if more than 20%)
+
+track sep_harsh
+| g1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [28, 28] | false [0, 48] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 170.03}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 0, 'median_s': 379.04}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| g1_carry | 93.8 (88.8 to 98.8) | body [35, 40] | world [13, 13] | false [0, 33] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 2, 'median_s': 206.64999999999998}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 1, 'median_s': 559.34}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 1, 'counted': 1, 'n': 3}}
+| h1 | 96.2 (91.2 to 100.0) | body [37, 40] | world [25, 25] | false [0, 45] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 209.0}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 0, 'median_s': 1095.56}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| go1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 242.14}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 0, 'median_s': 849.02}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| anymal | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 272.40999999999997}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 0, 'median_s': 475.06}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| ant | 100.0 (100.0 to 100.0) | body [37, 37] | world [39, 39] | false [0, 57] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 259.775}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 0, 'median_s': 513.9}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| panda | 99.2 (97.5 to 100.0) | body [59, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 147.98000000000002}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 500.46000000000004}, 'fast': {'false': 0, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| wx250s | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'long30': {'false': 1, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 9, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 291.72}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 414.77}, 'fast': {'false': 1, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| so100 | 97.5 (92.5 to 100.0) | body [60, 60] | world [19, 20] | false [1, 40] | long 0 in 1.3 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 181.29000000000002}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 410.78}, 'fast': {'false': 0, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| iiwa14 | 95.8 (91.7 to 99.2) | body [55, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'long30': {'false': 1, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 214.84}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 520.36}, 'fast': {'false': 1, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| sawyer | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 153.39000000000001}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 361.01}, 'fast': {'false': 2, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| ur5e | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 115.32}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 303.39}, 'fast': {'false': 1, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+
+track sh_harsh
+| g1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [28, 28] | false [0, 48] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 177.53}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 0, 'median_s': 409.04}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| g1_carry | 93.8 (88.8 to 98.8) | body [35, 40] | world [15, 15] | false [0, 35] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 3, 'median_s': 193.38}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 1, 'median_s': 734.34}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 1, 'counted': 1, 'n': 3}}
+| h1 | 84.1 (75.7 to 91.6) | body [29, 40] | world [22, 23] | false [1, 43] | long 0 in 0.5 h | {'long30': {'false': 1, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 1, 'median_s': 218.43}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 1, 'median_s': 605.56}, 'fast': {'false': 1, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 0, 'counted': 0, 'n': 3}}
+| go1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 242.98000000000002}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 0, 'median_s': 364.02}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| anymal | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 249.74}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 0, 'median_s': 295.06}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 2, 'counted': 3, 'n': 3}}
+| panda | 99.2 (97.5 to 100.0) | body [59, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 145.48000000000002}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 495.46000000000004}, 'fast': {'false': 0, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| wx250s | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 267.22}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 439.77}, 'fast': {'false': 0, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| so100 | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 179.09}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 353.28}, 'fast': {'false': 0, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| iiwa14 | 95.8 (91.7 to 99.2) | body [55, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 205.25}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 870.36}, 'fast': {'false': 0, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| sawyer | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 153.39000000000001}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 361.01}, 'fast': {'false': 0, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| ur5e | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 113.94}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 263.39}, 'fast': {'false': 0, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+
+track sep_moderate
+| g1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [28, 28] | false [0, 48] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| g1_carry | 93.8 (88.8 to 98.8) | body [35, 40] | world [13, 13] | false [0, 33] | long 0 in 0.5 h | {'weak0': {'caught': 1, 'counted': 1, 'n': 3}}
+| h1 | 95.0 (90.0 to 98.8) | body [36, 40] | world [25, 25] | false [0, 45] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| go1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| anymal | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| ant | 100.0 (100.0 to 100.0) | body [37, 37] | world [39, 39] | false [0, 57] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| panda | 99.2 (97.5 to 100.0) | body [59, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| wx250s | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| so100 | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| iiwa14 | 95.8 (91.7 to 99.2) | body [55, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| sawyer | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| ur5e | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+
+track sh_moderate
+| g1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [29, 29] | false [0, 49] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| g1_carry | 90.0 (83.8 to 96.2) | body [32, 40] | world [11, 11] | false [0, 31] | long 0 in 0.5 h | {'weak0': {'caught': 2, 'counted': 2, 'n': 3}}
+| h1 | 96.2 (91.0 to 100.0) | body [36, 39] | world [20, 20] | false [0, 40] | long 0 in 0.5 h | {'weak0': {'caught': 2, 'counted': 2, 'n': 3}}
+| go1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| anymal | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| panda | 99.2 (97.5 to 100.0) | body [59, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| wx250s | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| so100 | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| iiwa14 | 95.8 (91.7 to 99.2) | body [55, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| sawyer | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| ur5e | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+
+track sep_grounded
+| g1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [28, 28] | false [0, 48] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| g1_carry | 93.8 (88.8 to 98.8) | body [35, 40] | world [13, 13] | false [0, 33] | long 0 in 0.5 h | {'weak0': {'caught': 1, 'counted': 1, 'n': 3}}
+| h1 | 96.2 (91.2 to 100.0) | body [37, 40] | world [25, 25] | false [0, 45] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| go1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| anymal | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| ant | 100.0 (100.0 to 100.0) | body [37, 37] | world [39, 39] | false [0, 57] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| panda | 99.2 (97.5 to 100.0) | body [59, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| wx250s | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| so100 | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| iiwa14 | 95.8 (91.7 to 99.2) | body [55, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| sawyer | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| ur5e | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+
+fixed sep_harsh
+| g1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [28, 28] | false [0, 48] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 170.82}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 0, 'median_s': 699.04}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| g1_carry | 93.8 (88.8 to 98.8) | body [35, 40] | world [13, 13] | false [0, 33] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 2, 'median_s': 186.14999999999998}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 1, 'median_s': 609.34}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 1, 'counted': 1, 'n': 3}}
+| h1 | 96.2 (91.2 to 100.0) | body [37, 40] | world [25, 25] | false [0, 45] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 240.76999999999998}, 'creep30': {'caught': 0, 'n': 1, 'early': 0, 'fell': 0, 'median_s': None}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| go1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 227.46}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 0, 'median_s': 419.02}, 'fast': {'false': 1, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| anymal | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 272.40999999999997}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 0, 'median_s': 680.06}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| ant | 100.0 (100.0 to 100.0) | body [37, 37] | world [39, 39] | false [0, 57] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 272.275}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 0, 'median_s': 538.9}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| panda | 96.7 (93.3 to 99.2) | body [56, 60] | world [20, 20] | false [0, 40] | long 4 in 1.3 h | {'long30': {'false': 1, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 3, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 238.1}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 920.46}, 'fast': {'false': 2, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| wx250s | 91.7 (86.7 to 95.8) | body [50, 60] | world [20, 20] | false [4, 40] | long 2 in 1.3 h | {'long30': {'false': 1, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 8, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 179.28}, 'creep30': {'caught': 1, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 113.96000000000001}, 'fast': {'false': 1, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| so100 | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 5 in 1.3 h | {'long30': {'false': 1, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 277.85}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 848.28}, 'fast': {'false': 1, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| iiwa14 | 92.5 (87.5 to 96.7) | body [51, 60] | world [20, 20] | false [0, 40] | long 4 in 1.3 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 6, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 243.54999999999998}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 295.36}, 'fast': {'false': 1, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 2, 'counted': 3, 'n': 3}}
+| sawyer | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [3, 40] | long 1 in 1.3 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 285.08000000000004}, 'creep30': {'caught': 1, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 328.58}, 'fast': {'false': 0, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| ur5e | 98.3 (95.8 to 100.0) | body [58, 60] | world [20, 20] | false [0, 40] | long 3 in 1.3 h | {'long30': {'false': 1, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 9, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 194.76}, 'creep30': {'caught': 1, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 1038.72}, 'fast': {'false': 2, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+
+fixed sh_harsh
+| g1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [28, 28] | false [0, 48] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 183.32}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 0, 'median_s': 629.04}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| g1_carry | 93.8 (88.8 to 98.8) | body [35, 40] | world [15, 15] | false [0, 35] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 3, 'median_s': 189.87}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 1, 'median_s': 689.34}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 1, 'counted': 1, 'n': 3}}
+| h1 | 84.1 (75.7 to 91.6) | body [29, 40] | world [22, 23] | false [1, 43] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 1, 'median_s': 215.93}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 1, 'median_s': 615.56}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 0, 'counted': 0, 'n': 3}}
+| go1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [1, 60] | long 0 in 0.5 h | {'long30': {'false': 1, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 212.98000000000002}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 0, 'median_s': 364.02}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| anymal | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 257.8}, 'creep30': {'caught': 1, 'n': 1, 'early': 0, 'fell': 0, 'median_s': 390.06}, 'fast': {'false': 0, 'n': 1, 'hours': 0.16666666666666666}, 'weak0': {'caught': 2, 'counted': 3, 'n': 3}}
+| panda | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 147.98000000000002}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 452.96000000000004}, 'fast': {'false': 0, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| wx250s | 98.3 (95.8 to 100.0) | body [58, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 8, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 315.86}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 854.77}, 'fast': {'false': 0, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| so100 | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 191.0}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 433.28}, 'fast': {'false': 0, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| iiwa14 | 95.0 (90.8 to 98.3) | body [54, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 272.6}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 1037.8600000000001}, 'fast': {'false': 0, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 2, 'counted': 3, 'n': 3}}
+| sawyer | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 157.75}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 361.01}, 'fast': {'false': 0, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| ur5e | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'long30': {'false': 0, 'n': 1, 'hours': 0.5}, 'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 116.44}, 'creep30': {'caught': 2, 'n': 2, 'early': 0, 'fell': 0, 'median_s': 255.89}, 'fast': {'false': 0, 'n': 2, 'hours': 0.3333333333333333}, 'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+
+fixed sep_moderate
+| g1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [28, 28] | false [0, 48] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| g1_carry | 93.8 (88.8 to 98.8) | body [35, 40] | world [13, 13] | false [0, 33] | long 0 in 0.5 h | {'weak0': {'caught': 1, 'counted': 1, 'n': 3}}
+| h1 | 95.0 (90.0 to 98.8) | body [36, 40] | world [25, 25] | false [0, 45] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| go1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| anymal | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| ant | 100.0 (100.0 to 100.0) | body [37, 37] | world [39, 39] | false [0, 57] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| panda | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| wx250s | 98.3 (95.8 to 100.0) | body [58, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| so100 | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| iiwa14 | 95.0 (90.8 to 98.3) | body [54, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 2, 'counted': 3, 'n': 3}}
+| sawyer | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| ur5e | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+
+fixed sh_moderate
+| g1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [29, 29] | false [0, 49] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| g1_carry | 90.0 (83.8 to 96.2) | body [32, 40] | world [11, 11] | false [0, 31] | long 0 in 0.5 h | {'weak0': {'caught': 2, 'counted': 2, 'n': 3}}
+| h1 | 96.2 (91.0 to 100.0) | body [36, 39] | world [20, 20] | false [0, 40] | long 0 in 0.5 h | {'weak0': {'caught': 2, 'counted': 2, 'n': 3}}
+| go1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| anymal | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| panda | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| wx250s | 98.3 (95.8 to 100.0) | body [58, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| so100 | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| iiwa14 | 95.0 (90.8 to 98.3) | body [54, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 2, 'counted': 3, 'n': 3}}
+| sawyer | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| ur5e | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+
+fixed sep_grounded
+| g1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [28, 28] | false [0, 48] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| g1_carry | 93.8 (88.8 to 98.8) | body [35, 40] | world [13, 13] | false [0, 33] | long 0 in 0.5 h | {'weak0': {'caught': 1, 'counted': 1, 'n': 3}}
+| h1 | 96.2 (91.2 to 100.0) | body [37, 40] | world [25, 25] | false [0, 45] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| go1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| anymal | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| ant | 100.0 (100.0 to 100.0) | body [37, 37] | world [39, 39] | false [0, 57] | long 0 in 0.5 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| panda | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| wx250s | 98.3 (95.8 to 100.0) | body [58, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| so100 | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| iiwa14 | 95.0 (90.8 to 98.3) | body [54, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 2, 'counted': 3, 'n': 3}}
+| sawyer | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+| ur5e | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [1, 40] | long 0 in 1.3 h | {'weak0': {'caught': 3, 'counted': 3, 'n': 3}}
+
+old sep_harsh
+| g1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [28, 28] | false [0, 48] | long 0 in 0.5 h | {'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 163.32}}
+| g1_carry | 93.8 (88.8 to 98.8) | body [35, 40] | world [13, 13] | false [0, 33] | long 0 in 0.5 h | {'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 2, 'median_s': 195.43}}
+| h1 | 96.2 (91.2 to 100.0) | body [37, 40] | world [25, 25] | false [0, 45] | long 0 in 0.5 h | {'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 179.0}}
+| go1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 237.46}}
+| anymal | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 244.74}}
+| ant | 98.6 (95.9 to 100.0) | body [36, 37] | world [39, 39] | false [0, 57] | long 0 in 0.5 h | {'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 214.77499999999998}}
+| panda | 95.0 (88.3 to 99.2) | body [57, 60] | world [19, 20] | false [1, 40] | long 4 in 1.3 h | {'creep': {'caught': 7, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 384.96}}
+| wx250s | 93.3 (89.2 to 97.5) | body [52, 60] | world [20, 20] | false [4, 40] | long 2 in 1.3 h | {'creep': {'caught': 7, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 270.36}}
+| so100 | 100.0 (100.0 to 100.0) | body [60, 60] | world [20, 20] | false [0, 40] | long 3 in 1.3 h | {'creep': {'caught': 6, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 358.32}}
+| iiwa14 | 90.8 (85.8 to 95.8) | body [49, 60] | world [20, 20] | false [0, 40] | long 5 in 1.3 h | {'creep': {'caught': 7, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 308.42}}
+| sawyer | 97.5 (92.5 to 100.0) | body [60, 60] | world [19, 20] | false [6, 40] | long 3 in 1.3 h | {'creep': {'caught': 8, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 250.08}}
+| ur5e | 96.7 (93.3 to 99.2) | body [56, 60] | world [20, 20] | false [0, 40] | long 3 in 1.3 h | {'creep': {'caught': 6, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 222.85}}
+
+old sh_harsh
+| g1 | 100.0 (100.0 to 100.0) | body [40, 40] | world [28, 28] | false [0, 48] | long 0 in 0.5 h | {'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 180.82}}
+| g1_carry | 93.8 (88.8 to 98.8) | body [35, 40] | world [15, 15] | false [0, 35] | long 0 in 0.5 h | {'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 3, 'median_s': 192.37}}
+| h1 | 82.8 (74.4 to 90.3) | body [28, 40] | world [22, 23] | false [2, 43] | long 0 in 0.5 h | {'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 1, 'median_s': 198.43}}
+| go1 | 98.8 (96.2 to 100.0) | body [40, 40] | world [39, 40] | false [2, 60] | long 0 in 0.5 h | {'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 213.89}}
+| anymal | 100.0 (100.0 to 100.0) | body [40, 40] | world [40, 40] | false [0, 60] | long 0 in 0.5 h | {'creep': {'caught': 4, 'n': 4, 'early': 0, 'fell': 0, 'median_s': 235.3}}
+| panda | 99.2 (97.5 to 100.0) | body [59, 60] | world [20, 20] | false [1, 40] | long 0 in 1.3 h | {'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 228.98000000000002}}
+| wx250s | 98.3 (95.8 to 100.0) | body [58, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'creep': {'caught': 8, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 381.31}}
+| so100 | 97.5 (94.2 to 100.0) | body [57, 60] | world [20, 20] | false [2, 40] | long 1 in 1.3 h | {'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 195.04999999999998}}
+| iiwa14 | 94.2 (90.0 to 97.5) | body [53, 60] | world [20, 20] | false [0, 40] | long 0 in 1.3 h | {'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 247.88}}
+| sawyer | 94.2 (87.5 to 99.2) | body [56, 60] | world [19, 20] | false [2, 40] | long 0 in 1.3 h | {'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 177.17000000000002}}
+| ur5e | 95.0 (87.5 to 100.0) | body [60, 60] | world [18, 20] | false [2, 40] | long 1 in 1.3 h | {'creep': {'caught': 10, 'n': 10, 'early': 0, 'fell': 0, 'median_s': 140.55}}

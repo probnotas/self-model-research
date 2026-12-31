@@ -1,0 +1,6 @@
+{
+ "body": "g1",
+ "runs": 9,
+ "identical_at_zero": true,
+ "share_of_error_taken_by_servo": 1.006
+}

@@ -1,0 +1,6 @@
+{
+ "body": "iiwa14",
+ "runs": 10,
+ "identical_at_zero": true,
+ "share_of_error_taken_by_servo": 1.0
+}
