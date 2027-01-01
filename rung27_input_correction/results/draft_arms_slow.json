@@ -1,0 +1,194 @@
+{
+ "sep_harsh/track": {
+  "total": {
+   "creep": {
+    "caught": 60,
+    "n": 60,
+    "early": 0,
+    "fell": 0
+   },
+   "creep30": {
+    "caught": 28,
+    "n": 30,
+    "early": 0,
+    "fell": 0
+   },
+   "fast": {
+    "false": 6,
+    "n": 30,
+    "early": 0,
+    "fell": 0
+   }
+  },
+  "per": {
+   "creep": {
+    "panda": "10/10",
+    "wx250s": "10/10",
+    "so100": "10/10",
+    "iiwa14": "10/10",
+    "sawyer": "10/10",
+    "ur5e": "10/10"
+   },
+   "creep30": {
+    "panda": "4/5",
+    "wx250s": "4/5",
+    "so100": "5/5",
+    "iiwa14": "5/5",
+    "sawyer": "5/5",
+    "ur5e": "5/5"
+   },
+   "fast": {
+    "panda": "0/5",
+    "wx250s": "1/5",
+    "so100": "1/5",
+    "iiwa14": "2/5",
+    "sawyer": "2/5",
+    "ur5e": "0/5"
+   }
+  }
+ },
+ "sep_harsh/input": {
+  "total": {
+   "creep": {
+    "caught": 60,
+    "n": 60,
+    "early": 0,
+    "fell": 0
+   },
+   "creep30": {
+    "caught": 30,
+    "n": 30,
+    "early": 0,
+    "fell": 0
+   },
+   "fast": {
+    "false": 10,
+    "n": 30,
+    "early": 0,
+    "fell": 0
+   }
+  },
+  "per": {
+   "creep": {
+    "panda": "10/10",
+    "wx250s": "10/10",
+    "so100": "10/10",
+    "iiwa14": "10/10",
+    "sawyer": "10/10",
+    "ur5e": "10/10"
+   },
+   "creep30": {
+    "panda": "5/5",
+    "wx250s": "5/5",
+    "so100": "5/5",
+    "iiwa14": "5/5",
+    "sawyer": "5/5",
+    "ur5e": "5/5"
+   },
+   "fast": {
+    "panda": "1/5",
+    "wx250s": "2/5",
+    "so100": "1/5",
+    "iiwa14": "3/5",
+    "sawyer": "3/5",
+    "ur5e": "0/5"
+   }
+  }
+ },
+ "sh_harsh/track": {
+  "total": {
+   "creep": {
+    "caught": 59,
+    "n": 60,
+    "early": 0,
+    "fell": 0
+   },
+   "creep30": {
+    "caught": 30,
+    "n": 30,
+    "early": 0,
+    "fell": 0
+   },
+   "fast": {
+    "false": 0,
+    "n": 30,
+    "early": 0,
+    "fell": 0
+   }
+  },
+  "per": {
+   "creep": {
+    "panda": "10/10",
+    "wx250s": "9/10",
+    "so100": "10/10",
+    "iiwa14": "10/10",
+    "sawyer": "10/10",
+    "ur5e": "10/10"
+   },
+   "creep30": {
+    "panda": "5/5",
+    "wx250s": "5/5",
+    "so100": "5/5",
+    "iiwa14": "5/5",
+    "sawyer": "5/5",
+    "ur5e": "5/5"
+   },
+   "fast": {
+    "panda": "0/5",
+    "wx250s": "0/5",
+    "so100": "0/5",
+    "iiwa14": "0/5",
+    "sawyer": "0/5",
+    "ur5e": "0/5"
+   }
+  }
+ },
+ "sh_harsh/input": {
+  "total": {
+   "creep": {
+    "caught": 59,
+    "n": 60,
+    "early": 0,
+    "fell": 0
+   },
+   "creep30": {
+    "caught": 30,
+    "n": 30,
+    "early": 0,
+    "fell": 0
+   },
+   "fast": {
+    "false": 0,
+    "n": 30,
+    "early": 0,
+    "fell": 0
+   }
+  },
+  "per": {
+   "creep": {
+    "panda": "10/10",
+    "wx250s": "9/10",
+    "so100": "10/10",
+    "iiwa14": "10/10",
+    "sawyer": "10/10",
+    "ur5e": "10/10"
+   },
+   "creep30": {
+    "panda": "5/5",
+    "wx250s": "5/5",
+    "so100": "5/5",
+    "iiwa14": "5/5",
+    "sawyer": "5/5",
+    "ur5e": "5/5"
+   },
+   "fast": {
+    "panda": "0/5",
+    "wx250s": "0/5",
+    "so100": "0/5",
+    "iiwa14": "0/5",
+    "sawyer": "0/5",
+    "ur5e": "0/5"
+   }
+  }
+ }
+}

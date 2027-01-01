@@ -1,0 +1,68 @@
+== arms_slow 120 runs
+sep_harsh/track {'creep': {'caught': 60, 'n': 60, 'early': 0, 'fell': 0}, 'creep30': {'caught': 28, 'n': 30, 'early': 0, 'fell': 0}, 'fast': {'false': 6, 'n': 30, 'early': 0, 'fell': 0}}
+      {'creep': {'panda': '10/10', 'wx250s': '10/10', 'so100': '10/10', 'iiwa14': '10/10', 'sawyer': '10/10', 'ur5e': '10/10'}, 'creep30': {'panda': '4/5', 'wx250s': '4/5', 'so100': '5/5', 'iiwa14': '5/5', 'sawyer': '5/5', 'ur5e': '5/5'}, 'fast': {'panda': '0/5', 'wx250s': '1/5', 'so100': '1/5', 'iiwa14': '2/5', 'sawyer': '2/5', 'ur5e': '0/5'}}
+sep_harsh/input {'creep': {'caught': 60, 'n': 60, 'early': 0, 'fell': 0}, 'creep30': {'caught': 30, 'n': 30, 'early': 0, 'fell': 0}, 'fast': {'false': 10, 'n': 30, 'early': 0, 'fell': 0}}
+      {'creep': {'panda': '10/10', 'wx250s': '10/10', 'so100': '10/10', 'iiwa14': '10/10', 'sawyer': '10/10', 'ur5e': '10/10'}, 'creep30': {'panda': '5/5', 'wx250s': '5/5', 'so100': '5/5', 'iiwa14': '5/5', 'sawyer': '5/5', 'ur5e': '5/5'}, 'fast': {'panda': '1/5', 'wx250s': '2/5', 'so100': '1/5', 'iiwa14': '3/5', 'sawyer': '3/5', 'ur5e': '0/5'}}
+sh_harsh/track {'creep': {'caught': 59, 'n': 60, 'early': 0, 'fell': 0}, 'creep30': {'caught': 30, 'n': 30, 'early': 0, 'fell': 0}, 'fast': {'false': 0, 'n': 30, 'early': 0, 'fell': 0}}
+      {'creep': {'panda': '10/10', 'wx250s': '9/10', 'so100': '10/10', 'iiwa14': '10/10', 'sawyer': '10/10', 'ur5e': '10/10'}, 'creep30': {'panda': '5/5', 'wx250s': '5/5', 'so100': '5/5', 'iiwa14': '5/5', 'sawyer': '5/5', 'ur5e': '5/5'}, 'fast': {'panda': '0/5', 'wx250s': '0/5', 'so100': '0/5', 'iiwa14': '0/5', 'sawyer': '0/5', 'ur5e': '0/5'}}
+sh_harsh/input {'creep': {'caught': 59, 'n': 60, 'early': 0, 'fell': 0}, 'creep30': {'caught': 30, 'n': 30, 'early': 0, 'fell': 0}, 'fast': {'false': 0, 'n': 30, 'early': 0, 'fell': 0}}
+      {'creep': {'panda': '10/10', 'wx250s': '9/10', 'so100': '10/10', 'iiwa14': '10/10', 'sawyer': '10/10', 'ur5e': '10/10'}, 'creep30': {'panda': '5/5', 'wx250s': '5/5', 'so100': '5/5', 'iiwa14': '5/5', 'sawyer': '5/5', 'ur5e': '5/5'}, 'fast': {'panda': '0/5', 'wx250s': '0/5', 'so100': '0/5', 'iiwa14': '0/5', 'sawyer': '0/5', 'ur5e': '0/5'}}
+== arms_core 300 runs
+sep_harsh/track {'core': {'weak_s': [30, 30], 'stick_s': [30, 30], 'damp_s': [30, 30], 'healthy': [0, 30], 'damp': [30, 30], 'stick': [29, 30], 'load': [1, 30], 'force': [0, 30], 'weak': [30, 30], 'obstacle': [1, 30]}}
+      {'core': {'panda': [1.0, '[30, 30]', '[0, 15]'], 'wx250s': [1.0, '[30, 30]', '[0, 15]'], 'so100': [0.95, '[30, 30]', '[1, 15]'], 'iiwa14': [0.9833333333333334, '[29, 30]', '[0, 15]'], 'sawyer': [1.0, '[30, 30]', '[0, 15]'], 'ur5e': [1.0, '[30, 30]', '[0, 15]']}}
+sep_harsh/input {'core': {'weak_s': [30, 30], 'stick_s': [30, 30], 'damp_s': [30, 30], 'healthy': [0, 30], 'damp': [30, 30], 'stick': [30, 30], 'load': [1, 30], 'force': [0, 30], 'weak': [30, 30], 'obstacle': [0, 30]}}
+      {'core': {'panda': [1.0, '[30, 30]', '[0, 15]'], 'wx250s': [1.0, '[30, 30]', '[0, 15]'], 'so100': [1.0, '[30, 30]', '[0, 15]'], 'iiwa14': [1.0, '[30, 30]', '[0, 15]'], 'sawyer': [1.0, '[30, 30]', '[0, 15]'], 'ur5e': [1.0, '[30, 30]', '[0, 15]']}}
+sh_harsh/track {'core': {'weak_s': [30, 30], 'stick_s': [30, 30], 'damp_s': [30, 30], 'healthy': [0, 30], 'damp': [30, 30], 'stick': [30, 30], 'load': [1, 30], 'force': [0, 30], 'weak': [30, 30], 'obstacle': [1, 30]}}
+      {'core': {'panda': [1.0, '[30, 30]', '[0, 15]'], 'wx250s': [1.0, '[30, 30]', '[0, 15]'], 'so100': [0.95, '[30, 30]', '[1, 15]'], 'iiwa14': [1.0, '[30, 30]', '[0, 15]'], 'sawyer': [1.0, '[30, 30]', '[0, 15]'], 'ur5e': [1.0, '[30, 30]', '[0, 15]']}}
+sh_harsh/input {'core': {'weak_s': [30, 30], 'stick_s': [30, 30], 'damp_s': [30, 30], 'healthy': [0, 30], 'damp': [30, 30], 'stick': [30, 30], 'load': [1, 30], 'force': [0, 30], 'weak': [30, 30], 'obstacle': [1, 30]}}
+      {'core': {'panda': [1.0, '[30, 30]', '[0, 15]'], 'wx250s': [1.0, '[30, 30]', '[0, 15]'], 'so100': [0.95, '[30, 30]', '[1, 15]'], 'iiwa14': [1.0, '[30, 30]', '[0, 15]'], 'sawyer': [1.0, '[30, 30]', '[0, 15]'], 'ur5e': [1.0, '[30, 30]', '[0, 15]']}}
+== legs_long30 24 runs
+sep_harsh/track {'long30': {'false': 0, 'n': 24, 'early': 0, 'fell': 0}}
+      {'long30': {'g1': '0/4', 'g1_carry': '0/4', 'h1': '0/4', 'go1': '0/4', 'anymal': '0/4', 'ant': '0/4'}}
+sep_harsh/input {'long30': {'false': 0, 'n': 24, 'early': 0, 'fell': 0}}
+      {'long30': {'g1': '0/4', 'g1_carry': '0/4', 'h1': '0/4', 'go1': '0/4', 'anymal': '0/4', 'ant': '0/4'}}
+sh_harsh/track {'long30': {'false': 3, 'n': 20, 'early': 0, 'fell': 0}}
+      {'long30': {'g1': '0/4', 'g1_carry': '0/4', 'h1': '1/4', 'go1': '2/4', 'anymal': '0/4'}}
+sh_harsh/input {'long30': {'false': 4, 'n': 20, 'early': 0, 'fell': 0}}
+      {'long30': {'g1': '1/4', 'g1_carry': '0/4', 'h1': '1/4', 'go1': '2/4', 'anymal': '0/4'}}
+share of the drift taken up, separate: [0.84, 0.93, 0.96, 0.99, 1.05] 281
+== legs_rest 180 runs
+sep_harsh/track {'creep': {'caught': 18, 'n': 18, 'early': 0, 'fell': 3}, 'core': {'damp_s': [18, 18], 'healthy': [0, 18], 'weak_s': [18, 18], 'onefoot': [0, 15], 'weak': [16, 18], 'push': [0, 14], 'damp': [16, 18], 'patch': [0, 12], 'floor': [0, 10]}}
+      {'creep': {'g1': '3/3', 'g1_carry': '3/3', 'h1': '3/3', 'go1': '3/3', 'anymal': '3/3', 'ant': '3/3'}, 'core': {'g1': [1.0, '[12, 12]', '[0, 12]'], 'g1_carry': [0.9166666666666667, '[10, 12]', '[0, 5]'], 'h1': [0.9166666666666667, '[10, 12]', '[0, 7]'], 'go1': [1.0, '[12, 12]', '[0, 15]'], 'anymal': [1.0, '[12, 12]', '[0, 15]'], 'ant': [1.0, '[12, 12]', '[0, 15]']}}
+sep_harsh/input {'creep': {'caught': 18, 'n': 18, 'early': 0, 'fell': 3}, 'core': {'damp_s': [18, 18], 'healthy': [0, 18], 'weak_s': [18, 18], 'onefoot': [0, 15], 'weak': [16, 18], 'push': [0, 14], 'damp': [16, 18], 'patch': [0, 12], 'floor': [0, 10]}}
+      {'creep': {'g1': '3/3', 'g1_carry': '3/3', 'h1': '3/3', 'go1': '3/3', 'anymal': '3/3', 'ant': '3/3'}, 'core': {'g1': [1.0, '[12, 12]', '[0, 12]'], 'g1_carry': [0.9166666666666667, '[10, 12]', '[0, 5]'], 'h1': [0.9166666666666667, '[10, 12]', '[0, 7]'], 'go1': [1.0, '[12, 12]', '[0, 15]'], 'anymal': [1.0, '[12, 12]', '[0, 15]'], 'ant': [1.0, '[12, 12]', '[0, 15]']}}
+sh_harsh/track {'creep': {'caught': 15, 'n': 15, 'early': 0, 'fell': 5}, 'core': {'damp_s': [15, 15], 'healthy': [0, 15], 'weak_s': [15, 15], 'onefoot': [0, 13], 'weak': [12, 15], 'push': [0, 11], 'damp': [13, 15], 'patch': [0, 10], 'floor': [0, 9]}}
+      {'creep': {'g1': '3/3', 'g1_carry': '3/3', 'h1': '3/3', 'go1': '3/3', 'anymal': '3/3'}, 'core': {'g1': [1.0, '[12, 12]', '[0, 14]'], 'g1_carry': [0.875, '[9, 12]', '[0, 6]'], 'h1': [0.9166666666666667, '[10, 12]', '[0, 8]'], 'go1': [1.0, '[12, 12]', '[0, 15]'], 'anymal': [1.0, '[12, 12]', '[0, 15]']}}
+sh_harsh/input {'creep': {'caught': 15, 'n': 15, 'early': 0, 'fell': 5}, 'core': {'damp_s': [15, 15], 'healthy': [0, 15], 'weak_s': [15, 15], 'onefoot': [0, 13], 'weak': [12, 15], 'push': [0, 11], 'damp': [13, 15], 'patch': [0, 10], 'floor': [0, 9]}}
+      {'creep': {'g1': '3/3', 'g1_carry': '3/3', 'h1': '3/3', 'go1': '3/3', 'anymal': '3/3'}, 'core': {'g1': [1.0, '[12, 12]', '[0, 14]'], 'g1_carry': [0.875, '[9, 12]', '[0, 6]'], 'h1': [0.9166666666666667, '[10, 12]', '[0, 8]'], 'go1': [1.0, '[12, 12]', '[0, 15]'], 'anymal': [1.0, '[12, 12]', '[0, 15]']}}
+errors: 0 | 30 runs, 219 s | DONE
+errors: 0 | 30 runs, 225 s | DONE
+errors: 0 | 12 runs, 588 s | DONE
+== arms_slow_stick 30 runs
+sep_harsh/track {'creep': {'caught': 29, 'n': 30, 'early': 0, 'fell': 0}}
+      {'creep': {'panda': '5/5', 'wx250s': '5/5', 'so100': '5/5', 'iiwa14': '4/5', 'sawyer': '5/5', 'ur5e': '5/5'}}
+sep_harsh/input {'creep': {'caught': 29, 'n': 30, 'early': 0, 'fell': 0}}
+      {'creep': {'panda': '5/5', 'wx250s': '5/5', 'so100': '5/5', 'iiwa14': '4/5', 'sawyer': '5/5', 'ur5e': '5/5'}}
+sh_harsh/track {'creep': {'caught': 29, 'n': 30, 'early': 0, 'fell': 0}}
+      {'creep': {'panda': '5/5', 'wx250s': '5/5', 'so100': '5/5', 'iiwa14': '4/5', 'sawyer': '5/5', 'ur5e': '5/5'}}
+sh_harsh/input {'creep': {'caught': 29, 'n': 30, 'early': 0, 'fell': 0}}
+      {'creep': {'panda': '5/5', 'wx250s': '5/5', 'so100': '5/5', 'iiwa14': '4/5', 'sawyer': '5/5', 'ur5e': '5/5'}}
+== arms_slow_damp 30 runs
+sep_harsh/track {'creep': {'caught': 30, 'n': 30, 'early': 0, 'fell': 0}}
+      {'creep': {'panda': '5/5', 'wx250s': '5/5', 'so100': '5/5', 'iiwa14': '5/5', 'sawyer': '5/5', 'ur5e': '5/5'}}
+sep_harsh/input {'creep': {'caught': 30, 'n': 30, 'early': 0, 'fell': 0}}
+      {'creep': {'panda': '5/5', 'wx250s': '5/5', 'so100': '5/5', 'iiwa14': '5/5', 'sawyer': '5/5', 'ur5e': '5/5'}}
+sh_harsh/track {'creep': {'caught': 30, 'n': 30, 'early': 0, 'fell': 0}}
+      {'creep': {'panda': '5/5', 'wx250s': '5/5', 'so100': '5/5', 'iiwa14': '5/5', 'sawyer': '5/5', 'ur5e': '5/5'}}
+sh_harsh/input {'creep': {'caught': 30, 'n': 30, 'early': 0, 'fell': 0}}
+      {'creep': {'panda': '5/5', 'wx250s': '5/5', 'so100': '5/5', 'iiwa14': '5/5', 'sawyer': '5/5', 'ur5e': '5/5'}}
+== arms_2h 12 runs
+sep_harsh/track {'long30': {'false': 10, 'n': 12, 'early': 0, 'fell': 0}}
+      {'long30': {'panda': '2/2', 'wx250s': '1/2', 'so100': '2/2', 'iiwa14': '2/2', 'sawyer': '1/2', 'ur5e': '2/2'}}
+sep_harsh/input {'long30': {'false': 2, 'n': 12, 'early': 0, 'fell': 0}}
+      {'long30': {'panda': '0/2', 'wx250s': '1/2', 'so100': '0/2', 'iiwa14': '1/2', 'sawyer': '0/2', 'ur5e': '0/2'}}
+sh_harsh/track {'long30': {'false': 2, 'n': 12, 'early': 0, 'fell': 0}}
+      {'long30': {'panda': '0/2', 'wx250s': '1/2', 'so100': '0/2', 'iiwa14': '1/2', 'sawyer': '0/2', 'ur5e': '0/2'}}
+sh_harsh/input {'long30': {'false': 2, 'n': 12, 'early': 0, 'fell': 0}}
+      {'long30': {'panda': '0/2', 'wx250s': '1/2', 'so100': '0/2', 'iiwa14': '1/2', 'sawyer': '0/2', 'ur5e': '0/2'}}
+share of the drift taken up, separate: [0.98, 0.99, 1.0, 1.0, 1.01] 70

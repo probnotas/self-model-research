@@ -1,0 +1,82 @@
+{
+ "sep_harsh/track": {
+  "total": {
+   "creep": {
+    "caught": 29,
+    "n": 30,
+    "early": 0,
+    "fell": 0
+   }
+  },
+  "per": {
+   "creep": {
+    "panda": "5/5",
+    "wx250s": "5/5",
+    "so100": "5/5",
+    "iiwa14": "4/5",
+    "sawyer": "5/5",
+    "ur5e": "5/5"
+   }
+  }
+ },
+ "sep_harsh/input": {
+  "total": {
+   "creep": {
+    "caught": 29,
+    "n": 30,
+    "early": 0,
+    "fell": 0
+   }
+  },
+  "per": {
+   "creep": {
+    "panda": "5/5",
+    "wx250s": "5/5",
+    "so100": "5/5",
+    "iiwa14": "4/5",
+    "sawyer": "5/5",
+    "ur5e": "5/5"
+   }
+  }
+ },
+ "sh_harsh/track": {
+  "total": {
+   "creep": {
+    "caught": 29,
+    "n": 30,
+    "early": 0,
+    "fell": 0
+   }
+  },
+  "per": {
+   "creep": {
+    "panda": "5/5",
+    "wx250s": "5/5",
+    "so100": "5/5",
+    "iiwa14": "4/5",
+    "sawyer": "5/5",
+    "ur5e": "5/5"
+   }
+  }
+ },
+ "sh_harsh/input": {
+  "total": {
+   "creep": {
+    "caught": 29,
+    "n": 30,
+    "early": 0,
+    "fell": 0
+   }
+  },
+  "per": {
+   "creep": {
+    "panda": "5/5",
+    "wx250s": "5/5",
+    "so100": "5/5",
+    "iiwa14": "4/5",
+    "sawyer": "5/5",
+    "ur5e": "5/5"
+   }
+  }
+ }
+}
