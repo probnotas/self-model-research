@@ -105,7 +105,7 @@ No bar was set for these. False repairs with Rung 26, harsh level. 6 runs of 30 
 | Rethink Sawyer | 1/6 | 1/6 | 2/10 | 0/10 |
 | UR5e | 3/6 | 0/6 | 3/10 | 0/10 |
 
-- **On every arm, at least one 30-minute normal run ended in a false request** (separate set-up). Of the 14 requests, 1 came in the first 10 minutes; the earliest was at 435 s and the middle one at about 1160 s. The drift in these runs is slower than the follow limit, so the limit alone does not explain them. The cause was not found.
+- **On every arm, at least one 30-minute normal run ended in a false request** (separate set-up). Of the 14 requests, 1 came in the first 10 minutes; the earliest was at 435 s and the middle one at about 1160 s. The drift in these runs is slower than the follow limit, so the limit alone does not explain them. **Cause, found after the test on training seeds:** the drifted reading still goes into the self-model uncorrected (`CAUSE_30MIN.md`).
 - **So the H1 result holds for 10 minutes, not for a working shift.** Following cuts the 30-minute problem in half. It does not remove it.
 - **Read the 30-minute faults with care.** On arms, 57 of 60 were caught (separate), but normal runs of that length also gave false requests, so some of these catches may be luck.
 - **Unitree H1 with a shared sensor** gave false requests in 3 of 6 30-minute runs and 4 of 10 double-speed runs.
@@ -222,4 +222,4 @@ For body faults high is good. For everything else low is good. "(+1)" means a re
 - Each body has its own models. Body or world only, not which joint.
 
 ## Next
-Two open points: find out why the arms still give false requests after 10 minutes although the drift is slower than the limit, and measure the drift of a real joint sensor, because every drift result here rests on an assumed speed. Any change to the method needs its own pre-registration.
+Two open points: correct the drift in the reading before it reaches the self-model, without hiding slow faults (see `CAUSE_30MIN.md`), and measure the drift of a real joint sensor, because every drift result here rests on an assumed speed. Any change to the method needs its own pre-registration.

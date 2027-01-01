@@ -1,0 +1,17 @@
+full {'false': 18, 'runs': 60, 'per': {'panda': 0, 'wx250s': 7, 'so100': 1, 'iiwa14': 2, 'sawyer': 2, 'ur5e': 6}, 'median_s': 1270.0, 'after_15min': 18, 'checks_body': {'0-10': 0.005797101449275362, '10-20': 0.05277777777777778, '20-30': 0.17222222222222222}}
+none {'false': 0, 'runs': 60, 'per': {'panda': 0, 'wx250s': 0, 'so100': 0, 'iiwa14': 0, 'sawyer': 0, 'ur5e': 0}, 'median_s': None, 'after_15min': 0, 'checks_body': {'0-10': 0.002028985507246377, '10-20': 0.00125, '20-30': 0.0015277777777777779}}
+hold {'false': 10, 'runs': 60, 'per': {'panda': 0, 'wx250s': 6, 'so100': 1, 'iiwa14': 0, 'sawyer': 2, 'ur5e': 1}, 'median_s': 967.5, 'after_15min': 10, 'checks_body': {'0-10': 0.005797101449275362, '10-20': 0.044444444444444446, '20-30': 0.059305555555555556}}
+output {'false': 0, 'runs': 60, 'per': {'panda': 0, 'wx250s': 0, 'so100': 0, 'iiwa14': 0, 'sawyer': 0, 'ur5e': 0}, 'median_s': None, 'after_15min': 0, 'checks_body': {'0-10': 0.0011594202898550724, '10-20': 0.0004166666666666667, '20-30': 0.0006944444444444445}}
+input {'false': 21, 'runs': 60, 'per': {'panda': 0, 'wx250s': 8, 'so100': 3, 'iiwa14': 2, 'sawyer': 2, 'ur5e': 6}, 'median_s': 1310.0, 'after_15min': 21, 'checks_body': {'0-10': 0.008115942028985508, '10-20': 0.06430555555555556, '20-30': 0.19847222222222222}}
+input spread (mrad), per arm: {'panda': [27.0, 34.8, 27.6, 17.8, 21.2, 21.2, 5.8], 'wx250s': [63.5, 51.4, 18.8, 13.5, 11.0, 5.9], 'so100': [53.9, 34.9, 17.9, 20.1, 5.9], 'iiwa14': [32.7, 35.4, 32.0, 13.6, 8.3, 10.1, 5.9], 'sawyer': [33.6, 46.7, 26.8, 16.6, 14.9, 19.2, 5.9], 'ur5e': [103.1, 71.4, 44.6, 27.2, 5.9, 5.9]}
+still joints: {'panda': [6], 'wx250s': [5], 'so100': [4], 'iiwa14': [6], 'sawyer': [6], 'ur5e': [4, 5]}
+worst-joint drift at 30 min, in input spreads: asked [1.1 1.4 2. ] quiet [0.8 1.3 1.7]
+worst-joint drift, mrad: asked 28.668841847756248 quiet 26.667352083016475
+full {'first 2 min': {'mean_left': 0.3221910893917084, 'wobble': 2.816409111022949, 'worst_wobble': 3.9853668212890625}, 'last 5 min': {'mean_left': 0.7375573515892029, 'wobble': 5.812576770782471, 'worst_wobble': 9.683282852172852}}
+none {'first 2 min': {'mean_left': 0.2736429274082184, 'wobble': 2.811326742172241, 'worst_wobble': 3.9703547954559326}, 'last 5 min': {'mean_left': 0.2484254390001297, 'wobble': 2.7922964096069336, 'worst_wobble': 3.9228947162628174}}
+hold {'first 2 min': {'mean_left': 0.3221910893917084, 'wobble': 2.816409111022949, 'worst_wobble': 3.9853668212890625}, 'last 5 min': {'mean_left': 0.37406492233276367, 'wobble': 3.820406436920166, 'worst_wobble': 5.977939128875732}}
+output {'first 2 min': {'mean_left': 0.32416582107543945, 'wobble': 2.811184883117676, 'worst_wobble': 3.970280170440674}, 'last 5 min': {'mean_left': 0.30576711893081665, 'wobble': 2.7913687229156494, 'worst_wobble': 3.922020435333252}}
+input {'first 2 min': {'mean_left': 0.27477139234542847, 'wobble': 2.816772699356079, 'worst_wobble': 3.985788106918335}, 'last 5 min': {'mean_left': 0.6385415196418762, 'wobble': 5.813841342926025, 'worst_wobble': 9.685866355895996}}
+share of the drift taken up by the follower: {'full': [0.62, 0.86, 0.94, 1.01, 1.16], 'output': [0.9, 0.94, 0.95, 0.96, 1.0], 'input': [-0.26, -0.07, -0.0, 0.07, 0.24]}
+score pushed by, runs that asked: [(6.96, 'size'), (2.56, 'lead'), (-1.97, 'one_joint'), (1.36, 'force_fit'), (0.98, 'second'), (0.94, 'effort'), (-0.89, 'const')]
+  all runs: [(6.18, 'size'), (-2.28, 'other_joints'), (-1.45, 'one_joint'), (1.26, 'second'), (1.15, 'force_fit'), (0.88, 'lead'), (-0.5, 'const')]

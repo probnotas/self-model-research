@@ -81,7 +81,7 @@ sp = lambda b, p, c: f"{S[b]['track'][p]['special'][c]['false']}/{S[b]['track'][
 for b in N: w(f"| {N[b]} | {sp(b, 'sep_harsh', 'long30')} | {sp(b, 'sh_harsh', 'long30')} | {sp(b, 'sep_harsh', 'fast')} | {sp(b, 'sh_harsh', 'fast')} |")
 R = json.load(open("results/false_repair_times.json")); tm = sorted(t for b in ARM for c, _, t in R[f"{b}/track/sep_harsh"] if c == "long30")
 w(f"""
-- **On every arm, at least one 30-minute normal run ended in a false request** (separate set-up). Of the {len(tm)} requests, {sum(t <= 600 for t in tm)} came in the first 10 minutes; the earliest was at {tm[0]} s and the middle one at about {round((tm[len(tm) // 2 - 1] + tm[len(tm) // 2]) / 2)} s. The drift in these runs is slower than the follow limit, so the limit alone does not explain them. The cause was not found.
+- **On every arm, at least one 30-minute normal run ended in a false request** (separate set-up). Of the {len(tm)} requests, {sum(t <= 600 for t in tm)} came in the first 10 minutes; the earliest was at {tm[0]} s and the middle one at about {round((tm[len(tm) // 2 - 1] + tm[len(tm) // 2]) / 2)} s. The drift in these runs is slower than the follow limit, so the limit alone does not explain them. **Cause, found after the test on training seeds:** the drifted reading still goes into the self-model uncorrected (`CAUSE_30MIN.md`).
 - **So the H1 result holds for 10 minutes, not for a working shift.** Following cuts the 30-minute problem in half. It does not remove it.
 - **Read the 30-minute faults with care.** On arms, {T(ARM, 'track', 'sep_harsh', 'creep30').replace('/', ' of ')} were caught (separate), but normal runs of that length also gave false requests, so some of these catches may be luck.
 - **Unitree H1 with a shared sensor** gave false requests in {sp('h1', 'sh_harsh', 'long30').replace('/', ' of ')} 30-minute runs and {sp('h1', 'sh_harsh', 'fast').replace('/', ' of ')} double-speed runs.
@@ -143,5 +143,5 @@ w(f"""*Load is a heavier object in the gripper. It has no right answer here and 
 - Each body has its own models. Body or world only, not which joint.
 
 ## Next
-Two open points: find out why the arms still give false requests after 10 minutes although the drift is slower than the limit, and measure the drift of a real joint sensor, because every drift result here rests on an assumed speed. Any change to the method needs its own pre-registration.""")
+Two open points: correct the drift in the reading before it reaches the self-model, without hiding slow faults (see `CAUSE_30MIN.md`), and measure the drift of a real joint sensor, because every drift result here rests on an assumed speed. Any change to the method needs its own pre-registration.""")
 open("RESULTS.md", "w").write("\n".join(o) + "\n")

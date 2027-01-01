@@ -1,0 +1,60 @@
+panda 12 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  32 s
+panda 11 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  33 s
+panda 13 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  33 s
+panda 10 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None} same as the method:True 35 s
+panda 15 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  58 s
+panda 14 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  58 s
+panda 16 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  58 s
+panda 17 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  60 s
+panda 18 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  83 s
+panda 19 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  83 s
+wx250s 11 {'full': 1455, 'none': None, 'hold': None, 'output': None, 'input': 1455}  84 s
+wx250s 10 {'full': 1720, 'none': None, 'hold': 1550, 'output': None, 'input': 1345} same as the method:True 84 s
+wx250s 12 {'full': 905, 'none': None, 'hold': 905, 'output': None, 'input': 395}  107 s
+wx250s 13 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  107 s
+wx250s 15 {'full': None, 'none': None, 'hold': 1010, 'output': None, 'input': 525}  107 s
+wx250s 14 {'full': 695, 'none': None, 'hold': 695, 'output': None, 'input': 1115}  107 s
+wx250s 16 {'full': 1235, 'none': None, 'hold': 925, 'output': None, 'input': 925}  129 s
+wx250s 17 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  130 s
+wx250s 19 {'full': 1020, 'none': None, 'hold': 1020, 'output': None, 'input': 925}  130 s
+wx250s 18 {'full': 1680, 'none': None, 'hold': None, 'output': None, 'input': 1685}  130 s
+so100 11 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  150 s
+so100 13 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  151 s
+so100 12 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  151 s
+so100 10 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': 1765} same as the method:True 151 s
+so100 14 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  170 s
+so100 15 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': 1660}  170 s
+so100 16 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  170 s
+so100 17 {'full': 1040, 'none': None, 'hold': 1395, 'output': None, 'input': 1045}  171 s
+so100 19 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  190 s
+so100 18 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  190 s
+iiwa14 11 {'full': 1375, 'none': None, 'hold': None, 'output': None, 'input': None}  191 s
+iiwa14 10 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None} same as the method:True 192 s
+iiwa14 14 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  214 s
+iiwa14 12 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  214 s
+iiwa14 13 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  215 s
+iiwa14 15 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  216 s
+iiwa14 16 {'full': 1540, 'none': None, 'hold': None, 'output': None, 'input': 1365}  235 s
+iiwa14 17 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  236 s
+iiwa14 18 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': 1685}  236 s
+iiwa14 19 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  238 s
+sawyer 11 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  262 s
+sawyer 12 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  263 s
+sawyer 13 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  264 s
+sawyer 10 {'full': 760, 'none': None, 'hold': 760, 'output': None, 'input': 760} same as the method:True 265 s
+sawyer 14 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  288 s
+sawyer 15 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  289 s
+sawyer 16 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  290 s
+sawyer 17 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  290 s
+ur5e 11 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  309 s
+ur5e 10 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None} same as the method:True 311 s
+sawyer 18 {'full': 875, 'none': None, 'hold': 875, 'output': None, 'input': 860}  313 s
+sawyer 19 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  314 s
+ur5e 12 {'full': 1305, 'none': None, 'hold': None, 'output': None, 'input': 1330}  328 s
+ur5e 13 {'full': 1505, 'none': None, 'hold': None, 'output': None, 'input': 1505}  329 s
+ur5e 14 {'full': 1145, 'none': None, 'hold': None, 'output': None, 'input': 1090}  332 s
+ur5e 15 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  333 s
+ur5e 16 {'full': None, 'none': None, 'hold': None, 'output': None, 'input': None}  346 s
+ur5e 17 {'full': 1535, 'none': None, 'hold': None, 'output': None, 'input': 1535}  347 s
+ur5e 18 {'full': 1485, 'none': None, 'hold': None, 'output': None, 'input': 1310}  349 s
+ur5e 19 {'full': 1045, 'none': None, 'hold': 1040, 'output': None, 'input': 860}  350 s

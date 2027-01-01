@@ -1,0 +1,38 @@
+{
+ "full": {
+  "false": 18,
+  "runs": 60,
+  "per": {
+   "panda": 0,
+   "wx250s": 7,
+   "so100": 1,
+   "iiwa14": 2,
+   "sawyer": 2,
+   "ur5e": 6
+  }
+ },
+ "still": {
+  "false": 14,
+  "runs": 60,
+  "per": {
+   "panda": 0,
+   "wx250s": 4,
+   "so100": 3,
+   "iiwa14": 1,
+   "sawyer": 0,
+   "ur5e": 6
+  }
+ },
+ "moving": {
+  "false": 9,
+  "runs": 60,
+  "per": {
+   "panda": 0,
+   "wx250s": 3,
+   "so100": 1,
+   "iiwa14": 3,
+   "sawyer": 2,
+   "ur5e": 0
+  }
+ }
+}
