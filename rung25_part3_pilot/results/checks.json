@@ -1,0 +1,16 @@
+{
+ "g1": {
+  "one_event_runs_identical": "9/9",
+  "hidden_signals_refused": "8/8",
+  "scores_as_stage3": true,
+  "updates_only_after_a_request": true,
+  "updates_on_world_or_healthy": 0
+ },
+ "panda": {
+  "one_event_runs_identical": "9/9",
+  "hidden_signals_refused": "8/8",
+  "scores_as_stage3": true,
+  "updates_only_after_a_request": true,
+  "updates_on_world_or_healthy": 0
+ }
+}

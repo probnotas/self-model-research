@@ -1,0 +1,5 @@
+panda s1 skipped 1
+          base: n 11 recovered 4 faulty med 1.53 all med 0.99 forget mean 10.9% max 30% reflag 11 checks above cut 0.79 sec 8 | weak0:1.06* damp0:3.20* stick2:1.09* weak_s2:1.53* damp_s3:1.38* stick_s1:22.82* weak3:0.87* damp0:3.63* stick0:0.93* weak_s1:2.76* stick_s1:42.35*
+          wait: n 11 recovered 6 faulty med 1.11 all med 0.96 forget mean 12.7% max 34% reflag 11 checks above cut 0.71 sec 8 | weak0:1.01* damp0:2.68* stick2:1.11* weak_s2:0.89* damp_s3:1.00* stick_s1:6.46* weak3:0.89* damp0:2.93* stick0:1.00* weak_s1:1.32* stick_s1:7.39*
+          w120: n 11 recovered 7 faulty med 0.98 all med 0.93 forget mean 10.4% max 33% reflag 11 checks above cut 0.71 sec 8 | weak0:0.95* damp0:2.38* stick2:0.96* weak_s2:0.76* damp_s3:0.98* stick_s1:5.82* weak3:0.84* damp0:2.60* stick0:0.90* weak_s1:1.23* stick_s1:6.29*
+      w120long: n 11 recovered 7 faulty med 0.99 all med 0.96 forget mean 16.6% max 26% reflag 10 checks above cut 0.63 sec 32 | weak0:0.95* damp0:1.94* stick2:0.98* weak_s2:0.77* damp_s3:0.99 stick_s1:3.23* weak3:0.86* damp0:1.98* stick0:0.91* weak_s1:1.22* stick_s1:4.71*
